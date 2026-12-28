@@ -92,6 +92,7 @@ Before we think about tables and pages, we think about the shed. What are its ru
 - A tool can be lent to one member at a time, for two weeks.
 - Nobody borrows a tool of their own.
 - Only the member who borrowed a tool gives it back.
+- Every tool has a name, with up to 100 characters.
 
 These rules go into one class, `Tool`. It knows nothing about XOOPS or a database. Think of it as the notice on the door of the shed: it is valid no matter who reads it.
 
@@ -105,7 +106,8 @@ namespace XoopsModules\Toolshed;
 /** A tool that a member lends to others. */
 final class Tool
 {
-    private const int TWO_WEEKS = 14 * 86400;
+    private const int TWO_WEEKS    = 14 * 86400;
+    private const int LONGEST_NAME = 100;
 
     public private(set) int $id = 0;
 
@@ -119,7 +121,12 @@ final class Tool
 
     public function __construct(string $name, int $ownerId)
     {
-        $this->name    = trim($name) !== '' ? trim($name) : throw new LoanRefused(Refusal::Nameless);
+        $name = trim($name);
+        if ($name === '' || mb_strlen($name) > self::LONGEST_NAME) {
+            throw new LoanRefused(Refusal::BadName);
+        }
+
+        $this->name    = $name;
         $this->ownerId = $ownerId;
     }
 
@@ -173,7 +180,7 @@ enum Refusal: string
     case Lent     = 'LENT';
     case Own      = 'OWN';
     case NotYours = 'NOTYOURS';
-    case Nameless = 'NAMELESS';
+    case BadName  = 'BADNAME';
 }
 ```
 
@@ -251,6 +258,12 @@ final class ToolTest extends TestCase
         $tool->lendTo(self::ANA, time());
     }
 
+    public function testANameThatDoesNotFitIsRefused(): void
+    {
+        $this->expectException(LoanRefused::class);
+        new Tool(str_repeat('x', 101), self::LAURA);
+    }
+
     public function testOnlyTheBorrowerGivesAToolBack(): void
     {
         $tool = new Tool('Hedge trimmer', self::LAURA);
@@ -270,10 +283,10 @@ vendor/bin/phpunit tests
 ```
 
 ```text
-OK (3 tests, 4 assertions)
+OK (4 tests, 5 assertions)
 ```
 
-Change `14` to `7` in `Tool.php` and run it again. The test tells you at once. This is why the rules are in a class of their own.
+Change `14` to `7` in `Tool.php` and run it again. The test tells you at once. This is why the rules are in a class of their own. Then change it back to `14`.
 
 :::tip
 The folders `vendor` and `tests` are for you. Leave them out when you give your module to others.
@@ -317,7 +330,8 @@ use Xmf\Attribute\Table;
 #[Table('toolshed_tools')]
 final class Tool
 {
-    private const int TWO_WEEKS = 14 * 86400;
+    private const int TWO_WEEKS    = 14 * 86400;
+    private const int LONGEST_NAME = 100;
 
     #[Column(primaryKey: true, autoIncrement: true)]
     public private(set) int $id = 0;
@@ -516,7 +530,7 @@ define('_MD_TOOLSHED_UNKNOWN', 'This tool is no longer here.');
 define('_MD_TOOLSHED_REFUSED_LENT', 'Somebody else was faster. This tool is lent.');
 define('_MD_TOOLSHED_REFUSED_OWN', 'This tool is yours already.');
 define('_MD_TOOLSHED_REFUSED_NOTYOURS', 'You did not borrow this tool.');
-define('_MD_TOOLSHED_REFUSED_NAMELESS', 'Please say what you want to lend.');
+define('_MD_TOOLSHED_REFUSED_BADNAME', 'Please give the tool a name with up to 100 characters.');
 ```
 
 Copy the files and open the page. Then update the module in **System > Modules**, so that XOOPS knows the new template. Sign in as another member and borrow the ladder.
@@ -618,9 +632,11 @@ Borrow a tool again. Its owner now has a private message.
 
 Do you want statistics, too? Write a second class and add one more line with `addListener()`. `Tool` stays as it is.
 
-You can also test that the tool leaves its note. Add this line to the first test, after the date:
+You can also test that the tool leaves its note. Add the first line to the top of the test, and the second to its first method, after the date:
 
 ```php title="tests/ToolTest.php"
+use XoopsModules\Toolshed\ToolBorrowed;
+
         self::assertInstanceOf(ToolBorrowed::class, $tool->releaseEvents()[0]);
 ```
 
@@ -639,6 +655,7 @@ That is the idea behind the [architecture of XOOPS 4.0](../../architecture/), in
 
 - **An administration page.** Add `hasAdmin`, `adminindex` and `adminmenu` to `xoops_version.php`, so that the club can remove broken tools.
 - **A block** with the tools that are free today.
-- **More than one page?** Move the lines that make `$tools` into one file and load it on each page.
+- **More than 200 tools?** The page shows the first 200. Add links to the next pages, with `offset()` of the query. Sort by `id` as well, after the name, so that two tools with the same name keep their places.
+- **More than one page with tools?** Move the lines that make `$tools` into one file and load it on each page.
 - **Many members at the same time?** Two of them could press "Borrow" in the same second. A larger module saves only when the tool is still free in the table.
 - **Money**, such as a deposit for the ladder: see `Money` in [XBO](https://github.com/XOOPS/xbo).
