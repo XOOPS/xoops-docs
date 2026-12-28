@@ -63,6 +63,8 @@ XOOPS loads the preloads of all active modules on every page. Keep them short, a
 
 :::tip
 `$user` still has the values of the deleted account. `giveBack()` is the same method that the button on the page uses, so the rules of the shed are in one place.
+
+The member's own tools leave the shed, even one that is lent at the moment. Your club may want something else, such as a message to the borrower first.
 :::
 
 ### Useful events of the core
@@ -95,7 +97,7 @@ $listeners->addListener(ToolBorrowed::class, new TellTheOwner());
 $tools = new EntityRepository($xoopsDB, Tool::class, new EventBus($listeners));
 ```
 
-`EntityRepository` saves the tool first and sends its events afterwards.
+`EntityRepository` saves the tool first and sends its events after that.
 
 ### Two listeners, one order
 
@@ -149,6 +151,8 @@ final readonly class TellOtherModules
 Add it in `index.php`, next to the first one:
 
 ```php title="index.php"
+use XoopsModules\Toolshed\TellOtherModules;
+
 $listeners->addListener(ToolBorrowed::class, new TellOtherModules());
 ```
 
@@ -179,31 +183,49 @@ final class VolunteersToolshedPreload extends XoopsPreloadItem
 When the module `volunteers` is not installed, nothing happens, and the shed works as before.
 
 :::note
-Other people now depend on your event. Treat it like a public part of your module: adding a value is fine, renaming or removing one breaks their modules.
+Other people now depend on your event. Treat it like a public part of your module: a new value with a default is fine, renaming or removing one breaks their modules.
 :::
+
+The points are in a table of `volunteers`. The primary key makes sure that every member has one row:
+
+```sql title="modules/volunteers/sql/mysql.sql"
+CREATE TABLE volunteers_points (
+    member_id INT UNSIGNED NOT NULL,
+    points    INT UNSIGNED NOT NULL,
+    PRIMARY KEY (member_id)
+) ENGINE = InnoDB;
+```
 
 ## When a message must arrive
 
 These events live only as long as the page. If the server stops right after saving, the listeners never run. For a private message, that is no disaster.
 
-It is one when another system waits for the message, such as a shop that has to send a parcel. Then save the message in the same transaction as the change, and send it afterwards. This is called an outbox, and [this diagram](../../architecture/diagrams/#a-web-api-with-an-outbox) shows how Conduit does it with XCF and XMF.
+It is one when another system waits for the message, such as a shop that has to send a parcel. Then save the message in the same transaction as the change. A job that runs again and again sends what is still waiting, and tries once more when it fails. The receiver has to expect that a message comes twice. This is called an outbox, and [this diagram](../../architecture/diagrams/#a-web-api-with-an-outbox) shows how Conduit does it with XCF and XMF.
 
 ## Test it
 
-An event needs no website. A listener that only takes notes is enough:
+An event needs no website. A listener that only takes notes is enough. This test goes into `ToolTest` from Getting Started:
 
-```php
-$seen      = [];
-$listeners = new ListenerProvider();
-$listeners->addListener(ToolBorrowed::class, function (ToolBorrowed $event) use (&$seen): void {
-    $seen[] = $event->toolName;
-});
+```php title="tests/ToolTest.php"
+use Xmf\Event\EventBus;
+use Xmf\Event\ListenerProvider;
+use XoopsModules\Toolshed\ToolBorrowed;
 
-$tool = new Tool('Hedge trimmer', 2);
-$tool->lendTo(3, time());
-foreach ($tool->releaseEvents() as $event) {
-    (new EventBus($listeners))->dispatch($event);
-}
+// a new method of the class ToolTest:
+    public function testListenersHearAboutABorrowedTool(): void
+    {
+        $seen      = [];
+        $listeners = new ListenerProvider();
+        $listeners->addListener(ToolBorrowed::class, function (ToolBorrowed $event) use (&$seen): void {
+            $seen[] = $event->toolName;
+        });
 
-self::assertSame(['Hedge trimmer'], $seen);
+        $tool = new Tool('Hedge trimmer', self::LAURA);
+        $tool->lendTo(self::TOMASZ, time());
+        foreach ($tool->releaseEvents() as $event) {
+            (new EventBus($listeners))->dispatch($event);
+        }
+
+        self::assertSame(['Hedge trimmer'], $seen);
+    }
 ```
