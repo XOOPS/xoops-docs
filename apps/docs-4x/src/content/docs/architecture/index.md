@@ -163,6 +163,14 @@ foreach ($handler->getObjects(new Criteria('guest', 'Ana')) as $booking) {
 }
 ```
 
+The bridge covers the usual calls:
+
+- a single `Criteria`, or a `CriteriaCompo` with one level, with sorting and limits
+- the operators `=`, `!=`, `<>`, `<`, `<=`, `>`, `>=`, `LIKE` and `IN`
+- tables with a number as the key, not a ULID
+
+For anything else, such as a `CriteriaCompo` inside another one, `GROUP BY` or an SQL function, it stops with a message that names the problem. Move such a call to the repository first.
+
 XOOPS 4.0 needs PHP 8.4. Check your module with it, see the [PHP 8 Compatibility Guide](../migration/php-8/).
 
 ## Standards

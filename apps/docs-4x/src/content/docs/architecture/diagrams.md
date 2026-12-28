@@ -126,7 +126,7 @@ sequenceDiagram
 
 ## A web API with an outbox
 
-Conduit publishes an article. The article and the message about it are saved together or not at all.
+Conduit publishes an article. The article and the message about it are saved together or not at all. When the app sends the same request again with the same idempotency key, it gets the first answer back, and no second article is created.
 
 ```mermaid
 sequenceDiagram
@@ -189,7 +189,12 @@ flowchart TB
 
 ## Events after saving
 
-`EventFlushMiddleware` of XBO sends the events of an entity only after `TransactionMiddleware` has committed.
+`EventFlushMiddleware` of XBO sends the events of an entity only after `TransactionMiddleware` has committed. For this to work:
+
+- Register `EventFlushMiddleware` before `TransactionMiddleware`, so that it is the outer one.
+- Return the entity in the result, or an array that contains it. If you return only its number, no event is sent.
+
+These events live in memory. If a message must arrive even after a crash, use the outbox shown above.
 
 ```mermaid
 flowchart TB
@@ -220,6 +225,8 @@ flowchart TB
 ```
 
 ## The bridge for existing modules
+
+The bridge covers the usual handler calls. See [what it supports](../#existing-modules).
 
 ```mermaid
 flowchart TB
@@ -603,7 +610,7 @@ sequenceDiagram
 
 ## Numbers and ULIDs
 
-Both are fine in XOOPS 4.0. A number is short and fits existing tables. A ULID is the better choice when a record needs its identifier before it is saved, or when several systems create records.
+Both are fine in XOOPS 4.0. A number is short and fits existing tables. A ULID is the better choice when a record needs its identifier before it is saved, or when several systems create records. Keep a unique index on the column in any case.
 
 ```mermaid
 flowchart LR
@@ -626,7 +633,7 @@ flowchart LR
     subgraph Benefits["ULID Benefits"]
         B1["✓ Time-sortable"]
         B2["✓ URL-safe"]
-        B3["✓ Unique everywhere"]
+        B3["✓ Practically unique"]
         B4["✓ Known before saving"]
         B5["✓ Works distributed"]
     end
