@@ -653,6 +653,7 @@ That is the idea behind the [architecture of XOOPS 4.0](../../architecture/), in
 
 ## Where to go next
 
+- **Members who leave** can no longer give a tool back. [Events](../../implementation/event-system/) shows how the shed notices it.
 - **An administration page.** Add `hasAdmin`, `adminindex` and `adminmenu` to `xoops_version.php`, so that the club can remove broken tools.
 - **A block** with the tools that are free today.
 - **More than 200 tools?** The page shows the first 200. Add links to the next pages, with `offset()` of the query. Sort by `id` as well, after the name, so that two tools with the same name keep their places.
