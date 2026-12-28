@@ -28,6 +28,10 @@ $modversion['min_xoops'] = '4.0.0';
 
 - Start simple. Add layers when your module grows. See [Inside a module](../../architecture/#inside-a-module).
 
+## Build your first module
+
+[Getting Started](../getting-started/) takes you from an empty page to a small module with its own rules, a table and an event, in five steps.
+
 ## Learn from finished modules
 
 - [Payroll with XBO](https://github.com/XOOPS/xbo/blob/master/docs/PAYROLL_TUTORIAL.md)

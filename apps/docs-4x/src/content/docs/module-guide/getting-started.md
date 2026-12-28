@@ -1,1724 +1,644 @@
 ---
-title: "Getting Started with XOOPS 4.0 Module Development"
+title: "Getting Started with Module Development"
+description: "Build your first module for XOOPS 4.0 in five small steps"
 ---
 
-:::caution[From the planning phase]
-This page describes ideas from the planning of XOOPS 4.0. The class names and commands in its examples differ from the published libraries or do not exist. The patterns are still worth reading. See [XOOPS 4.0 Architecture](../../architecture/) for what exists today.
+In this guide you build a real module in five small steps. A garden club has a tool shed: members lend their tools to each other, and the owner gets a message when somebody borrows one.
+
+![The finished module: a list of tools with buttons to borrow and to give back](./toolshed.png)
+
+Each step leaves you with a module that works. We ran every version of it on XOOPS 4.0.
+
+| Step | You add | You learn |
+|---|---|---|
+| [1](#step-1-a-module-that-opens) | An empty page | What XOOPS needs to know about a module |
+| [2](#step-2-the-rules-of-the-shed) | The rules | How to write and test rules without a database |
+| [3](#step-3-a-place-for-the-tools) | A table | How a class and a table find each other |
+| [4](#step-4-the-page) | The list and its buttons | How to handle a form safely |
+| [5](#step-5-tell-the-owner) | The message to the owner | How one part of a module tells another that something happened |
+
+:::note[Developer Preview]
+You need XOOPS 4.0, and its Developer Preview is on its way. Step 2 works today, with PHP 8.4 and [Composer](https://getcomposer.org) alone.
 :::
 
-This comprehensive tutorial guides you through building a modern XOOPS module using Domain-Driven Design, Clean Architecture, and the new XMF components. By the end, you'll have built a functional "Notes" module with full CRUD operations.
+## Step 1: A module that opens
 
-## Prerequisites
+Create the folder `modules/toolshed`. A module introduces itself in `xoops_version.php`:
 
-- PHP 8.4 or higher
-- XOOPS 2.6.x installed
-- Composer
-- Basic understanding of PHP OOP
-- Familiarity with MVC concepts
-
-## What We're Building
-
-A **Notes Module** that allows users to:
-- Create, read, update, and delete personal notes
-- Organize notes with tags
-- Search notes by title or content
-- Archive old notes
-
-## Architecture Overview
-
-```
-Notes/
-├── Domain/                    # Core business logic (no dependencies)
-│   ├── Entity/
-│   │   └── Note.php
-│   ├── ValueObject/
-│   │   ├── NoteId.php
-│   │   ├── NoteTitle.php
-│   │   └── NoteContent.php
-│   ├── Repository/
-│   │   └── NoteRepositoryInterface.php
-│   └── Exception/
-│       └── NoteException.php
-├── Application/               # Use cases and commands
-│   ├── Command/
-│   │   ├── CreateNoteCommand.php
-│   │   └── CreateNoteHandler.php
-│   └── Query/
-│       ├── GetNoteQuery.php
-│       └── GetNoteHandler.php
-├── Infrastructure/            # Framework integrations
-│   ├── Persistence/
-│   │   └── MySqlNoteRepository.php
-│   └── Xoops/
-│       └── NoteModule.php
-└── Presentation/              # Controllers and views
-    ├── Controller/
-    │   └── NoteController.php
-    └── templates/
-        └── note_list.tpl
-```
-
----
-
-## Part 1: Setting Up the Module Structure
-
-### Step 1: Create the Module Directory
-
-```bash
-mkdir -p modules/notes/{Domain/{Entity,ValueObject,Repository,Exception},Application/{Command,Query},Infrastructure/{Persistence,Xoops},Presentation/{Controller,templates}}
-```
-
-### Step 2: Create xoops_version.php
-
-```php
+```php title="xoops_version.php"
 <?php
 
-declare(strict_types=1);
+$modversion['name']        = _MI_TOOLSHED_NAME;
+$modversion['description'] = _MI_TOOLSHED_DESC;
+$modversion['version']     = '1.0.0';
+$modversion['author']      = 'XOOPS Project';
+$modversion['license']     = 'GPL-2.0-or-later';
+$modversion['dirname']     = 'toolshed';
+$modversion['image']       = 'assets/images/logoModule.png';
+$modversion['min_php']     = '8.4';
+$modversion['min_xoops']   = '4.0.0-Alpha1';
 
-/**
- * Notes Module - XOOPS Version File
- *
- * @package    Notes
- * @subpackage Configuration
- */
-
-$modversion = [
-    'name'        => 'Notes',
-    'version'     => '1.0.0',
-    'description' => 'Personal notes management with modern architecture',
-    'author'      => 'Your Name',
-    'license'     => 'GPL-2.0-or-later',
-    'dirname'     => 'notes',
-
-    // Module requirements
-    'min_php'     => '8.4',
-    'min_xoops'   => '2.6.0',
-    'min_admin'   => '1.2',
-
-    // Architecture flag - enables autoloading
-    'architecture' => 'clean',
-
-    // Database tables
-    'tables' => [
-        'notes_note',
-        'notes_tag',
-        'notes_note_tag',
-    ],
-
-    // Admin menu
-    'hasAdmin'    => 1,
-    'adminindex'  => 'admin/index.php',
-    'adminmenu'   => 'admin/menu.php',
-
-    // User side
-    'hasMain'     => 1,
-
-    // Templates
-    'templates' => [
-        ['file' => 'notes_index.tpl', 'description' => 'Notes list page'],
-        ['file' => 'notes_view.tpl', 'description' => 'Single note view'],
-        ['file' => 'notes_form.tpl', 'description' => 'Note form'],
-    ],
-
-    // Blocks
-    'blocks' => [
-        [
-            'file'        => 'blocks.php',
-            'name'        => 'Recent Notes',
-            'description' => 'Display recent notes',
-            'show_func'   => 'notes_block_recent',
-            'template'    => 'notes_block_recent.tpl',
-        ],
-    ],
+$modversion['hasMain']   = 1;
+$modversion['templates'] = [
+    ['file' => 'toolshed_index.tpl', 'description' => ''],
 ];
 ```
 
----
+- `dirname` is the name of the folder.
+- `min_php` and `min_xoops` let XOOPS warn an administrator whose site is too old.
+- Texts are constants, so that others can translate your module.
 
-## Part 2: Building the Domain Layer
+The texts are in two files. `modinfo.php` is for the module list, `main.php` for your pages:
 
-The Domain layer is the heart of your module. It contains pure business logic with no external dependencies.
+```php title="language/english/modinfo.php"
+<?php
 
-### Step 3: Create the NoteId Value Object
+define('_MI_TOOLSHED_NAME', 'Tool Shed');
+define('_MI_TOOLSHED_DESC', 'Members of a garden club lend their tools to each other.');
+```
 
-Using the XMF ULID component for time-sortable identifiers:
+```php title="language/english/main.php"
+<?php
 
-```php
+define('_MD_TOOLSHED_TITLE', 'Tool Shed');
+define('_MD_TOOLSHED_INTRO', 'Our members lend these tools. You can keep a tool for two weeks.');
+```
+
+Now the page. It loads XOOPS, names its template, and lets the theme draw the rest:
+
+```php title="index.php"
 <?php
 
 declare(strict_types=1);
 
-namespace Notes\Domain\ValueObject;
+require dirname(__DIR__, 2) . '/mainfile.php';
 
-use Xmf\Ulid;
-use Notes\Domain\Exception\InvalidNoteId;
-
-/**
- * NoteId - Unique identifier for a Note entity.
- *
- * Uses ULID for time-sorted, URL-safe identifiers.
- * Example: 01HV8X5Z0KDMVR8SDPY62J9ACP
- */
-final readonly class NoteId implements \Stringable, \JsonSerializable
-{
-    private function __construct(
-        private Ulid $ulid
-    ) {}
-
-    /**
-     * Generate a new NoteId.
-     */
-    public static function generate(): self
-    {
-        return new self(Ulid::generate());
-    }
-
-    /**
-     * Create from an existing ULID string.
-     *
-     * @throws InvalidNoteId If the string is not a valid ULID
-     */
-    public static function fromString(string $id): self
-    {
-        if (!Ulid::isValid($id)) {
-            throw InvalidNoteId::invalidFormat($id);
-        }
-
-        return new self(Ulid::fromString($id));
-    }
-
-    /**
-     * Get the string representation.
-     */
-    public function toString(): string
-    {
-        return $this->ulid->toString();
-    }
-
-    /**
-     * Get the creation timestamp.
-     */
-    public function getTimestamp(): \DateTimeImmutable
-    {
-        return $this->ulid->getTimestamp();
-    }
-
-    /**
-     * Check equality with another NoteId.
-     */
-    public function equals(self $other): bool
-    {
-        return $this->ulid->equals($other->ulid);
-    }
-
-    public function __toString(): string
-    {
-        return $this->toString();
-    }
-
-    public function jsonSerialize(): string
-    {
-        return $this->toString();
-    }
-}
+$xoopsOption['template_main'] = 'toolshed_index.tpl';
+require XOOPS_ROOT_PATH . '/header.php';
+require XOOPS_ROOT_PATH . '/footer.php';
 ```
 
-### Step 4: Create the NoteTitle Value Object
+```smarty title="templates/toolshed_index.tpl"
+<h2><{$smarty.const._MD_TOOLSHED_TITLE}></h2>
+<p><{$smarty.const._MD_TOOLSHED_INTRO}></p>
+```
 
-```php
+Add a picture of 92 by 52 pixels as `assets/images/logoModule.png`. Then install the module in **System > Modules** and open it from the main menu. You see a title and a sentence.
+
+## Step 2: The rules of the shed
+
+Before we think about tables and pages, we think about the shed. What are its rules?
+
+- A tool can be lent to one member at a time, for two weeks.
+- Nobody borrows a tool of their own.
+- Only the member who borrowed a tool gives it back.
+
+These rules go into one class, `Tool`. It knows nothing about XOOPS or a database. Think of it as the notice on the door of the shed: it is valid no matter who reads it.
+
+```php title="src/Tool.php"
 <?php
 
 declare(strict_types=1);
 
-namespace Notes\Domain\ValueObject;
+namespace XoopsModules\Toolshed;
 
-use Notes\Domain\Exception\InvalidNoteTitle;
-
-/**
- * NoteTitle - The title of a note.
- *
- * Constraints:
- * - Must be between 1 and 200 characters
- * - Cannot be only whitespace
- */
-final readonly class NoteTitle implements \Stringable, \JsonSerializable
+/** A tool that a member lends to others. */
+final class Tool
 {
-    private const int MIN_LENGTH = 1;
-    private const int MAX_LENGTH = 200;
+    private const int TWO_WEEKS = 14 * 86400;
 
-    private function __construct(
-        private string $value
-    ) {}
+    public private(set) int $id = 0;
 
-    /**
-     * Create a new NoteTitle.
-     *
-     * @throws InvalidNoteTitle If validation fails
-     */
-    public static function create(string $title): self
+    public private(set) string $name;
+
+    public private(set) int $ownerId;
+
+    public private(set) int $borrowerId = 0;
+
+    public private(set) int $dueAt = 0;
+
+    public function __construct(string $name, int $ownerId)
     {
-        $title = trim($title);
+        $this->name    = trim($name) !== '' ? trim($name) : throw new LoanRefused(Refusal::Nameless);
+        $this->ownerId = $ownerId;
+    }
 
-        if (mb_strlen($title) < self::MIN_LENGTH) {
-            throw InvalidNoteTitle::tooShort(self::MIN_LENGTH);
+    public function isFree(): bool
+    {
+        return $this->borrowerId === 0;
+    }
+
+    public function lendTo(int $memberId, int $now): void
+    {
+        if (!$this->isFree()) {
+            throw new LoanRefused(Refusal::Lent);
+        }
+        if ($memberId === $this->ownerId) {
+            throw new LoanRefused(Refusal::Own);
         }
 
-        if (mb_strlen($title) > self::MAX_LENGTH) {
-            throw InvalidNoteTitle::tooLong(self::MAX_LENGTH);
+        $this->borrowerId = $memberId;
+        $this->dueAt      = $now + self::TWO_WEEKS;
+    }
+
+    public function giveBack(int $memberId): void
+    {
+        if ($memberId !== $this->borrowerId) {
+            throw new LoanRefused(Refusal::NotYours);
         }
 
-        return new self($title);
-    }
-
-    public function toString(): string
-    {
-        return $this->value;
-    }
-
-    public function equals(self $other): bool
-    {
-        return $this->value === $other->value;
-    }
-
-    public function __toString(): string
-    {
-        return $this->value;
-    }
-
-    public function jsonSerialize(): string
-    {
-        return $this->value;
+        $this->borrowerId = 0;
+        $this->dueAt      = 0;
     }
 }
 ```
 
-### Step 5: Create the NoteContent Value Object
+Two things are worth a look:
 
-```php
+- `public private(set)` is new in PHP 8.4. Everybody can read the name of the borrower, but only the tool itself can change it. Nobody gets around `lendTo()`.
+- There is no `setBorrower()`. The methods have the names of what happens in the shed.
+
+When a rule says no, the page wants to know why. An `enum` lists the reasons, and an exception carries one of them:
+
+```php title="src/Refusal.php"
 <?php
 
 declare(strict_types=1);
 
-namespace Notes\Domain\ValueObject;
+namespace XoopsModules\Toolshed;
 
-use Notes\Domain\Exception\InvalidNoteContent;
-
-/**
- * NoteContent - The body content of a note.
- *
- * Constraints:
- * - Maximum 50,000 characters
- * - Can be empty
- */
-final readonly class NoteContent implements \Stringable, \JsonSerializable
+/** Why the shed says no. */
+enum Refusal: string
 {
-    private const int MAX_LENGTH = 50_000;
-
-    private function __construct(
-        private string $value
-    ) {}
-
-    /**
-     * Create a new NoteContent.
-     *
-     * @throws InvalidNoteContent If validation fails
-     */
-    public static function create(string $content): self
-    {
-        if (mb_strlen($content) > self::MAX_LENGTH) {
-            throw InvalidNoteContent::tooLong(self::MAX_LENGTH);
-        }
-
-        return new self($content);
-    }
-
-    /**
-     * Create empty content.
-     */
-    public static function empty(): self
-    {
-        return new self('');
-    }
-
-    public function isEmpty(): bool
-    {
-        return $this->value === '';
-    }
-
-    /**
-     * Get word count.
-     */
-    public function getWordCount(): int
-    {
-        if ($this->isEmpty()) {
-            return 0;
-        }
-
-        return str_word_count($this->value);
-    }
-
-    /**
-     * Get a preview (first N characters).
-     */
-    public function getPreview(int $length = 150): string
-    {
-        if (mb_strlen($this->value) <= $length) {
-            return $this->value;
-        }
-
-        return mb_substr($this->value, 0, $length) . '...';
-    }
-
-    public function toString(): string
-    {
-        return $this->value;
-    }
-
-    public function equals(self $other): bool
-    {
-        return $this->value === $other->value;
-    }
-
-    public function __toString(): string
-    {
-        return $this->value;
-    }
-
-    public function jsonSerialize(): string
-    {
-        return $this->value;
-    }
+    case Lent     = 'LENT';
+    case Own      = 'OWN';
+    case NotYours = 'NOTYOURS';
+    case Nameless = 'NAMELESS';
 }
 ```
 
-### Step 6: Create Domain Exceptions
-
-```php
+```php title="src/LoanRefused.php"
 <?php
 
 declare(strict_types=1);
 
-namespace Notes\Domain\Exception;
+namespace XoopsModules\Toolshed;
 
-/**
- * Base exception for Note domain errors.
- */
-abstract class NoteException extends \DomainException
+final class LoanRefused extends \DomainException
 {
-    protected function __construct(
-        string $message,
-        public readonly string $errorCode,
-        public readonly array $context = [],
-        ?\Throwable $previous = null
-    ) {
-        parent::__construct($message, 0, $previous);
-    }
-
-    public function toArray(): array
+    public function __construct(public readonly Refusal $reason)
     {
-        return [
-            'error' => $this->errorCode,
-            'message' => $this->message,
-            'context' => $this->context,
-        ];
-    }
-}
-
-/**
- * Thrown when a NoteId is invalid.
- */
-final class InvalidNoteId extends NoteException
-{
-    public static function invalidFormat(string $value): self
-    {
-        return new self(
-            message: "Invalid note ID format: '{$value}'",
-            errorCode: 'INVALID_NOTE_ID_FORMAT',
-            context: ['value' => $value]
-        );
-    }
-}
-
-/**
- * Thrown when a NoteTitle is invalid.
- */
-final class InvalidNoteTitle extends NoteException
-{
-    public static function tooShort(int $minLength): self
-    {
-        return new self(
-            message: "Note title must be at least {$minLength} character(s)",
-            errorCode: 'NOTE_TITLE_TOO_SHORT',
-            context: ['min_length' => $minLength]
-        );
-    }
-
-    public static function tooLong(int $maxLength): self
-    {
-        return new self(
-            message: "Note title cannot exceed {$maxLength} characters",
-            errorCode: 'NOTE_TITLE_TOO_LONG',
-            context: ['max_length' => $maxLength]
-        );
-    }
-}
-
-/**
- * Thrown when NoteContent is invalid.
- */
-final class InvalidNoteContent extends NoteException
-{
-    public static function tooLong(int $maxLength): self
-    {
-        return new self(
-            message: "Note content cannot exceed {$maxLength} characters",
-            errorCode: 'NOTE_CONTENT_TOO_LONG',
-            context: ['max_length' => $maxLength]
-        );
-    }
-}
-
-/**
- * Thrown when a Note is not found.
- */
-final class NoteNotFound extends NoteException
-{
-    public static function withId(NoteId $id): self
-    {
-        return new self(
-            message: "Note not found with ID: {$id}",
-            errorCode: 'NOTE_NOT_FOUND',
-            context: ['note_id' => $id->toString()]
-        );
+        parent::__construct($reason->name);
     }
 }
 ```
 
-### Step 7: Create the Note Entity
+### Test the rules
 
-```php
+Because `Tool` needs no website, you can test it in a moment. Tell Composer about your classes:
+
+```json title="composer.json"
+{
+    "name": "xoopsmodules/toolshed",
+    "description": "The module of the XOOPS 4.0 guide Getting Started",
+    "type": "xoops-module",
+    "license": "GPL-2.0-or-later",
+    "require": {
+        "php": "^8.4"
+    },
+    "require-dev": {
+        "phpunit/phpunit": "^12.0",
+        "xoops/xmf": "^2.0@alpha"
+    },
+    "autoload": {
+        "psr-4": {
+            "XoopsModules\\Toolshed\\": "src/"
+        }
+    }
+}
+```
+
+```php title="tests/ToolTest.php"
 <?php
 
 declare(strict_types=1);
-
-namespace Notes\Domain\Entity;
-
-use Notes\Domain\ValueObject\NoteId;
-use Notes\Domain\ValueObject\NoteTitle;
-use Notes\Domain\ValueObject\NoteContent;
-
-/**
- * Note - The core domain entity.
- *
- * A Note is the aggregate root for the Notes bounded context.
- * It enforces all business rules and maintains consistency.
- */
-final class Note
-{
-    private \DateTimeImmutable $updatedAt;
-    private bool $isArchived = false;
-
-    private function __construct(
-        private readonly NoteId $id,
-        private readonly int $userId,
-        private NoteTitle $title,
-        private NoteContent $content,
-        private readonly \DateTimeImmutable $createdAt
-    ) {
-        $this->updatedAt = $createdAt;
-    }
-
-    /**
-     * Create a new Note.
-     *
-     * Factory method ensures all invariants are satisfied.
-     */
-    public static function create(
-        int $userId,
-        NoteTitle $title,
-        NoteContent $content,
-        ?\DateTimeImmutable $createdAt = null
-    ): self {
-        return new self(
-            id: NoteId::generate(),
-            userId: $userId,
-            title: $title,
-            content: $content,
-            createdAt: $createdAt ?? new \DateTimeImmutable()
-        );
-    }
-
-    /**
-     * Reconstitute from persistence.
-     *
-     * Used by the repository to rebuild entities from storage.
-     */
-    public static function reconstitute(
-        NoteId $id,
-        int $userId,
-        NoteTitle $title,
-        NoteContent $content,
-        \DateTimeImmutable $createdAt,
-        \DateTimeImmutable $updatedAt,
-        bool $isArchived
-    ): self {
-        $note = new self($id, $userId, $title, $content, $createdAt);
-        $note->updatedAt = $updatedAt;
-        $note->isArchived = $isArchived;
-
-        return $note;
-    }
-
-    // === Getters ===
-
-    public function getId(): NoteId
-    {
-        return $this->id;
-    }
-
-    public function getUserId(): int
-    {
-        return $this->userId;
-    }
-
-    public function getTitle(): NoteTitle
-    {
-        return $this->title;
-    }
-
-    public function getContent(): NoteContent
-    {
-        return $this->content;
-    }
-
-    public function getCreatedAt(): \DateTimeImmutable
-    {
-        return $this->createdAt;
-    }
-
-    public function getUpdatedAt(): \DateTimeImmutable
-    {
-        return $this->updatedAt;
-    }
-
-    public function isArchived(): bool
-    {
-        return $this->isArchived;
-    }
-
-    // === Domain Behaviors ===
-
-    /**
-     * Update the note's title.
-     */
-    public function updateTitle(NoteTitle $newTitle): void
-    {
-        if ($this->title->equals($newTitle)) {
-            return; // No change needed
-        }
-
-        $this->title = $newTitle;
-        $this->touch();
-    }
-
-    /**
-     * Update the note's content.
-     */
-    public function updateContent(NoteContent $newContent): void
-    {
-        if ($this->content->equals($newContent)) {
-            return;
-        }
-
-        $this->content = $newContent;
-        $this->touch();
-    }
-
-    /**
-     * Archive the note.
-     */
-    public function archive(): void
-    {
-        if ($this->isArchived) {
-            return; // Already archived
-        }
-
-        $this->isArchived = true;
-        $this->touch();
-    }
-
-    /**
-     * Restore from archive.
-     */
-    public function restore(): void
-    {
-        if (!$this->isArchived) {
-            return; // Not archived
-        }
-
-        $this->isArchived = false;
-        $this->touch();
-    }
-
-    /**
-     * Check if user can edit this note.
-     */
-    public function canBeEditedBy(int $userId): bool
-    {
-        return $this->userId === $userId;
-    }
-
-    /**
-     * Update the modification timestamp.
-     */
-    private function touch(): void
-    {
-        $this->updatedAt = new \DateTimeImmutable();
-    }
-}
-```
-
-### Step 8: Create the Repository Interface
-
-```php
-<?php
-
-declare(strict_types=1);
-
-namespace Notes\Domain\Repository;
-
-use Notes\Domain\Entity\Note;
-use Notes\Domain\ValueObject\NoteId;
-use Notes\Domain\Exception\NoteNotFound;
-
-/**
- * NoteRepositoryInterface - Defines persistence contract.
- *
- * The domain layer defines the interface; the infrastructure
- * layer provides the implementation. This is Dependency Inversion.
- */
-interface NoteRepositoryInterface
-{
-    /**
-     * Find a note by its ID.
-     *
-     * @throws NoteNotFound If the note doesn't exist
-     */
-    public function findById(NoteId $id): Note;
-
-    /**
-     * Find a note by ID, or return null.
-     */
-    public function findByIdOrNull(NoteId $id): ?Note;
-
-    /**
-     * Find all notes for a user.
-     *
-     * @return Note[]
-     */
-    public function findByUserId(int $userId, bool $includeArchived = false): array;
-
-    /**
-     * Save a note (insert or update).
-     */
-    public function save(Note $note): void;
-
-    /**
-     * Delete a note permanently.
-     */
-    public function delete(Note $note): void;
-
-    /**
-     * Check if a note exists.
-     */
-    public function exists(NoteId $id): bool;
-
-    /**
-     * Count notes for a user.
-     */
-    public function countByUserId(int $userId, bool $includeArchived = false): int;
-}
-```
-
----
-
-## Part 3: Building the Application Layer
-
-The Application layer orchestrates domain objects to fulfill use cases.
-
-### Step 9: Create the CreateNote Command
-
-```php
-<?php
-
-declare(strict_types=1);
-
-namespace Notes\Application\Command;
-
-/**
- * CreateNoteCommand - Request to create a new note.
- *
- * Commands are simple DTOs that carry the intent of an action.
- * They contain only the data needed to execute the command.
- */
-final readonly class CreateNoteCommand
-{
-    public function __construct(
-        public int $userId,
-        public string $title,
-        public string $content = ''
-    ) {}
-}
-```
-
-### Step 10: Create the CreateNote Handler
-
-```php
-<?php
-
-declare(strict_types=1);
-
-namespace Notes\Application\Command;
-
-use Notes\Domain\Entity\Note;
-use Notes\Domain\ValueObject\NoteTitle;
-use Notes\Domain\ValueObject\NoteContent;
-use Notes\Domain\Repository\NoteRepositoryInterface;
-
-/**
- * CreateNoteHandler - Executes the CreateNote use case.
- *
- * Handlers coordinate between commands and the domain model.
- * They don't contain business logic - that stays in entities.
- */
-final readonly class CreateNoteHandler
-{
-    public function __construct(
-        private NoteRepositoryInterface $repository
-    ) {}
-
-    /**
-     * Handle the command.
-     *
-     * @return Note The created note
-     * @throws InvalidNoteTitle If title validation fails
-     * @throws InvalidNoteContent If content validation fails
-     */
-    public function handle(CreateNoteCommand $command): Note
-    {
-        // Create value objects (validation happens here)
-        $title = NoteTitle::create($command->title);
-        $content = NoteContent::create($command->content);
-
-        // Create the domain entity
-        $note = Note::create(
-            userId: $command->userId,
-            title: $title,
-            content: $content
-        );
-
-        // Persist
-        $this->repository->save($note);
-
-        return $note;
-    }
-}
-```
-
-### Step 11: Create the UpdateNote Command and Handler
-
-```php
-<?php
-
-declare(strict_types=1);
-
-namespace Notes\Application\Command;
-
-/**
- * UpdateNoteCommand - Request to update an existing note.
- */
-final readonly class UpdateNoteCommand
-{
-    public function __construct(
-        public string $noteId,
-        public int $userId,
-        public ?string $title = null,
-        public ?string $content = null
-    ) {}
-}
-```
-
-```php
-<?php
-
-declare(strict_types=1);
-
-namespace Notes\Application\Command;
-
-use Notes\Domain\Entity\Note;
-use Notes\Domain\ValueObject\NoteId;
-use Notes\Domain\ValueObject\NoteTitle;
-use Notes\Domain\ValueObject\NoteContent;
-use Notes\Domain\Repository\NoteRepositoryInterface;
-use Notes\Domain\Exception\NoteNotFound;
-
-/**
- * UpdateNoteHandler - Executes the UpdateNote use case.
- */
-final readonly class UpdateNoteHandler
-{
-    public function __construct(
-        private NoteRepositoryInterface $repository
-    ) {}
-
-    /**
-     * Handle the command.
-     *
-     * @throws NoteNotFound If note doesn't exist
-     * @throws \DomainException If user cannot edit this note
-     */
-    public function handle(UpdateNoteCommand $command): Note
-    {
-        $noteId = NoteId::fromString($command->noteId);
-        $note = $this->repository->findById($noteId);
-
-        // Authorization check
-        if (!$note->canBeEditedBy($command->userId)) {
-            throw new \DomainException('You cannot edit this note');
-        }
-
-        // Update title if provided
-        if ($command->title !== null) {
-            $note->updateTitle(NoteTitle::create($command->title));
-        }
-
-        // Update content if provided
-        if ($command->content !== null) {
-            $note->updateContent(NoteContent::create($command->content));
-        }
-
-        $this->repository->save($note);
-
-        return $note;
-    }
-}
-```
-
-### Step 12: Create Query Objects
-
-```php
-<?php
-
-declare(strict_types=1);
-
-namespace Notes\Application\Query;
-
-/**
- * GetNoteQuery - Request to retrieve a single note.
- */
-final readonly class GetNoteQuery
-{
-    public function __construct(
-        public string $noteId,
-        public int $userId
-    ) {}
-}
-
-/**
- * GetUserNotesQuery - Request to retrieve all notes for a user.
- */
-final readonly class GetUserNotesQuery
-{
-    public function __construct(
-        public int $userId,
-        public bool $includeArchived = false,
-        public int $limit = 50,
-        public int $offset = 0
-    ) {}
-}
-```
-
-```php
-<?php
-
-declare(strict_types=1);
-
-namespace Notes\Application\Query;
-
-use Notes\Domain\Entity\Note;
-use Notes\Domain\ValueObject\NoteId;
-use Notes\Domain\Repository\NoteRepositoryInterface;
-use Notes\Domain\Exception\NoteNotFound;
-
-/**
- * GetNoteHandler - Retrieves a single note.
- */
-final readonly class GetNoteHandler
-{
-    public function __construct(
-        private NoteRepositoryInterface $repository
-    ) {}
-
-    /**
-     * Handle the query.
-     *
-     * @throws NoteNotFound If note doesn't exist
-     * @throws \DomainException If user cannot access this note
-     */
-    public function handle(GetNoteQuery $query): Note
-    {
-        $noteId = NoteId::fromString($query->noteId);
-        $note = $this->repository->findById($noteId);
-
-        if (!$note->canBeEditedBy($query->userId)) {
-            throw new \DomainException('You cannot access this note');
-        }
-
-        return $note;
-    }
-}
-
-/**
- * GetUserNotesHandler - Retrieves all notes for a user.
- */
-final readonly class GetUserNotesHandler
-{
-    public function __construct(
-        private NoteRepositoryInterface $repository
-    ) {}
-
-    /**
-     * Handle the query.
-     *
-     * @return Note[]
-     */
-    public function handle(GetUserNotesQuery $query): array
-    {
-        return $this->repository->findByUserId(
-            $query->userId,
-            $query->includeArchived
-        );
-    }
-}
-```
-
----
-
-## Part 4: Building the Infrastructure Layer
-
-The Infrastructure layer provides concrete implementations for interfaces defined in the domain.
-
-### Step 13: Create the MySQL Repository
-
-```php
-<?php
-
-declare(strict_types=1);
-
-namespace Notes\Infrastructure\Persistence;
-
-use Notes\Domain\Entity\Note;
-use Notes\Domain\ValueObject\NoteId;
-use Notes\Domain\ValueObject\NoteTitle;
-use Notes\Domain\ValueObject\NoteContent;
-use Notes\Domain\Repository\NoteRepositoryInterface;
-use Notes\Domain\Exception\NoteNotFound;
-use XoopsDatabase;
-
-/**
- * MySqlNoteRepository - MySQL implementation of NoteRepositoryInterface.
- */
-final class MySqlNoteRepository implements NoteRepositoryInterface
-{
-    private const TABLE = 'notes_note';
-
-    public function __construct(
-        private readonly XoopsDatabase $db
-    ) {}
-
-    public function findById(NoteId $id): Note
-    {
-        $note = $this->findByIdOrNull($id);
-
-        if ($note === null) {
-            throw NoteNotFound::withId($id);
-        }
-
-        return $note;
-    }
-
-    public function findByIdOrNull(NoteId $id): ?Note
-    {
-        $sql = sprintf(
-            "SELECT * FROM %s WHERE id = %s",
-            $this->db->prefix(self::TABLE),
-            $this->db->quoteString($id->toString())
-        );
-
-        $result = $this->db->query($sql);
-        $row = $this->db->fetchArray($result);
-
-        if (!$row) {
-            return null;
-        }
-
-        return $this->hydrate($row);
-    }
-
-    public function findByUserId(int $userId, bool $includeArchived = false): array
-    {
-        $sql = sprintf(
-            "SELECT * FROM %s WHERE user_id = %d",
-            $this->db->prefix(self::TABLE),
-            $userId
-        );
-
-        if (!$includeArchived) {
-            $sql .= " AND is_archived = 0";
-        }
-
-        $sql .= " ORDER BY updated_at DESC";
-
-        $result = $this->db->query($sql);
-        $notes = [];
-
-        while ($row = $this->db->fetchArray($result)) {
-            $notes[] = $this->hydrate($row);
-        }
-
-        return $notes;
-    }
-
-    public function save(Note $note): void
-    {
-        if ($this->exists($note->getId())) {
-            $this->update($note);
-        } else {
-            $this->insert($note);
-        }
-    }
-
-    public function delete(Note $note): void
-    {
-        $sql = sprintf(
-            "DELETE FROM %s WHERE id = %s",
-            $this->db->prefix(self::TABLE),
-            $this->db->quoteString($note->getId()->toString())
-        );
-
-        $this->db->queryF($sql);
-    }
-
-    public function exists(NoteId $id): bool
-    {
-        $sql = sprintf(
-            "SELECT COUNT(*) FROM %s WHERE id = %s",
-            $this->db->prefix(self::TABLE),
-            $this->db->quoteString($id->toString())
-        );
-
-        $result = $this->db->query($sql);
-        [$count] = $this->db->fetchRow($result);
-
-        return (int) $count > 0;
-    }
-
-    public function countByUserId(int $userId, bool $includeArchived = false): int
-    {
-        $sql = sprintf(
-            "SELECT COUNT(*) FROM %s WHERE user_id = %d",
-            $this->db->prefix(self::TABLE),
-            $userId
-        );
-
-        if (!$includeArchived) {
-            $sql .= " AND is_archived = 0";
-        }
-
-        $result = $this->db->query($sql);
-        [$count] = $this->db->fetchRow($result);
-
-        return (int) $count;
-    }
-
-    private function insert(Note $note): void
-    {
-        $sql = sprintf(
-            "INSERT INTO %s (id, user_id, title, content, is_archived, created_at, updated_at)
-             VALUES (%s, %d, %s, %s, %d, %s, %s)",
-            $this->db->prefix(self::TABLE),
-            $this->db->quoteString($note->getId()->toString()),
-            $note->getUserId(),
-            $this->db->quoteString($note->getTitle()->toString()),
-            $this->db->quoteString($note->getContent()->toString()),
-            $note->isArchived() ? 1 : 0,
-            $this->db->quoteString($note->getCreatedAt()->format('Y-m-d H:i:s')),
-            $this->db->quoteString($note->getUpdatedAt()->format('Y-m-d H:i:s'))
-        );
-
-        $this->db->queryF($sql);
-    }
-
-    private function update(Note $note): void
-    {
-        $sql = sprintf(
-            "UPDATE %s SET
-                title = %s,
-                content = %s,
-                is_archived = %d,
-                updated_at = %s
-             WHERE id = %s",
-            $this->db->prefix(self::TABLE),
-            $this->db->quoteString($note->getTitle()->toString()),
-            $this->db->quoteString($note->getContent()->toString()),
-            $note->isArchived() ? 1 : 0,
-            $this->db->quoteString($note->getUpdatedAt()->format('Y-m-d H:i:s')),
-            $this->db->quoteString($note->getId()->toString())
-        );
-
-        $this->db->queryF($sql);
-    }
-
-    private function hydrate(array $row): Note
-    {
-        return Note::reconstitute(
-            id: NoteId::fromString($row['id']),
-            userId: (int) $row['user_id'],
-            title: NoteTitle::create($row['title']),
-            content: NoteContent::create($row['content']),
-            createdAt: new \DateTimeImmutable($row['created_at']),
-            updatedAt: new \DateTimeImmutable($row['updated_at']),
-            isArchived: (bool) $row['is_archived']
-        );
-    }
-}
-```
-
-### Step 14: Create the Database Schema
-
-Create `sql/mysql.sql`:
-
-```sql
--- Notes Module Database Schema
--- Uses ULID (26 chars) for primary keys
-
-CREATE TABLE `notes_note` (
-    `id` CHAR(26) NOT NULL COMMENT 'ULID primary key',
-    `user_id` INT(10) UNSIGNED NOT NULL,
-    `title` VARCHAR(200) NOT NULL,
-    `content` MEDIUMTEXT,
-    `is_archived` TINYINT(1) UNSIGNED NOT NULL DEFAULT 0,
-    `created_at` DATETIME NOT NULL,
-    `updated_at` DATETIME NOT NULL,
-
-    PRIMARY KEY (`id`),
-    KEY `idx_user_id` (`user_id`),
-    KEY `idx_user_archived` (`user_id`, `is_archived`),
-    KEY `idx_updated_at` (`updated_at`),
-
-    CONSTRAINT `fk_notes_note_user`
-        FOREIGN KEY (`user_id`)
-        REFERENCES `users` (`uid`)
-        ON DELETE CASCADE
-) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
-
-CREATE TABLE `notes_tag` (
-    `id` CHAR(26) NOT NULL COMMENT 'ULID primary key',
-    `user_id` INT(10) UNSIGNED NOT NULL,
-    `name` VARCHAR(50) NOT NULL,
-    `slug` VARCHAR(60) NOT NULL,
-    `color` CHAR(7) DEFAULT '#808080',
-    `created_at` DATETIME NOT NULL,
-
-    PRIMARY KEY (`id`),
-    UNIQUE KEY `uk_user_slug` (`user_id`, `slug`),
-    KEY `idx_user_id` (`user_id`)
-) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
-
-CREATE TABLE `notes_note_tag` (
-    `note_id` CHAR(26) NOT NULL,
-    `tag_id` CHAR(26) NOT NULL,
-
-    PRIMARY KEY (`note_id`, `tag_id`),
-    KEY `idx_tag_id` (`tag_id`),
-
-    CONSTRAINT `fk_note_tag_note`
-        FOREIGN KEY (`note_id`)
-        REFERENCES `notes_note` (`id`)
-        ON DELETE CASCADE,
-    CONSTRAINT `fk_note_tag_tag`
-        FOREIGN KEY (`tag_id`)
-        REFERENCES `notes_tag` (`id`)
-        ON DELETE CASCADE
-) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
-```
-
----
-
-## Part 5: Building the Presentation Layer
-
-### Step 15: Create the Controller
-
-```php
-<?php
-
-declare(strict_types=1);
-
-namespace Notes\Presentation\Controller;
-
-use Notes\Application\Command\CreateNoteCommand;
-use Notes\Application\Command\CreateNoteHandler;
-use Notes\Application\Command\UpdateNoteCommand;
-use Notes\Application\Command\UpdateNoteHandler;
-use Notes\Application\Query\GetNoteQuery;
-use Notes\Application\Query\GetNoteHandler;
-use Notes\Application\Query\GetUserNotesQuery;
-use Notes\Application\Query\GetUserNotesHandler;
-use Notes\Domain\Exception\NoteException;
-
-/**
- * NoteController - Handles HTTP requests for notes.
- */
-final class NoteController
-{
-    public function __construct(
-        private readonly CreateNoteHandler $createHandler,
-        private readonly UpdateNoteHandler $updateHandler,
-        private readonly GetNoteHandler $getNoteHandler,
-        private readonly GetUserNotesHandler $getUserNotesHandler
-    ) {}
-
-    /**
-     * Display list of user's notes.
-     */
-    public function index(\Smarty $tpl, int $userId): void
-    {
-        $query = new GetUserNotesQuery(
-            userId: $userId,
-            includeArchived: false
-        );
-
-        $notes = $this->getUserNotesHandler->handle($query);
-
-        $tpl->assign('notes', $this->formatNotes($notes));
-        $tpl->assign('totalNotes', count($notes));
-    }
-
-    /**
-     * Display a single note.
-     */
-    public function view(\Smarty $tpl, string $noteId, int $userId): void
-    {
-        try {
-            $query = new GetNoteQuery(
-                noteId: $noteId,
-                userId: $userId
-            );
-
-            $note = $this->getNoteHandler->handle($query);
-
-            $tpl->assign('note', $this->formatNote($note));
-        } catch (NoteException $e) {
-            $tpl->assign('error', $e->getMessage());
-        }
-    }
-
-    /**
-     * Create a new note.
-     *
-     * @return array{success: bool, note?: array, error?: string}
-     */
-    public function create(int $userId, string $title, string $content): array
-    {
-        try {
-            $command = new CreateNoteCommand(
-                userId: $userId,
-                title: $title,
-                content: $content
-            );
-
-            $note = $this->createHandler->handle($command);
-
-            return [
-                'success' => true,
-                'note' => $this->formatNote($note),
-            ];
-        } catch (NoteException $e) {
-            return [
-                'success' => false,
-                'error' => $e->getMessage(),
-            ];
-        }
-    }
-
-    /**
-     * Update an existing note.
-     */
-    public function update(
-        string $noteId,
-        int $userId,
-        ?string $title,
-        ?string $content
-    ): array {
-        try {
-            $command = new UpdateNoteCommand(
-                noteId: $noteId,
-                userId: $userId,
-                title: $title,
-                content: $content
-            );
-
-            $note = $this->updateHandler->handle($command);
-
-            return [
-                'success' => true,
-                'note' => $this->formatNote($note),
-            ];
-        } catch (NoteException $e) {
-            return [
-                'success' => false,
-                'error' => $e->getMessage(),
-            ];
-        }
-    }
-
-    /**
-     * Format a note for template/API output.
-     */
-    private function formatNote($note): array
-    {
-        return [
-            'id' => $note->getId()->toString(),
-            'title' => $note->getTitle()->toString(),
-            'content' => $note->getContent()->toString(),
-            'preview' => $note->getContent()->getPreview(),
-            'wordCount' => $note->getContent()->getWordCount(),
-            'isArchived' => $note->isArchived(),
-            'createdAt' => $note->getCreatedAt()->format('Y-m-d H:i:s'),
-            'updatedAt' => $note->getUpdatedAt()->format('Y-m-d H:i:s'),
-        ];
-    }
-
-    /**
-     * Format multiple notes.
-     */
-    private function formatNotes(array $notes): array
-    {
-        return array_map([$this, 'formatNote'], $notes);
-    }
-}
-```
-
-### Step 16: Create Templates
-
-Create `templates/notes_index.tpl`:
-
-```smarty
-<{include file='db:notes_header.tpl'}>
-
-<div class="notes-container">
-    <div class="notes-header">
-        <h2><{$smarty.const._MD_NOTES_MY_NOTES}></h2>
-        <a href="<{$xoops_url}>/modules/notes/edit.php" class="btn btn-primary">
-            <{$smarty.const._MD_NOTES_CREATE_NOTE}>
-        </a>
-    </div>
-
-    <{if $totalNotes == 0}>
-        <div class="notes-empty">
-            <p><{$smarty.const._MD_NOTES_NO_NOTES}></p>
-            <p><{$smarty.const._MD_NOTES_CREATE_FIRST}></p>
-        </div>
-    <{else}>
-        <div class="notes-list">
-            <{foreach from=$notes item=note}>
-                <article class="note-card<{if $note.isArchived}> note-archived<{/if}>">
-                    <h3 class="note-title">
-                        <a href="<{$xoops_url}>/modules/notes/view.php?id=<{$note.id}>">
-                            <{$note.title}>
-                        </a>
-                    </h3>
-                    <p class="note-preview"><{$note.preview}></p>
-                    <footer class="note-meta">
-                        <span class="note-date">
-                            <{$note.updatedAt|date_format:"%b %d, %Y"}>
-                        </span>
-                        <span class="note-words">
-                            <{$note.wordCount}> <{$smarty.const._MD_NOTES_WORDS}>
-                        </span>
-                    </footer>
-                </article>
-            <{/foreach}>
-        </div>
-    <{/if}>
-</div>
-
-<{include file='db:notes_footer.tpl'}>
-```
-
----
-
-## Part 6: Wiring It Together
-
-### Step 17: Create the Service Container
-
-```php
-<?php
-
-declare(strict_types=1);
-
-namespace Notes\Infrastructure\Xoops;
-
-use Notes\Application\Command\CreateNoteHandler;
-use Notes\Application\Command\UpdateNoteHandler;
-use Notes\Application\Query\GetNoteHandler;
-use Notes\Application\Query\GetUserNotesHandler;
-use Notes\Infrastructure\Persistence\MySqlNoteRepository;
-use Notes\Presentation\Controller\NoteController;
-
-/**
- * Container - Simple dependency injection container.
- */
-final class Container
-{
-    private array $services = [];
-
-    public function __construct(
-        private readonly \XoopsDatabase $db
-    ) {}
-
-    public function getNoteRepository(): MySqlNoteRepository
-    {
-        return $this->services[MySqlNoteRepository::class] ??=
-            new MySqlNoteRepository($this->db);
-    }
-
-    public function getCreateNoteHandler(): CreateNoteHandler
-    {
-        return $this->services[CreateNoteHandler::class] ??=
-            new CreateNoteHandler($this->getNoteRepository());
-    }
-
-    public function getUpdateNoteHandler(): UpdateNoteHandler
-    {
-        return $this->services[UpdateNoteHandler::class] ??=
-            new UpdateNoteHandler($this->getNoteRepository());
-    }
-
-    public function getGetNoteHandler(): GetNoteHandler
-    {
-        return $this->services[GetNoteHandler::class] ??=
-            new GetNoteHandler($this->getNoteRepository());
-    }
-
-    public function getGetUserNotesHandler(): GetUserNotesHandler
-    {
-        return $this->services[GetUserNotesHandler::class] ??=
-            new GetUserNotesHandler($this->getNoteRepository());
-    }
-
-    public function getNoteController(): NoteController
-    {
-        return $this->services[NoteController::class] ??=
-            new NoteController(
-                $this->getCreateNoteHandler(),
-                $this->getUpdateNoteHandler(),
-                $this->getGetNoteHandler(),
-                $this->getGetUserNotesHandler()
-            );
-    }
-}
-```
-
-### Step 18: Create the Main Entry Point
-
-Create `index.php`:
-
-```php
-<?php
-
-declare(strict_types=1);
-
-/**
- * Notes Module - Main Index
- */
-
-use Notes\Infrastructure\Xoops\Container;
-
-require_once dirname(__DIR__, 2) . '/mainfile.php';
-
-// Initialize XOOPS
-$GLOBALS['xoopsOption']['template_main'] = 'notes_index.tpl';
-require_once XOOPS_ROOT_PATH . '/header.php';
-
-// Check authentication
-if (!$xoopsUser) {
-    redirect_header(XOOPS_URL . '/user.php', 3, _NOPERM);
-    exit;
-}
-
-// Bootstrap the module
-$container = new Container($GLOBALS['xoopsDB']);
-$controller = $container->getNoteController();
-
-// Handle the request
-$controller->index($xoopsTpl, $xoopsUser->uid());
-
-require_once XOOPS_ROOT_PATH . '/footer.php';
-```
-
----
-
-## Part 7: Testing Your Module
-
-### Step 19: Create Unit Tests
-
-Create `tests/Domain/ValueObject/NoteTitleTest.php`:
-
-```php
-<?php
-
-declare(strict_types=1);
-
-namespace Notes\Tests\Domain\ValueObject;
 
 use PHPUnit\Framework\TestCase;
-use PHPUnit\Framework\Attributes\Test;
-use PHPUnit\Framework\Attributes\DataProvider;
-use Notes\Domain\ValueObject\NoteTitle;
-use Notes\Domain\Exception\InvalidNoteTitle;
+use XoopsModules\Toolshed\LoanRefused;
+use XoopsModules\Toolshed\Tool;
 
-final class NoteTitleTest extends TestCase
+final class ToolTest extends TestCase
 {
-    #[Test]
-    public function it_creates_valid_title(): void
-    {
-        $title = NoteTitle::create('My First Note');
+    private const int LAURA  = 2;
+    private const int TOMASZ = 3;
+    private const int ANA    = 4;
 
-        $this->assertSame('My First Note', $title->toString());
+    public function testAMemberKeepsAToolForTwoWeeks(): void
+    {
+        $tool = new Tool('Hedge trimmer', self::LAURA);
+        $tool->lendTo(self::TOMASZ, strtotime('2027-05-01'));
+
+        self::assertFalse($tool->isFree());
+        self::assertSame('2027-05-15', date('Y-m-d', $tool->dueAt));
     }
 
-    #[Test]
-    public function it_trims_whitespace(): void
+    public function testALentToolIsNotLentAgain(): void
     {
-        $title = NoteTitle::create('  Trimmed Title  ');
+        $tool = new Tool('Hedge trimmer', self::LAURA);
+        $tool->lendTo(self::TOMASZ, time());
 
-        $this->assertSame('Trimmed Title', $title->toString());
+        $this->expectException(LoanRefused::class);
+        $tool->lendTo(self::ANA, time());
     }
 
-    #[Test]
-    public function it_rejects_empty_title(): void
+    public function testOnlyTheBorrowerGivesAToolBack(): void
     {
-        $this->expectException(InvalidNoteTitle::class);
+        $tool = new Tool('Hedge trimmer', self::LAURA);
+        $tool->lendTo(self::TOMASZ, time());
 
-        NoteTitle::create('');
-    }
-
-    #[Test]
-    public function it_rejects_whitespace_only(): void
-    {
-        $this->expectException(InvalidNoteTitle::class);
-
-        NoteTitle::create('   ');
-    }
-
-    #[Test]
-    public function it_rejects_too_long_title(): void
-    {
-        $this->expectException(InvalidNoteTitle::class);
-
-        NoteTitle::create(str_repeat('a', 201));
-    }
-
-    #[Test]
-    public function it_allows_max_length(): void
-    {
-        $title = NoteTitle::create(str_repeat('a', 200));
-
-        $this->assertSame(200, mb_strlen($title->toString()));
-    }
-
-    #[Test]
-    public function it_checks_equality(): void
-    {
-        $title1 = NoteTitle::create('Test');
-        $title2 = NoteTitle::create('Test');
-        $title3 = NoteTitle::create('Different');
-
-        $this->assertTrue($title1->equals($title2));
-        $this->assertFalse($title1->equals($title3));
-    }
-
-    #[Test]
-    public function it_implements_stringable(): void
-    {
-        $title = NoteTitle::create('Stringable Test');
-
-        $this->assertSame('Stringable Test', (string) $title);
-    }
-
-    #[Test]
-    public function it_serializes_to_json(): void
-    {
-        $title = NoteTitle::create('JSON Test');
-
-        $this->assertSame('"JSON Test"', json_encode($title));
+        $this->expectException(LoanRefused::class);
+        $tool->giveBack(self::ANA);
     }
 }
 ```
 
-### Step 20: Run Tests
+Run it in the folder of the module:
 
 ```bash
-cd modules/notes
 composer install
-./vendor/bin/phpunit
+vendor/bin/phpunit tests
 ```
 
----
+```text
+OK (3 tests, 4 assertions)
+```
 
-## Summary
+Change `14` to `7` in `Tool.php` and run it again. The test tells you at once. This is why the rules are in a class of their own.
 
-Congratulations! You've built a complete XOOPS module using modern PHP practices:
+:::tip
+The folders `vendor` and `tests` are for you. Leave them out when you give your module to others.
+:::
 
-### What You've Learned
+## Step 3: A place for the tools
 
-1. **Domain-Driven Design**
-   - Entities contain business logic
-   - Value Objects ensure data validity
-   - Repositories abstract persistence
-   - Domain Exceptions provide meaningful errors
+The tools need a table. A few of them are there from the start:
 
-2. **Clean Architecture**
-   - Domain layer has no dependencies
-   - Application layer orchestrates use cases
-   - Infrastructure provides implementations
-   - Presentation handles user interaction
+```sql title="sql/mysql.sql"
+CREATE TABLE toolshed_tools (
+    id          INT UNSIGNED     NOT NULL AUTO_INCREMENT,
+    name        VARCHAR(100)     NOT NULL,
+    owner_id    INT UNSIGNED     NOT NULL,
+    borrower_id INT UNSIGNED     NOT NULL DEFAULT 0,
+    due_at      INT UNSIGNED     NOT NULL DEFAULT 0,
+    PRIMARY KEY (id)
+) ENGINE = InnoDB DEFAULT CHARSET = utf8mb4;
 
-3. **XMF Components**
-   - ULID for time-sortable identifiers
-   - Slug for URL-friendly strings (when needed)
-   - EntityId trait for reducing boilerplate
+INSERT INTO toolshed_tools (name, owner_id) VALUES ('Hedge trimmer', 1);
+INSERT INTO toolshed_tools (name, owner_id) VALUES ('Ladder, 10 feet', 1);
+INSERT INTO toolshed_tools (name, owner_id) VALUES ('Wheelbarrow', 1);
+```
 
-4. **Best Practices**
-   - Immutable value objects
-   - Type-safe code with PHP 8.4+
-   - Comprehensive testing
-   - Clear separation of concerns
+XOOPS puts the prefix of your site in front of the table name. Tell it about the file, at the end of `xoops_version.php`:
 
-### Next Steps
+```php title="xoops_version.php"
+$modversion['sqlfile']['mysql'] = 'sql/mysql.sql';
+$modversion['tables']           = ['toolshed_tools'];
+```
 
-- Add tag management functionality
-- Implement search capabilities
-- Add REST API endpoints
-- Create admin interface
-- Add block functionality
-- Implement notifications
+XOOPS creates the table when the module is installed, and removes the tables of this list when it is uninstalled.
 
-### Related Documentation
+How does a row become a `Tool`? With two attributes of XMF. `#[Table]` names the table, and `#[Column]` marks what is stored. `ownerId` finds its column `owner_id` by itself:
 
-- ../Implementation-Guides/XMF-Components-Guide
-- ../Implementation-Guides/Domain-Exception-Handling-Guide
-- ../Implementation-Guides/CQRS-Pattern-Guide
-- ../Implementation-Guides/Event-Sourcing-Guide
-- ../Implementation-Guides/ULID-Database-Storage-Guide
+```php title="src/Tool.php"
+use Xmf\Attribute\Column;
+use Xmf\Attribute\Table;
+
+/** A tool that a member lends to others. */
+#[Table('toolshed_tools')]
+final class Tool
+{
+    private const int TWO_WEEKS = 14 * 86400;
+
+    #[Column(primaryKey: true, autoIncrement: true)]
+    public private(set) int $id = 0;
+
+    #[Column]
+    public private(set) string $name;
+
+    #[Column]
+    public private(set) int $ownerId;
+
+    #[Column]
+    public private(set) int $borrowerId = 0;
+
+    #[Column]
+    public private(set) int $dueAt = 0;
+```
+
+The methods stay as they are. Run the tests again: nothing has changed for the rules.
+
+XOOPS does not know your folder `src` yet. This small file tells PHP where your classes are:
+
+```php title="autoload.php"
+<?php
+
+declare(strict_types=1);
+
+// XoopsModules\Toolshed\Tool is in src/Tool.php.
+spl_autoload_register(static function (string $class): void {
+    $prefix = 'XoopsModules\\Toolshed\\';
+    $file   = __DIR__ . '/src/' . str_replace('\\', '/', substr($class, strlen($prefix))) . '.php';
+    if (str_starts_with($class, $prefix) && is_file($file)) {
+        require $file;
+    }
+});
+```
+
+Uninstall the module and install it again, so that XOOPS creates the table.
+
+## Step 4: The page
+
+Now everything comes together. `EntityRepository` of XMF reads and saves tools, so the page has no SQL:
+
+```php title="index.php"
+<?php
+
+declare(strict_types=1);
+
+use Xmf\Repository\EntityRepository;
+use Xmf\Request;
+use XoopsModules\Toolshed\LoanRefused;
+use XoopsModules\Toolshed\Tool;
+
+require dirname(__DIR__, 2) . '/mainfile.php';
+require __DIR__ . '/autoload.php';
+
+$tools    = new EntityRepository($xoopsDB, Tool::class);
+$memberId = is_object($xoopsUser) ? (int) $xoopsUser->getVar('uid') : 0;
+
+// Somebody pressed a button.
+if (Request::getMethod() === 'POST') {
+    if ($memberId === 0) {
+        redirect_header(XOOPS_URL . '/user.php', 3, _MD_TOOLSHED_SIGN_IN);
+    }
+    if (!$xoopsSecurity->check()) {
+        redirect_header('index.php', 3, _MD_TOOLSHED_TRY_AGAIN);
+    }
+
+    $action = Request::getCmd('action', '', 'POST');
+    try {
+        $tool = $action === 'offer'
+            ? new Tool(Request::getString('name', '', 'POST'), $memberId)
+            : $tools->find(Request::getInt('id', 0, 'POST'));
+        if ($tool === null) {
+            redirect_header('index.php', 3, _MD_TOOLSHED_UNKNOWN);
+        }
+        match ($action) {
+            'borrow'   => $tool->lendTo($memberId, time()),
+            'giveback' => $tool->giveBack($memberId),
+            default    => null,
+        };
+        $tools->save($tool);
+        $message = _MD_TOOLSHED_SAVED;
+    } catch (LoanRefused $refused) {
+        $message = constant('_MD_TOOLSHED_REFUSED_' . $refused->reason->value);
+    }
+    redirect_header('index.php', 2, $message);
+}
+
+// Everybody sees the list.
+$xoopsOption['template_main'] = 'toolshed_index.tpl';
+require XOOPS_ROOT_PATH . '/header.php';
+
+$rows = [];
+foreach ($tools->findAll($tools->query()->orderBy('name')->limit(200)) as $tool) {
+    $rows[] = [
+        'id'          => $tool->id,
+        'name'        => $tool->name,
+        'owner'       => XoopsUser::getUnameFromId($tool->ownerId),
+        'state'       => $tool->isFree()
+            ? _MD_TOOLSHED_FREE
+            : sprintf(_MD_TOOLSHED_LENT, XoopsUser::getUnameFromId($tool->borrowerId), formatTimestamp($tool->dueAt, 's')),
+        'canBorrow'   => $memberId > 0 && $tool->isFree() && $tool->ownerId !== $memberId,
+        'canGiveBack' => $memberId > 0 && $tool->borrowerId === $memberId,
+    ];
+}
+$xoopsTpl->assign(['tools' => $rows, 'isMember' => $memberId > 0]);
+
+require XOOPS_ROOT_PATH . '/footer.php';
+```
+
+The first half handles a button, the second half shows the list. Look at how a button is handled:
+
+1. **Is it a member?** Guests are sent to the sign-in page.
+2. **Does the form come from this site?** `$xoopsSecurity->check()` compares the hidden token of the form. Without it, another website could press the button in the name of your member.
+3. **Do the rules agree?** The page does not check them. It asks the tool, and the tool says no with a reason.
+4. **Go back to the list** with `redirect_header()`. So nobody borrows a second time by reloading the page.
+
+The page never says "if the owner is not the borrower" to protect a rule. It does so only to decide which button to show.
+
+```smarty title="templates/toolshed_index.tpl"
+<h2><{$smarty.const._MD_TOOLSHED_TITLE}></h2>
+<p><{$smarty.const._MD_TOOLSHED_INTRO}></p>
+
+<table class="table">
+    <thead>
+    <tr>
+        <th><{$smarty.const._MD_TOOLSHED_TOOL}></th>
+        <th><{$smarty.const._MD_TOOLSHED_OWNER}></th>
+        <th><{$smarty.const._MD_TOOLSHED_STATE}></th>
+        <th></th>
+    </tr>
+    </thead>
+    <tbody>
+    <{foreach $tools as $tool}>
+        <tr>
+            <td><{$tool.name|escape}></td>
+            <{* XOOPS has escaped the names of the members already *}>
+            <td><{$tool.owner}></td>
+            <td><{$tool.state}></td>
+            <td>
+                <{if $tool.canBorrow || $tool.canGiveBack}>
+                    <form method="post" action="index.php">
+                        <{securityToken}>
+                        <input type="hidden" name="id" value="<{$tool.id}>">
+                        <{if $tool.canBorrow}>
+                            <button class="btn btn-primary btn-sm" name="action" value="borrow"><{$smarty.const._MD_TOOLSHED_BORROW}></button>
+                        <{else}>
+                            <button class="btn btn-secondary btn-sm" name="action" value="giveback"><{$smarty.const._MD_TOOLSHED_GIVEBACK}></button>
+                        <{/if}>
+                    </form>
+                <{/if}>
+            </td>
+        </tr>
+    <{/foreach}>
+    </tbody>
+</table>
+
+<{if $isMember}>
+    <form method="post" action="index.php">
+        <{securityToken}>
+        <label class="form-label" for="toolshed-name"><{$smarty.const._MD_TOOLSHED_OFFER_NAME}></label>
+        <div class="input-group">
+            <input class="form-control" id="toolshed-name" name="name" maxlength="100" required>
+            <button class="btn btn-primary" name="action" value="offer"><{$smarty.const._MD_TOOLSHED_OFFER}></button>
+        </div>
+    </form>
+<{/if}>
+```
+
+- `|escape` is important wherever a text comes from a member. Without it, somebody could offer a tool with a name that contains a script.
+- `<{securityToken}>` writes the hidden token that the page checks.
+- The classes of Bootstrap, such as `table` and `btn`, get their look from the theme.
+
+And the texts:
+
+```php title="language/english/main.php"
+<?php
+
+define('_MD_TOOLSHED_TITLE', 'Tool Shed');
+define('_MD_TOOLSHED_INTRO', 'Our members lend these tools. You can keep a tool for two weeks.');
+define('_MD_TOOLSHED_TOOL', 'Tool');
+define('_MD_TOOLSHED_OWNER', 'Belongs to');
+define('_MD_TOOLSHED_STATE', 'State');
+define('_MD_TOOLSHED_FREE', 'In the shed');
+define('_MD_TOOLSHED_LENT', 'With %s until %s');
+define('_MD_TOOLSHED_BORROW', 'Borrow');
+define('_MD_TOOLSHED_GIVEBACK', 'Give back');
+define('_MD_TOOLSHED_OFFER', 'Offer a tool');
+define('_MD_TOOLSHED_OFFER_NAME', 'What do you want to lend?');
+define('_MD_TOOLSHED_SAVED', 'Done. Thank you!');
+define('_MD_TOOLSHED_SIGN_IN', 'Please sign in first.');
+define('_MD_TOOLSHED_TRY_AGAIN', 'This page was open for too long. Please try again.');
+define('_MD_TOOLSHED_UNKNOWN', 'This tool is no longer here.');
+
+// Why a loan is refused: one text for each case of the enum Refusal.
+define('_MD_TOOLSHED_REFUSED_LENT', 'Somebody else was faster. This tool is lent.');
+define('_MD_TOOLSHED_REFUSED_OWN', 'This tool is yours already.');
+define('_MD_TOOLSHED_REFUSED_NOTYOURS', 'You did not borrow this tool.');
+define('_MD_TOOLSHED_REFUSED_NAMELESS', 'Please say what you want to lend.');
+```
+
+Copy the files and open the page. Then update the module in **System > Modules**, so that XOOPS knows the new template. Sign in as another member and borrow the ladder.
+
+## Step 5: Tell the owner
+
+The owner should know where the tool is. We could send the message in `index.php`, right after saving. But soon there will be a second page, or an app, and one of them will forget it.
+
+So the tool itself says what has happened. First, what is there to say?
+
+```php title="src/ToolBorrowed.php"
+<?php
+
+declare(strict_types=1);
+
+namespace XoopsModules\Toolshed;
+
+/** Something that has happened: a member took a tool home. */
+final readonly class ToolBorrowed
+{
+    public function __construct(
+        public string $toolName,
+        public int $ownerId,
+        public int $borrowerId,
+        public int $dueAt,
+    ) {
+    }
+}
+```
+
+`Tool` learns to remember events, with an interface and a trait of XMF:
+
+```php title="src/Tool.php"
+use Xmf\Object\DomainEventAwareInterface;
+use Xmf\Object\DomainEventTrait;
+
+final class Tool implements DomainEventAwareInterface
+{
+    use DomainEventTrait;
+```
+
+At the end of `lendTo()`, it notes the event:
+
+```php title="src/Tool.php"
+        $this->borrowerId = $memberId;
+        $this->dueAt      = $now + self::TWO_WEEKS;
+        $this->recordEvent(new ToolBorrowed($this->name, $this->ownerId, $memberId, $this->dueAt));
+```
+
+Nothing is sent yet. The tool has only written a note. Another class knows what to do with it:
+
+```php title="src/TellTheOwner.php"
+<?php
+
+declare(strict_types=1);
+
+namespace XoopsModules\Toolshed;
+
+/** Sends a private message to the owner of a borrowed tool. */
+final readonly class TellTheOwner
+{
+    public function __invoke(ToolBorrowed $event): void
+    {
+        $borrower = \XoopsUser::getUnameFromId($event->borrowerId);
+        $messages = xoops_getHandler('privmessage');
+        $message  = $messages->create();
+        $message->setVar('from_userid', $event->borrowerId);
+        $message->setVar('to_userid', $event->ownerId);
+        $message->setVar('msg_time', time());
+        $message->setVar('subject', sprintf(_MD_TOOLSHED_MESSAGE_SUBJECT, $event->toolName));
+        $message->setVar('msg_text', sprintf(_MD_TOOLSHED_MESSAGE_TEXT, $borrower, $event->toolName, formatTimestamp($event->dueAt, 's')));
+        $messages->insert($message);
+    }
+}
+```
+
+Its two texts go into `main.php`:
+
+```php title="language/english/main.php"
+define('_MD_TOOLSHED_MESSAGE_SUBJECT', 'Your tool is on its way: %s');
+define('_MD_TOOLSHED_MESSAGE_TEXT', '%s has borrowed your tool "%s" and will bring it back by %s.');
+```
+
+In `index.php`, connect the event and the class, and give the repository an `EventBus`. After it has saved the tool, it sends the notes:
+
+```php title="index.php"
+use Xmf\Event\EventBus;
+use Xmf\Event\ListenerProvider;
+use XoopsModules\Toolshed\TellTheOwner;
+use XoopsModules\Toolshed\ToolBorrowed;
+
+$listeners = new ListenerProvider();
+$listeners->addListener(ToolBorrowed::class, new TellTheOwner());
+
+$tools = new EntityRepository($xoopsDB, Tool::class, new EventBus($listeners));
+```
+
+Borrow a tool again. Its owner now has a private message.
+
+Do you want statistics, too? Write a second class and add one more line with `addListener()`. `Tool` stays as it is.
+
+You can also test that the tool leaves its note. Add this line to the first test, after the date:
+
+```php title="tests/ToolTest.php"
+        self::assertInstanceOf(ToolBorrowed::class, $tool->releaseEvents()[0]);
+```
+
+## What you have built
+
+| Part | Knows | Does not know |
+|---|---|---|
+| `Tool` | the rules | XOOPS, tables, pages |
+| `EntityRepository` | how to store a tool | the rules |
+| `TellTheOwner` | how to send a message | who borrowed it, and on which page |
+| `index.php` | who is signed in, and which button was pressed | the rules, SQL |
+
+That is the idea behind the [architecture of XOOPS 4.0](../../architecture/), in one small module.
+
+## Where to go next
+
+- **An administration page.** Add `hasAdmin`, `adminindex` and `adminmenu` to `xoops_version.php`, so that the club can remove broken tools.
+- **A block** with the tools that are free today.
+- **More than one page?** Move the lines that make `$tools` into one file and load it on each page.
+- **Many members at the same time?** Two of them could press "Borrow" in the same second. A larger module saves only when the tool is still free in the table.
+- **Money**, such as a deposit for the ladder: see `Money` in [XBO](https://github.com/XOOPS/xbo).
