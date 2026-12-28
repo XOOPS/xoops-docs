@@ -1,8 +1,29 @@
 ---
 title: Installation — XOOPS 4.x
-description: Full installation guide for XOOPS 4.x.
+description: What XOOPS 4.0 needs, and how an installation or an upgrade works.
 ---
 
-Full installation documentation for XOOPS 4.x is coming soon.
+:::note[Developer Preview]
+XOOPS 4.0 cannot be downloaded yet. The Developer Preview is on its way. For a live site, use the current [XOOPS 2.7](/xoops-docs/2.7/).
+:::
 
-In the meantime, follow the [Quick Start](./quick-start/) guide.
+## Requirements
+
+| Component | Minimum |
+|---|---|
+| PHP | 8.4 |
+| Database | MySQL 8.4 or MariaDB 10.11 |
+
+You do not need Composer on your server. The download contains all libraries.
+
+## A new site
+
+The installation works as you know it from XOOPS 2.7:
+
+1. Unpack the download and copy the content of `htdocs` to your web server.
+2. Create an empty database.
+3. Open your site in the browser and follow the installer.
+
+## An existing site
+
+You keep your content, your members and your settings. See [Migrating from XOOPS 2.7](../migration/from-2-7/).

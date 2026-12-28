@@ -3,6 +3,10 @@ title: "PSR Standards Overview for XOOPS 4.0"
 description: "Comprehensive overview of all PHP-FIG PSR standards adopted in XOOPS 4.0"
 ---
 
+:::caution[From the planning phase]
+This page describes ideas from the planning of XOOPS 4.0. The class names and commands in its examples differ from the published libraries or do not exist. The patterns are still worth reading. See [XOOPS 4.0 Architecture](../architecture/) for what exists today.
+:::
+
 # PSR Standards Overview
 
 ## Introduction

@@ -3,6 +3,10 @@ title: "Event System Implementation Guide"
 description: "Complete guide to implementing event-driven architecture in XOOPS 4.0"
 ---
 
+:::caution[From the planning phase]
+This page describes ideas from the planning of XOOPS 4.0. The class names and commands in its examples differ from the published libraries or do not exist. The patterns are still worth reading. See [XOOPS 4.0 Architecture](../../architecture/) for what exists today.
+:::
+
 > **Build decoupled, extensible applications with XOOPS 4.0's event system.**
 
 Events enable loose coupling between components. When something significant happens, an event is dispatched, and any number of listeners can react without the dispatcher knowing about them.

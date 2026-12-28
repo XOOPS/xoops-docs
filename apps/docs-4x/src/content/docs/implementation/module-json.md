@@ -3,6 +3,10 @@ title: "module.json Manifest Specification"
 description: "Complete specification for XOOPS 4.0 module manifest files"
 ---
 
+:::caution[From the planning phase]
+This page describes ideas from the planning of XOOPS 4.0. The class names and commands in its examples differ from the published libraries or do not exist. The patterns are still worth reading. See [XOOPS 4.0 Architecture](../../architecture/) for what exists today.
+:::
+
 > **The definitive guide to XOOPS 4.0 module manifest files.**
 
 XOOPS 4.0 replaces the legacy `xoops_version.php` with a modern JSON-based manifest. This provides better tooling support, validation, and interoperability.

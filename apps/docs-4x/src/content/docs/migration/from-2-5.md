@@ -3,6 +3,10 @@ title: "Migration Guide - XOOPS 2.5.x to 4.0"
 description: "Complete guide for migrating modules and sites from XOOPS 2.5.x to XOOPS 4.0"
 ---
 
+:::caution[From the planning phase]
+This page describes ideas from the planning of XOOPS 4.0. The class names and commands in its examples differ from the published libraries or do not exist. The patterns are still worth reading. See [XOOPS 4.0 Architecture](../../architecture/) for what exists today.
+:::
+
 # Migration Guide: XOOPS 2.5.x to 4.0
 
 > Step-by-step guide for migrating your modules and sites to the modern XOOPS 4.0 architecture.

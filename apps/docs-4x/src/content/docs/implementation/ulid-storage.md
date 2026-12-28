@@ -3,6 +3,10 @@ title: "ULID Database Storage Guide"
 description: "Best practices for storing ULIDs in MySQL and other databases"
 ---
 
+:::caution[From the planning phase]
+This page describes ideas from the planning of XOOPS 4.0. The class names and commands in its examples differ from the published libraries or do not exist. The patterns are still worth reading. See [XOOPS 4.0 Architecture](../../architecture/) for what exists today.
+:::
+
 > **Optimizing ULID storage for maximum database performance in XOOPS 4.0.**
 
 This guide covers storage strategies, indexing considerations, and migration patterns for using ULIDs as primary keys.
