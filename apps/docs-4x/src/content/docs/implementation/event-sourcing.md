@@ -1,10 +1,11 @@
 ---
+pagefind: false
 title: "Event Sourcing Guide"
 description: "Implementing Event Sourcing patterns in XOOPS 4.0 modules"
 ---
 
-:::caution[From the planning phase]
-This page describes ideas from the planning of XOOPS 4.0. The class names and commands in its examples differ from the published libraries or do not exist. The patterns are still worth reading. See [XOOPS 4.0 Architecture](../../architecture/) for what exists today.
+:::danger[Archived]
+This page is a plan from the beginning of XOOPS 4.0. It was never built like this, so do not use its code. We keep it as a part of our history. See [XOOPS 4.0 Architecture](../../architecture/) for what exists today.
 :::
 
 > **Storing state as a sequence of events for complete audit trails and temporal queries in XOOPS 4.0.**

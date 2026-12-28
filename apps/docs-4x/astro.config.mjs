@@ -84,11 +84,9 @@ export default defineConfig({
 					label: 'Implementation Guides',
 					items: [
 						{ slug: 'implementation/rest-api' },
-						{ slug: 'implementation/module-json' },
 						{ slug: 'implementation/dependency-injection' },
 						{ slug: 'implementation/middleware' },
 						{ slug: 'implementation/cqrs' },
-						{ slug: 'implementation/event-sourcing' },
 						{ slug: 'implementation/event-system' },
 						{ slug: 'implementation/domain-exceptions' },
 						{ slug: 'implementation/ulid-storage' },
@@ -102,7 +100,6 @@ export default defineConfig({
 					items: [
 						{ slug: 'module-guide/introduction' },
 						{ slug: 'module-guide/getting-started' },
-						{ slug: 'module-guide/adding-rest-api' },
 					],
 				},
 
@@ -110,9 +107,6 @@ export default defineConfig({
 				{
 					label: 'Tools',
 					items: [
-						{ slug: 'tools/module-generator' },
-						{ slug: 'tools/test-generator' },
-						{ slug: 'tools/vscode-snippets' },
 						{ slug: 'tools/ci' },
 					],
 				},
@@ -134,19 +128,25 @@ export default defineConfig({
 					collapsed: true,
 					items: [
 						{ slug: 'roadmap' },
-						{ slug: 'roadmap/vision' },
-						{ slug: 'roadmap/specification' },
 					],
 				},
 
-				// ── Reference ────────────────────────────────────────────────
+				// ── Archive: plans that were never built ─────────────────────
 				{
-					label: 'Reference',
+					label: 'Archive',
 					collapsed: true,
 					items: [
+						{ slug: 'module-guide/adding-rest-api' },
+						{ slug: 'implementation/module-json' },
+						{ slug: 'implementation/event-sourcing' },
+						{ slug: 'reference/hybrid-mode' },
 						{ slug: 'reference/xmf-entity-id' },
 						{ slug: 'reference/xmf-slug' },
-						{ slug: 'reference/hybrid-mode' },
+						{ slug: 'tools/module-generator' },
+						{ slug: 'tools/test-generator' },
+						{ slug: 'tools/vscode-snippets' },
+						{ slug: 'roadmap/vision' },
+						{ slug: 'roadmap/specification' },
 					],
 				},
 			],

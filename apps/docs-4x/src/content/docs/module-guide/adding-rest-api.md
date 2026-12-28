@@ -1,12 +1,13 @@
 ---
+pagefind: false
 title: "Adding REST API to Your Module"
 ---
 
-:::caution[From the planning phase]
-This page describes ideas from the planning of XOOPS 4.0. The class names and commands in its examples differ from the published libraries or do not exist. The patterns are still worth reading. See [XOOPS 4.0 Architecture](../../architecture/) for what exists today.
+:::danger[Archived]
+This page is a plan from the beginning of XOOPS 4.0. It was never built like this, so do not use its code. We keep it as a part of our history. See [XOOPS 4.0 Architecture](../../architecture/) for what exists today.
 :::
 
-This tutorial extends the Notes module from Getting-Started-with-XOOPS-4.0-Module-Development by adding a complete REST API. You'll learn API design patterns, JSON responses, authentication, and error handling.
+This tutorial extends a module for notes, whose guide is no longer here, by adding a complete REST API. You'll learn API design patterns, JSON responses, authentication, and error handling.
 
 ## What We're Building
 
@@ -1887,6 +1888,5 @@ curl "/modules/notes/api/v1/notes/search?q=hello" \
 
 ### Related Documentation
 
-- Getting-Started-with-XOOPS-4.0-Module-Development
 - ../../10-Vision2026-Module/API/REST-Endpoints (Vision 2026 reference)
 - ../Implementation-Guides/Domain-Exception-Handling-Guide
