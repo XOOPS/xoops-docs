@@ -2,9 +2,261 @@
 title: "XOOPS 4.0 Architecture Diagrams"
 ---
 
-Visual representations of the Clean Architecture patterns used in XOOPS 4.0 modules.
+The first part shows how the four libraries of XOOPS 4.0 work together. The second part shows how a larger module can be organized inside.
 
-## Overview: Clean Architecture Layers
+**Colors in the first part:** orange is XCF, blue is XMF, purple is XTF, green is XBO, dark blue is the core of XOOPS, and gray is the module.
+
+## The four libraries
+
+```mermaid
+flowchart TB
+    subgraph M["Modules"]
+        direction LR
+        old["Existing module"]
+        new["New module"]
+    end
+    xtf["<b>XTF</b><br/>colors · layouts · dashboards"]
+    xbo["<b>XBO</b><br/>money · invoices · approvals"]
+    xmf["<b>XMF</b><br/>tables · forms · widgets · events · web services · permissions"]
+    xcf["<b>XCF</b><br/>database · web requests · services · access rules"]
+    core["<b>XOOPS core</b><br/>users · groups · blocks · templates · handlers"]
+    old --> core
+    new --> xtf
+    new --> xbo
+    new --> xmf
+    new --> xcf
+    xtf -- "draws the widgets of" --> xmf
+    xbo -- "uses repositories,<br/>queries and events of" --> xmf
+    xmf -. "from Beta 1" .-> xcf
+    xmf --> core
+    xcf -- "can share the<br/>database connection of" --> core
+    class xcf XCF
+    class xmf XMF
+    class xtf XTF
+    class xbo XBO
+    class core CORE
+    class old,new MOD
+    classDef XCF fill:#ffedd5,stroke:#c2410c,stroke-width:2px,color:#431407
+    classDef XMF fill:#e1eeff,stroke:#1d63d8,stroke-width:2px,color:#0b2a5b
+    classDef XTF fill:#f3e8ff,stroke:#9333ea,stroke-width:2px,color:#3b0764
+    classDef XBO fill:#def4f0,stroke:#0f766e,stroke-width:2px,color:#042f2e
+    classDef CORE fill:#1f3b57,stroke:#1f3b57,stroke-width:2px,color:#ffffff
+    classDef MOD fill:#eef1f4,stroke:#7b8a99,stroke-width:1.5px,color:#1b2a3a
+    classDef PAGE fill:#ffffff,stroke:#1b2a3a,stroke-width:2px,color:#1b2a3a
+    classDef STOP fill:#fee2e2,stroke:#b91c1c,stroke-width:2px,color:#450a0a
+```
+
+## What modules use
+
+No module has to use all four:
+
+```mermaid
+flowchart TB
+    subgraph billing["BillingDemo: invoices"]
+        direction LR
+        b1["<b>XMF</b><br/>requests, admin pages"]
+        b2["<b>XTF</b><br/>dashboard cards"]
+        b3["<b>XBO</b><br/>invoices, numbers, money"]
+    end
+    subgraph conduit["Conduit: a blog with a web API"]
+        direction LR
+        c1["<b>XMF</b><br/>web API, outbox"]
+        c2["<b>XTF</b><br/>widget catalog"]
+        c3["<b>XCF</b><br/>database, HTTP, access"]
+    end
+    subgraph pb["PageBuilder: pages from widgets"]
+        direction LR
+        p1["<b>XMF</b><br/>widgets"]
+        p2["<b>XTF</b><br/>slots, colors"]
+    end
+    subgraph shop["Shop: products and orders"]
+        direction LR
+        s1["<b>XMF</b><br/>events, queue, price data"]
+    end
+    shop ~~~ conduit
+    pb ~~~ billing
+    class c3 XCF
+    class s1,p1,c1,b1 XMF
+    class p2,c2,b2 XTF
+    class b3 XBO
+    classDef XCF fill:#ffedd5,stroke:#c2410c,stroke-width:2px,color:#431407
+    classDef XMF fill:#e1eeff,stroke:#1d63d8,stroke-width:2px,color:#0b2a5b
+    classDef XTF fill:#f3e8ff,stroke:#9333ea,stroke-width:2px,color:#3b0764
+    classDef XBO fill:#def4f0,stroke:#0f766e,stroke-width:2px,color:#042f2e
+    classDef CORE fill:#1f3b57,stroke:#1f3b57,stroke-width:2px,color:#ffffff
+    classDef MOD fill:#eef1f4,stroke:#7b8a99,stroke-width:1.5px,color:#1b2a3a
+    classDef PAGE fill:#ffffff,stroke:#1b2a3a,stroke-width:2px,color:#1b2a3a
+    classDef STOP fill:#fee2e2,stroke:#b91c1c,stroke-width:2px,color:#450a0a
+```
+
+## One click, one invoice
+
+BillingDemo creates an invoice. XBO knows how an invoice works, but not where it is stored. In step 7 it asks the module to save it, through `InvoiceGatewayInterface`.
+
+```mermaid
+sequenceDiagram
+    autonumber
+    actor A as Administrator
+    box rgba(123,138,153,0.18) Module
+    participant P as BillingDemo
+    end
+    box rgba(29,99,216,0.18) XMF
+    participant R as Request
+    end
+    box rgba(15,118,110,0.18) XBO
+    participant B as Use case bus
+    participant I as Invoice
+    end
+    box rgba(147,51,234,0.18) XTF
+    participant D as Dashboard
+    end
+    A->>P: Create sample invoice
+    P->>R: What was sent?
+    R-->>P: clean, typed values
+    P->>B: CreateInvoiceCommand
+    B->>I: number, lines, tax, total
+    Note over I: Money counts in cents,<br/>so nothing gets lost
+    I-->>B: finished invoice
+    B->>P: please save it
+    P-->>B: saved
+    B-->>P: Result: the invoice number, or the reason why not
+    P->>D: draft, submitted, overdue, revenue
+    D-->>A: cards in the style of the theme
+```
+
+## A web API with an outbox
+
+Conduit publishes an article. The article and the message about it are saved together or not at all.
+
+```mermaid
+sequenceDiagram
+    autonumber
+    participant App
+    box rgba(194,65,12,0.18) XCF
+    participant K as HTTP kernel
+    participant T as Database
+    end
+    box rgba(29,99,216,0.18) XMF
+    participant G as API and middleware
+    participant O as Outbox
+    end
+    box rgba(123,138,153,0.18) Module
+    participant H as Conduit
+    end
+    App->>K: POST /api/articles
+    Note over K: gives the request a number,<br/>checks the origin, catches errors
+    K->>G: request
+    Note over G: signed in? sent twice?<br/>which operation?
+    G->>H: CreateArticleCommand
+    H->>T: begin transaction
+    H->>T: save the article
+    H->>O: "article was published"
+    O->>T: save the message
+    H->>T: commit
+    H-->>App: 201 Created
+    Note over O,H: a little later
+    O->>H: deliver the message to the others
+```
+
+## From a class to a widget
+
+```mermaid
+flowchart TB
+    dev["You write one class"]
+    reg["<b>XMF</b> Widget registry<br/>knows every widget"]
+    cat["<b>XTF</b> Widget catalog<br/>shows them for choosing"]
+    slot["<b>XTF</b> Slots of the theme<br/>say where it can go"]
+    pb["<b>PageBuilder</b><br/>somebody drops it on a page"]
+    ren["<b>XMF</b> Widget renderer<br/>fills it with content"]
+    tok["<b>XTF</b> Design tokens<br/>colors, spacing, shapes"]
+    page["The finished page"]
+    dev --> reg --> cat --> pb
+    slot --> pb --> ren --> page
+    tok --> page
+    class reg,ren XMF
+    class cat,slot,tok XTF
+    class dev,pb MOD
+    class page PAGE
+    classDef XCF fill:#ffedd5,stroke:#c2410c,stroke-width:2px,color:#431407
+    classDef XMF fill:#e1eeff,stroke:#1d63d8,stroke-width:2px,color:#0b2a5b
+    classDef XTF fill:#f3e8ff,stroke:#9333ea,stroke-width:2px,color:#3b0764
+    classDef XBO fill:#def4f0,stroke:#0f766e,stroke-width:2px,color:#042f2e
+    classDef CORE fill:#1f3b57,stroke:#1f3b57,stroke-width:2px,color:#ffffff
+    classDef MOD fill:#eef1f4,stroke:#7b8a99,stroke-width:1.5px,color:#1b2a3a
+    classDef PAGE fill:#ffffff,stroke:#1b2a3a,stroke-width:2px,color:#1b2a3a
+    classDef STOP fill:#fee2e2,stroke:#b91c1c,stroke-width:2px,color:#450a0a
+```
+
+## Events after saving
+
+`EventFlushMiddleware` of XBO sends the events of an entity only after `TransactionMiddleware` has committed.
+
+```mermaid
+flowchart TB
+    cmd["Command:<br/>publish the price list"]
+    ent["<b>XBO</b> Price list<br/>notes: version published"]
+    ok{"Everything<br/>saved?"}
+    bus["<b>XMF</b> Event bus"]
+    mail["sends an email"]
+    stat["updates the statistics"]
+    back["Changes are undone,<br/>nobody is told"]
+    cmd --> ent --> ok
+    ok -- no --> back
+    ok -- yes --> bus
+    bus --> mail
+    bus --> stat
+    class ent XBO
+    class bus XMF
+    class cmd,mail,stat MOD
+    class back STOP
+    classDef XCF fill:#ffedd5,stroke:#c2410c,stroke-width:2px,color:#431407
+    classDef XMF fill:#e1eeff,stroke:#1d63d8,stroke-width:2px,color:#0b2a5b
+    classDef XTF fill:#f3e8ff,stroke:#9333ea,stroke-width:2px,color:#3b0764
+    classDef XBO fill:#def4f0,stroke:#0f766e,stroke-width:2px,color:#042f2e
+    classDef CORE fill:#1f3b57,stroke:#1f3b57,stroke-width:2px,color:#ffffff
+    classDef MOD fill:#eef1f4,stroke:#7b8a99,stroke-width:1.5px,color:#1b2a3a
+    classDef PAGE fill:#ffffff,stroke:#1b2a3a,stroke-width:2px,color:#1b2a3a
+    classDef STOP fill:#fee2e2,stroke:#b91c1c,stroke-width:2px,color:#450a0a
+```
+
+## The bridge for existing modules
+
+```mermaid
+flowchart TB
+    subgraph today["Your code of today, unchanged"]
+        direction LR
+        b["Blocks"]
+        s["Search"]
+        a["Administration"]
+    end
+    api["getObjects() · get() · insert() · delete()"]
+    bridge["<b>XMF</b> HandlerToRepositoryBridge<br/>looks like a XOOPS handler"]
+    repo["Your new repository"]
+    db[("The same table")]
+    fresh["Your new code"]
+    b --> api
+    s --> api
+    a --> api
+    api --> bridge --> repo --> db
+    fresh --> repo
+    class bridge XMF
+    class b,s,a,api,repo,fresh MOD
+    class db CORE
+    classDef XCF fill:#ffedd5,stroke:#c2410c,stroke-width:2px,color:#431407
+    classDef XMF fill:#e1eeff,stroke:#1d63d8,stroke-width:2px,color:#0b2a5b
+    classDef XTF fill:#f3e8ff,stroke:#9333ea,stroke-width:2px,color:#3b0764
+    classDef XBO fill:#def4f0,stroke:#0f766e,stroke-width:2px,color:#042f2e
+    classDef CORE fill:#1f3b57,stroke:#1f3b57,stroke-width:2px,color:#ffffff
+    classDef MOD fill:#eef1f4,stroke:#7b8a99,stroke-width:1.5px,color:#1b2a3a
+    classDef PAGE fill:#ffffff,stroke:#1b2a3a,stroke-width:2px,color:#1b2a3a
+    classDef STOP fill:#fee2e2,stroke:#b91c1c,stroke-width:2px,color:#450a0a
+```
+
+## Inside a module
+
+These diagrams show one way to organize a larger module, with an article as the example.
+
+## Clean Architecture Layers
 
 ```mermaid
 graph TB
@@ -165,7 +417,7 @@ flowchart LR
 
 ```mermaid
 stateDiagram-v2
-    [*] --> Draft: Article::create()
+    [*] --> Draft: create()
 
     Draft --> Published: publish()
     Draft --> Archived: archive()
@@ -349,11 +601,13 @@ sequenceDiagram
     Controller-->>Client: 200 OK + JSON
 ```
 
-## ULID vs Auto-Increment ID
+## Numbers and ULIDs
+
+Both are fine in XOOPS 4.0. A number is short and fits existing tables. A ULID is the better choice when a record needs its identifier before it is saved, or when several systems create records.
 
 ```mermaid
 flowchart LR
-    subgraph AutoIncrement["Auto-Increment (Legacy)"]
+    subgraph AutoIncrement["Numbers"]
         AI1["1"]
         AI2["2"]
         AI3["3"]
@@ -361,7 +615,7 @@ flowchart LR
         AI1 --> AI2 --> AI3 --> AI4
     end
 
-    subgraph ULID["ULID (XOOPS 4.0)"]
+    subgraph ULID["ULIDs"]
         U1["01HV8X5Z0K..."]
         U2["01HV8X5Z0M..."]
         U3["01HV8X5Z0N..."]
@@ -372,14 +626,14 @@ flowchart LR
     subgraph Benefits["ULID Benefits"]
         B1["✓ Time-sortable"]
         B2["✓ URL-safe"]
-        B3["✓ No collisions"]
-        B4["✓ Better indexing"]
+        B3["✓ Unique everywhere"]
+        B4["✓ Known before saving"]
         B5["✓ Works distributed"]
     end
 
     ULID --> Benefits
 
-    style AutoIncrement fill:#ffcdd2
+    style AutoIncrement fill:#eef1f4
     style ULID fill:#c8e6c9
     style Benefits fill:#e3f2fd
 ```
@@ -571,9 +825,10 @@ flowchart TB
     style Database fill:#fafafa
 ```
 
-## Related Documentation
+## Related documentation
 
-- ../Tutorials/Getting-Started-with-XOOPS-4.0-Module-Development
-- ../Quick-Reference-Card
-- ../Implementation-Guides/CQRS-Pattern-Guide
-- ../Implementation-Guides/Domain-Exception-Handling-Guide
+- [XOOPS 4.0 Architecture](../)
+- [Getting Started with Module Development](../../module-guide/getting-started/)
+- [Quick Reference Card](../../quick-reference/)
+- [CQRS Pattern Guide](../../implementation/cqrs/)
+- [Domain Exception Handling Guide](../../implementation/domain-exceptions/)
