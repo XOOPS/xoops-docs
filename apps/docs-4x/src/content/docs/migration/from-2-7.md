@@ -27,12 +27,16 @@ XOOPS 4.0 cannot be downloaded yet, and the Developer Preview will not be for li
 
 The steps are the same as for an update of XOOPS 2.7:
 
-1. Make a backup of all files and of the database.
-2. Copy the new files over your site, but not the folder `install`. Your `mainfile.php` stays.
-3. Copy the folder `upgrade` to your site and open `/upgrade` in the browser.
-4. The wizard checks the templates of your themes and modules. One button repairs the usual old tags, and a copy of every changed file is kept.
-5. Follow the wizard, then update the system module.
-6. Delete the folder `upgrade`.
+1. Turn your site off for visitors: System > Preferences > General Settings.
+2. Make a backup of all files and of the database.
+3. Copy the new files over your site, but not the folder `install`. Your `mainfile.php` stays.
+4. Copy the folder `upgrade` to your site and open `/upgrade` in the browser.
+5. The wizard checks the templates of your themes and modules. One button repairs the usual old tags, and a copy of every changed file is kept.
+6. Follow the wizard, then update the system module.
+7. Delete the folder `upgrade`, and an old folder `install` if there is one.
+8. Turn your site on again.
+
+If the wizard was interrupted, open `/upgrade` again. It does only the steps that are still open. If that does not help, restore the files **and** the database from your backup, then start again.
 
 Your content, members and settings stay, and your members do not have to sign in again.
 

@@ -20,9 +20,10 @@ You do not need Composer on your server. The download contains all libraries.
 
 The installation works as you know it from XOOPS 2.7:
 
-1. Unpack the download and copy the content of `htdocs` to your web server.
+1. Unpack the download and copy the content of `htdocs` to your web server. The folders `xoops_lib` and `xoops_data` are inside it. For more safety, move them to a place that cannot be opened in a browser, and enter their new paths in the installer.
 2. Create an empty database.
 3. Open your site in the browser and follow the installer.
+4. At the end, the installer renames its folder to `install_remove_` and some random characters. Delete this folder.
 
 ## An existing site
 
