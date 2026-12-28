@@ -655,7 +655,7 @@ That is the idea behind the [architecture of XOOPS 4.0](../../architecture/), in
 
 - **An administration page.** Add `hasAdmin`, `adminindex` and `adminmenu` to `xoops_version.php`, so that the club can remove broken tools.
 - **A block** with the tools that are free today.
-- **More than 200 tools?** The page shows the first 200. Add links to the next pages, with `offset()` of the query.
+- **More than 200 tools?** The page shows the first 200. Add links to the next pages, with `offset()` of the query. Sort by `id` as well, after the name, so that two tools with the same name keep their places.
 - **More than one page with tools?** Move the lines that make `$tools` into one file and load it on each page.
 - **Many members at the same time?** Two of them could press "Borrow" in the same second. A larger module saves only when the tool is still free in the table.
 - **Money**, such as a deposit for the ladder: see `Money` in [XBO](https://github.com/XOOPS/xbo).
