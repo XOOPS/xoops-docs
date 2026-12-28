@@ -2,6 +2,10 @@
 title: "XMF Slug - URL-Friendly Identifiers"
 ---
 
+:::caution[From the planning phase]
+This page describes ideas from the planning of XOOPS 4.0. The class names and commands in its examples differ from the published libraries or do not exist. The patterns are still worth reading. See [XOOPS 4.0 Architecture](../../architecture/) for what exists today.
+:::
+
 ## Overview
 
 `Xmf\Slug` provides utilities for generating URL-friendly slugs from titles and text. Slugs are essential for SEO-friendly URLs and human-readable identifiers.

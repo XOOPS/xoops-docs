@@ -3,6 +3,10 @@ title: "XMF Components Guide"
 description: "Comprehensive guide to using XMF library components in XOOPS 4.0"
 ---
 
+:::caution[From the planning phase]
+This page describes ideas from the planning of XOOPS 4.0. The class names and commands in its examples differ from the published libraries or do not exist. The patterns are still worth reading. See [XOOPS 4.0 Architecture](../../architecture/) for what exists today.
+:::
+
 > **Leveraging XMF (XOOPS Module Framework) components for modern XOOPS 4.0 development.**
 
 XMF provides a collection of well-tested, framework-agnostic components that form the foundation of modern XOOPS module development.

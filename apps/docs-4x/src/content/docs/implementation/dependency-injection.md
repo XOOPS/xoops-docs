@@ -3,6 +3,10 @@ title: "PSR-11 Dependency Injection Guide"
 description: "Complete guide to implementing dependency injection in XOOPS 4.0"
 ---
 
+:::caution[From the planning phase]
+This page describes ideas from the planning of XOOPS 4.0. The class names and commands in its examples differ from the published libraries or do not exist. The patterns are still worth reading. See [XOOPS 4.0 Architecture](../../architecture/) for what exists today.
+:::
+
 > **Master dependency injection and service containers in XOOPS 4.0.**
 
 Dependency Injection (DI) is a design pattern that removes hard-coded dependencies, making your code more modular, testable, and maintainable. XOOPS 4.0 uses PSR-11 compliant containers.

@@ -3,6 +3,10 @@ title: "PSR-7 HTTP Messages in XOOPS 4.0"
 description: "Implementation of PSR-7 HTTP Message interfaces for request and response handling"
 ---
 
+:::caution[From the planning phase]
+This page describes ideas from the planning of XOOPS 4.0. The class names and commands in its examples differ from the published libraries or do not exist. The patterns are still worth reading. See [XOOPS 4.0 Architecture](../../architecture/) for what exists today.
+:::
+
 # PSR-7 HTTP Messages
 
 ## Overview

@@ -2,6 +2,10 @@
 title: "Getting Started with XOOPS 4.0 Module Development"
 ---
 
+:::caution[From the planning phase]
+This page describes ideas from the planning of XOOPS 4.0. The class names and commands in its examples differ from the published libraries or do not exist. The patterns are still worth reading. See [XOOPS 4.0 Architecture](../../architecture/) for what exists today.
+:::
+
 This comprehensive tutorial guides you through building a modern XOOPS module using Domain-Driven Design, Clean Architecture, and the new XMF components. By the end, you'll have built a functional "Notes" module with full CRUD operations.
 
 ## Prerequisites

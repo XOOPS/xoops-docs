@@ -3,6 +3,10 @@ title: "XOOPS 4.0 Core Specification"
 description: "Complete technical specification for XOOPS 4.0"
 ---
 
+:::caution[From the planning phase]
+This page describes ideas from the planning of XOOPS 4.0. The class names and commands in its examples differ from the published libraries or do not exist. The patterns are still worth reading. See [XOOPS 4.0 Architecture](../../architecture/) for what exists today.
+:::
+
 ## Overview
 
 This document defines the technical specification for XOOPS 4.0. Keywords **MUST**, **SHOULD**, and **MAY** are normative per RFC 2119.

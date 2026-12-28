@@ -3,6 +3,10 @@ title: "REST API Design Guide"
 description: "Complete guide to building RESTful APIs in XOOPS 4.0"
 ---
 
+:::caution[From the planning phase]
+This page describes ideas from the planning of XOOPS 4.0. The class names and commands in its examples differ from the published libraries or do not exist. The patterns are still worth reading. See [XOOPS 4.0 Architecture](../../architecture/) for what exists today.
+:::
+
 > **Build robust, well-documented RESTful APIs for XOOPS 4.0 modules.**
 
 REST APIs enable external applications to interact with your XOOPS modules. This guide covers best practices for designing, implementing, and documenting APIs.

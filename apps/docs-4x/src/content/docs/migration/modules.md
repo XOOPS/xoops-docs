@@ -2,6 +2,10 @@
 title: "Upgrading Existing Modules to XOOPS 4.0 Architecture"
 ---
 
+:::caution[From the planning phase]
+This page describes ideas from the planning of XOOPS 4.0. The class names and commands in its examples differ from the published libraries or do not exist. The patterns are still worth reading. See [XOOPS 4.0 Architecture](../../architecture/) for what exists today.
+:::
+
 This guide walks you through incrementally modernizing an existing XOOPS module to use Clean Architecture, DDD patterns, and PHP 8.4+ features. The approach is designed to be non-destructive—you can migrate piece by piece while keeping your module functional.
 
 ## Migration Philosophy

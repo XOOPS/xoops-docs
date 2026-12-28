@@ -2,6 +2,10 @@
 title: "XOOPS Module Generator"
 ---
 
+:::caution[From the planning phase]
+This page describes ideas from the planning of XOOPS 4.0. The class names and commands in its examples differ from the published libraries or do not exist. The patterns are still worth reading. See [XOOPS 4.0 Architecture](../../architecture/) for what exists today.
+:::
+
 ## Overview
 
 The XOOPS Module Generator is a CLI tool that scaffolds complete module structures following modern best practices, including PSR-4 autoloading, clean architecture patterns, and XOOPS 4.0 conventions.

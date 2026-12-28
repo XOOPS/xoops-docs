@@ -1,15 +1,34 @@
 ---
 title: Module Development — XOOPS 4.x
-description: Build XOOPS 4.x modules using PSR-4 namespaces and Composer.
+description: How to build a module for XOOPS 4.x.
 ---
 
-XOOPS 4.x module development documentation is coming soon.
+A module for XOOPS 4.0 is still a folder in `modules` with an `xoops_version.php`. What you know from XOOPS 2.7 stays right, so the [module guide for XOOPS 2.7](/xoops-docs/2.7/module-guide/introduction/) is a good start.
 
-Key differences from 2.7:
-- PSR-4 namespaced classes under `Xoops\Module\YourModule\`
-- Composer-managed module dependencies
-- PHP 8.4 typed properties and enums throughout
-- Bootstrap 5 admin components
+## What you can add
 
-For now, see the [XOOPS 2.7 Module Guide](/xoops-docs/2.7/module-guide/introduction/) for
-the foundational concepts — the domain model is the same.
+| Your module needs | Look at |
+|---|---|
+| Tables, forms, widgets, events or a web API | XMF 2.0 |
+| SQL with typed parameters, middleware or access rules | XCF |
+| Settings and layouts for a theme | XTF |
+| Money, invoices, approvals or payroll | XBO |
+
+See [Which library for what?](../../architecture/#which-library-for-what)
+
+## Good habits
+
+- Put your classes in the namespace `XoopsModules\YourModule`.
+- Say in `xoops_version.php` what your module needs, so that XOOPS can warn the administrator:
+
+```php
+$modversion['min_php']   = '8.4';
+$modversion['min_xoops'] = '4.0.0';
+```
+
+- Start simple. Add layers when your module grows. See [Inside a module](../../architecture/#inside-a-module).
+
+## Learn from finished modules
+
+- [Payroll with XBO](https://github.com/XOOPS/xbo/blob/master/docs/PAYROLL_TUTORIAL.md)
+- The demonstration modules will come with the Developer Preview, among them a blog with a web API and a page builder.

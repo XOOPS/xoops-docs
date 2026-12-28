@@ -3,6 +3,10 @@ title: "Domain Exception Handling Guide"
 description: "Best practices for domain exceptions in XOOPS 4.0 modules"
 ---
 
+:::caution[From the planning phase]
+This page describes ideas from the planning of XOOPS 4.0. The class names and commands in its examples differ from the published libraries or do not exist. The patterns are still worth reading. See [XOOPS 4.0 Architecture](../../architecture/) for what exists today.
+:::
+
 > **Comprehensive guide to designing and implementing domain exceptions for XOOPS 4.0 modules.**
 
 Well-designed exceptions communicate what went wrong, where it happened, and often how to fix it. This guide covers exception hierarchies, best practices, and integration patterns.
