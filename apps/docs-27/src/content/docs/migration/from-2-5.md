@@ -1,86 +1,50 @@
 ---
 title: Upgrading from XOOPS 2.5 to 2.7
-description: Step-by-step guide to safely upgrade your XOOPS installation from 2.5.x to 2.7.x.
+description: What to check before you go from XOOPS 2.5 to 2.7, the steps, and what to do if something does not work.
 ---
 
 :::caution[Back up first]
-Always back up your database and files before upgrading. No exceptions.
+Try the upgrade on a copy of your site. Then turn the real site off and make a fresh backup of all files **and** of the database before you change anything.
 :::
 
-## What Changed in 2.7
+## What changes for your site
 
-- **PHP 8.2+ required** — PHP 7.x is no longer supported
-- **Composer-managed dependencies** — Core libraries managed via `composer.json`
-- **PSR-4 autoloading** — Module classes can use namespaces
-- **Improved XoopsObject** — New `getVar()` type safety, deprecated `obj2Array()`
-- **Bootstrap 5 admin** — Admin panel rebuilt with Bootstrap 5
+| Area | XOOPS 2.5.11 | XOOPS 2.7 |
+|---|---|---|
+| PHP | 7.4 to 8.5 | 8.2 or newer |
+| Database | MySQL or MariaDB | MySQL 5.7.8 or newer, or MariaDB (we test with 10.6 and newer) |
+| Templates | Older themes may use tags of Smarty 3 | Smarty 4, which is stricter |
 
-## Pre-Upgrade Checklist
+Your content, your members and your settings stay.
 
-- [ ] PHP 8.2+ available on your server
-- [ ] Full database backup (`mysqldump -u user -p xoops_db > backup.sql`)
-- [ ] Full file backup of your installation
-- [ ] List of installed modules and their versions
-- [ ] Custom theme backed up separately
+## Before you start
 
-## Upgrade Steps
+Try everything on a copy first. When it works there, do the same on the real site:
 
-### 1. Put the site in maintenance mode
+1. Write down your modules with their versions, your PHP version, and every file of XOOPS that you have changed yourself, for example in a theme that came with it. An update replaces these files. A theme with a name of its own is safe.
+2. Turn your site off for visitors: System > Preferences > General Settings. Stop cron jobs, ask other administrators to wait, and make your backup now.
+3. Update to the latest XOOPS 2.5.11, with its own `/upgrade/preflight.php` and `/upgrade/`. If your PHP is older than 7.4, switch to 7.4 after you have copied the new files and before you open the site again. Search your own templates for `<{php}>`: this tag no longer works. Look in your own template sets, too (System > Templates).
+4. Update your modules.
+5. Switch to PHP 8.2 to 8.5. The latest XOOPS 2.5.11 and XOOPS 2.7 both run on it, so you find modules that are too old **before** the upgrade.
+6. Click through your site and look at the error log.
 
-```php
-// mainfile.php — add temporarily
-define('XOOPS_MAINTENANCE', true);
-```
+## The upgrade
 
-### 2. Download XOOPS 2.7
+1. Your site is still turned off. If you have turned it on since then, turn it off again and make a fresh backup.
+2. Download the latest XOOPS **2.7** from the [releases of XOOPS](https://github.com/XOOPS/xoops/releases). A beta version is not for a live site.
+3. Copy the content of `htdocs` over your site, but not the folder `install`. The folders `xoops_lib` and `xoops_data` are part of it. If you have moved them, copy the new ones to their places. Your `mainfile.php` stays.
+4. Copy the folder `upgrade` to your site.
+5. Open `/upgrade/preflight.php` in the browser. It checks the templates of your themes and modules, and it can repair many of them. See [Preflight Check](../../installation/upgrade/preflight/).
+6. Open `/upgrade/` and follow the wizard.
+7. Update the system module, then your other modules: System > Modules.
+8. Delete the folder `upgrade`, and an old folder `install` or `install_remove_...` if there is one.
+9. Turn your site on again.
 
-```bash
-wget https://github.com/XOOPS/XoopsCore27/releases/latest/download/xoops-2.7.x.zip
-unzip xoops-2.7.x.zip
-```
+[Upgrading XOOPS](../../installation/upgrade/) explains each step with pictures.
 
-### 3. Replace core files
+## If something does not work
 
-Upload the new files, **excluding**:
-- `uploads/` — your uploaded files
-- `xoops_data/` — your configuration
-- `modules/` — your installed modules
-- `themes/` — your themes
-- `mainfile.php` — your site config
-
-```bash
-rsync -av --exclude='uploads/' --exclude='xoops_data/' \
-  --exclude='modules/' --exclude='themes/' --exclude='mainfile.php' \
-  xoops-2.7/ /var/www/html/
-```
-
-### 4. Run the upgrade script
-
-Navigate to `https://yourdomain.com/upgrade/` in your browser.
-The upgrade wizard will apply database migrations.
-
-### 5. Update modules
-
-XOOPS 2.7 modules must be PHP 8.2 compatible.
-Check the [Module Ecosystem](/xoops-docs/2.7/module-guide/introduction/) for updated versions.
-
-In Admin → Modules, click **Update** for each installed module.
-
-### 6. Remove maintenance mode and test
-
-Remove the `XOOPS_MAINTENANCE` line from `mainfile.php` and
-verify all pages load correctly.
-
-## Common Issues
-
-**"Class not found" errors after upgrade**
-- Run `composer dump-autoload` in the XOOPS root
-- Clear the `xoops_data/caches/` directory
-
-**Module broken after update**
-- Check the module's GitHub releases for a 2.7-compatible version
-- The module may need code changes for PHP 8.2 (deprecated functions, typed properties)
-
-**Admin panel CSS broken**
-- Clear your browser cache
-- Ensure `xoops_lib/` was fully replaced during the file upload
+- **A page of a module stays empty or shows an error.** Look for a new version of the module, for example in the organization [XoopsModules](https://github.com/XoopsModules). Until then, deactivate the module, and the rest of the site works. Protector is the exception: it guards your site, so do not leave it off.
+- **The site looks broken.** Empty the cache folders: System > Maintenance. Then try another theme to find out whether your theme is the reason.
+- **Protector has locked you out, or the button Finish does not work.** The file `docs/README.txt` in the download has a section for each of them.
+- **You want to go back.** Restore the files and the database from your backup, always both together, and switch back to the PHP version that you wrote down.

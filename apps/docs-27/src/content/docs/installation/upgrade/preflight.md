@@ -18,7 +18,7 @@ Not every problem can be repaired automatically. Some templates will need manual
 
 ## Running the Scanner
 
-1. Copy the distribution `upgrade/` directory into your site web root (if you have not already done so as part of the [Preparations for Upgrade](ustep-01.md) step).
+1. Copy the distribution `upgrade/` directory into your site web root (if you have not already done so as part of the [Preparations for Upgrade](../step-01/) step).
 2. Point your browser at the preflight URL:
 
    ```text
@@ -67,8 +67,8 @@ With preflight complete, you can launch the main upgrader at:
 http://example.com/upgrade/
 ```
 
-See [Running Upgrade](ustep-02.md) for the next steps.
+See [Running Upgrade](../step-02/) for the next steps.
 
 ## If You Skip Preflight
 
-Skipping preflight is strongly discouraged, but if you upgraded without running it and are now seeing template errors, see the Smarty 4 Template Errors section of [Troubleshooting](ustep-03.md). You can run preflight after the fact and clear `xoops_data/caches/smarty_compile/` to recover.
+Skipping preflight is strongly discouraged, but if you upgraded without running it and are now seeing template errors, see the Smarty 4 Template Errors section of [Troubleshooting](../step-03/). You can run preflight after the fact and clear `xoops_data/caches/smarty_compile/` to recover.
