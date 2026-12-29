@@ -75,9 +75,11 @@ CREATE TABLE toolshed_loans (
 ```
 
 - `id` is for the database: other tables point to it, and the `EntityRepository` of XMF fills it in.
-- `public_id` is for the world: links, the web API, other websites.
+- `public_id` is for the world: links, the web API, other websites. Your class fills it in when the record is created: `public_id` gets `Ulid::generate()`.
 
 `CHARACTER SET ascii` matters. A ULID has only plain letters and digits, and each of them fits into one byte.
+
+`ascii_bin` tells capital and small letters apart. XMF makes ULIDs in capitals, so put one that comes from a link through `strtoupper()` before you search for it. `UlidId` does this for you.
 
 ## What does it cost?
 
@@ -103,9 +105,11 @@ Your server will have other numbers. Three things are true everywhere:
 
 Your table has numbers, and you want links that do not show them. Keep the numbers, and add the second column:
 
+Do this while the site is turned off, for example in the update of your module:
+
 1. Add the column, still allowed to be empty: `public_id CHAR(26) CHARACTER SET ascii COLLATE ascii_bin NULL`.
 2. Give each old record a ULID.
-3. Make it `NOT NULL`, and add the `UNIQUE KEY`.
+3. Make it `NOT NULL`, and add the `UNIQUE KEY`. From here on, your code has to fill it in for every new record.
 4. Use it in new links. Keep the old links working, because others have saved them.
 
 The time in the ULID of an old record is the time of step 2, not the day it was written. If you show dates, keep taking them from your own column.

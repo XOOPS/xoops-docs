@@ -28,7 +28,7 @@ declare(strict_types=1);
 
 namespace XoopsModules\Toolshed;
 
-/** All tools with the names of the members, in one query. It cannot change anything. */
+/** The tools with the names of the members, in one query. It cannot change anything. */
 final readonly class ToolList
 {
     public function __construct(private \XoopsDatabase $db)
@@ -36,16 +36,16 @@ final readonly class ToolList
     }
 
     /** @return list<array{name: string, owner: ?string, borrower: ?string}> */
-    public function all(): array
+    public function page(int $start, int $limit = 50): array
     {
         $result = $this->db->query(sprintf(
             'SELECT t.name, o.uname AS owner, b.uname AS borrower FROM %1$s t'
             . ' LEFT JOIN %2$s o ON o.uid = t.owner_id'
             . ' LEFT JOIN %2$s b ON b.uid = t.borrower_id'
-            . ' ORDER BY t.name',
+            . ' ORDER BY t.name, t.id',
             $this->db->prefix('toolshed_tools'),
             $this->db->prefix('users'),
-        ));
+        ), $limit, $start);
         if (!$this->db->isResultSet($result)) {
             throw new \RuntimeException($this->db->error());
         }
@@ -63,7 +63,7 @@ final readonly class ToolList
 ```php
 use XoopsModules\Toolshed\ToolList;
 
-foreach (new ToolList($xoopsDB)->all() as $tool) {
+foreach (new ToolList($xoopsDB)->page(start: 0) as $tool) {
     echo $tool['name'], ', from ', $tool['owner'], $tool['borrower'] === null ? '' : ', lent to ' . $tool['borrower'], "\n";
 }
 ```
@@ -74,7 +74,7 @@ Ladder, 10 feet, from admin
 Wheelbarrow, from admin
 ```
 
-The class returns plain rows for the template. There is no `Tool` in it, and that is the point: nobody can lend a tool by accident here. The rules stay in `Tool`, where something changes.
+The class returns plain rows for the template, which escapes them as usual: `<{$tool.name|escape}>`. There is no `Tool` in it, and that is the point: nobody can lend a tool by accident here. The rules stay in `Tool`, where something changes.
 
 ## 2. A change with a name
 
@@ -131,7 +131,17 @@ final readonly class BorrowToolHandler
 
 The handler has no rule of its own. Whether a tool can be lent is still up to `Tool`.
 
-You can stop here and call the handler yourself: `$borrow(new BorrowTool(toolId: 1, memberId: 3))`. For one or two changes, this is all you need.
+Two things stay with whoever sends the command, the page or the web API:
+
+- **Who is it?** `memberId` is always the member who is signed in. Never take it from the form or from the request.
+- **What if it does not work?** The shed can say no (`LoanRefused`), somebody can be faster (`OptimisticLockException`), or the tool is gone. A page shows a message, an API sends a status.
+
+You can stop here and call the handler yourself. For one or two changes, this is all you need:
+
+```php
+$borrow = new BorrowToolHandler($tools);
+$borrow(new BorrowTool(toolId: 1, memberId: 3));
+```
 
 ## 3. A bus for all changes
 
@@ -163,7 +173,7 @@ echo $tool->name, ' is lent.';
 
 ```text
 [CommandBus] Dispatching: XoopsModules\Toolshed\BorrowTool
-[CommandBus] Completed: XoopsModules\Toolshed\BorrowTool (36.89ms)
+[CommandBus] Completed: XoopsModules\Toolshed\BorrowTool (44.40ms)
 Hedge trimmer is lent.
 ```
 

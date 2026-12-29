@@ -74,6 +74,8 @@ The exception has no text for people. It cannot know their language. The page tr
 // language/english/main.php
 define('_MD_TOOLSHED_REFUSED_LENT', 'Somebody else was faster. This tool is lent.');
 define('_MD_TOOLSHED_REFUSED_OWN', 'This tool is yours already.');
+define('_MD_TOOLSHED_REFUSED_NOTYOURS', 'You did not borrow this tool.');
+define('_MD_TOOLSHED_REFUSED_BADNAME', 'Please give the tool a name with up to 100 characters.');
 ```
 
 ```php
