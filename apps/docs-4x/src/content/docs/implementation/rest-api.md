@@ -94,7 +94,7 @@ final readonly class ToolApi
         return new ApiResponse(true, $this->present($tool), null, 201);
     }
 
-    /** {"mine": true} borrows the tool, {"mine": false} gives it back */
+    /** {"mine": true} borrows the tool, {"mine": false} gives it back. Asking twice changes nothing. */
     private function change(HttpRequest $request): ApiResponse
     {
         $mine = $request->body['mine'] ?? null;
@@ -106,10 +106,17 @@ final readonly class ToolApi
         if ($tool === null) {
             return $this->unknown();
         }
-        $mine ? $tool->lendTo($this->memberId, time()) : $tool->giveBack($this->memberId);
-        $this->tools->saveIfUnchanged($tool);
+        if ($mine !== $this->isMine($tool)) {
+            $mine ? $tool->lendTo($this->memberId, time()) : $tool->giveBack($this->memberId);
+            $this->tools->saveIfUnchanged($tool);
+        }
 
         return new ApiResponse(true, $this->present($tool));
+    }
+
+    private function isMine(Tool $tool): bool
+    {
+        return $this->memberId > 0 && $tool->borrowerId === $this->memberId;
     }
 
     private function find(HttpRequest $request): ?Tool
@@ -133,16 +140,17 @@ final readonly class ToolApi
             // XOOPS gives the name ready for HTML. JSON needs the plain text.
             'owner' => html_entity_decode(\XoopsUser::getUnameFromId($tool->ownerId), ENT_QUOTES, 'UTF-8'),
             'free'  => $tool->isFree(),
-            'mine'  => $this->memberId > 0 && $tool->borrowerId === $this->memberId,
+            'mine'  => $this->isMine($tool),
             'dueAt' => $tool->isFree() ? null : gmdate('Y-m-d\TH:i:s\Z', $tool->dueAt),
         ];
     }
 }
 ```
 
-Three things are worth a look:
+Four things are worth a look:
 
 - **`present()` decides what others see.** Do not send your object as it is. A column that you add next year, such as a phone number, would be public at once.
+- **Asking twice is no fault.** A phone loses its connection and sends the request again. The tool is with this member already, so the answer is the same as before. That is why the request says how it should be, `"mine": true`, and not "press the button".
 - **There are no new rules here.** "Nobody borrows a tool of their own" is still only in `Tool`.
 - **`saveIfUnchanged()`** saves only when the tool is still as it was when we read it. If two members press the button in the same second, one of them gets the tool, and the other one gets an answer.
 
@@ -249,17 +257,18 @@ final readonly class RefusalToResponse implements MiddlewareInterface
         try {
             return $next($request);
         } catch (LoanRefused $refused) {
-            $reason = $refused->reason;
-        } catch (OptimisticLockException) {
-            $reason = Refusal::Lent; // Somebody pressed the button in the same second
-        }
+            $reason = $refused->reason->value;
+            $status = $refused->reason === Refusal::BadName ? 422 : 409;
 
-        return (new ApiResponse(
-            false,
-            ['reason' => $reason->value],
-            constant('_MD_TOOLSHED_REFUSED_' . $reason->value),
-            $reason === Refusal::BadName ? 422 : 409,
-        ))->toHttpResponse();
+            return $this->no($reason, constant('_MD_TOOLSHED_REFUSED_' . $reason), $status);
+        } catch (OptimisticLockException) {
+            return $this->no('CHANGED', _MD_TOOLSHED_CHANGED, 409);
+        }
+    }
+
+    private function no(string $reason, string $message, int $status): HttpResponse
+    {
+        return (new ApiResponse(false, ['reason' => $reason], $message, $status))->toHttpResponse();
     }
 }
 ```
@@ -367,25 +376,33 @@ On your own site, the browser sends the sign-in along, so a page can use the API
 
 <script type="module">
 const address = '<{$xoops_url}>/modules/toolshed/api.php';
-const answer  = document.querySelector('#toolshed-answer');
+const status  = document.querySelector('#toolshed-answer');
 
 for (const button of document.querySelectorAll('[data-borrow]')) {
     button.addEventListener('click', async () => {
-        const response = await fetch(`${address}?id=${button.dataset.borrow}`, {
-            method: 'PUT',
-            headers: {'Content-Type': 'application/json'},
-            body: JSON.stringify({mine: true}),
-        });
-        const {success, data, message} = await response.json();
-
-        answer.textContent = success ? `Yours until ${new Date(data.dueAt).toLocaleDateString()}.` : message;
-        button.disabled = success;
+        let done = false;
+        let text = 'This did not work. Please try again.';
+        button.disabled = true;
+        try {
+            const response = await fetch(`${address}?id=${button.dataset.borrow}`, {
+                method: 'PUT',
+                headers: {'Content-Type': 'application/json'},
+                body: JSON.stringify({mine: true}),
+            });
+            const {success, data, message} = await response.json();
+            done = success === true;
+            text = done ? `Yours until ${new Date(data.dueAt).toLocaleDateString()}.` : message ?? text;
+        } catch {
+            // No connection, or the answer is no JSON
+        }
+        status.textContent = text;
+        button.disabled = done;
     });
 }
 </script>
 ```
 
-`role="status"` lets a screen reader read the answer aloud. `textContent` shows a text as text, even if somebody gives a tool a name with HTML in it.
+The button is off while the browser waits, so a double click asks only once. `role="status"` lets a screen reader read the answer aloud. `textContent` shows a text as text, even if somebody gives a tool a name with HTML in it.
 
 ## Other websites and apps
 
@@ -440,6 +457,8 @@ declare(strict_types=1);
 namespace XoopsModules\Toolshed\Api;
 
 use Xmf\Api\ApiController;
+use Xmf\Api\ApiResponse;
+use Xmf\Http\Message\HttpRequest;
 use XoopsModules\Toolshed\Wish;
 
 final class WishApi extends ApiController
@@ -461,9 +480,19 @@ final class WishApi extends ApiController
     /** The fields that may be changed */
     protected function fill(object $entity, array $data): void
     {
-        if (is_string($data['text'] ?? null)) {
-            $entity->text = mb_substr(trim($data['text']), 0, 200);
+        $text = $data['text'] ?? null;
+        if (is_string($text) && trim($text) !== '') {
+            $entity->text = mb_substr(trim($text), 0, 200);
         }
+    }
+
+    protected function handleStore(HttpRequest $request): ApiResponse
+    {
+        $text = $request->body['text'] ?? null;
+
+        return is_string($text) && trim($text) !== ''
+            ? parent::handleStore($request)
+            : new ApiResponse(false, null, 'Please send a "text".', 422);
     }
 }
 ```
@@ -474,7 +503,10 @@ final class WishApi extends ApiController
 declare(strict_types=1);
 
 use Xmf\Http\Message\HttpRequest;
+use Xmf\Http\Message\HttpResponse;
+use Xmf\Http\Middleware\ExceptionToResponse;
 use Xmf\Http\Middleware\Pipeline;
+use Xmf\Http\Middleware\SilenceDebugLogger;
 use Xmf\Repository\EntityRepository;
 use XoopsModules\Toolshed\Api\JsonOnly;
 use XoopsModules\Toolshed\Api\MembersOnly;
@@ -485,24 +517,30 @@ require dirname(__DIR__, 2) . '/mainfile.php';
 require __DIR__ . '/autoload.php';
 
 $memberId = is_object($xoopsUser) ? (int) $xoopsUser->getVar('uid') : 0;
-$pipeline = new Pipeline([new MembersOnly($memberId), new JsonOnly()]);
+$pipeline = new Pipeline([
+    new SilenceDebugLogger(),
+    new ExceptionToResponse(static fn(string $id, Throwable $error) => error_log("Tool shed, error $id: $error")),
+    new MembersOnly($memberId),
+    new JsonOnly(),
+]);
 
 $api     = new WishApi(new EntityRepository($xoopsDB, Wish::class), $pipeline);
 $request = HttpRequest::fromGlobals();
 $hasId   = isset($request->query['id']);
 
 $response = match ($request->method) {
+    'GET'    => $hasId ? $api->show($request) : $api->index($request),
     'POST'   => $api->store($request),
     'PUT'    => $api->update($request),
     'DELETE' => $api->destroy($request),
-    default  => $hasId ? $api->show($request) : $api->index($request),
+    default  => HttpResponse::json(['success' => false, 'data' => null], 405, ['Allow' => 'GET, POST, PUT, DELETE']),
 };
 $response->emit();
 ```
 
 Create the table `toolshed_wishes` with the columns `id` and `text` as in Getting Started, and you can list, read, add, change and delete wishes.
 
-To change one of the actions, override its method: `handleIndex()`, `handleShow()`, `handleStore()`, `handleUpdate()` or `handleDestroy()`. They run after the middleware, so a guest never gets that far. Override `handleIndex()` as soon as the list can get long, because it returns all rows.
+To change one of the actions, override its method, as `handleStore()` does here to refuse an empty wish. The others are `handleIndex()`, `handleShow()`, `handleUpdate()` and `handleDestroy()`. They run after the middleware, so a guest never gets that far. Override `handleIndex()` as soon as the list can get long, because it returns all rows.
 
 :::note
 Here every member may delete the wish of another one. As soon as you think "but only the one who wrote it", you have a rule. Give it a class of its own, as we did for `Tool`.
@@ -521,6 +559,7 @@ use PHPUnit\Framework\TestCase;
 use Xmf\Http\Message\HttpRequest;
 use Xmf\Http\Message\HttpResponse;
 use Xmf\Http\Middleware\Pipeline;
+use Xmf\Repository\OptimisticLockException;
 use XoopsModules\Toolshed\Api\JsonOnly;
 use XoopsModules\Toolshed\Api\MembersOnly;
 use XoopsModules\Toolshed\Api\RefusalToResponse;
@@ -535,7 +574,7 @@ final class ApiTest extends TestCase
 
     public function testAGuestMayLookButNotChange(): void
     {
-        self::assertSame(200, $this->send(0, new HttpRequest('GET', '/api.php')));
+        self::assertSame(204, $this->send(0, new HttpRequest('GET', '/api.php')));
         self::assertSame(401, $this->send(0, new HttpRequest('PUT', '/api.php', headers: self::JSON)));
     }
 
@@ -544,7 +583,7 @@ final class ApiTest extends TestCase
         $form = ['content-type' => 'application/x-www-form-urlencoded'];
 
         self::assertSame(415, $this->send(2, new HttpRequest('POST', '/api.php', headers: $form)));
-        self::assertSame(200, $this->send(2, new HttpRequest('POST', '/api.php', headers: self::JSON)));
+        self::assertSame(204, $this->send(2, new HttpRequest('POST', '/api.php', headers: self::JSON)));
     }
 
     public function testTheShedSaysWhy(): void
@@ -556,11 +595,21 @@ final class ApiTest extends TestCase
         self::assertSame('LENT', $answer->body['data']['reason']);
     }
 
+    public function testSomebodyWasFaster(): void
+    {
+        $changed = static fn(): HttpResponse => throw new OptimisticLockException('Tool', '1');
+        $answer  = new RefusalToResponse()->process(new HttpRequest('PUT', '/api.php'), $changed);
+
+        self::assertSame(409, $answer->status);
+        self::assertSame('CHANGED', $answer->body['data']['reason']);
+    }
+
+    /** 204 is the answer of the shed: the request got through. */
     private function send(int $memberId, HttpRequest $request): int
     {
         $pipeline = new Pipeline([new MembersOnly($memberId), new JsonOnly()]);
 
-        return $pipeline->handle($request, static fn(): HttpResponse => HttpResponse::text('Done'))->status;
+        return $pipeline->handle($request, static fn(): HttpResponse => HttpResponse::noContent())->status;
     }
 }
 ```
@@ -570,7 +619,7 @@ vendor/bin/phpunit tests
 ```
 
 ```text
-OK (7 tests, 12 assertions)
+OK (8 tests, 14 assertions)
 ```
 
 ## Before you publish
@@ -578,6 +627,6 @@ OK (7 tests, 12 assertions)
 - `present()` contains only what everybody may see.
 - Every change needs a sign-in and `application/json`.
 - The rules are in your domain classes, not in the API.
-- Lists have a limit.
+- Lists have a limit. If there can be more than 200 tools, let the program ask for the next ones, with `offset()` of the query.
 - A fault is in the log, not in the answer.
 - You keep the names in your JSON. A program that somebody wrote last year still uses them.
