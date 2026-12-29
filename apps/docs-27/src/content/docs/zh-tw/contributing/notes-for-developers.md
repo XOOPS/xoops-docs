@@ -14,7 +14,7 @@ title: "開發者說明"
 
 ## Git 和虛擬主機
 
-大多數開發人員都希望能夠與當前源保持同步，並將更改貢獻回上游的 [XOOPS/XoopsCore27 GitHub 存儲庫](https://github.com/XOOPS/xoops)。這意味著，與其下載發行版存檔，不如 [fork](https://help.github.com/articles/fork-a-repo/) XOOPS 的副本，並使用 **git** [clone](https://help.github.com/categories/bootcamp/) 該存儲庫到您的開發框。
+大多數開發人員都希望能夠與當前源保持同步，並將更改貢獻回上游的 [XOOPS/xoops GitHub 存儲庫](https://github.com/XOOPS/xoops)。這意味著，與其下載發行版存檔，不如 [fork](https://help.github.com/articles/fork-a-repo/) XOOPS 的副本，並使用 **git** [clone](https://help.github.com/categories/bootcamp/) 該存儲庫到您的開發框。
 
 由於存儲庫具有特定結構，與其從 _htdocs_ 目錄將文件_複製_到 Web 服務器，不如讓 Web 服務器指向本地克隆存儲庫中的 htdocs 文件夾。為了實現這一點，我們通常創建新的_虛擬主機_或 _vhost_，指向我們的 git 控制源代碼。
 

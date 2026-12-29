@@ -23,7 +23,7 @@ Katkıda bulunmaya başlamadan önce aşağıdakilere sahip olduğunuzdan emin o
 
 ### GitHub Web Arayüzünde
 
-1. Depoya gidin (ör. `XOOPS/XoopsCore27`)
+1. Depoya gidin (ör. `XOOPS/xoops`)
 2. Sağ üst köşedeki **Çatal** düğmesini tıklayın
 3. Nerede çatallanacağını seçin (kişisel hesabınız)
 4. Çatalın tamamlanmasını bekleyin

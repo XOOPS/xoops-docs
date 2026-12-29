@@ -23,7 +23,7 @@ Trước khi bạn bắt đầu đóng góp, hãy đảm bảo bạn có:
 
 ### Trên giao diện web GitHub
 
-1. Điều hướng đến kho lưu trữ (ví dụ: `XOOPS/XoopsCore27`)
+1. Điều hướng đến kho lưu trữ (ví dụ: `XOOPS/xoops`)
 2. Nhấp vào nút **Fork** ở góc trên bên phải
 3. Chọn nơi phân nhánh (tài khoản cá nhân của bạn)
 4. Đợi fork hoàn tất

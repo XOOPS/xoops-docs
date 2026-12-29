@@ -23,7 +23,7 @@ Prije nego počnete doprinositi, provjerite imate li:
 
 ### Na GitHub web sučelju
 
-1. Idite do repozitorija (npr. `XOOPS/XoopsCore27`)
+1. Idite do repozitorija (npr. `XOOPS/xoops`)
 2. Kliknite gumb **Vilica** u gornjem desnom kutu
 3. Odaberite mjesto za račvanje (vaš osobni račun)
 4. Pričekajte da se vilica završi

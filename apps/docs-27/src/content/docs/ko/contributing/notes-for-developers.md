@@ -14,7 +14,7 @@ title: "개발자를 위한 참고 사항"
 
 ## Git 및 가상 호스트
 
-대부분의 개발자는 현재 소스를 최신 상태로 유지하고 업스트림 [GitHub의 XOOPS/XoopsCore27 저장소](https://github.com/XOOPS/xoops)에 변경 사항을 다시 제공할 수 있기를 원합니다. 즉, 릴리스 아카이브를 다운로드하는 대신 XOOPS 복사본을 [포크](https://help.github.com/articles/fork-a-repo/)하고 **git**을 사용하여 해당 저장소를 개발 상자에 [복제](https://help.github.com/categories/bootcamp/)할 수 있습니다.
+대부분의 개발자는 현재 소스를 최신 상태로 유지하고 업스트림 [GitHub의 XOOPS/xoops 저장소](https://github.com/XOOPS/xoops)에 변경 사항을 다시 제공할 수 있기를 원합니다. 즉, 릴리스 아카이브를 다운로드하는 대신 XOOPS 복사본을 [포크](https://help.github.com/articles/fork-a-repo/)하고 **git**을 사용하여 해당 저장소를 개발 상자에 [복제](https://help.github.com/categories/bootcamp/)할 수 있습니다.
 
 저장소에는 특정 구조가 있으므로 _htdocs_ 디렉터리에서 웹 서버로 파일을 _복사_하는 대신 웹 서버가 로컬로 복제된 저장소 내의 htdocs 폴더를 가리키도록 하는 것이 좋습니다. 이를 달성하기 위해 일반적으로 git 제어 소스 코드를 가리키는 새로운 _Virtual Host_ 또는 _vhost_를 만듭니다.
 

@@ -23,7 +23,7 @@ Preden začnete prispevati, se prepričajte, da imate:
 
 ### Na spletnem vmesniku GitHub
 
-1. Pomaknite se do repozitorija (npr. `XOOPS/XoopsCore27`)
+1. Pomaknite se do repozitorija (npr. `XOOPS/xoops`)
 2. Kliknite gumb **Fork** v zgornjem desnem kotu
 3. Izberite, kje za fork (vaš osebni račun)
 4. Počakajte, da se vilice dokončajo

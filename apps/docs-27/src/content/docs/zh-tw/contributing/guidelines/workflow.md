@@ -24,7 +24,7 @@ description: "為 XOOPS 項目貢獻的分步指南"
 
 ### 在 GitHub Web 界面上
 
-1. 導航到存儲庫（例如 `XOOPS/XoopsCore27`）
+1. 導航到存儲庫（例如 `XOOPS/xoops`）
 2. 單擊右上角的 **Fork** 按鈕
 3. 選擇分叉位置（您的個人帳戶）
 4. 等待分叉完成

@@ -11,7 +11,7 @@ description: "Panduan langkah demi langkah untuk menyumbang kepada projek XOOPS"
 - Pengetahuan asas aliran kerja Git
 - Kebiasaan dengan Tatakelakuan---
 
-## Langkah 1: Fork Repositori### Pada Antara Muka Web GitHub1. Navigasi ke repositori (cth., `XOOPS/XoopsCore27`)
+## Langkah 1: Fork Repositori### Pada Antara Muka Web GitHub1. Navigasi ke repositori (cth., `XOOPS/xoops`)
 2. Klik butang **Fork** di penjuru kanan sebelah atas
 3. Pilih tempat untuk bercabang (akaun peribadi anda)
 4. Tunggu garpu siap### Mengapa Garpu?- Anda mendapat salinan anda sendiri untuk diusahakan

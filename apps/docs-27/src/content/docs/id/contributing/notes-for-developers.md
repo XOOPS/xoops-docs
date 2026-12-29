@@ -14,7 +14,7 @@ Anda dapat menemukan informasi lebih lanjut di bab [Alat Perdagangan](../tools/t
 
 ## Git dan Host Virtual
 
-Sebagian besar pengembang ingin tetap mendapatkan informasi terbaru tentang sumber terkini, dan memberikan kontribusi perubahan kembali ke upstream [repositori XOOPS/XoopsCore27 di GitHub](https://github.com/XOOPS/xoops). Artinya, alih-alih mengunduh arsip rilis, Anda sebaiknya [fork](https://help.github.com/articles/fork-a-repo/) salinan XOOPS dan menggunakan **git** untuk [mengkloning](https://help.github.com/categories/bootcamp/) repositori tersebut ke kotak pengembang Anda.
+Sebagian besar pengembang ingin tetap mendapatkan informasi terbaru tentang sumber terkini, dan memberikan kontribusi perubahan kembali ke upstream [repositori XOOPS/xoops di GitHub](https://github.com/XOOPS/xoops). Artinya, alih-alih mengunduh arsip rilis, Anda sebaiknya [fork](https://help.github.com/articles/fork-a-repo/) salinan XOOPS dan menggunakan **git** untuk [mengkloning](https://help.github.com/categories/bootcamp/) repositori tersebut ke kotak pengembang Anda.
 
 Karena repositori memiliki struktur tertentu, daripada _menyalin_ file dari direktori _htdocs_ ke server web Anda, lebih baik arahkan server web Anda ke folder htdocs di dalam repositori kloning lokal Anda. Untuk mencapai hal ini, kami biasanya membuat _Virtual Host_ baru, atau _vhost_ yang menunjuk ke kode sumber yang dikontrol git.
 

@@ -23,7 +23,7 @@ Voordat u begint met bijdragen, moet u ervoor zorgen dat u over het volgende bes
 
 ### Op GitHub-webinterface
 
-1. Navigeer naar de repository (bijvoorbeeld `XOOPS/XoopsCore27`)
+1. Navigeer naar de repository (bijvoorbeeld `XOOPS/xoops`)
 2. Klik op de knop **Vork** in de rechterbovenhoek
 3. Selecteer waar u wilt forken (uw persoonlijke account)
 4. Wacht tot de vork klaar is

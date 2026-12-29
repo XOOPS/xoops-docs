@@ -24,7 +24,7 @@ Before you start contributing, ensure you have:
 
 ### On GitHub Web Interface
 
-1. Navigate to the repository (e.g., `XOOPS/XoopsCore27`)
+1. Navigate to the repository (e.g., `XOOPS/xoops`)
 2. Click the **Fork** button in the top-right corner
 3. Select where to fork (your personal account)
 4. Wait for the fork to complete

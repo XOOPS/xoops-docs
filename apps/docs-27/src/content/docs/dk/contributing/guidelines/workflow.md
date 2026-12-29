@@ -24,7 +24,7 @@ Før du begynder at bidrage, skal du sikre dig, at du har:
 
 ### På GitHub webgrænseflade
 
-1. Naviger til lageret (f.eks. `XOOPS/XoopsCore27`)
+1. Naviger til lageret (f.eks. `XOOPS/xoops`)
 2. Klik på knappen **Fork** i øverste højre hjørne
 3. Vælg, hvor der skal fordeles (din personlige konto)
 4. Vent på, at gaflen er færdig

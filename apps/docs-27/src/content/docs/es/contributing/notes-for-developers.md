@@ -14,7 +14,7 @@ Puede encontrar más información en el capítulo [Herramientas del Oficio](../t
 
 ## Git y Hosts Virtuales
 
-La mayoría de los desarrolladores desean poder mantenerse actualizados con las fuentes actuales y contribuir cambios de vuelta al repositorio [XOOPS/XoopsCore27 en GitHub](https://github.com/XOOPS/xoops). Esto significa que en lugar de descargar un archivo de versión, querrá [hacer un fork](https://help.github.com/articles/fork-a-repo/) de una copia de XOOPS y usar **git** para [clonar](https://help.github.com/categories/bootcamp/) ese repositorio en su caja de desarrollo.
+La mayoría de los desarrolladores desean poder mantenerse actualizados con las fuentes actuales y contribuir cambios de vuelta al repositorio [XOOPS/xoops en GitHub](https://github.com/XOOPS/xoops). Esto significa que en lugar de descargar un archivo de versión, querrá [hacer un fork](https://help.github.com/articles/fork-a-repo/) de una copia de XOOPS y usar **git** para [clonar](https://help.github.com/categories/bootcamp/) ese repositorio en su caja de desarrollo.
 
 Dado que el repositorio tiene una estructura específica, en lugar de _copiar_ archivos del directorio _htdocs_ a su servidor web, es mejor apuntar su servidor web a la carpeta htdocs dentro de su repositorio clonado localmente. Para lograr esto, generalmente creamos un nuevo _Host Virtual_, o _vhost_, que apunte a nuestro código fuente controlado por git.
 

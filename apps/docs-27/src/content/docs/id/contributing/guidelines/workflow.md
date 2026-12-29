@@ -24,7 +24,7 @@ Sebelum Anda mulai berkontribusi, pastikan Anda memiliki:
 
 ### Di Antarmuka Web GitHub
 
-1. Navigasikan ke repositori (mis., `XOOPS/XoopsCore27`)
+1. Navigasikan ke repositori (mis., `XOOPS/xoops`)
 2. Klik tombol **Fork** di pojok kanan atas
 3. Pilih tempat untuk bercabang (akun pribadi Anda)
 4. Tunggu hingga percabangan selesai
