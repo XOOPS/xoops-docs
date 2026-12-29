@@ -1,884 +1,285 @@
 ---
-title: "XMF Components Guide"
-description: "Comprehensive guide to using XMF library components in XOOPS 4.0"
+title: "XMF Components"
+description: "What is in the toolbox of the XOOPS Module Framework, with short examples"
 ---
 
-:::caution[From the planning phase]
-This page describes ideas from the planning of XOOPS 4.0. The class names and commands in its examples differ from the published libraries or do not exist. The patterns are still worth reading. See [XOOPS 4.0 Architecture](../../architecture/) for what exists today.
+XMF, the XOOPS Module Framework, is a toolbox. You do not learn a toolbox from the first drawer to the last. You look where the screwdriver is when you need one. So this page is sorted by what you want to do.
+
+Every example ran on XOOPS 4.0 with XMF 2.0.0 Alpha 2, and the output below it is what it printed.
+
+:::note[Alpha]
+Names can still change before XMF 2.0. Parts that are marked with "since 1.x" are also in the XMF of XOOPS 2.7 and stay as they are.
 :::
 
-> **Leveraging XMF (XOOPS Module Framework) components for modern XOOPS 4.0 development.**
+## Find your tool
 
-XMF provides a collection of well-tested, framework-agnostic components that form the foundation of modern XOOPS module development.
+| You want to | Use | Read |
+|---|---|---|
+| Read what a visitor has sent | `Xmf\Request` (since 1.x) | [below](#read-what-a-visitor-has-sent) |
+| Load and save the objects of your module | `Xmf\Repository`, `Xmf\Query` | [Getting Started](../../module-guide/getting-started/) and [below](#ask-the-database) |
+| Tell other parts that something happened | `Xmf\Event` | [Events](../event-system/) |
+| Offer a web API | `Xmf\Http`, `Xmf\Api` | [Web API](../rest-api/) |
+| Check values before you save them | `Xmf\Validation` | [below](#check-values) |
+| Give a meaning to a value | `Xmf\ValueObject` | [below](#values-with-a-meaning) |
+| Use identifiers that are not numbers | `Xmf\Ulid`, `Xmf\ValueObject\Identifier\UlidId` | [below](#identifiers) |
+| Ask another website | `Xmf\Http\Client\SafeClient` | [below](#ask-another-website) |
+| Give somebody a link that ends | `Xmf\Key\SignedUrl` | [below](#a-link-that-ends) |
+| Remember an expensive result | `Xmf\Module\Helper\Cache` (since 1.x) | [below](#remember-an-expensive-result) |
+| Do something at a certain time | `Xmf\Scheduler` | [below](#at-a-certain-time) |
+| Help search engines | `Xmf\Seo\StructuredData`, `Xmf\Metagen` (since 1.x) | [below](#help-search-engines) |
+| Show a table or a form, and leave the look to the theme | `Xmf\Presentation`, `Xmf\Form` | [Architecture Diagrams](../../architecture/diagrams/) |
+| Decide which group may do what | `Xmf\Permissions` (page since 1.6) | |
+| Reach settings, handlers and paths of your module | `Xmf\Module\Helper` (since 1.x) | |
+| Change tables in an update | `Xmf\Database\Tables` (since 1.x) | |
+| Keep an old handler in front of a new repository | `Xmf\Bridge` | [Architecture](../../architecture/#existing-modules) |
 
----
+## Read what a visitor has sent
 
-## Overview
-
-```mermaid
-flowchart TB
-    subgraph XMF["XMF Library"]
-        direction TB
-        ULID[Ulid]
-        SLUG[Slug]
-        REQ[Request]
-        FILTER[FilterInput]
-        META[Metagen]
-        JWT[Jwt]
-        YAML[Yaml]
-        DB[Database]
-    end
-
-    subgraph Usage["Common Use Cases"]
-        ID[Unique Identifiers]
-        URL[URL Generation]
-        INPUT[Input Handling]
-        AUTH[Authentication]
-        CONFIG[Configuration]
-    end
-
-    ULID --> ID
-    SLUG --> URL
-    REQ --> INPUT
-    FILTER --> INPUT
-    JWT --> AUTH
-    YAML --> CONFIG
-```
-
----
-
-## Xmf\Ulid
-
-**Universally Unique Lexicographically Sortable Identifier**
-
-ULIDs provide significant advantages over traditional UUIDs for database-centric applications.
-
-### Why ULID over UUID?
-
-| Feature | ULID | UUID v4 | UUID v7 |
-|---------|------|---------|---------|
-| Length | 26 chars | 36 chars | 36 chars |
-| Sortable | ✓ Lexicographic | ✗ | ✓ |
-| URL-safe | ✓ Native | ✗ Needs encoding | ✗ |
-| Time-extractable | ✓ | ✗ | ✓ |
-| Collision-resistant | ✓ (80-bit random) | ✓ | ✓ |
-| DB Index Performance | Excellent | Poor | Good |
-| Case-insensitive | ✓ | Depends | Depends |
-
-### ULID Structure
-
-```mermaid
-flowchart LR
-    subgraph ULID["01ARZ3NDEKTSV4RRFFQ69G5FAV"]
-        TS["01ARZ3NDEK<br/>Timestamp<br/>(48-bit, ms)"]
-        RND["TSV4RRFFQ69G5FAV<br/>Randomness<br/>(80-bit)"]
-    end
-
-    TS --> RND
-```
-
-### Basic Usage
+Never use `$_GET` or `$_POST` directly. `Request` gives you the type that you expect, or your default:
 
 ```php
-<?php
-
-use Xmf\Ulid;
-
-// Generate a new ULID
-$ulid = Ulid::generate();
-echo $ulid->toString(); // "01HV8X5Z0KDMVR8SDPY62J9ACP"
-
-// Create from string
-$ulid = Ulid::fromString('01HV8X5Z0KDMVR8SDPY62J9ACP');
-
-// Validate a ULID string
-if (Ulid::isValid($input)) {
-    $ulid = Ulid::fromString($input);
-}
-
-// Extract timestamp
-$timestamp = $ulid->getTimestamp();
-echo $timestamp->format('Y-m-d H:i:s.v'); // "2026-01-29 14:30:25.123"
-
-// Compare ULIDs
-$ulid1 = Ulid::generate();
-usleep(1000); // Wait 1ms
-$ulid2 = Ulid::generate();
-
-$ulid1->equals($ulid2);      // false
-$ulid1->compareTo($ulid2);   // -1 (ulid1 is older)
-
-// ULIDs are lexicographically sortable
-$ids = ['01HV8X5Z0K...', '01HV8X4Y0J...', '01HV8X6A0L...'];
-sort($ids); // Sorts chronologically!
-```
-
-### Monotonic Generation
-
-Within the same millisecond, XMF ULID ensures monotonic ordering:
-
-```php
-<?php
-
-use Xmf\Ulid;
-
-// Generate multiple ULIDs in same millisecond
-$ulids = [];
-for ($i = 0; $i < 1000; $i++) {
-    $ulids[] = Ulid::generate()->toString();
-}
-
-// All are unique and sorted within the same millisecond
-assert(count(array_unique($ulids)) === 1000);
-assert($ulids === array_unique($ulids)); // Already sorted
-```
-
-### Database Considerations
-
-```php
-<?php
-
-// ULID as primary key - excellent for clustered indexes
-// Schema recommendation:
-// - CHAR(26) for MySQL (case-insensitive collation)
-// - VARCHAR(26) for PostgreSQL
-// - Store as binary(16) for optimal storage (decode from Base32)
-
-class Article
-{
-    #[Column(type: 'string', length: 26)]
-    private string $id;
-
-    public function __construct()
-    {
-        $this->id = Ulid::generate()->toString();
-    }
-}
-```
-
-### Value Object Pattern
-
-```php
-<?php
-
-declare(strict_types=1);
-
-namespace Xoops\Module\Domain\ValueObject;
-
-use Xmf\Ulid;
-
-final readonly class EntityId
-{
-    private function __construct(
-        private Ulid $ulid,
-    ) {}
-
-    public static function generate(): self
-    {
-        return new self(Ulid::generate());
-    }
-
-    public static function fromString(string $id): self
-    {
-        if (!Ulid::isValid($id)) {
-            throw new InvalidEntityId("Invalid ID format: {$id}");
-        }
-        return new self(Ulid::fromString($id));
-    }
-
-    public function toString(): string
-    {
-        return $this->ulid->toString();
-    }
-
-    public function getCreatedAt(): \DateTimeImmutable
-    {
-        return $this->ulid->getTimestamp();
-    }
-
-    public function equals(self $other): bool
-    {
-        return $this->ulid->equals($other->ulid);
-    }
-
-    public function __toString(): string
-    {
-        return $this->toString();
-    }
-}
-```
-
----
-
-## Xmf\Slug
-
-**URL-Friendly String Generator**
-
-XMF Slug provides robust slug generation with proper Unicode handling.
-
-### Features
-
-- Multi-language transliteration (CJK, Cyrillic, Arabic, Hebrew, Greek)
-- Configurable separators and length limits
-- Word-boundary aware truncation
-- Built-in uniqueness suffix support
-- SEO-friendly output
-
-### Basic Usage
-
-```php
-<?php
-
-use Xmf\Slug;
-
-// Create a slug from text
-$slug = Slug::create('Hello World!');
-echo $slug->toString(); // "hello-world"
-
-// With options
-$slug = Slug::create('My Article Title', [
-    'separator' => '-',      // Separator character
-    'maxLength' => 50,       // Maximum length
-    'lowercase' => true,     // Convert to lowercase
-]);
-
-// From existing slug string
-$slug = Slug::fromString('existing-slug');
-
-// Validate a slug
-if (Slug::isValid($input)) {
-    $slug = Slug::fromString($input);
-}
-
-// Normalize a slug (clean up)
-$normalized = Slug::normalize('  My--Slug--  ');
-echo $normalized; // "my-slug"
-```
-
-### Unicode Transliteration
-
-```php
-<?php
-
-use Xmf\Slug;
-
-// Chinese
-$slug = Slug::create('你好世界');
-echo $slug; // "ni-hao-shi-jie"
-
-// Japanese
-$slug = Slug::create('こんにちは');
-echo $slug; // "konnichiha"
-
-// Russian
-$slug = Slug::create('Привет мир');
-echo $slug; // "privet-mir"
-
-// German
-$slug = Slug::create('Größe');
-echo $slug; // "groesse"
-
-// French
-$slug = Slug::create('Café résumé');
-echo $slug; // "cafe-resume"
-
-// Arabic
-$slug = Slug::create('مرحبا');
-echo $slug; // "mrhba"
-
-// Mixed content
-$slug = Slug::create('PHP 8.4 新機能');
-echo $slug; // "php-8-3-xin-ji-neng"
-```
-
-### Handling Duplicates
-
-```php
-<?php
-
-use Xmf\Slug;
-
-class SlugGenerator
-{
-    public function __construct(
-        private readonly ArticleRepository $repository,
-    ) {}
-
-    public function generateUniqueSlug(string $title): Slug
-    {
-        $baseSlug = Slug::create($title, ['maxLength' => 80]);
-        $slug = $baseSlug;
-        $counter = 1;
-
-        while ($this->repository->slugExists($slug->toString())) {
-            $slug = $baseSlug->withSuffix($counter);
-            $counter++;
-        }
-
-        return $slug;
-    }
-}
-
-// Usage:
-// "my-article" → "my-article"
-// "my-article" → "my-article-2"
-// "my-article" → "my-article-3"
-```
-
-### Integration with Value Objects
-
-```php
-<?php
-
-declare(strict_types=1);
-
-namespace Xoops\Module\Domain\ValueObject;
-
-use Xmf\Slug;
-
-final readonly class ArticleSlug
-{
-    private const MAX_LENGTH = 100;
-
-    private function __construct(
-        private Slug $slug,
-    ) {}
-
-    public static function fromTitle(string $title): self
-    {
-        return new self(Slug::create($title, [
-            'maxLength' => self::MAX_LENGTH,
-            'separator' => '-',
-            'lowercase' => true,
-        ]));
-    }
-
-    public static function fromString(string $slug): self
-    {
-        if (!Slug::isValid($slug)) {
-            throw new InvalidSlug("Invalid slug format: {$slug}");
-        }
-        return new self(Slug::fromString($slug));
-    }
-
-    public function withSuffix(int $number): self
-    {
-        return new self($this->slug->withSuffix($number));
-    }
-
-    public function toString(): string
-    {
-        return $this->slug->toString();
-    }
-
-    public function equals(self $other): bool
-    {
-        return $this->slug->equals($other->slug);
-    }
-}
-```
-
----
-
-## Xmf\Request
-
-**HTTP Request Handling**
-
-Secure, type-safe access to request data.
-
-```php
-<?php
-
 use Xmf\Request;
 
-// Get request method
-$method = Request::getMethod(); // "GET", "POST", etc.
+$_GET = ['id' => '12 OR 1=1', 'name' => '<b>Ladder</b>', 'page' => 'x'];
 
-// Get typed values with defaults
-$page = Request::getInt('page', 1);
-$search = Request::getString('q', '');
-$active = Request::getBool('active', true);
-$price = Request::getFloat('price', 0.0);
-
-// Get arrays
-$ids = Request::getArray('ids', [], 'int');
-$tags = Request::getArray('tags', [], 'string');
-
-// Specific request types
-$postData = Request::getVar('field', '', 'POST');
-$cookie = Request::getVar('session', '', 'COOKIE');
-
-// Check if request is AJAX
-if (Request::isAjax()) {
-    // Handle AJAX request
-}
-
-// Get client IP
-$ip = Request::getClientIp();
+var_dump(Request::getInt('id', 0, 'GET'));
+var_dump(Request::getStrictInt('id', null, 'GET'));
+var_dump(Request::getString('name', '', 'GET'));
+var_dump(Request::getInt('page', 1, 'GET'));
 ```
 
-### Request Validation
+```text
+int(12)
+NULL
+string(6) "Ladder"
+int(0)
+```
+
+`getInt()` takes the first number that it finds, or 0 when there is none. `getStrictInt()` accepts only a clean number, and otherwise returns your default. Use the strict one for keys.
+
+## Ask the database
+
+A repository finds objects, and its query builder says which ones. Values are never part of the SQL text, so nobody can change your query:
 
 ```php
-<?php
+use Xmf\Repository\EntityRepository;
+use XoopsModules\Toolshed\Tool;
 
-use Xmf\Request;
+$tools = new EntityRepository($xoopsDB, Tool::class);
+$query = $tools->query()
+    ->where('borrower_id', '=', 0)
+    ->where('name', 'LIKE', '%a%')
+    ->orderBy('name')
+    ->limit(2);
 
-class ArticleController
-{
-    public function store(): Response
-    {
-        // Get and validate input
-        $title = Request::getString('title', '');
-        $categoryId = Request::getInt('category_id', 0);
-        $content = Request::getString('content', '');
-        $tags = Request::getArray('tags', [], 'string');
-
-        // Validate
-        $errors = [];
-
-        if (mb_strlen($title) < 3) {
-            $errors['title'] = 'Title must be at least 3 characters';
-        }
-
-        if ($categoryId <= 0) {
-            $errors['category_id'] = 'Please select a category';
-        }
-
-        if (count($tags) > 10) {
-            $errors['tags'] = 'Maximum 10 tags allowed';
-        }
-
-        if (!empty($errors)) {
-            return $this->validationError($errors);
-        }
-
-        // Process valid data...
-    }
+foreach ($tools->findAll($query) as $tool) {
+    echo $tool->name, "\n";
 }
 ```
 
----
-
-## Xmf\FilterInput
-
-**Input Sanitization**
-
-Clean and sanitize user input safely.
-
-```php
-<?php
-
-use Xmf\FilterInput;
-
-// Create filter instance
-$filter = FilterInput::getInstance();
-
-// Clean various types
-$cleanString = $filter->clean($input, 'STRING');
-$cleanInt = $filter->clean($input, 'INT');
-$cleanFloat = $filter->clean($input, 'FLOAT');
-$cleanBool = $filter->clean($input, 'BOOLEAN');
-$cleanEmail = $filter->clean($input, 'EMAIL');
-$cleanUrl = $filter->clean($input, 'URL');
-$cleanHtml = $filter->clean($input, 'HTML');
-$cleanCmd = $filter->clean($input, 'CMD');
-$cleanWord = $filter->clean($input, 'WORD');
-$cleanAlnum = $filter->clean($input, 'ALNUM');
-$cleanPath = $filter->clean($input, 'PATH');
-$cleanBase64 = $filter->clean($input, 'BASE64');
-
-// Clean arrays
-$cleanArray = $filter->clean($inputArray, 'ARRAY');
-
-// Custom regex pattern
-$clean = $filter->clean($input, 'REGEX', '/^[A-Z]{2,3}-\d{4}$/');
+```text
+Ladder, 10 feet
+Wheelbarrow
 ```
 
-### XSS Prevention
+## Check values
+
+Collect all problems first, then show them together. A visitor who corrects one field after the other gives up:
 
 ```php
-<?php
+use Xmf\Validation\Rule\InList;
+use Xmf\Validation\Rule\MaxLength;
+use Xmf\Validation\Rule\Required;
+use Xmf\Validation\Validator;
 
-use Xmf\FilterInput;
+$validator = new Validator()
+    ->addRules('name', [new Required('Please give the tool a name.'), new MaxLength(100)])
+    ->addRule('state', new InList(['new', 'used'], message: 'Is it new or used?'));
 
-class CommentService
-{
-    private FilterInput $filter;
+$result = $validator->validate(['name' => '', 'state' => 'broken']);
 
-    public function __construct()
-    {
-        $this->filter = FilterInput::getInstance();
-    }
-
-    public function sanitizeComment(string $content): string
-    {
-        // Remove potentially harmful HTML, keep safe tags
-        return $this->filter->clean($content, 'HTML', [
-            'allowedTags' => ['p', 'br', 'strong', 'em', 'a', 'ul', 'ol', 'li'],
-            'allowedAttributes' => ['a' => ['href', 'title']],
-        ]);
-    }
-
-    public function sanitizePlainText(string $content): string
-    {
-        // Strip all HTML
-        return $this->filter->clean($content, 'STRING');
-    }
+foreach ($result->getViolations() as $problem) {
+    echo $problem->field, ': ', $problem->message, "\n";
 }
 ```
 
----
-
-## Xmf\Metagen
-
-**Meta Tag Generation**
-
-Generate SEO-friendly meta tags from content.
-
-```php
-<?php
-
-use Xmf\Metagen;
-
-// Generate meta description from content
-$description = Metagen::generateDescription($htmlContent, 160);
-
-// Generate keywords from content
-$keywords = Metagen::generateKeywords($htmlContent, 10);
-
-// Generate both
-$meta = Metagen::generate($htmlContent, [
-    'descriptionLength' => 160,
-    'keywordCount' => 10,
-    'minWordLength' => 4,
-    'stopWords' => ['the', 'and', 'for', 'with'],
-]);
-
-echo $meta['description'];
-echo implode(', ', $meta['keywords']);
+```text
+name: Please give the tool a name.
+state: Is it new or used?
 ```
 
-### Integration with Articles
+This is for forms. What must always be true, such as "a tool has a name", belongs into the class itself, as in [Getting Started](../../module-guide/getting-started/#step-2-the-rules-of-the-shed).
+
+## Values with a meaning
+
+A text can be anything. An `Email` is an address, or it does not exist:
 
 ```php
-<?php
+use Xmf\ValueObject\Content;
+use Xmf\ValueObject\Email;
+use Xmf\ValueObject\Slug;
 
-use Xmf\Metagen;
+echo new Email('laura@example.org')->domain(), "\n";
+echo Slug::fromText('Hedge trimmer, 18 inches'), "\n";
+echo Content::fromString('<p>Please clean the <b>ladder</b> before you bring it back.</p>')->excerpt(24), "\n";
 
-class ArticleSeoService
-{
-    public function generateMetaTags(Article $article): array
-    {
-        $content = $article->getContent()->value;
-
-        // Use custom description if set, otherwise generate
-        $description = $article->getMetaDescription()
-            ?? Metagen::generateDescription($content, 160);
-
-        // Use custom keywords if set, otherwise generate
-        $keywords = $article->getMetaKeywords()
-            ?? Metagen::generateKeywords($content, 10);
-
-        return [
-            'title' => $article->getTitle() . ' | My Site',
-            'description' => $description,
-            'keywords' => implode(', ', $keywords),
-            'og:title' => $article->getTitle(),
-            'og:description' => $description,
-            'og:type' => 'article',
-        ];
-    }
-}
-```
-
----
-
-## Xmf\Jwt
-
-**JSON Web Token Handling**
-
-Secure JWT creation and validation.
-
-```php
-<?php
-
-use Xmf\Jwt;
-
-// Create a JWT
-$token = Jwt::create([
-    'sub' => $userId,
-    'name' => $userName,
-    'role' => 'editor',
-], $secretKey, [
-    'expiresIn' => 3600, // 1 hour
-    'issuer' => 'my-app',
-]);
-
-echo $token; // "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9..."
-
-// Validate and decode
 try {
-    $payload = Jwt::verify($token, $secretKey, [
-        'issuer' => 'my-app',
-    ]);
-
-    echo $payload['sub'];  // User ID
-    echo $payload['name']; // User name
-} catch (JwtException $e) {
-    // Token invalid or expired
-}
-
-// Check if token is valid (no exception)
-if (Jwt::isValid($token, $secretKey)) {
-    // Token is valid
+    new Email('laura(at)example.org');
+} catch (InvalidArgumentException $error) {
+    echo $error->getMessage(), "\n";
 }
 ```
 
-### API Authentication
+```text
+example.org
+hedge-trimmer-18-inches
+Please clean the ladder ...
+Invalid email address: laura(at)example.org
+```
+
+There are also `Url`, `Timestamp`, `DateRange`, `IpAddress`, `UserId` and others. For prices, take `Money` of [XBO](https://github.com/XOOPS/xbo): it calculates without losing a cent.
+
+## Identifiers
+
+Numbers from the database are short and fit existing tables. Use them unless you have a reason not to. A ULID can be made before you save, and it does not tell how many records you have:
 
 ```php
-<?php
+use Xmf\Ulid;
+use Xmf\ValueObject\Identifier\UlidId;
 
-use Xmf\Jwt;
-use Psr\Http\Message\ServerRequestInterface;
+$id = '01KE0A5B00ABCDEFGHJKMNPQRS';
 
-class JwtAuthMiddleware
+echo strlen(Ulid::generate()), " characters\n";
+echo Ulid::getDateTime($id)->format('Y-m-d'), "\n";
+var_dump(Ulid::isValid('ladder'));
+var_dump(UlidId::fromString($id)->equals(UlidId::fromString(strtolower($id))));
+```
+
+```text
+26 characters
+2026-01-02
+bool(false)
+bool(true)
+```
+
+It contains the moment when it was made, so ULIDs sort by age. It also means that others can read this moment.
+
+## Ask another website
+
+A visitor gives you the address of a picture, and your server loads it. What if the address leads into your own network? `SafeClient` refuses that, and an answer that is too large or too slow:
+
+```php
+use Xmf\Http\Client\SafeClient;
+
+$response = new SafeClient()->get('http://127.0.0.1/secret');
+
+var_dump($response->isSuccess());
+echo $response->error, "\n";
+```
+
+```text
+bool(false)
+private_address
+```
+
+If you know which websites you need, name them: `new SafeClient(allowedHosts: ['api.example.org'])`.
+
+## A link that ends
+
+A link for a download that works for one hour, without a table:
+
+```php
+use Xmf\Key\SignedUrl;
+
+$links = new SignedUrl('a long secret that only your site knows');
+$now   = strtotime('2027-05-01 12:00 UTC');
+$link  = $links->create('/modules/toolshed/manual.php', 3600, ['tool' => 3], $now);
+
+var_dump($links->verify($link, $now + 60)['tool'] ?? null);
+var_dump($links->verify($link, $now + 7200));
+var_dump($links->verify(str_replace('manual', 'members', $link), $now + 60));
+```
+
+```text
+string(1) "3"
+NULL
+NULL
+```
+
+Whoever has the link can use it. For your own secret, let XMF make a key: `SignedUrl::fromSigningKey(KeyFactory::build('toolshed'))`.
+
+## Remember an expensive result
+
+```php
+use Xmf\Module\Helper\Cache;
+
+$cache = new Cache('toolshed');
+$cache->delete('free-tools');
+
+$count = static function (): int {
+    echo "counting ...\n";
+
+    return 3;
+};
+
+echo $cache->cacheRead('free-tools', $count, 300), "\n";
+echo $cache->cacheRead('free-tools', $count, 300), "\n";
+```
+
+```text
+counting ...
+3
+3
+```
+
+The second time, the number comes from the cache. After 300 seconds, it is counted again.
+
+## At a certain time
+
+`CronMatcher` reads the usual notation of cron: minute, hour, day, month, weekday.
+
+```php
+use Xmf\Scheduler\CronMatcher;
+
+$everyMondayAt8 = '0 8 * * 1';
+
+var_dump(new CronMatcher()->isDue($everyMondayAt8, new DateTimeImmutable('2027-05-03 08:00')));
+var_dump(new CronMatcher()->isDue($everyMondayAt8, new DateTimeImmutable('2027-05-04 08:00')));
+```
+
+```text
+bool(true)
+bool(false)
+```
+
+`TaskRegistry` and `TaskRunner` run your tasks when they are due. Something has to wake them up, such as a cron job of your server.
+
+## Help search engines
+
+Search engines understand a page better when it says what it is about:
+
+```php
+use Xmf\Seo\StructuredData\Builder\EventBuilder;
+
+$data = new EventBuilder()
+    ->name('Spring market of the garden club')
+    ->startDate('2027-05-01T10:00:00+02:00')
+    ->toArray();
+
+echo json_encode($data, JSON_PRETTY_PRINT | JSON_UNESCAPED_SLASHES), "\n";
+```
+
+```text
 {
-    public function __construct(
-        private readonly string $secretKey,
-    ) {}
-
-    public function process(ServerRequestInterface $request, $handler)
-    {
-        $header = $request->getHeaderLine('Authorization');
-
-        if (!str_starts_with($header, 'Bearer ')) {
-            return $this->unauthorized('Missing token');
-        }
-
-        $token = substr($header, 7);
-
-        try {
-            $payload = Jwt::verify($token, $this->secretKey);
-
-            // Add user info to request
-            return $handler->handle(
-                $request->withAttribute('user', $payload)
-            );
-        } catch (JwtExpiredException $e) {
-            return $this->unauthorized('Token expired');
-        } catch (JwtException $e) {
-            return $this->unauthorized('Invalid token');
-        }
-    }
+    "name": "Spring market of the garden club",
+    "startDate": "2027-05-01T10:00:00+02:00"
 }
 ```
 
----
+`GraphCompiler` puts several of these together, adds what they are, and makes the tag for your page.
 
-## Xmf\Yaml
+## What is not in XMF
 
-**YAML Configuration Parsing**
-
-Read and write YAML configuration files.
-
-```php
-<?php
-
-use Xmf\Yaml;
-
-// Parse YAML string
-$config = Yaml::parse($yamlString);
-
-// Parse YAML file
-$config = Yaml::parseFile('/path/to/config.yml');
-
-// Dump array to YAML
-$yaml = Yaml::dump($configArray, [
-    'inline' => 2,      // Inline depth
-    'indent' => 4,      // Indentation
-]);
-
-// Write to file
-Yaml::dumpFile('/path/to/config.yml', $configArray);
-```
-
-### Module Configuration
-
-```php
-<?php
-
-use Xmf\Yaml;
-
-class ModuleConfig
-{
-    private array $config;
-
-    public function __construct(string $modulePath)
-    {
-        $configFile = $modulePath . '/config/module.yml';
-
-        if (!file_exists($configFile)) {
-            throw new ConfigurationException('Module config not found');
-        }
-
-        $this->config = Yaml::parseFile($configFile);
-    }
-
-    public function get(string $key, mixed $default = null): mixed
-    {
-        $keys = explode('.', $key);
-        $value = $this->config;
-
-        foreach ($keys as $k) {
-            if (!isset($value[$k])) {
-                return $default;
-            }
-            $value = $value[$k];
-        }
-
-        return $value;
-    }
-}
-
-// config/module.yml:
-// database:
-//   table_prefix: gs_
-//   charset: utf8mb4
-// cache:
-//   enabled: true
-//   ttl: 3600
-
-$config = new ModuleConfig($modulePath);
-echo $config->get('database.charset'); // "utf8mb4"
-echo $config->get('cache.ttl');        // 3600
-```
-
----
-
-## Xmf\Database
-
-**Database Utilities**
-
-Helper utilities for database operations.
-
-```php
-<?php
-
-use Xmf\Database\Tables;
-use Xmf\Database\Migrate;
-
-// Table prefix handling
-$tables = new Tables();
-$fullName = $tables->prefix('articles'); // "xoops_articles"
-
-// Check if table exists
-if ($tables->exists('articles')) {
-    // Table exists
-}
-
-// Migration support
-$migrate = new Migrate($connection);
-$migrate->addTable('new_table', [
-    'id' => 'int(11) UNSIGNED AUTO_INCREMENT PRIMARY KEY',
-    'name' => 'varchar(255) NOT NULL',
-    'created_at' => 'datetime NOT NULL',
-]);
-
-$migrate->addColumn('articles', 'featured', 'tinyint(1) DEFAULT 0');
-$migrate->addIndex('articles', 'idx_status', ['status']);
-
-$migrate->execute();
-```
-
----
-
-## Component Comparison
-
-### When to Use Each Component
-
-```mermaid
-flowchart TD
-    TASK{What do you need?}
-
-    TASK -->|Unique Identifier| ULID[Use Xmf\Ulid]
-    TASK -->|URL-friendly string| SLUG[Use Xmf\Slug]
-    TASK -->|Request data| REQ[Use Xmf\Request]
-    TASK -->|Sanitize input| FILTER[Use Xmf\FilterInput]
-    TASK -->|SEO meta tags| META[Use Xmf\Metagen]
-    TASK -->|Token auth| JWT[Use Xmf\Jwt]
-    TASK -->|Config files| YAML[Use Xmf\Yaml]
-
-    ULID --> WHEN_ULID[Primary keys, timestamps,<br/>sortable identifiers]
-    SLUG --> WHEN_SLUG[URLs, permalinks,<br/>readable identifiers]
-    REQ --> WHEN_REQ[Form handling,<br/>API input]
-    FILTER --> WHEN_FILTER[User content,<br/>XSS prevention]
-    META --> WHEN_META[Article SEO,<br/>search optimization]
-    JWT --> WHEN_JWT[API auth,<br/>stateless sessions]
-    YAML --> WHEN_YAML[Module config,<br/>settings files]
-```
-
----
-
-## Best Practices
-
-### 1. Use Value Objects
-
-Wrap XMF components in domain-specific value objects:
-
-```php
-// Good
-final readonly class ArticleId
-{
-    public static function generate(): self { ... }
-}
-
-// Instead of direct usage everywhere
-$id = Ulid::generate();
-```
-
-### 2. Centralize Configuration
-
-```php
-// config/xmf.php
-return [
-    'slug' => [
-        'maxLength' => 100,
-        'separator' => '-',
-    ],
-    'jwt' => [
-        'secret' => $_ENV['JWT_SECRET'],
-        'expiry' => 3600,
-    ],
-];
-```
-
-### 3. Type Safety
-
-```php
-// Good - strongly typed
-public function find(ArticleId $id): ?Article
-{
-    // $id is guaranteed to be valid ULID
-}
-
-// Avoid - stringly typed
-public function find(string $id): ?Article
-{
-    // $id could be anything
-}
-```
-
----
-
-## 🔗 Related
-
-- Dependency Injection
-- Vision 2026 Module
-- REST API Design
-- Module Best Practices
-
----
-
-#xmf #ulid #slug #components #library #xoops-4.0
+- **The base**: typed database queries, PSR-15 middleware and the service container are in [XCF](https://github.com/XOOPS/xcf). See [Service container](../dependency-injection/).
+- **The look**: colors, layouts and theme settings are in [XTF](https://github.com/XOOPS/xtf).
+- **Business**: money, invoices and approvals are in [XBO](https://github.com/XOOPS/xbo).

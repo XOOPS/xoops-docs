@@ -169,7 +169,7 @@ The bridge covers the usual calls:
 - the operators `=`, `!=`, `<>`, `<`, `<=`, `>`, `>=`, `LIKE` and `IN`
 - tables with a number as the key
 
-Do not use the bridge for a table with a ULID as the key: it reads the key as a number and can find the wrong record.
+The bridge is only for tables with a number as the key. For a ULID, it finds nothing: use the repository there.
 
 For criteria that it does not support, such as a `CriteriaCompo` inside another one, `GROUP BY` or an SQL function, it stops with a message that names the problem. Move such a call to the repository first.
 

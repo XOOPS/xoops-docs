@@ -662,6 +662,6 @@ That is the idea behind the [architecture of XOOPS 4.0](../../architecture/), in
 - **An administration page.** Add `hasAdmin`, `adminindex` and `adminmenu` to `xoops_version.php`, so that the club can remove broken tools.
 - **A block** with the tools that are free today.
 - **More than 200 tools?** The page shows the first 200. Add links to the next pages, with `offset()` of the query. Sort by `id` as well, after the name, so that two tools with the same name keep their places.
-- **More than one page with tools?** Move the lines that make `$tools` into one file and load it on each page.
+- **More than one page with tools?** Move the lines that make `$tools` into one place. [Service Container](../../implementation/dependency-injection/) shows how.
 - **A phone app or a button without a new page?** [Web API](../../implementation/rest-api/) opens a second counter for programs, with the same rules.
 - **Money**, such as a deposit for the ladder: see `Money` in [XBO](https://github.com/XOOPS/xbo).

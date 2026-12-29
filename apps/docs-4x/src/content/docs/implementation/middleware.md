@@ -1,690 +1,267 @@
 ---
-title: "PSR-15 Middleware Implementation Guide"
-description: "Complete guide to implementing PSR-15 middleware in XOOPS 4.0"
+title: "Middleware"
+description: "Small guards that every request passes on its way to your module"
 ---
 
-:::caution[From the planning phase]
-This page describes ideas from the planning of XOOPS 4.0. The class names and commands in its examples differ from the published libraries or do not exist. The patterns are still worth reading. See [XOOPS 4.0 Architecture](../../architecture/) for what exists today.
+Many questions have the same answer for every request. Is this visitor signed in? Is the shed open at this hour? What happens when something breaks? You could ask them at the top of every page. Middleware asks them once, in one place.
+
+Think of an airport. Before you reach the plane, you pass the ticket check, security and the passport desk. Each of them has one job. Each of them can send you back. And none of them needs to know where you are flying.
+
+The examples continue the tool shed from [Getting Started](../../module-guide/getting-started/) and the [Web API](../rest-api/). We ran them on XOOPS 4.0 with XMF 2.0.0 Alpha 2 and XCF 1.0.0 Alpha 1.
+
+:::note
+The pages that a XOOPS module has today, with `header.php` and `footer.php`, do not pass through middleware by themselves. Only what you send through a pipeline does. Web APIs and small answers for scripts are a good place to start.
 :::
 
-> **Master the art of HTTP middleware in XOOPS 4.0 with PSR-15 compliance.**
+## Write your own
 
-PSR-15 defines standard interfaces for HTTP server request handlers and middleware. XOOPS 4.0 fully embraces this standard, providing a robust middleware pipeline for request processing.
+The club wants quiet nights: everybody may look at the list at any time, but tools are lent only between 8 and 20 o'clock. That is a rule of the counter, not of a tool, so it becomes a middleware:
 
----
-
-## Understanding PSR-15
-
-### The Standard Interfaces
-
-```php
+```php title="src/Api/OpeningHours.php"
 <?php
 
-namespace Psr\Http\Server;
+declare(strict_types=1);
 
+namespace XoopsModules\Toolshed\Api;
+
+use Xmf\Api\ApiResponse;
+use Xmf\Http\Message\HttpRequest;
+use Xmf\Http\Message\HttpResponse;
+use Xmf\Http\Middleware\MiddlewareInterface;
+
+/** The list is always open. Tools are lent from 8 to 20 o'clock. */
+final readonly class OpeningHours implements MiddlewareInterface
+{
+    /** @param \Closure(): int $hour gives the hour of the day, so a test can choose it */
+    public function __construct(private \Closure $hour)
+    {
+    }
+
+    public function process(HttpRequest $request, \Closure $next): HttpResponse
+    {
+        $hour = ($this->hour)();
+        if (!$request->isMethod('GET') && ($hour < 8 || $hour >= 20)) {
+            return (new ApiResponse(false, null, 'The shed is open from 8 to 20.', 403))->toHttpResponse();
+        }
+
+        return $next($request);
+    }
+}
+```
+
+There are only two ways out of `process()`:
+
+- **Answer yourself.** Return a response, and nobody behind you ever sees the request.
+- **Pass it on** with `$next($request)`, and return what comes back.
+
+Try it at ten in the evening:
+
+```php
+use Xmf\Http\Message\HttpRequest;
+use Xmf\Http\Message\HttpResponse;
+use Xmf\Http\Middleware\Pipeline;
+use XoopsModules\Toolshed\Api\OpeningHours;
+
+$pipeline = new Pipeline([new OpeningHours(static fn(): int => 22)]);
+$shed     = static fn(HttpRequest $request): HttpResponse => HttpResponse::text('Welcome to the shed');
+
+echo $pipeline->handle(new HttpRequest('GET', '/api.php'), $shed)->status, "\n";
+echo $pipeline->handle(new HttpRequest('PUT', '/api.php'), $shed)->status, "\n";
+```
+
+```text
+200
+403
+```
+
+In `api.php` it gets the real clock: `new OpeningHours(static fn(): int => (int) date('G'))`.
+
+## On the way in, and on the way out
+
+A request goes in through the list from top to bottom. The answer comes back from bottom to top. So a middleware can do something before and after the others:
+
+```php
+use Xmf\Http\Message\HttpRequest;
+use Xmf\Http\Message\HttpResponse;
+use Xmf\Http\Middleware\MiddlewareInterface;
+use Xmf\Http\Middleware\Pipeline;
+
+final readonly class Announce implements MiddlewareInterface
+{
+    public function __construct(private string $name)
+    {
+    }
+
+    public function process(HttpRequest $request, \Closure $next): HttpResponse
+    {
+        echo $this->name, ": good morning\n";
+        $response = $next($request);
+        echo $this->name, ": goodbye\n";
+
+        return $response;
+    }
+}
+
+$pipeline = new Pipeline([new Announce('Ticket check'), new Announce('Security')]);
+$pipeline->handle(new HttpRequest('GET', '/'), static function (): HttpResponse {
+    echo "The plane\n";
+
+    return HttpResponse::noContent();
+});
+```
+
+```text
+Ticket check: good morning
+Security: good morning
+The plane
+Security: goodbye
+Ticket check: goodbye
+```
+
+That is why the order matters:
+
+| Place | What belongs there | Why |
+|---|---|---|
+| First | `SilenceDebugLogger`, `ExceptionToResponse` | They have to see everything that happens behind them |
+| Then | Who is it? May they? | Nothing should look at the data of a stranger |
+| Then | Is the request well made? | Cheap checks before expensive work |
+| Last | What belongs to your module | It knows most about the request |
+
+## Leave a note for the next one
+
+A request cannot be changed, but you can pass on a copy with a note. The ones behind you read it with `attribute()`:
+
+```php
+use Xmf\Http\Message\HttpRequest;
+
+$request = new HttpRequest('GET', '/api.php')->with('memberId', 3);
+
+echo $request->attribute('memberId'), "\n";
+echo $request->attribute('language', 'english'), "\n";
+```
+
+```text
+3
+english
+```
+
+An answer cannot be changed either. `withHeader()` and `withStatus()` return a copy, too.
+
+## What XMF brings
+
+All of them are in `Xmf\Http\Middleware`:
+
+| Class | What it does |
+|---|---|
+| `SilenceDebugLogger` | Switches the debug output off, so that JSON stays JSON |
+| `ExceptionToResponse` | Turns a surprise into status 500 with a number for the log |
+| `Cors` | Lets the websites that you name read your answers |
+| `ConditionalResponse` | Sends "nothing new" (304) when the browser has the same text already |
+| `CsrfGuard` | Asks for the security token of XOOPS. It needs a small class of yours that implements `CsrfCheckerInterface`. For JSON, `JsonOnly` from the [Web API](../rest-api/#step-2-guards-at-the-counter) guide is simpler |
+| `GuestPageCache` | Keeps whole pages for guests |
+| `GuestFragmentCache` | The same for parts of a page |
+
+:::caution[Before you use a cache for guests]
+Both cache classes tell pages apart by the attributes `uri` and `theme` of the request, and work only when `is_guest` is `true`. Set all three with `with()`. Without `uri`, all your pages would share one place in the cache.
+:::
+
+## Middleware for everybody: PSR-15
+
+The classes above are made for modules: short, and without other packages. There is also a standard that all PHP projects share, PSR-15. If you want to use a middleware that somebody else has published, take the `Kernel` of XCF, the [Core Foundation](../../architecture/) of XOOPS 4.0:
+
+```php
+use Nyholm\Psr7\Factory\Psr17Factory;
+use Nyholm\Psr7\ServerRequest;
 use Psr\Http\Message\ResponseInterface;
 use Psr\Http\Message\ServerRequestInterface;
+use Xoops\Core\Http\CallableRequestHandler;
+use Xoops\Core\Http\Kernel;
+use Xoops\Core\Http\Middleware\CorrelationIdMiddleware;
+use Xoops\Core\Http\Middleware\ExceptionMiddleware;
 
-/**
- * Handles a server request and produces a response.
- */
-interface RequestHandlerInterface
-{
-    public function handle(ServerRequestInterface $request): ResponseInterface;
-}
-
-/**
- * Participant in processing a server request and response.
- */
-interface MiddlewareInterface
-{
-    public function process(
-        ServerRequestInterface $request,
-        RequestHandlerInterface $handler
-    ): ResponseInterface;
-}
-```
-
-### How Middleware Works
-
-```mermaid
-flowchart LR
-    subgraph Pipeline["Middleware Pipeline"]
-        direction LR
-        REQ[Request] --> M1[Middleware 1]
-        M1 --> M2[Middleware 2]
-        M2 --> M3[Middleware 3]
-        M3 --> HANDLER[Handler]
-        HANDLER --> M3R[Middleware 3]
-        M3R --> M2R[Middleware 2]
-        M2R --> M1R[Middleware 1]
-        M1R --> RES[Response]
-    end
-
-    style M1 fill:#e3f2fd
-    style M2 fill:#e3f2fd
-    style M3 fill:#e3f2fd
-    style HANDLER fill:#c8e6c9
-```
-
-Each middleware can:
-1. **Modify the request** before passing it to the next middleware
-2. **Pass to the next handler** in the pipeline
-3. **Modify the response** before returning it
-4. **Short-circuit** by returning a response directly
-
----
-
-## XOOPS 4.0 Middleware Stack
-
-### Default Pipeline
-
-```mermaid
-flowchart TB
-    REQ[HTTP Request] --> STACK
-
-    subgraph STACK["XOOPS Middleware Stack"]
-        direction TB
-        E[🛡️ Error Handler<br/><small>Catches all exceptions</small>]
-        S[🔒 Security<br/><small>CSRF, Rate Limiting</small>]
-        SS[📋 Session<br/><small>Session management</small>]
-        A[👤 Authentication<br/><small>User identification</small>]
-        R[🔀 Router<br/><small>Route matching</small>]
-        M[📦 Module Loader<br/><small>Load module context</small>]
-        P[🔐 Permission<br/><small>Access control</small>]
-        C[🎯 Controller<br/><small>Request handler</small>]
-
-        E --> S --> SS --> A --> R --> M --> P --> C
-    end
-
-    C --> RES[HTTP Response]
-```
-
-### Pipeline Configuration
-
-```php
-<?php
-// config/middleware.php
-
-declare(strict_types=1);
-
-return [
-    // Global middleware (always executed)
-    'global' => [
-        \Xoops\Middleware\ErrorHandler::class,
-        \Xoops\Middleware\Security::class,
-        \Xoops\Middleware\Session::class,
-        \Xoops\Middleware\Authentication::class,
-    ],
-
-    // Route-level middleware
-    'route' => [
-        \Xoops\Middleware\Router::class,
-        \Xoops\Middleware\ModuleLoader::class,
-        \Xoops\Middleware\Permission::class,
-    ],
-
-    // Named middleware (can be applied to routes)
-    'named' => [
-        'auth' => \Xoops\Middleware\RequireAuthentication::class,
-        'admin' => \Xoops\Middleware\RequireAdmin::class,
-        'api' => \Xoops\Middleware\ApiAuthentication::class,
-        'throttle' => \Xoops\Middleware\RateLimiter::class,
-        'cache' => \Xoops\Middleware\HttpCache::class,
-    ],
-];
-```
-
----
-
-## Creating Custom Middleware
-
-### Basic Middleware Structure
-
-```php
-<?php
-
-declare(strict_types=1);
-
-namespace MyModule\Middleware;
-
-use Psr\Http\Message\ResponseInterface;
-use Psr\Http\Message\ServerRequestInterface;
-use Psr\Http\Server\MiddlewareInterface;
-use Psr\Http\Server\RequestHandlerInterface;
-
-final class MyCustomMiddleware implements MiddlewareInterface
-{
-    public function process(
-        ServerRequestInterface $request,
-        RequestHandlerInterface $handler
-    ): ResponseInterface {
-        // Before: Modify request or perform pre-processing
-        $request = $this->beforeHandle($request);
-
-        // Delegate to the next handler
-        $response = $handler->handle($request);
-
-        // After: Modify response or perform post-processing
-        return $this->afterHandle($response);
+$factory = new Psr17Factory();
+$shed    = static function (ServerRequestInterface $request) use ($factory): ResponseInterface {
+    if ($request->getUri()->getPath() === '/broken') {
+        throw new RuntimeException('Nobody outside should read this.');
     }
+    $response = $factory->createResponse(200);
+    $response->getBody()->write('Welcome to the shed');
 
-    private function beforeHandle(ServerRequestInterface $request): ServerRequestInterface
-    {
-        // Add custom attribute
-        return $request->withAttribute('my_timestamp', microtime(true));
-    }
-
-    private function afterHandle(ResponseInterface $response): ResponseInterface
-    {
-        // Add custom header
-        return $response->withHeader('X-Processed-By', 'MyModule');
-    }
-}
-```
-
-### Middleware with Dependencies
-
-```php
-<?php
-
-declare(strict_types=1);
-
-namespace MyModule\Middleware;
-
-use Psr\Http\Message\ResponseInterface;
-use Psr\Http\Message\ServerRequestInterface;
-use Psr\Http\Server\MiddlewareInterface;
-use Psr\Http\Server\RequestHandlerInterface;
-use Psr\Log\LoggerInterface;
-use Xoops\Security\TokenValidator;
-
-final class CsrfProtection implements MiddlewareInterface
-{
-    public function __construct(
-        private readonly TokenValidator $tokenValidator,
-        private readonly LoggerInterface $logger,
-        private readonly ResponseFactory $responseFactory,
-    ) {}
-
-    public function process(
-        ServerRequestInterface $request,
-        RequestHandlerInterface $handler
-    ): ResponseInterface {
-        // Skip for safe methods
-        if (in_array($request->getMethod(), ['GET', 'HEAD', 'OPTIONS'])) {
-            return $handler->handle($request);
-        }
-
-        // Validate CSRF token
-        $token = $this->extractToken($request);
-
-        if (!$this->tokenValidator->validate($token)) {
-            $this->logger->warning('CSRF validation failed', [
-                'ip' => $request->getServerParams()['REMOTE_ADDR'] ?? 'unknown',
-                'uri' => (string) $request->getUri(),
-            ]);
-
-            return $this->responseFactory->forbidden('Invalid CSRF token');
-        }
-
-        return $handler->handle($request);
-    }
-
-    private function extractToken(ServerRequestInterface $request): ?string
-    {
-        // Check header first
-        $token = $request->getHeaderLine('X-CSRF-Token');
-        if ($token !== '') {
-            return $token;
-        }
-
-        // Check body
-        $body = $request->getParsedBody();
-        return $body['_token'] ?? null;
-    }
-}
-```
-
----
-
-## Common Middleware Patterns
-
-### 1. Authentication Middleware
-
-```php
-<?php
-
-declare(strict_types=1);
-
-namespace Xoops\Middleware;
-
-final class Authentication implements MiddlewareInterface
-{
-    public function __construct(
-        private readonly SessionManager $session,
-        private readonly UserRepository $users,
-    ) {}
-
-    public function process(
-        ServerRequestInterface $request,
-        RequestHandlerInterface $handler
-    ): ResponseInterface {
-        $user = null;
-
-        // Check session for user ID
-        $userId = $this->session->get('user_id');
-        if ($userId !== null) {
-            $user = $this->users->find($userId);
-        }
-
-        // Check for API token
-        if ($user === null) {
-            $user = $this->authenticateViaToken($request);
-        }
-
-        // Add user to request attributes
-        $request = $request->withAttribute('user', $user);
-        $request = $request->withAttribute('is_authenticated', $user !== null);
-
-        return $handler->handle($request);
-    }
-
-    private function authenticateViaToken(ServerRequestInterface $request): ?User
-    {
-        $authHeader = $request->getHeaderLine('Authorization');
-        if (str_starts_with($authHeader, 'Bearer ')) {
-            $token = substr($authHeader, 7);
-            return $this->users->findByApiToken($token);
-        }
-        return null;
-    }
-}
-```
-
-### 2. Rate Limiting Middleware
-
-```php
-<?php
-
-declare(strict_types=1);
-
-namespace Xoops\Middleware;
-
-final class RateLimiter implements MiddlewareInterface
-{
-    public function __construct(
-        private readonly RateLimiterFactory $limiterFactory,
-        private readonly ResponseFactory $responseFactory,
-        private readonly int $maxAttempts = 60,
-        private readonly int $decaySeconds = 60,
-    ) {}
-
-    public function process(
-        ServerRequestInterface $request,
-        RequestHandlerInterface $handler
-    ): ResponseInterface {
-        $key = $this->resolveRequestSignature($request);
-        $limiter = $this->limiterFactory->create($key, $this->maxAttempts, $this->decaySeconds);
-
-        if ($limiter->tooManyAttempts()) {
-            return $this->buildTooManyAttemptsResponse($limiter);
-        }
-
-        $limiter->hit();
-
-        $response = $handler->handle($request);
-
-        return $this->addRateLimitHeaders($response, $limiter);
-    }
-
-    private function resolveRequestSignature(ServerRequestInterface $request): string
-    {
-        $user = $request->getAttribute('user');
-        if ($user !== null) {
-            return 'user:' . $user->id;
-        }
-        return 'ip:' . ($request->getServerParams()['REMOTE_ADDR'] ?? 'unknown');
-    }
-
-    private function buildTooManyAttemptsResponse(Limiter $limiter): ResponseInterface
-    {
-        return $this->responseFactory->json([
-            'error' => 'Too many requests',
-            'retry_after' => $limiter->availableIn(),
-        ], 429)->withHeader('Retry-After', (string) $limiter->availableIn());
-    }
-
-    private function addRateLimitHeaders(ResponseInterface $response, Limiter $limiter): ResponseInterface
-    {
-        return $response
-            ->withHeader('X-RateLimit-Limit', (string) $this->maxAttempts)
-            ->withHeader('X-RateLimit-Remaining', (string) $limiter->remaining())
-            ->withHeader('X-RateLimit-Reset', (string) $limiter->resetTime());
-    }
-}
-```
-
-### 3. Caching Middleware
-
-```php
-<?php
-
-declare(strict_types=1);
-
-namespace Xoops\Middleware;
-
-final class HttpCache implements MiddlewareInterface
-{
-    public function __construct(
-        private readonly CacheInterface $cache,
-        private readonly int $ttl = 3600,
-    ) {}
-
-    public function process(
-        ServerRequestInterface $request,
-        RequestHandlerInterface $handler
-    ): ResponseInterface {
-        // Only cache GET requests
-        if ($request->getMethod() !== 'GET') {
-            return $handler->handle($request);
-        }
-
-        // Skip for authenticated users
-        if ($request->getAttribute('is_authenticated')) {
-            return $handler->handle($request);
-        }
-
-        $cacheKey = $this->buildCacheKey($request);
-
-        // Try to get from cache
-        $cached = $this->cache->get($cacheKey);
-        if ($cached !== null) {
-            return $this->hydrateResponse($cached)
-                ->withHeader('X-Cache', 'HIT');
-        }
-
-        // Generate response
-        $response = $handler->handle($request);
-
-        // Cache successful responses
-        if ($response->getStatusCode() === 200) {
-            $this->cache->set($cacheKey, $this->dehydrateResponse($response), $this->ttl);
-        }
-
-        return $response->withHeader('X-Cache', 'MISS');
-    }
-
-    private function buildCacheKey(ServerRequestInterface $request): string
-    {
-        return 'http:' . md5((string) $request->getUri());
-    }
-}
-```
-
-### 4. Logging Middleware
-
-```php
-<?php
-
-declare(strict_types=1);
-
-namespace Xoops\Middleware;
-
-final class RequestLogger implements MiddlewareInterface
-{
-    public function __construct(
-        private readonly LoggerInterface $logger,
-    ) {}
-
-    public function process(
-        ServerRequestInterface $request,
-        RequestHandlerInterface $handler
-    ): ResponseInterface {
-        $startTime = microtime(true);
-        $requestId = bin2hex(random_bytes(8));
-
-        // Add request ID to request
-        $request = $request->withAttribute('request_id', $requestId);
-
-        $this->logger->info('Request started', [
-            'request_id' => $requestId,
-            'method' => $request->getMethod(),
-            'uri' => (string) $request->getUri(),
-            'ip' => $request->getServerParams()['REMOTE_ADDR'] ?? 'unknown',
-        ]);
-
-        try {
-            $response = $handler->handle($request);
-
-            $this->logger->info('Request completed', [
-                'request_id' => $requestId,
-                'status' => $response->getStatusCode(),
-                'duration_ms' => round((microtime(true) - $startTime) * 1000, 2),
-            ]);
-
-            return $response->withHeader('X-Request-Id', $requestId);
-        } catch (\Throwable $e) {
-            $this->logger->error('Request failed', [
-                'request_id' => $requestId,
-                'exception' => $e::class,
-                'message' => $e->getMessage(),
-                'duration_ms' => round((microtime(true) - $startTime) * 1000, 2),
-            ]);
-
-            throw $e;
-        }
-    }
-}
-```
-
----
-
-## Middleware Flow Visualization
-
-### Request Lifecycle
-
-```mermaid
-sequenceDiagram
-    participant Client
-    participant ErrorHandler
-    participant Security
-    participant Session
-    participant Auth
-    participant Router
-    participant Module
-    participant Controller
-
-    Client->>ErrorHandler: HTTP Request
-    ErrorHandler->>Security: process()
-    Security->>Session: process()
-    Session->>Auth: process()
-    Auth->>Router: process()
-    Router->>Module: process()
-    Module->>Controller: handle()
-    Controller-->>Module: Response
-    Module-->>Router: Response
-    Router-->>Auth: Response
-    Auth-->>Session: Response
-    Session-->>Security: Response
-    Security-->>ErrorHandler: Response
-    ErrorHandler-->>Client: HTTP Response
-```
-
-### Error Handling Flow
-
-```mermaid
-flowchart TB
-    subgraph Normal["Normal Flow"]
-        R[Request] --> M1[Middleware 1]
-        M1 --> M2[Middleware 2]
-        M2 --> H[Handler]
-        H --> RES[Response]
-    end
-
-    subgraph Error["Error Flow"]
-        EX[Exception Thrown] --> EH[Error Handler]
-        EH --> ERR[Error Response]
-    end
-
-    M2 -.->|throws| EX
-    H -.->|throws| EX
-```
-
----
-
-## Registering Middleware
-
-### Global Middleware
-
-```php
-<?php
-// config/middleware.php
-
-return [
-    'global' => [
-        \App\Middleware\RequestLogger::class,
-        \Xoops\Middleware\ErrorHandler::class,
-        // ... more middleware
-    ],
-];
-```
-
-### Route-Level Middleware
-
-```php
-<?php
-// config/routes.php
-
-use Xoops\Routing\Router;
-
-return static function (Router $router): void {
-    // Apply middleware to a single route
-    $router->get('/api/articles', ArticleController::class)
-        ->middleware('throttle:100,60');
-
-    // Apply middleware to a group
-    $router->group(['middleware' => ['auth', 'admin']], function (Router $router) {
-        $router->get('/admin/dashboard', AdminController::class);
-        $router->get('/admin/users', UserController::class);
-    });
-
-    // API routes with multiple middleware
-    $router->group([
-        'prefix' => '/api/v1',
-        'middleware' => ['api', 'throttle'],
-    ], function (Router $router) {
-        $router->resource('articles', ArticleApiController::class);
-    });
+    return $response;
 };
+
+$kernel = new Kernel(
+    [new CorrelationIdMiddleware(), new ExceptionMiddleware($factory, $factory)],
+    new CallableRequestHandler($shed),
+);
+
+foreach (['/', '/broken'] as $path) {
+    $response = $kernel->handle(new ServerRequest('GET', $path, ['X-Correlation-ID' => 'visit-2027']));
+    echo $response->getStatusCode(), ' ', $response->getBody(), "\n";
+}
 ```
 
-### Module Middleware
-
-```php
-<?php
-// modules/mymodule/config/middleware.php
-
-return [
-    // Middleware specific to this module
-    'module' => [
-        \MyModule\Middleware\AuditLog::class,
-        \MyModule\Middleware\FeatureFlags::class,
-    ],
-
-    // Middleware for admin routes only
-    'admin' => [
-        \MyModule\Middleware\AdminAccess::class,
-    ],
-];
+```text
+200 Welcome to the shed
+500 {"type":"about:blank","title":"Internal Server Error","status":500,"detail":"The request could not be completed.","instance":"/broken","correlationId":"visit-2027"}
 ```
 
----
+The idea is the same, only the names differ:
 
-## Testing Middleware
+| | XMF | XCF, with PSR-15 |
+|---|---|---|
+| Good for | The web API of a module | Packages of others, larger applications |
+| The list | `Pipeline` | `Kernel` |
+| Pass it on | `$next($request)` | `$handler->handle($request)` |
+| The request of this visit | `HttpRequest::fromGlobals()` | `new ServerRequestFactory()->fromGlobals()` |
+| Send the answer | `$response->emit()` | `new SapiResponseEmitter()->emit($response)` |
 
-### Unit Testing
+Choose one of them for a page. If you are not sure, start with XMF.
 
-```php
+## Test it
+
+You need no browser and no clock. The hour comes from outside, so the test decides what time it is:
+
+```php title="tests/OpeningHoursTest.php"
 <?php
 
 declare(strict_types=1);
 
-namespace Tests\Unit\Middleware;
-
+use PHPUnit\Framework\Attributes\TestWith;
 use PHPUnit\Framework\TestCase;
-use Psr\Http\Message\ServerRequestInterface;
-use Psr\Http\Server\RequestHandlerInterface;
+use Xmf\Http\Message\HttpRequest;
+use Xmf\Http\Message\HttpResponse;
+use XoopsModules\Toolshed\Api\OpeningHours;
 
-final class RateLimiterTest extends TestCase
+final class OpeningHoursTest extends TestCase
 {
-    public function testAllowsRequestUnderLimit(): void
+    #[TestWith([7, 'PUT', 403])]
+    #[TestWith([8, 'PUT', 204])]
+    #[TestWith([19, 'PUT', 204])]
+    #[TestWith([20, 'PUT', 403])]
+    #[TestWith([3, 'GET', 204])]
+    public function testToolsAreLentFrom8To20(int $hour, string $method, int $status): void
     {
-        $limiterFactory = $this->createMock(RateLimiterFactory::class);
-        $limiter = $this->createMock(Limiter::class);
-        $limiter->method('tooManyAttempts')->willReturn(false);
-        $limiter->method('remaining')->willReturn(59);
-        $limiterFactory->method('create')->willReturn($limiter);
+        $guard  = new OpeningHours(static fn(): int => $hour);
+        $answer = $guard->process(new HttpRequest($method, '/api.php'), static fn(): HttpResponse => HttpResponse::noContent());
 
-        $middleware = new RateLimiter($limiterFactory, new ResponseFactory());
-
-        $request = $this->createMock(ServerRequestInterface::class);
-        $handler = $this->createMock(RequestHandlerInterface::class);
-        $handler->expects($this->once())->method('handle');
-
-        $middleware->process($request, $handler);
-    }
-
-    public function testBlocksRequestOverLimit(): void
-    {
-        $limiterFactory = $this->createMock(RateLimiterFactory::class);
-        $limiter = $this->createMock(Limiter::class);
-        $limiter->method('tooManyAttempts')->willReturn(true);
-        $limiter->method('availableIn')->willReturn(30);
-        $limiterFactory->method('create')->willReturn($limiter);
-
-        $middleware = new RateLimiter($limiterFactory, new ResponseFactory());
-
-        $request = $this->createMock(ServerRequestInterface::class);
-        $handler = $this->createMock(RequestHandlerInterface::class);
-        $handler->expects($this->never())->method('handle');
-
-        $response = $middleware->process($request, $handler);
-
-        $this->assertSame(429, $response->getStatusCode());
+        self::assertSame($status, $answer->status);
     }
 }
 ```
 
----
+```text
+OK (5 tests, 5 assertions)
+```
 
-## Best Practices
+## Good habits
 
-### Do's
+- One class, one question. "Signed in, and JSON, and open" are three.
+- Rules about your data stay in your domain classes. "Nobody borrows a tool of their own" is true at every counter, so it belongs to `Tool`.
+- What a middleware needs comes through its constructor. Then a test can give it something else.
+- A middleware that says no also says why.
 
-1. **Keep middleware focused** - One responsibility per middleware
-2. **Use dependency injection** - Don't create dependencies inside middleware
-3. **Handle exceptions gracefully** - Let the error handler catch them
-4. **Add appropriate headers** - Security headers, cache headers, etc.
-5. **Log important events** - Request/response logging for debugging
+## Where to go next
 
-### Don'ts
-
-1. **Don't modify request body** - PSR-7 requests are immutable
-2. **Don't share state between requests** - Use request attributes
-3. **Don't catch all exceptions** - Let them bubble to error handler
-4. **Don't do heavy processing** - Middleware should be fast
-5. **Don't bypass the pipeline** - Always call `$handler->handle()`
-
----
-
-## 🔗 Related Documentation
-
-- Architecture Vision
-- PSR Standards
-- Security Best Practices
-- Vision 2026 Architecture
-
----
-
-#psr-15 #middleware #http #xoops-4.0 #implementation
+- [Web API](../rest-api/): four of these guards at work
+- [Service container](../dependency-injection/): one place that builds the parts of your module

@@ -1,448 +1,219 @@
 ---
-title: "XOOPS 4.0 Quick Reference Card"
+title: "Quick Reference"
+description: "The lines that you look up again and again, on one page"
 ---
 
-:::caution[From the planning phase]
-This page describes ideas from the planning of XOOPS 4.0. The class names and commands in its examples differ from the published libraries or do not exist. The patterns are still worth reading. See [XOOPS 4.0 Architecture](../architecture/) for what exists today.
-:::
+One page to keep open beside your editor. Each part links to the guide that explains it. The examples come from the tool shed of [Getting Started](../module-guide/getting-started/) and ran on XOOPS 4.0 with XMF 2.0.0 Alpha 2.
 
-A single-page cheat sheet for modern XOOPS module development.
+## Files of a module
 
----
-
-## ULID Generation
-
-```php
-use Xmf\Ulid;
-
-// Generate new ULID
-$ulid = Ulid::generate();                    // 01HV8X5Z0KDMVR8SDPY62J9ACP
-
-// From string
-$ulid = Ulid::fromString('01HV8X5Z0KDMVR8SDPY62J9ACP');
-
-// Validation
-Ulid::isValid($string);                      // bool
-
-// Get timestamp
-$ulid->getTimestamp();                       // DateTimeImmutable
-
-// Comparison
-$ulid->equals($other);                       // bool
-$ulid->compareTo($other);                    // -1, 0, 1
+```text
+modules/toolshed/
+├── xoops_version.php          name, version, templates, tables
+├── index.php                  the page
+├── api.php                    the web API, if you offer one
+├── autoload.php               finds the classes in src
+├── assets/images/logoModule.png   92 by 52 pixels
+├── language/english/
+│   ├── modinfo.php            texts for the module list
+│   └── main.php               texts for your pages
+├── preloads/core.php          reacts to the core
+├── sql/mysql.sql              tables, for the installation
+├── src/                       your classes
+│   ├── Tool.php
+│   └── Api/ToolApi.php
+└── templates/toolshed_index.tpl
 ```
 
-**Database Storage:** `CHAR(26) NOT NULL`
+Only `xoops_version.php` and the language file `modinfo.php` are required. Add the others when you need them.
 
----
-
-## Slug Generation
+## Start of a page
 
 ```php
-use Xmf\Slug;
+use Xmf\Request;
 
-// Basic usage
-$slug = Slug::create('Hello World!');        // hello-world
+require dirname(__DIR__, 2) . '/mainfile.php';
+require __DIR__ . '/autoload.php';
 
-// With options
-$slug = Slug::create('My Article', [
-    'separator' => '-',                      // default
-    'lowercase' => true,                     // default
-    'maxLength' => 60,                       // default
-    'locale' => 'en',                        // for transliteration
-]);
-
-// Add suffix for uniqueness
-$slug->withSuffix(2);                        // my-article-2
-
-// Validation
-Slug::isValid($string);                      // bool
+$xoopsOption['template_main'] = 'toolshed_index.tpl';
+require XOOPS_ROOT_PATH . '/header.php';
+$xoopsTpl->assign('page', Request::getInt('page', 1, 'GET'));
+require XOOPS_ROOT_PATH . '/footer.php';
 ```
 
-**Database Storage:** `VARCHAR(60) NOT NULL`
+| You need | Write |
+|---|---|
+| The member, or `null` for a guest | `is_object($xoopsUser) ? $xoopsUser : null` |
+| The number of the member | `$xoopsUser->getVar('uid')` |
+| The name of a member, ready for HTML | `XoopsUser::getUnameFromId($id)` |
+| A date for the visitor | `formatTimestamp($time, 's')` |
+| A message, then another page | `redirect_header('index.php', 2, $message)` |
 
----
+[Getting Started, step 4](../module-guide/getting-started/#step-4-the-page)
 
-## Value Object Template
+## A form, safely
+
+In the template, inside the form:
+
+```smarty
+<{securityToken}>
+```
+
+On the page, before you change anything:
 
 ```php
-<?php
-declare(strict_types=1);
-
-final readonly class ArticleTitle implements \Stringable, \JsonSerializable
-{
-    private const int MIN_LENGTH = 1;
-    private const int MAX_LENGTH = 200;
-
-    private function __construct(private string $value) {}
-
-    public static function create(string $title): self
-    {
-        $title = trim($title);
-
-        if (mb_strlen($title) < self::MIN_LENGTH) {
-            throw InvalidArticleTitle::tooShort(self::MIN_LENGTH);
-        }
-        if (mb_strlen($title) > self::MAX_LENGTH) {
-            throw InvalidArticleTitle::tooLong(self::MAX_LENGTH);
-        }
-
-        return new self($title);
-    }
-
-    public function toString(): string { return $this->value; }
-    public function equals(self $other): bool { return $this->value === $other->value; }
-    public function __toString(): string { return $this->value; }
-    public function jsonSerialize(): string { return $this->value; }
+if (!$xoopsSecurity->check()) {
+    redirect_header('index.php', 3, _MD_TOOLSHED_TRY_AGAIN);
 }
 ```
 
----
-
-## Entity ID with Trait
+## An object and its table
 
 ```php
-<?php
-declare(strict_types=1);
+use Xmf\Attribute\Column;
+use Xmf\Attribute\Table;
 
-final readonly class ArticleId
+#[Table('toolshed_tools')]
+final class Tool
 {
-    use \Xmf\EntityId;  // Provides generate(), fromString(), equals(), etc.
+    #[Column(primaryKey: true, autoIncrement: true)]
+    public private(set) int $id = 0;
 
-    protected static function exceptionClass(): string
-    {
-        return InvalidArticleId::class;
-    }
-}
+    #[Column]
+    public private(set) string $name;
 
-// Usage
-$id = ArticleId::generate();
-$id = ArticleId::fromString('01HV8X5Z0KDMVR8SDPY62J9ACP');
-```
-
----
-
-## Entity Template
-
-```php
-<?php
-declare(strict_types=1);
-
-final class Article
-{
-    private \DateTimeImmutable $updatedAt;
-
-    private function __construct(
-        private readonly ArticleId $id,
-        private ArticleTitle $title,
-        private ArticleContent $content,
-        private ArticleStatus $status,
-        private readonly \DateTimeImmutable $createdAt
-    ) {
-        $this->updatedAt = $createdAt;
-    }
-
-    // Factory method
-    public static function create(ArticleTitle $title, ArticleContent $content): self
-    {
-        return new self(
-            ArticleId::generate(),
-            $title,
-            $content,
-            ArticleStatus::Draft,
-            new \DateTimeImmutable()
-        );
-    }
-
-    // Reconstitute from persistence
-    public static function reconstitute(/* all fields */): self { /* ... */ }
-
-    // Domain behavior
-    public function publish(): void
-    {
-        if (!$this->status->canTransitionTo(ArticleStatus::Published)) {
-            throw InvalidStatusTransition::create($this->status, ArticleStatus::Published);
-        }
-        $this->status = ArticleStatus::Published;
-        $this->touch();
-    }
-
-    private function touch(): void
-    {
-        $this->updatedAt = new \DateTimeImmutable();
-    }
+    #[Column]
+    public private(set) int $borrowerId = 0; // the column is borrower_id
 }
 ```
-
----
-
-## Repository Interface
-
-```php
-<?php
-declare(strict_types=1);
-
-interface ArticleRepositoryInterface
-{
-    public function findById(ArticleId $id): Article;
-    public function findByIdOrNull(ArticleId $id): ?Article;
-    public function findBySlug(ArticleSlug $slug): ?Article;
-    public function save(Article $article): void;
-    public function delete(Article $article): void;
-    public function exists(ArticleId $id): bool;
-}
-```
-
----
-
-## Command/Handler Pattern
-
-```php
-// Command (immutable DTO)
-final readonly class CreateArticleCommand
-{
-    public function __construct(
-        public string $title,
-        public string $content,
-        public int $authorId
-    ) {}
-}
-
-// Handler
-final readonly class CreateArticleHandler
-{
-    public function __construct(
-        private ArticleRepositoryInterface $repository
-    ) {}
-
-    public function handle(CreateArticleCommand $cmd): Article
-    {
-        $article = Article::create(
-            ArticleTitle::create($cmd->title),
-            ArticleContent::create($cmd->content)
-        );
-        $this->repository->save($article);
-        return $article;
-    }
-}
-```
-
----
-
-## Domain Exception Pattern
-
-```php
-// Base exception
-abstract class DomainException extends \DomainException
-{
-    protected function __construct(
-        string $message,
-        public readonly string $errorCode,
-        public readonly array $context = []
-    ) {
-        parent::__construct($message);
-    }
-}
-
-// Specific exception
-final class InvalidArticleTitle extends DomainException
-{
-    public static function tooLong(int $max): self
-    {
-        return new self(
-            "Title cannot exceed {$max} characters",
-            'ARTICLE_TITLE_TOO_LONG',
-            ['max_length' => $max]
-        );
-    }
-}
-```
-
----
-
-## Directory Structure
-
-```
-modules/mymodule/
-├── Domain/
-│   ├── Entity/           # Aggregate roots, entities
-│   ├── ValueObject/      # Immutable value types
-│   ├── Repository/       # Repository interfaces
-│   ├── Service/          # Domain services
-│   └── Exception/        # Domain exceptions
-├── Application/
-│   ├── Command/          # Commands and handlers
-│   ├── Query/            # Queries and handlers
-│   └── Service/          # Application services
-├── Infrastructure/
-│   ├── Persistence/      # Repository implementations
-│   ├── Api/              # REST API classes
-│   └── Xoops/            # XOOPS integrations
-├── Presentation/
-│   ├── Controller/       # Web controllers
-│   └── templates/        # Smarty templates
-├── sql/                  # Database schemas
-├── api/v1/               # API entry point
-└── xoops_version.php
-```
-
----
-
-## SQL Schema Patterns
 
 ```sql
--- Entity table with ULID primary key
-CREATE TABLE `mod_article` (
-    `id` CHAR(26) NOT NULL,
-    `slug` VARCHAR(60) NOT NULL,
-    `title` VARCHAR(200) NOT NULL,
-    `content` MEDIUMTEXT,
-    `status` ENUM('draft','published','archived') NOT NULL DEFAULT 'draft',
-    `author_id` CHAR(26) NOT NULL,
-    `created_at` DATETIME NOT NULL,
-    `updated_at` DATETIME NOT NULL,
-
-    PRIMARY KEY (`id`),
-    UNIQUE KEY `uk_slug` (`slug`),
-    KEY `idx_status` (`status`),
-    KEY `idx_author` (`author_id`),
-    KEY `idx_created` (`created_at`)
-) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4;
-
--- Junction table for many-to-many
-CREATE TABLE `mod_article_tag` (
-    `article_id` CHAR(26) NOT NULL,
-    `tag_id` CHAR(26) NOT NULL,
-    PRIMARY KEY (`article_id`, `tag_id`),
-    KEY `idx_tag` (`tag_id`)
-) ENGINE=InnoDB;
+CREATE TABLE toolshed_tools (
+    id          INT UNSIGNED NOT NULL AUTO_INCREMENT,
+    name        VARCHAR(100) NOT NULL,
+    borrower_id INT UNSIGNED NOT NULL DEFAULT 0,
+    PRIMARY KEY (id)
+) ENGINE = InnoDB DEFAULT CHARSET = utf8mb4;
 ```
 
----
+[Getting Started, step 3](../module-guide/getting-started/#step-3-a-place-for-the-tools)
 
-## REST API Response Format
-
-```json
-{
-  "data": {
-    "id": "01HV8X5Z0KDMVR8SDPY62J9ACP",
-    "type": "article",
-    "attributes": {
-      "title": "My Article",
-      "slug": "my-article",
-      "status": "published",
-      "created_at": "2026-01-30T10:30:00+00:00"
-    },
-    "links": {
-      "self": "/api/v1/articles/01HV8X5Z0KDMVR8SDPY62J9ACP"
-    }
-  }
-}
-```
-
-**Error Response:**
-
-```json
-{
-  "error": {
-    "code": 422,
-    "message": "Validation failed",
-    "details": {
-      "title": ["The title field is required"]
-    }
-  }
-}
-```
-
----
-
-## HTTP Status Codes
-
-| Code | Meaning | When to Use |
-|------|---------|-------------|
-| 200 | OK | Successful GET, PUT, PATCH |
-| 201 | Created | Successful POST |
-| 204 | No Content | Successful DELETE |
-| 400 | Bad Request | Malformed JSON |
-| 401 | Unauthorized | Missing/invalid token |
-| 403 | Forbidden | Valid token, no permission |
-| 404 | Not Found | Resource doesn't exist |
-| 422 | Unprocessable | Validation failed |
-| 429 | Too Many Requests | Rate limit exceeded |
-| 500 | Server Error | Unexpected exception |
-
----
-
-## PHPUnit Test Example
+## Find and save
 
 ```php
-<?php
-declare(strict_types=1);
+use Xmf\Repository\EntityRepository;
+use XoopsModules\Toolshed\Tool;
 
-use PHPUnit\Framework\TestCase;
-use PHPUnit\Framework\Attributes\Test;
-use PHPUnit\Framework\Attributes\DataProvider;
+$tools = new EntityRepository($xoopsDB, Tool::class);
+$free  = $tools->query()->where('borrower_id', '=', 0)->orderBy('name')->limit(20);
 
-final class ArticleTitleTest extends TestCase
-{
-    #[Test]
-    public function it_creates_valid_title(): void
-    {
-        $title = ArticleTitle::create('Hello World');
-        $this->assertSame('Hello World', $title->toString());
-    }
+echo $tools->find(1)->name, "\n";
+echo count($tools->findAll($free)), ' of ', $tools->count(), " are free\n";
+var_dump($tools->exists(999));
+```
 
-    #[Test]
-    public function it_rejects_empty_title(): void
-    {
-        $this->expectException(InvalidArticleTitle::class);
-        ArticleTitle::create('');
-    }
+```text
+Hedge trimmer
+3 of 3 are free
+bool(false)
+```
 
-    #[Test]
-    #[DataProvider('invalidTitlesProvider')]
-    public function it_rejects_invalid_titles(string $title): void
-    {
-        $this->expectException(InvalidArticleTitle::class);
-        ArticleTitle::create($title);
-    }
+| You want to | Write |
+|---|---|
+| Save | `$tools->save($tool)` |
+| Save only when nobody was faster | `$tools->saveIfUnchanged($tool)`, throws `OptimisticLockException` |
+| Delete | `$tools->delete($tool)` |
+| One of several | `$tools->findOne($query)` |
+| The next page | `->limit(20)->offset(20)` |
+| All or nothing | `$tools->transaction(fn() => ...)` |
 
-    public static function invalidTitlesProvider(): array
-    {
-        return [
-            'empty' => [''],
-            'whitespace' => ['   '],
-            'too long' => [str_repeat('a', 201)],
-        ];
-    }
+## A rule that says no
+
+```php
+if ($memberId === $this->ownerId) {
+    throw new LoanRefused(Refusal::Own); // an enum lists the reasons
 }
 ```
 
----
+The class throws, the page catches and shows the text. [Getting Started, step 2](../module-guide/getting-started/#step-2-the-rules-of-the-shed)
 
-## Quick Commands
+## Something has happened
 
-```bash
-# Run tests
-./vendor/bin/phpunit
+| In | Write |
+|---|---|
+| The object | `$this->recordEvent(new ToolBorrowed(...))` |
+| The setup | `$listeners->addListener(ToolBorrowed::class, new TellTheOwner())` |
+| The repository | `new EntityRepository($xoopsDB, Tool::class, new EventBus($listeners))` |
+| The core | `public static function eventCoreBehaviorUserDelete(XoopsUser $user)` in `preloads/core.php` |
 
-# Static analysis
-./vendor/bin/phpstan analyse
+[Events](../implementation/event-system/)
 
-# Code style
-./vendor/bin/php-cs-fixer fix
+## Web API
 
-# Benchmarks
-php Benchmarks/IdBenchmark.php
+```php
+use Xmf\Api\ApiResponse;
+
+$answer = (new ApiResponse(true, ['id' => 1, 'name' => 'Hedge trimmer']))->toHttpResponse();
+
+echo $answer->status, ' ', json_encode($answer->body), "\n";
 ```
 
----
+```text
+200 {"success":true,"data":{"id":1,"name":"Hedge trimmer"}}
+```
 
-## Related Documentation
+`$answer->emit()` sends it.
 
-- Tutorials/Getting-Started-with-XOOPS-4.0-Module-Development
-- Tutorials/Adding-REST-API-to-Your-Module
-- Implementation-Guides/XMF-Components-Guide
-- Implementation-Guides/Domain-Exception-Handling-Guide
-- Implementation-Guides/CQRS-Pattern-Guide
-- Implementation-Guides/ULID-Database-Storage-Guide
+| Status | Meaning |
+|---|---|
+| 200 | Done |
+| 201 | Created |
+| 400 | Not readable |
+| 401 | Please sign in |
+| 403 | You may not do this |
+| 404 | There is no such thing |
+| 405 | This is not possible here |
+| 409 | The rules say no, or somebody was faster |
+| 415 | Please send JSON |
+| 422 | Readable, but a value is wrong |
+| 429 | Too many requests |
+| 500 | A fault in the module |
+
+[Web API](../implementation/rest-api/) · [Middleware](../implementation/middleware/)
+
+## Texts
+
+| File | Prefix | For |
+|---|---|---|
+| `modinfo.php` | `_MI_TOOLSHED_` | Module list, menu, settings |
+| `main.php` | `_MD_TOOLSHED_` | Your pages |
+| `admin.php` | `_AM_TOOLSHED_` | Administration |
+| `blocks.php` | `_MB_TOOLSHED_` | Blocks |
+
+In a template: `<{$smarty.const._MD_TOOLSHED_TITLE}>`
+
+## Templates
+
+| You want to | Write |
+|---|---|
+| Show a text | `<{$name}>` |
+| Show a text of a visitor | `<{$name\|escape}>` |
+| Ask | `<{if $isMember}> ... <{else}> ... <{/if}>` |
+| Repeat | `<{foreach $tools as $tool}> ... <{/foreach}>` |
+| Address of the site | `<{$xoops_url}>` |
+
+## Everyday commands
+
+| You want to | Run |
+|---|---|
+| Install the tools for tests | `composer install` |
+| Run the tests | `vendor/bin/phpunit tests` |
+| Check a file for typing errors | `php -l index.php` |
+
+After you have changed a template, a setting or `xoops_version.php`, update the module in **System > Modules**.
+
+## More
+
+- [XMF Components](../implementation/xmf-components/): find a tool by what you want to do
+- [Service Container](../implementation/dependency-injection/): one place that puts your module together
+- [Architecture](../architecture/): the four libraries around the core
