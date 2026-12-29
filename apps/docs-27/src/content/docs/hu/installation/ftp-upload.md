@@ -47,7 +47,7 @@ Feltöltés szerkezete (feltételezve, hogy `public_html` a dokumentum gyökér)
 
 > **Ha a gazdagép nem engedélyezi a dokumentumgyökéren kívüli könyvtárakat**
 >
-> Töltsd fel a `xoops_data/` és `xoops_lib/` **belül** `public_html/`-t, és **nevezd át nem nyilvánvaló nevekre** (például `xdata_8f3k2/` és QZXPH0000Q22). Az átnevezett elérési utakat be kell írnia a telepítőbe, amikor az kéri a XOOPS adatútvonalat és a XOOPS könyvtár elérési utat.
+> Töltsd fel a `xoops_data/` és `xoops_lib/` **belül** `public_html/`-t, és **nevezd át nem nyilvánvaló nevekre** (például `xdata_8f3k2/` és `xlib_7h2m1/`). Az átnevezett elérési utakat be kell írnia a telepítőbe, amikor az kéri a XOOPS adatútvonalat és a XOOPS könyvtár elérési utat.
 
 ## 4. Tegye írhatóvá az írható könyvtárakat
 

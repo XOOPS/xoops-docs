@@ -47,7 +47,7 @@ Kernemetoden, som de fleste andre `get*()`-metoder påberåber sig. Henter og re
 **Parametre:**
 - `$name` - Variabelnavn, der skal hentes
 - `$default` - Standardværdi, hvis variabel ikke findes
-- `$hash` - Kildehash: GET, POST, FILES, COOKIE, qzxph000041q2xz, 0zphx0, 0zphx0 METHOD eller REQUEST (standard)
+- `$hash` - Kildehash: GET, POST, FILES, COOKIE, ENV, SERVER, METHOD eller REQUEST (standard)
 - `$type` - Datatype til rengøring (se FilterInput-typer nedenfor)
 - `$mask` - Bitmaske til rengøringsmuligheder
 

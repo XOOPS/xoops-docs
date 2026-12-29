@@ -18,7 +18,7 @@ Amikor a telepítő befejeződik, megpróbálja mindkét fájlt csak olvashatók
 - `mainfile.php` → `0444` (tulajdonos, csoport, egyéb csak olvasható)
 - `xoops_data/data/secure.php` → `0444`
 
-A `mainfile.php` meghatározza az útvonalkonstansokat (`XOOPS_ROOT_PATH`, `XOOPS_PATH`, `XOOPS_VAR_PATH`, `XOOPS_URL`, QZXPH00006, QZXPH00006, `XOOPS_COOKIE_DOMAIN_USE_PSL`) és a gyártási zászlók. A `secure.php` tartalmazza az adatbázis hitelesítő adatait:
+A `mainfile.php` meghatározza az útvonalkonstansokat (`XOOPS_ROOT_PATH`, `XOOPS_PATH`, `XOOPS_VAR_PATH`, `XOOPS_URL`, `XOOPS_COOKIE_DOMAIN`, `XOOPS_COOKIE_DOMAIN_USE_PSL`) és a gyártási zászlók. A `secure.php` tartalmazza az adatbázis hitelesítő adatait:
 
 - A 2.5.x verzióban az adatbázis hitelesítő adatai a `mainfile.php`-ban éltek. Ezek most a `xoops_data/data/secure.php`-ban vannak tárolva, amelyet a `mainfile.php` tölt be futás közben. Ha a `secure.php`-t a `xoops_data/`-n belül tartja – egy olyan könyvtárban, amelyet a dokumentum gyökerén kívülre kell helyezni –, sokkal nehezebbé teszi a támadók számára a hitelesítő adatok elérését a HTTP-n keresztül.
 
@@ -52,7 +52,7 @@ Irányelvek:
 - Hagyja üresen a `XOOPS_COOKIE_DOMAIN` mezőt, ha a XOOPS-t egyetlen gazdagépnévről vagy IP-ről szolgálja ki.
 - Használja a teljes gazdagépet (pl. `www.example.com`), hogy a cookie-kat csak az adott gazdagépnévre terjedjen ki.
 - Használja a regisztrálható domaint (pl. `example.com`), ha cookie-kat szeretne megosztani a `www.example.com`, `blog.example.com` stb. között.
-- A `XOOPS_COOKIE_DOMAIN_USE_PSL = true` lehetővé teszi a XOOPS számára az összetett TLD-k (`co.uk`, `com.au`, …) helyes felosztását ahelyett, hogy véletlenül cookie-t állítana be a hatékony QZXPH000094HPX.
+- A `XOOPS_COOKIE_DOMAIN_USE_PSL = true` lehetővé teszi a XOOPS számára az összetett TLD-k (`co.uk`, `com.au`, …) helyes felosztását ahelyett, hogy véletlenül cookie-t állítana be a hatékony TLD-n.
 
 ## 5. Gyártási jelzők a `mainfile.php`-ban
 

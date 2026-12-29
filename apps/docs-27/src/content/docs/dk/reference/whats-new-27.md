@@ -51,7 +51,7 @@ Kolonnen `bannerclient.passwd` er blevet udvidet til `VARCHAR(255)`, så den kan
 
 XOOPS 2.7.0 leveres med opdaterede frontend-temaer:
 
-* `default`, `xbootstrap` (legacy), `xbootstrap5`, `xswatch4`, `xswatch5`, qzxph000054qxphq0, 0z5x
+* `default`, `xbootstrap` (legacy), `xbootstrap5`, `xswatch4`, `xswatch5`, `xtailwind`, `xtailwind2`
 
 Et nyt **Moderne** administratortema er inkluderet sammen med det eksisterende overgangstema.
 

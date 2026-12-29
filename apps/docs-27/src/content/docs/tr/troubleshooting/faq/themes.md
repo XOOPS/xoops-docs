@@ -418,7 +418,7 @@ if (localStorage.getItem('darkMode') === 'true') {
 
 **C:** Değişken şablona aktarılmıyor. Kontrol edin:
 
-1. **PH000000¤'de **değişken atanır**:
+1. PHP'de **değişken atanır**:
 ```php
 <?php
 $xoopsTpl->assign('variable_name', $value);

@@ -50,7 +50,7 @@ XOOPS 2.7.0 یک جدول پایگاه داده `tokens` را برای ذخیر�
 
 XOOPS 2.7.0 با تم های ظاهری به روز شده عرضه می شود:
 
-* `default`، `xbootstrap` (میراث)، `xbootstrap5`، `xswatch4`، `xswatch5`، ZXQKEEP000021QXQQ0Z0Z0
+* `default`، `xbootstrap` (میراث)، `xbootstrap5`، `xswatch4`، `xswatch5`، `xtailwind`، `xtailwind2`
 
 یک تم مدیر جدید **مدرن** در کنار تم انتقال موجود گنجانده شده است.
 

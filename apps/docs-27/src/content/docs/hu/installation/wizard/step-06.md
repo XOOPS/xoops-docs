@@ -25,4 +25,4 @@ A telepítő alapértelmezett értéke a `utf8mb4`, amely támogatja a teljes Un
 
 #### Adatbázis-összeállítás
 
-A leválogatási mező alapértelmezés szerint üresen marad. Ha üres, a MySQL az alapértelmezett leválogatást alkalmazza a fent kiválasztott karakterkészlethez (`utf8mb4` esetén ez általában `utf8mb4_general_ci` vagy `utf8mb4_0900_ai_ci`, a QZXH0PXZQ17 verziótól függően). Ha egy konkrét leválogatásra van szüksége – például egy meglévő adatbázishoz – válassza ki itt. Ellenkező esetben az üresen hagyása az ajánlott választás.
+A leválogatási mező alapértelmezés szerint üresen marad. Ha üres, a MySQL az alapértelmezett leválogatást alkalmazza a fent kiválasztott karakterkészlethez (`utf8mb4` esetén ez általában `utf8mb4_general_ci` vagy `utf8mb4_0900_ai_ci`, a MySQL verziótól függően). Ha egy konkrét leválogatásra van szüksége – például egy meglévő adatbázishoz – válassza ki itt. Ellenkező esetben az üresen hagyása az ajánlott választás.

@@ -49,7 +49,7 @@ title: "כלי המסחר"
 
 **BigDump** הוא מתנה משמים לחשבונות אירוח מוגבלים, שם הוא מסייע בשחזור מטילות גיבוי גדולות של מסדי נתונים תוך הימנעות מגבלות פסק זמן ומגבלות גודל.
 
-**srdb**, חיפוש החלף DB עבור XOOPS הוא התאמה XOOPS של [חפש והחלף DB](https://github.com/interconnectit/Search-Replace-DB) מ-interconnect/it. זה שימושי במיוחד לשנות את מערכות הקבצים 0000080QXZ ו-interconnect/it.. MySQL נתונים כאשר אתה מעביר אתר.
+**srdb**, חיפוש החלף DB עבור XOOPS הוא התאמה XOOPS של [חפש והחלף DB](https://github.com/interconnectit/Search-Replace-DB) מ-interconnect/it. זה שימושי במיוחד לשנות כתובות URL והפניות למערכת הקבצים בנתוני MySQL כאשר אתה מעביר אתר.
 
 | שם | קישור | רישיון | פלטפורמה |
 | :--- | :--- | :--- | :--- |

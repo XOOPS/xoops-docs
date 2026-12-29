@@ -51,7 +51,7 @@ Sloupec `bannerclient.passwd` byl rozšířen na `VARCHAR(255)`, takže může o
 
 XOOPS 2.7.0 se dodává s aktualizovanými předními motivy:
 
-* `default`, `xbootstrap` (starší), `xbootstrap5`, `xswatch4`, `xswatch5`, `xtailwind`, ZX2QPH00013
+* `default`, `xbootstrap` (starší), `xbootstrap5`, `xswatch4`, `xswatch5`, `xtailwind`, `xtailwind2`
 
 Vedle stávajícího motivu Přechod je zahrnuto nové **Moderní** téma pro správu.
 

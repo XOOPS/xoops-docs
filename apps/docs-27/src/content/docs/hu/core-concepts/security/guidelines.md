@@ -340,7 +340,7 @@ if (!$limiter->check('login:' . $ip, 5, 300)) {
 - [ ] Paraméterezett lekérdezések minden adatbázis-művelethez
 - [ ] Kimeneti kódolás minden felhasználó által generált tartalomhoz
 - [ ] CSRF tokenek minden állapotváltoztató űrlapon
-- [ ](Argon2id) Biztonságos jelszókivonat
+- [ ] (Argon2id) Biztonságos jelszókivonat
 - [ ] A munkamenet biztonsága konfigurálva
 - [ ] Fájlfeltöltés ellenőrzése
 - [ ] Biztonsági fejlécek beállítva

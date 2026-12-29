@@ -133,7 +133,7 @@ git rebase upstream/main
 
 ### Geliştirme Uygulamaları
 
-1. **PH000000¤ Standartlarına uygun olarak **kodu yazın**
+1. PHP Standartlarına uygun olarak **kodu yazın**
 2. Yeni işlevler için **testler yazın**
 3. **Gerekirse belgeleri güncelleyin**
 4. **Linter'ları çalıştırın** ve kod formatlayıcıları

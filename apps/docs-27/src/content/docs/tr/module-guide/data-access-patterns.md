@@ -215,7 +215,7 @@ flowchart LR
 | **"Test yazmak istiyorum"** | Depo Modeli |
 | **"Karmaşık iş kurallarım var"** | Hizmet Katmanı |
 | **"Okumaları ayrı ayrı ölçeklendirmem gerekiyor"** | CQRS |
-| **"PH000011¤ 4.0'a hazırlanıyorum"** | Depo + Hizmet Katmanı |
+| **"XOOPS 4.0'a hazırlanıyorum"** | Depo + Hizmet Katmanı |
 
 ---
 

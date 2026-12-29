@@ -43,7 +43,7 @@ Az [Előzetes előkészületek](../preparations/) szakaszban szereplő tételek 
 
 Egy webhely sikeres áthelyezése magában foglalja az abszolút fájl- és elérési útnevekre, URL-címekre, adatbázis-paraméterekre és hozzáférési hitelesítő adatokra való hivatkozások módosítását.
 
-Két fájl, a `mainfile.php` a webhelye gyökérkönyvtárában, és a `data/secure.php` a webhelye (új néven and/or áthelyezve) _xoops_data_ könyvtárában határozza meg webhelye alapvető paramétereit, például, ahol a PH0P0 a QZ8-ban a sitt QZ8. a gazdagép fájlrendszerét, és hogyan csatlakozik az adatbázishoz.
+Két fájl, a `mainfile.php` a webhelye gyökérkönyvtárában, és a `data/secure.php` a webhelye (új néven and/or áthelyezve) _xoops_data_ könyvtárában határozza meg webhelye alapvető paramétereit, például az URL-jét, azt, hogy hol található a gazdagép fájlrendszerében, és hogyan csatlakozik az adatbázishoz.
 
 Tudnia kell, hogy mik az értékek a régi rendszerben, és mik lesznek az új rendszerben.
 
@@ -127,7 +127,7 @@ Az új gazdagépen az új adatbázis használatával állítsa vissza az adatbá
 
 Frissítse a webhelyén található erőforrásokra mutató http hivatkozásokat az adatbázisában. Ez hatalmas erőfeszítést igényel, és van egy [eszköz](../../getting-started/tools/), amely ezt megkönnyíti.A Interconnect/it-nak van egy Search-Replace-DB nevű terméke, amely segíthet ebben. Beépített Wordpress- és Drupal-környezetekkel jár. Ez az eszköz nagyon hasznos lehet, de még jobb, ha ismeri az Ön XOOPS-ját. A XOOPS-tudatos verzió itt található: [https://github.com/geekwright/srdb](https://github.com/geekwright/srdb)
 
-Kövesse a README.md fájl utasításait a segédprogram letöltéséhez és ideiglenes telepítéséhez webhelyére. Korábban megváltoztattuk a XOOPS_URL definíciót. Az eszköz futtatásakor le szeretné cserélni az eredeti XOOPS_URL definíciót az új definícióra, azaz a [http://localhost/xoops](http://localhost/xoops) helyett a [https://example.com](QZQ)7PH0P0
+Kövesse a README.md fájl utasításait a segédprogram letöltéséhez és ideiglenes telepítéséhez webhelyére. Korábban megváltoztattuk a XOOPS_URL definíciót. Az eszköz futtatásakor le szeretné cserélni az eredeti XOOPS_URL definíciót az új definícióra, azaz a [http://localhost/xoops](http://localhost/xoops) helyett a [https://example.com](https://example.com).
 
 ![A keresés és csere használata DB](/xoops-docs/2.7/img/installation/srdb-01.png)
 

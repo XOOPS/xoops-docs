@@ -10,7 +10,7 @@ description: "Teljes biztonsági szigorítási útmutató az XOOPS-hoz, beleért
 
 Webhelyének elindítása előtt hajtsa végre az alábbi biztonsági intézkedéseket:
 
-- [ ](644/755) A fájlengedélyek megfelelően beállítva
+- [ ] (644/755) A fájlengedélyek megfelelően beállítva
 - [ ] A telepítési mappa eltávolítva vagy védett
 - [ ] mainfile.php módosítástól védett
 - [ ] A SSL/HTTPS minden oldalon engedélyezve van

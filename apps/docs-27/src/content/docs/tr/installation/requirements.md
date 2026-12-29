@@ -5,7 +5,7 @@ title: "Gereksinimler"
 
 Çoğu XOOPS üretim sitesi _LAMP_ yığınında (**A**pache, **M**ySQL ve **P**HP çalıştıran bir **L**inux sistemi) çalışır, ancak birçok farklı olası yığın vardır.
 
-Yerel bir makinede yeni bir sitenin prototipini oluşturmak genellikle en kolay yoldur. Bu durumda, birçok XOOPS kullanıcısı bir PH000035 yığını seçer (işletim sistemi olarak **W**indows'u kullanır), diğerleri ise _LAMP_ veya _MAMP_ (**M**AC) yığınlarını çalıştırır.
+Yerel bir makinede yeni bir sitenin prototipini oluşturmak genellikle en kolay yoldur. Bu durumda, birçok XOOPS kullanıcısı bir _WAMP_ yığını seçer (işletim sistemi olarak **W**indows'u kullanır), diğerleri ise _LAMP_ veya _MAMP_ (**M**AC) yığınlarını çalıştırır.
 
 ### PHP
 

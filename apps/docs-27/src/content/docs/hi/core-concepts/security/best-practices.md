@@ -353,9 +353,11 @@ $GLOBALS['xoopsTpl']->assign('title', htmlspecialchars($title, ENT_QUOTES, 'UTF-
 $GLOBALS['xoopsTpl']->assign('content', $myts->displayTarea($content, 1, 1, 1, 1, 1));
 ```
 
-## संसाधन- [OWASP टॉप टेन](@000019@@)
+## संसाधन
+
+- [OWASP टॉप टेन](https://owasp.org/www-project-top-ten/)
 - [PHP सिक्योरिटी चीट शीट](https://cheatsheetseries.owasp.org/cheatsheets/PHP_Configuration_Cheat_Sheet.html)
-- [XOOPS दस्तावेज़ीकरण](@000021@@)
+- [XOOPS दस्तावेज़ीकरण](https://xoops.org/)
 
 ---
 

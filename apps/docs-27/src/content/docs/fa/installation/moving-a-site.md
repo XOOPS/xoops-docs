@@ -127,7 +127,7 @@ _data/secure.php_ را در فهرست تغییر نام یافته and/or به 
 
 Interconnect/it محصولی به نام Search-Replace-DB دارد که می تواند در این مورد کمک کند. این ابزار با آگاهی از محیط های وردپرس و دروپال ساخته شده است. همانطور که هست، این ابزار می تواند بسیار مفید باشد، اما زمانی که از XOOPS شما آگاه باشد حتی بهتر است. می‌توانید یک نسخه آگاه از XOOPS را در [https://github.com/geekwright/srdb](https://github.com/geekwright/srdb) بیابید
 
-دستورالعمل های موجود در فایل README.md را برای دانلود و نصب موقت این ابزار در سایت خود دنبال کنید. قبلاً تعریف XOOPS_URL را تغییر دادیم. وقتی این ابزار را اجرا می کنید، می خواهید تعریف اصلی XOOPS_URL را با تعریف جدید جایگزین کنید، یعنی [http://localhost/xoops](http://localhost/xoops) را با [https://example.com](ZX0199X0) جایگزین کنید.
+دستورالعمل های موجود در فایل README.md را برای دانلود و نصب موقت این ابزار در سایت خود دنبال کنید. قبلاً تعریف XOOPS_URL را تغییر دادیم. وقتی این ابزار را اجرا می کنید، می خواهید تعریف اصلی XOOPS_URL را با تعریف جدید جایگزین کنید، یعنی [http://localhost/xoops](http://localhost/xoops) را با [https://example.com](https://example.com) جایگزین کنید.
 
 ![استفاده از جستجو و جایگزینی DB](/xoops-docs/2.7/img/installation/srdb-01.png)
 

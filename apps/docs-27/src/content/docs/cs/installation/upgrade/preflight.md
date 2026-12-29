@@ -2,7 +2,7 @@
 title: "Předletová kontrola"
 ---
 
-XOOPS 2.7.0 upgradoval svůj šablonovací engine z Smarty 3 na Smarty 4. Smarty 4 je přísnější, pokud jde o syntaxi šablon než ZXQPH000041, než ZXQPH000041 bude třeba upravit šablonu a některé šablony budou potřebovat, aby fungovaly na míru3. správně na XOOPS 2.7.0.
+XOOPS 2.7.0 upgradoval svůj šablonovací engine z Smarty 3 na Smarty 4. Smarty 4 je přísnější, pokud jde o syntaxi šablon než Smarty 3, a některá vlastní témata a šablony modulů možná bude třeba upravit, aby na XOOPS 2.7.0 fungovaly správně.
 
 Abychom pomohli identifikovat a opravit tyto problémy _před_ spuštěním hlavního upgradu, XOOPS 2.7.0 se dodává s **preflight scannerem** v adresáři `upgrade/`. Než vám hlavní pracovní postup upgradu umožní pokračovat, musíte skener kontroly před výstupem spustit alespoň jednou.
 

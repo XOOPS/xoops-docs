@@ -52,7 +52,7 @@ A XOOPS 2.7.0 a [Composer](https://getcomposer.org/) segítségével kezeli PHP 
 * A `composer.dist.json` a kiadással együtt szállított függőségek fő listája.
 * A `composer.json` a helyi másolat, amelyet szükség esetén testre szabhat a fejlesztői környezethez.
 * A `composer.lock` pontos verziókat rögzít, így a telepítések reprodukálhatók.
-* A `vendor/` tartalmazza a telepített könyvtárakat (Smarty 4, PHPMailer, HTMLPurifier, firebase/php-jwt, monológ, symfony/var-dumper, xoops/xmf, QZX0, PHPZ00000067HPXZQ és egyebek).
+* A `vendor/` tartalmazza a telepített könyvtárakat (Smarty 4, PHPMailer, HTMLPurifier, firebase/php-jwt, monológ, symfony/var-dumper, xoops/xmf, xoops/regdom és egyebek).
 
 A XOOPS 2.7.0 friss git klónjához a repo gyökértől kezdve futtassa:
 
@@ -65,6 +65,6 @@ Vegye figyelembe, hogy a repo gyökérben nincs `composer.json` – a projekt `h
 
 A kiadási tarballok előre feltöltött `vendor/`-val kerülnek szállításra, de a git klónok nem feltétlenül. A `vendor/` érintetlen maradjon a fejlesztési telepítéseknél — A XOOPS onnan tölti be függőségeit futás közben.
 
-A [XMF (XOOPS module Framework)](https://github.com/XOOPS/xmf) könyvtárat a 2.7.0-s verzióban Composer-függőségként szállítjuk, így használhatja a `XMF\Request`QZ0,QZXPHHZ0 osztályokat a modul kódjában további telepítés nélkül.
+A [XMF (XOOPS module Framework)](https://github.com/XOOPS/xmf) könyvtárat a 2.7.0-s verzióban Composer-függőségként szállítjuk, így használhatja a `Xmf\Request`, `Xmf\Database\TableLoad` és a kapcsolódó osztályokat a modul kódjában további telepítés nélkül.
 
 ## DebugBar modulA XOOPS 2.7.0 Symfony VarDumper alapú **DebugBar** modult szállít. Hibakereső eszköztárat ad a megjelenített oldalakhoz, amely felfedi a kéréseket, az adatbázisokat és a sablonokat. Telepítse a modulok adminisztrátori területéről a fejlesztési és állomáshelyi webhelyeken. Ne hagyja nyilvános gyártási helyen telepítve, hacsak nem tudja, hogy ezt akarja.
