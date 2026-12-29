@@ -73,10 +73,11 @@ declare(strict_types=1);
 
 require dirname(__DIR__, 2) . '/mainfile.php';
 
-$xoopsOption['template_main'] = 'toolshed_index.tpl';
-require XOOPS_ROOT_PATH . '/header.php';
-require XOOPS_ROOT_PATH . '/footer.php';
+$xoops->header('toolshed_index.tpl');
+$xoops->footer();
 ```
+
+`$xoops` is the front desk of XOOPS, and every page has it. Here it opens the page and sends it. Later in this guide, it also tells you who the visitor is, and hands you the form that somebody has sent.
 
 ```smarty title="templates/toolshed_index.tpl"
 <h2><{$smarty.const._MD_TOOLSHED_TITLE}></h2>
@@ -311,7 +312,7 @@ INSERT INTO toolshed_tools (name, owner_id) VALUES ('Ladder, 10 feet', 1);
 INSERT INTO toolshed_tools (name, owner_id) VALUES ('Wheelbarrow', 1);
 ```
 
-XOOPS puts the prefix of your site in front of the table name. Tell it about the file, at the end of `xoops_version.php`:
+XOOPS puts the table prefix that your site is using in front of the table name. Tell XOOPS about the SQL file and the table name, at the end of `xoops_version.php`:
 
 ```php title="xoops_version.php"
 $modversion['sqlfile']['mysql'] = 'sql/mysql.sql';
@@ -388,29 +389,26 @@ use XoopsModules\Toolshed\Tool;
 require dirname(__DIR__, 2) . '/mainfile.php';
 require __DIR__ . '/autoload.php';
 
-$tools    = new EntityRepository($xoopsDB, Tool::class);
-$memberId = is_object($xoopsUser) ? (int) $xoopsUser->getVar('uid') : 0;
+$tools   = new EntityRepository($xoops->db(), Tool::class);
+$visitor = $xoops->user();
 
 // Somebody pressed a button.
-if (Request::getMethod() === 'POST') {
-    if ($memberId === 0) {
-        redirect_header(XOOPS_URL . '/user.php', 3, _MD_TOOLSHED_SIGN_IN);
-    }
-    if (!$xoopsSecurity->check()) {
-        redirect_header('index.php', 3, _MD_TOOLSHED_TRY_AGAIN);
+if ($xoops->received(message: _MD_TOOLSHED_TRY_AGAIN)) {
+    if (!$visitor->isMember()) {
+        $xoops->redirect(XOOPS_URL . '/user.php', _MD_TOOLSHED_SIGN_IN);
     }
 
     $action = Request::getCmd('action', '', 'POST');
     try {
         $tool = $action === 'offer'
-            ? new Tool(Request::getString('name', '', 'POST'), $memberId)
+            ? new Tool(Request::getString('name', '', 'POST'), $visitor->id())
             : $tools->find(Request::getInt('id', 0, 'POST'));
         if ($tool === null) {
-            redirect_header('index.php', 3, _MD_TOOLSHED_UNKNOWN);
+            $xoops->redirect('index.php', _MD_TOOLSHED_UNKNOWN);
         }
         match ($action) {
-            'borrow'   => $tool->lendTo($memberId, time()),
-            'giveback' => $tool->giveBack($memberId),
+            'borrow'   => $tool->lendTo($visitor->id(), time()),
+            'giveback' => $tool->giveBack($visitor->id()),
             default    => null,
         };
         $tools->saveIfUnchanged($tool);
@@ -420,12 +418,11 @@ if (Request::getMethod() === 'POST') {
     } catch (OptimisticLockException) {
         $message = _MD_TOOLSHED_CHANGED; // Two members pressed the button in the same second.
     }
-    redirect_header('index.php', 2, $message);
+    $xoops->redirect('index.php', $message);
 }
 
 // Everybody sees the list.
-$xoopsOption['template_main'] = 'toolshed_index.tpl';
-require XOOPS_ROOT_PATH . '/header.php';
+$page = $xoops->header('toolshed_index.tpl');
 
 $rows = [];
 foreach ($tools->findAll($tools->query()->orderBy('name')->limit(200)) as $tool) {
@@ -436,24 +433,28 @@ foreach ($tools->findAll($tools->query()->orderBy('name')->limit(200)) as $tool)
         'state'       => $tool->isFree()
             ? _MD_TOOLSHED_FREE
             : sprintf(_MD_TOOLSHED_LENT, XoopsUser::getUnameFromId($tool->borrowerId), formatTimestamp($tool->dueAt, 's')),
-        'canBorrow'   => $memberId > 0 && $tool->isFree() && $tool->ownerId !== $memberId,
-        'canGiveBack' => $memberId > 0 && $tool->borrowerId === $memberId,
+        'canBorrow'   => $visitor->isMember() && $tool->isFree() && $tool->ownerId !== $visitor->id(),
+        'canGiveBack' => $visitor->isMember() && $tool->borrowerId === $visitor->id(),
     ];
 }
-$xoopsTpl->assign(['tools' => $rows, 'isMember' => $memberId > 0]);
+$page->assign(['tools' => $rows, 'isMember' => $visitor->isMember()]);
 
-require XOOPS_ROOT_PATH . '/footer.php';
+$xoops->footer();
 ```
 
 The first half handles a button, the second half shows the list. Look at how a button is handled:
 
-1. **Is it a member?** Guests are sent to the sign-in page.
-2. **Does the form come from this site?** `$xoopsSecurity->check()` compares the hidden token of the form. Without it, another website could press the button in the name of your member.
+1. **Does the form come from this site?** `$xoops->received()` is `false` when nobody has pressed a button. When somebody has, it compares the hidden token of the form. If the token is wrong or too old, the visitor goes back to the list and reads your message. Without this check, another website could press the button in the name of your member.
+2. **Is it a member?** `$xoops->user()` is the visitor. Guests are sent to the sign-in page.
 3. **Do the rules agree?** The page does not check them. It asks the tool, and the tool says no with a reason.
 4. **Was somebody faster?** `saveIfUnchanged()` saves only when the tool is still as it was when we read it. So two members never get the same tool.
-5. **Go back to the list** with `redirect_header()`. So nobody borrows a second time by reloading the page.
+5. **Go back to the list** with `$xoops->redirect()`. So nobody borrows a second time by reloading the page.
 
 The page never says "if the owner is not the borrower" to protect a rule. It does so only to decide which button to show.
+
+:::note[You know XOOPS 2.7?]
+`header.php`, `footer.php`, `$xoopsUser`, `$xoopsSecurity` and `redirect_header()` still work. Use them in a page that must run on XOOPS 2.7, too.
+:::
 
 ```smarty title="templates/toolshed_index.tpl"
 <h2><{$smarty.const._MD_TOOLSHED_TITLE}></h2>
@@ -630,7 +631,7 @@ use XoopsModules\Toolshed\ToolBorrowed;
 $listeners = new ListenerProvider();
 $listeners->addListener(ToolBorrowed::class, new TellTheOwner());
 
-$tools = new EntityRepository($xoopsDB, Tool::class, new EventBus($listeners));
+$tools = new EntityRepository($xoops->db(), Tool::class, new EventBus($listeners));
 ```
 
 Borrow a tool again. Its owner now has a private message.

@@ -7,7 +7,7 @@ A module has parts that need each other. The page needs the repository, the repo
 
 In a restaurant, the waiter does not walk through the kitchen to collect a plate, a steak and the sauce. He orders "number 12". The kitchen knows what belongs to it. A service container is this kitchen: you order by name, and it knows the recipe.
 
-The examples continue the Tool Shed from [Getting Started](../../module-guide/getting-started/). We ran them on XOOPS 4.0 with XCF 1.0.0 Alpha 1 and XMF 2.0.0 Alpha 2.
+The examples continue the Tool Shed from [Getting Started](../../module-guide/getting-started/). We ran them on XOOPS 4.0 with XCF 1.0.0 Alpha 1 and XMF 2.0.0 Alpha 3.
 
 ## The problem
 
@@ -24,7 +24,7 @@ use XoopsModules\Toolshed\ToolBorrowed;
 $listeners = new ListenerProvider();
 $listeners->addListener(ToolBorrowed::class, new TellTheOwner());
 
-$tools = new EntityRepository($xoopsDB, Tool::class, new EventBus($listeners));
+$tools = new EntityRepository($xoops->db(), Tool::class, new EventBus($listeners));
 ```
 
 Add a second listener to one of them and forget the other, and half of your members get no message. Nothing warns you.
@@ -62,7 +62,7 @@ Both entrances now need one line:
 ```php
 use XoopsModules\Toolshed\Shed;
 
-$tools = Shed::tools($xoopsDB);
+$tools = Shed::tools($xoops->db());
 
 echo $tools->count(), " tools in the shed\n";
 ```
@@ -95,7 +95,7 @@ require_once __DIR__ . '/autoload.php';
 $services = Container::create();
 
 // This one exists already.
-$services->set('database', $GLOBALS['xoopsDB']);
+$services->set('database', Xoops::getInstance()->db());
 
 // These are recipes. Nothing is built before somebody asks for it.
 $services->factory('events', static function (): EventBus {

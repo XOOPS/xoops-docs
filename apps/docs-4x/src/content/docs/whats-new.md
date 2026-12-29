@@ -26,6 +26,18 @@ XOOPS 4.0 keeps the core that your modules know and adds four libraries around i
 
 The [architecture page](../architecture/) explains how they work together, and the [diagrams](../architecture/diagrams/) show it.
 
+## Pages that are easier to read
+
+Every page has the object `$xoops`. It opens the page, knows the visitor, receives forms and sends the page:
+
+```php
+$page = $xoops->header('toolshed_index.tpl');
+$page->assign(['name' => $xoops->user()->name()]);
+$xoops->footer();
+```
+
+It comes with XOOPS 2.8, too, so a page can run on both. [Getting Started](../module-guide/getting-started/) shows it in a real module.
+
 ## Standards
 
 The libraries use the standards of the PHP world, so other packages fit in:
@@ -40,7 +52,7 @@ The libraries use the standards of the PHP world, so other packages fit in:
 These parts of the core work as before:
 
 - `XoopsObject` and the handlers, with `Criteria` and `CriteriaCompo`
-- `$xoopsDB`, `$xoopsUser` and `$xoopsTpl`
+- `header.php`, `footer.php`, `$xoopsDB`, `$xoopsUser` and `$xoopsTpl`
 - `$_GET` and `$_POST`, although `Xmf\Request` is the safer way
 - `XoopsObjectTree`, blocks, comments, notifications and permissions
 - preloads, language files and template overrides in themes

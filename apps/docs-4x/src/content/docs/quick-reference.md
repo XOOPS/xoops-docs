@@ -3,7 +3,7 @@ title: "Quick Reference"
 description: "The lines that you look up again and again, on one page"
 ---
 
-One page to keep open beside your editor. Each part links to the guide that explains it. The examples come from the Tool Shed of [Getting Started](../module-guide/getting-started/) and ran on XOOPS 4.0 with XMF 2.0.0 Alpha 2.
+One page to keep open beside your editor. Each part links to the guide that explains it. The examples come from the Tool Shed of [Getting Started](../module-guide/getting-started/) and ran on XOOPS 4.0 with XMF 2.0.0 Alpha 3.
 
 ## Files of a module
 
@@ -35,19 +35,25 @@ use Xmf\Request;
 require dirname(__DIR__, 2) . '/mainfile.php';
 require __DIR__ . '/autoload.php';
 
-$xoopsOption['template_main'] = 'toolshed_index.tpl';
-require XOOPS_ROOT_PATH . '/header.php';
-$xoopsTpl->assign('page', Request::getInt('page', 1, 'GET'));
-require XOOPS_ROOT_PATH . '/footer.php';
+$page = $xoops->header('toolshed_index.tpl');
+$page->assign(['number' => Request::getInt('page', 1, 'GET')]);
+$xoops->footer();
 ```
 
 | You need | Write |
 |---|---|
-| The member, or `null` for a guest | `is_object($xoopsUser) ? $xoopsUser : null` |
-| The number of the member, 0 for a guest | `is_object($xoopsUser) ? (int) $xoopsUser->getVar('uid') : 0` |
+| Is it a member? | `$xoops->user()->isMember()` |
+| The number of the member, 0 for a guest | `$xoops->user()->id()` |
+| The name of the visitor, as plain text | `$xoops->user()->name()` |
+| May the visitor do this? | `$xoops->user()->may('toolshed_offer')` |
+| Does the visitor look after this module? | `$xoops->user()->isAdmin()` |
+| The old object of the member, or `null` | `$xoops->user()->account()` |
 | The name of a member, ready for HTML | `XoopsUser::getUnameFromId($id)` |
+| The database | `$xoops->db()` |
 | A date for the visitor | `formatTimestamp($time, 's')` |
-| A message, then another page | `redirect_header('index.php', 2, $message)` |
+| A message, then another page | `$xoops->redirect('index.php', $message)` |
+
+In a function or a class, where `$xoops` is not at hand, `Xoops::getInstance()` gives you the same object.
 
 [Getting Started, step 4](../module-guide/getting-started/#step-4-the-page)
 
@@ -62,10 +68,12 @@ In the template, inside the form:
 On the page, before you change anything:
 
 ```php
-if (!$xoopsSecurity->check()) {
-    redirect_header('index.php', 3, _MD_TOOLSHED_TRY_AGAIN);
+if ($xoops->received(message: _MD_TOOLSHED_TRY_AGAIN)) {
+    // Somebody sent the form, and it comes from this site.
 }
 ```
+
+When the token is missing or too old, the visitor goes back to `index.php` and reads the message.
 
 ## An object and its table
 
@@ -114,7 +122,7 @@ CREATE TABLE toolshed_tools (
 use Xmf\Repository\EntityRepository;
 use XoopsModules\Toolshed\Tool;
 
-$tools = new EntityRepository($xoopsDB, Tool::class);
+$tools = new EntityRepository($xoops->db(), Tool::class);
 $free  = $tools->query()->where('borrower_id', '=', 0);
 
 echo $tools->find(1)->name, "\n";
@@ -153,7 +161,7 @@ The class throws, the page catches and shows the text. [Getting Started, step 2]
 |---|---|
 | The object | `$this->recordEvent(new ToolBorrowed(...))` |
 | The setup | `$listeners->addListener(ToolBorrowed::class, new TellTheOwner())` |
-| The repository | `new EntityRepository($xoopsDB, Tool::class, new EventBus($listeners))` |
+| The repository | `new EntityRepository($xoops->db(), Tool::class, new EventBus($listeners))` |
 | The core | `public static function eventCoreBehaviorUserDelete(XoopsUser $user)` in `preloads/core.php` |
 
 [Events](../implementation/event-system/)

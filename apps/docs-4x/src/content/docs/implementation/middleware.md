@@ -7,10 +7,10 @@ Many questions have the same answer for every request. Is this visitor signed in
 
 Think of an airport. Before you reach the plane, you pass the ticket check, security and the passport desk. Each of them has one job. Each of them can send you back. And none of them needs to know where you are flying.
 
-The examples continue the Tool Shed from [Getting Started](../../module-guide/getting-started/) and the [Web API](../rest-api/). We ran them on XOOPS 4.0 with XMF 2.0.0 Alpha 2 and XCF 1.0.0 Alpha 1.
+The examples continue the Tool Shed from [Getting Started](../../module-guide/getting-started/) and the [Web API](../rest-api/). We ran them on XOOPS 4.0 with XMF 2.0.0 Alpha 3 and XCF 1.0.0 Alpha 1.
 
 :::note
-The pages that a XOOPS module has today, with `header.php` and `footer.php`, do not pass through middleware by themselves. Only what you send through a pipeline does. Web APIs and small answers for scripts are a good place to start.
+The pages that a XOOPS module has today, with `$xoops->header()` and `$xoops->footer()`, do not pass through middleware by themselves. Only what you send through a pipeline does. Web APIs and small answers for scripts are a good place to start.
 :::
 
 ## Write your own
@@ -157,12 +157,12 @@ All of them are in `Xmf\Http\Middleware`:
 | `ExceptionToResponse` | Turns a surprise into status 500 with a number for the log |
 | `Cors` | Lets the websites that you name read your answers |
 | `ConditionalResponse` | Sends "nothing new" (304) when the browser has the same text already |
-| `CsrfGuard` | Asks for the security token of XOOPS. It needs a small class of yours that implements `CsrfCheckerInterface`. For JSON, `JsonOnly` from the [Web API](../rest-api/#step-2-guards-at-the-counter) guide is simpler |
+| `CsrfGuard` | Asks for the security token of XOOPS. Write `new CsrfGuard(new XoopsCsrfChecker())`. For JSON, `JsonOnly` from the [Web API](../rest-api/#step-2-guards-at-the-counter) guide is simpler |
 | `GuestPageCache` | Keeps whole pages for guests |
 | `GuestFragmentCache` | The same for parts of a page |
 
 :::caution[Before you use a cache for guests]
-Both cache classes tell pages apart by the attributes `uri` and `theme` of the request, and work only when `is_guest` is `true`. Set all three with `with()`. Without `uri`, all your pages would share one place in the cache.
+Both cache classes work only when the attribute `is_guest` of the request is `true`. Set it yourself: `$request->with('is_guest', !$xoops->user()->isMember())`. If visitors can choose a theme, set `theme`, too. Every address and every language has its own place in the cache.
 :::
 
 ## Middleware for everybody: PSR-15

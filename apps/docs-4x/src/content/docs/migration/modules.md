@@ -343,33 +343,28 @@ use XoopsModules\Noticeboard\Notice;
 require dirname(__DIR__, 2) . '/mainfile.php';
 require __DIR__ . '/autoload.php';
 
-$notices  = new EntityRepository($xoopsDB, Notice::class);
-$memberId = is_object($xoopsUser) ? (int) $xoopsUser->getVar('uid') : 0;
+$notices = new EntityRepository($xoops->db(), Notice::class);
+$visitor = $xoops->user();
 
-if ($memberId > 0 && Request::getMethod() === 'POST') {
-    if (!$xoopsSecurity->check()) {
-        redirect_header('index.php', 3, _MD_NOTICEBOARD_TRY_AGAIN);
-    }
-
+if ($visitor->isMember() && $xoops->received(message: _MD_NOTICEBOARD_TRY_AGAIN)) {
     if (Request::getCmd('action', '', 'POST') === 'remove') {
         $notice = $notices->find(Request::getInt('id', 0, 'POST'));
-        if ($notice?->mayBeRemovedBy($memberId)) {
+        if ($notice?->mayBeRemovedBy($visitor->id())) {
             $notices->delete($notice);
         }
-        redirect_header('index.php', 2, _MD_NOTICEBOARD_REMOVED);
+        $xoops->redirect('index.php', _MD_NOTICEBOARD_REMOVED);
     }
 
     try {
-        $notices->save(new Notice($memberId, Request::getString('text', '', 'POST'), time()));
+        $notices->save(new Notice($visitor->id(), Request::getString('text', '', 'POST'), time()));
         $message = _MD_NOTICEBOARD_SAVED;
     } catch (DomainException) {
         $message = _MD_NOTICEBOARD_LENGTH;
     }
-    redirect_header('index.php', 2, $message);
+    $xoops->redirect('index.php', $message);
 }
 
-$xoopsOption['template_main'] = 'noticeboard_index.tpl';
-require XOOPS_ROOT_PATH . '/header.php';
+$page = $xoops->header('noticeboard_index.tpl');
 
 $query = $notices->query()
     ->where('posted', '>=', Notice::oldestVisible(time()))
@@ -380,15 +375,15 @@ foreach ($notices->findAll($query) as $notice) {
         'id'     => $notice->id,
         'text'   => $notice->text,
         'author' => XoopsUser::getUnameFromId($notice->authorId),
-        'mine'   => $notice->mayBeRemovedBy($memberId),
+        'mine'   => $notice->mayBeRemovedBy($visitor->id()),
     ];
 }
-$xoopsTpl->assign(['notices' => $rows, 'isMember' => $memberId > 0]);
+$page->assign(['notices' => $rows, 'isMember' => $visitor->isMember()]);
 
-require XOOPS_ROOT_PATH . '/footer.php';
+$xoops->footer();
 ```
 
-Compare it with the old page. There is no `setVar()`, no `getVar()`, and no rule.
+Compare it with the old page. There is no `setVar()`, no `getVar()`, and no rule. The object `$xoops` opens the page, knows the visitor and receives the form, so the page needs no other global variable.
 
 :::caution[One thing changes in the template]
 `getVar()` returned a text that was ready for HTML. A property gives you the text as it is. So the template has to do it now, and only once:
@@ -416,7 +411,7 @@ require_once dirname(__DIR__) . '/autoload.php';
 
 function b_noticeboard_latest(): array
 {
-    $notices = new EntityRepository($GLOBALS['xoopsDB'], Notice::class);
+    $notices = new EntityRepository(Xoops::getInstance()->db(), Notice::class);
     $query   = $notices->query()
         ->where('posted', '>=', Notice::oldestVisible(time()))
         ->orderBy('posted', 'DESC')

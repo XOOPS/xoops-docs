@@ -7,7 +7,7 @@ A page is for people. A web API is for programs: a phone app, a button that work
 
 Think of the Tool Shed as a shop with two counters. At one counter you see shelves and price tags, at the other a clerk hands parcels to the delivery service. The goods and the house rules are the same. Only the way they are handed over is different.
 
-We use the Tool Shed from [Getting Started](../../module-guide/getting-started/) again. All examples ran on XOOPS 4.0 with XMF 2.0.0 Alpha 2.
+We use the Tool Shed from [Getting Started](../../module-guide/getting-started/) again. All examples ran on XOOPS 4.0 with XMF 2.0.0 Alpha 3.
 
 ## What the shed offers
 
@@ -305,8 +305,8 @@ require __DIR__ . '/autoload.php';
 $listeners = new ListenerProvider();
 $listeners->addListener(ToolBorrowed::class, new TellTheOwner());
 
-$tools    = new EntityRepository($xoopsDB, Tool::class, new EventBus($listeners));
-$memberId = is_object($xoopsUser) ? (int) $xoopsUser->getVar('uid') : 0;
+$tools    = new EntityRepository($xoops->db(), Tool::class, new EventBus($listeners));
+$memberId = $xoops->user()->id();
 
 $pipeline = new Pipeline([
     new SilenceDebugLogger(),
@@ -527,7 +527,7 @@ use XoopsModules\Toolshed\Wish;
 require dirname(__DIR__, 2) . '/mainfile.php';
 require __DIR__ . '/autoload.php';
 
-$memberId = is_object($xoopsUser) ? (int) $xoopsUser->getVar('uid') : 0;
+$memberId = $xoops->user()->id();
 $pipeline = new Pipeline([
     new SilenceDebugLogger(),
     new ExceptionToResponse(static fn(string $id, Throwable $error) => error_log("Tool Shed, error $id: $error")),
@@ -535,7 +535,7 @@ $pipeline = new Pipeline([
     new JsonOnly(),
 ]);
 
-$api     = new WishApi(new EntityRepository($xoopsDB, Wish::class), $pipeline);
+$api     = new WishApi(new EntityRepository($xoops->db(), Wish::class), $pipeline);
 $request = HttpRequest::fromGlobals();
 $hasId   = isset($request->query['id']);
 
