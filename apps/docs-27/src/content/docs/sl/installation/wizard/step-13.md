@@ -5,7 +5,7 @@ Na tej strani so zbrane vaše izbire modulov za namestitev na vaše novo mesto. 
 
 Ko vnesete zahtevane informacije in odpravite morebitne težave, za nadaljevanje izberite gumb »Nadaljuj«.
 
-![XOOPS Namestitev namestitvenih modulov](/XOOPS-docs/2.7/img/installation/installer-13.png)
+![XOOPS Namestitev namestitvenih modulov](/xoops-docs/2.7/img/installation/installer-13.png)
 
 ## Podatki, zbrani v tem koraku
 

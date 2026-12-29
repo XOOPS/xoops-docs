@@ -10,7 +10,7 @@ title: “升级准备”
 
 您的访问者将看到如下内容，而不是错误和损坏的网站：
 
-![Site Closed on Mobile](/XOOPS-docs/2.7/img/installation/mobile-site-closed.png)
+![Site Closed on Mobile](/xoops-docs/2.7/img/installation/mobile-site-closed.png)
 
 ## 备份
 
@@ -26,7 +26,7 @@ title: “升级准备”
 
 熟练地备份和恢复数据库是一项重要的网站管理员技能。您可以使用许多在线资源来了解有关适合您的安装的这些操作的更多信息，例如[http://webcheatsheet.com/sql/mysql_backup_restore.php](http://webcheatsheet.com/sql/mysql_backup_restore.php)
 
-![phpMyAdmin Export](/XOOPS-docs/2.7/img/installation/phpmyadmin-export-01.png)
+![phpMyAdmin Export](/xoops-docs/2.7/img/installation/phpmyadmin-export-01.png)
 
 ## 将新文件复制到站点
 

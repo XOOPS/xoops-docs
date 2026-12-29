@@ -9,13 +9,13 @@ http://example.com/upgrade/
 ```
 To bi moralo prikazati stran, kot je ta:
 
-![XOOPS Zagon nadgradnje](/XOOPS-docs/2.7/img/installation/upgrade-01.png)
+![XOOPS Zagon nadgradnje](/xoops-docs/2.7/img/installation/upgrade-01.png)
 
 Za nadaljevanje izberite gumb »Nadaljuj«.
 
 Vsak "Nadaljuj" napreduje skozi drug popravek. Nadaljujte, dokler niso uporabljeni vsi popravki in se prikaže stran za posodobitev sistemskega modula.
 
-![XOOPS Uporabljeni popravek nadgradnje](/XOOPS-docs/2.7/img/installation/upgrade-05-applied.png)
+![XOOPS Uporabljeni popravek nadgradnje](/xoops-docs/2.7/img/installation/upgrade-05-applied.png)
 
 ## Kaj velja nadgradnja 2.5.11 → 2.7.0
 
@@ -35,4 +35,4 @@ XOOPS prevodi se vzdržujejo na [transifex](https://www.transifex.com/XOOPS/publ
 
 Če ima vaš XOOPS nadgraditelj dodatno jezikovno podporo, lahko spremenite jezik tako, da izberete ikono jezika v zgornjih menijih in izberete drug jezik.
 
-![XOOPS Jezik nadgradnje](/XOOPS-docs/2.7/img/installation/upgrade-02-change-language.png)
+![XOOPS Jezik nadgradnje](/xoops-docs/2.7/img/installation/upgrade-02-change-language.png)

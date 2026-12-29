@@ -5,7 +5,7 @@ Ta stran zbira vašo izbiro začetne teme za vaše novo spletno mesto. Teme nadz
 
 Ko vnesete zahtevane informacije in odpravite morebitne težave, za nadaljevanje izberite gumb »Nadaljuj«.
 
-![XOOPS Namestitveni program Izberite temo](/XOOPS-docs/2.7/img/installation/installer-12.png)
+![XOOPS Namestitveni program Izberite temo](/xoops-docs/2.7/img/installation/installer-12.png)
 
 ## Podatki, zbrani v tem koraku
 

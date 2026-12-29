@@ -10,7 +10,7 @@ title: “表创建”
 
 _数据库表创建_部分显示已创建的数据库表。
 
-![XOOPS Installer Table Creation](/XOOPS-docs/2.7/img/installation/installer-08.png)
+![XOOPS Installer Table Creation](/xoops-docs/2.7/img/installation/installer-08.png)
 
 ## 错误
 

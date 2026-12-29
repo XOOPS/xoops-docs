@@ -8,7 +8,7 @@ title: “附录 5：提高 XOOPS 安装的安全性”
 
 捆绑的`protector`模区块是XOOPS防火墙。如果您在初始向导期间没有安装它，请立即从管理→模区块屏幕安装它。
 
-![](/XOOPS-docs/2.7/img/installation/img_73.jpg)
+![](/xoops-docs/2.7/img/installation/img_73.jpg)
 
 打开 Protector 的管理面板并查看它显示的警告。旧版 PHP 指令（例如 `register_globals`）不再存在（PHP 8.2+ 已删除它们），因此您将不会再看到这些警告。当前的警告通常与目录权限、会话设置和信任-path配置有关。
 

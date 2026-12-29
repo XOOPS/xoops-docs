@@ -9,4 +9,4 @@ XOOPS prevodi se vzdržujejo na [transifex](https://www.transifex.com/XOOPS/publ
 
 Za nadaljevanje izberite gumb »Nadaljuj«.
 
-![XOOPS Jezik namestitvenega programa](/XOOPS-docs/2.7/img/installation/installer-01.png)
+![XOOPS Jezik namestitvenega programa](/xoops-docs/2.7/img/installation/installer-01.png)

@@ -5,4 +5,4 @@ _Dobrodošli v čarovniku za namestitev XOOPS_ na kratko pokriva zahteve za XOOP
 
 Po pregledu izberite gumb »Nadaljuj« za nadaljevanje.
 
-![XOOPS Predstavitev namestitvenega programa](/XOOPS-docs/2.7/img/installation/installer-02.png)
+![XOOPS Predstavitev namestitvenega programa](/xoops-docs/2.7/img/installation/installer-02.png)

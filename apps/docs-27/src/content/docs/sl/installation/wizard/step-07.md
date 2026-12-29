@@ -9,7 +9,7 @@ Ko pregledate in odpravite morebitne težave, za nadaljevanje izberite gumb »Na
 
 Razdelek _Shranjevanje konfiguracije sistema_ prikazuje informacije, ki so bile shranjene. Nastavitve se shranijo v eno od dveh datotek. Ena datoteka je _mainfile.php_ v spletnem korenu. Drugi je _data/secure.php_ v imeniku _xoops_data_.
 
-![XOOPS Namestitveni program Shrani konfiguracijo](/XOOPS-docs/2.7/img/installation/installer-07.png)
+![XOOPS Namestitveni program Shrani konfiguracijo](/xoops-docs/2.7/img/installation/installer-07.png)
 
 Obe datoteki sta ustvarjeni iz datotek predlog, dobavljenih z XOOPS 2.7.0:
 
@@ -27,7 +27,7 @@ Poleg poti in URL, ki ste jih vnesli, `mainfile.php` zdaj vključuje več konsta
 
 Če XOOPS zazna napake pri pisanju konfiguracijskih datotek, bo prikazal sporočila, ki podrobno opisujejo, kaj je narobe.
 
-![XOOPS Napake pri shranjevanju namestitvenega programa](/XOOPS-docs/2.7/img/installation/installer-07-errors.png)
+![XOOPS Napake pri shranjevanju namestitvenega programa](/xoops-docs/2.7/img/installation/installer-07-errors.png)
 
 V mnogih primerih je privzeta namestitev sistema, izpeljanega iz Debiana, z uporabo mod_php v Apache vir napak. Večina ponudnikov gostovanja ima konfiguracije, ki nimajo teh težav.
 

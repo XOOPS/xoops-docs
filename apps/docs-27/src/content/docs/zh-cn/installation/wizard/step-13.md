@@ -6,7 +6,7 @@ title: “模区块安装”
 
 输入所需信息并更正任何问题后，选择“继续”按钮继续。
 
-![XOOPS Installer Modules Installation](/XOOPS-docs/2.7/img/installation/installer-13.png)
+![XOOPS Installer Modules Installation](/xoops-docs/2.7/img/installation/installer-13.png)
 
 ## 本步骤收集的数据
 

@@ -107,7 +107,7 @@ Privzete nastavitve so običajno v redu, zato preprosto izberite »Izvozna metod
 
 Za prenos varnostne kopije baze podatkov uporabite gumb _Go_.
 
-![Izvoz zbirke podatkov s phpMyAdmin](/XOOPS-docs/2.7/img/installation/phpmyadmin-export-01.png)
+![Izvoz zbirke podatkov s phpMyAdmin](/xoops-docs/2.7/img/installation/phpmyadmin-export-01.png)
 
 Če imate v svoji zbirki podatkov tabele, ki niso iz XOOPS ali njenih modulov in naj bi jih NOT premaknili, izberite »Izvozna metoda« _Po meri_ in izberite samo XOOPS povezane tabele v vaši bazi podatkov. (Ti se začnejo s "predpono", ki ste jo določili med namestitvijo. Predpono baze podatkov lahko poiščete v datoteki `xoops_data/data/secure.php`.)
 
@@ -121,11 +121,11 @@ Posodobite vse http povezave do virov na vašem spletnem mestu v vaši bazi poda
 
 Sledite navodilom v datoteki README.md za prenos in začasno namestitev tega pripomočka na vaše spletno mesto. Prej smo spremenili definicijo XOOPS_URL. Ko zaženete to orodje, želite prvotno definicijo XOOPS_URL zamenjati z novo definicijo, tj. zamenjati [http://localhost/XOOPS](http://localhost/XOOPS) z [https://example.com](https://example.com)
 
-![Uporaba Iskanje in zamenjava DB](/XOOPS-docs/2.7/img/installation/srdb-01.png)
+![Uporaba Iskanje in zamenjava DB](/xoops-docs/2.7/img/installation/srdb-01.png)
 
 Vnesite svoj stari in novi URL in izberite možnost suhega zagona. Preglejte spremembe in če je vse videti dobro, izberite možnost izvajanja v živo. Ta korak bo zajel konfiguracijske elemente in povezave znotraj vaše vsebine, ki se nanašajo na vaše spletno mesto URL.
 
-![Pregled sprememb v SRDB](/XOOPS-docs/2.7/img/installation/srdb-02.png)
+![Pregled sprememb v SRDB](/xoops-docs/2.7/img/installation/srdb-02.png)
 
 Ponovite postopek z uporabo vaših starih in novih vrednosti za XOOPS_ROOT_PATH.
 

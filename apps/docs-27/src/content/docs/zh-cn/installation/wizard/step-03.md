@@ -10,4 +10,4 @@ _推荐扩展_部分指示 XOOPS 或 XOOPS 模区块可用来提供附加功能�
 
 检查后，选择“继续”按钮继续。
 
-![XOOPS Installer Configuration Check](/XOOPS-docs/2.7/img/installation/installer-03.png)
+![XOOPS Installer Configuration Check](/xoops-docs/2.7/img/installation/installer-03.png)

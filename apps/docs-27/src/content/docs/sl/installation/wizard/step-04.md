@@ -5,7 +5,7 @@ Ta stran zbira informacije o datotečnem sistemu in spletnem naslovu, ki XOOPS p
 
 Ko pregledate in odpravite morebitne težave, za nadaljevanje izberite gumb »Nadaljuj«.
 
-![XOOPS Nastavitve poti namestitvenega programa](/XOOPS-docs/2.7/img/installation/installer-04-02.png)
+![XOOPS Nastavitve poti namestitvenega programa](/xoops-docs/2.7/img/installation/installer-04-02.png)
 
 ## Podatki, zbrani v tem koraku
 
@@ -37,10 +37,10 @@ Domena za nastavitev piškotkov. Lahko je prazno, celoten gostitelj iz URL (www.
 
 Če katere od vnesenih poti ni mogoče najti, se izpiše napaka. Preden nadaljujete, odpravite vse težave.
 
-![XOOPS Napaka namestitvene poti](/XOOPS-docs/2.7/img/installation/installer-04-01.png)
+![XOOPS Napaka namestitvene poti](/xoops-docs/2.7/img/installation/installer-04-01.png)
 
 ## Pomoč
 
 Med postopkom namestitve si lahko ogledate razširjene opise. Izbira ikone "reševalni pas" v zgornjem kotu strani preklopi prikaz razširjenih opisov.
 
-![XOOPS Pomoč za nastavitve namestitvene poti](/XOOPS-docs/2.7/img/installation/installer-04-03.png)
+![XOOPS Pomoč za nastavitve namestitvene poti](/xoops-docs/2.7/img/installation/installer-04-03.png)

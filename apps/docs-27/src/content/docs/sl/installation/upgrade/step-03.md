@@ -16,11 +16,11 @@ Glejte tudi razdelek Smarty 4 v [Posebne teme](../../special-topics/).## Težave
 
 XOOPS Nadgradnja bo morda morala pisati v datoteke, ki so bile prej nastavljene samo za branje. Če je temu tako, boste videli takšno sporočilo:
 
-![XOOPS Upgrade Make Writable Error](/XOOPS-docs/2.7/img/installation/upgrade-03-make-writable.png)
+![XOOPS Upgrade Make Writable Error](/xoops-docs/2.7/img/installation/upgrade-03-make-writable.png)
 
 Rešitev je, da spremenite dovoljenja. Dovoljenja lahko spremenite z uporabo FTP, če nimate bolj neposrednega dostopa. Tukaj je primer uporabe FileZilla:
 
-![FileZilla spremeni dovoljenje](/XOOPS-docs/2.7/img/installation/upgrade-04-change-permissions.png)
+![FileZilla spremeni dovoljenje](/xoops-docs/2.7/img/installation/upgrade-04-change-permissions.png)
 
 ## Izhod za odpravljanje napak
 

@@ -9,7 +9,7 @@ To uporabnikom prepreči, da bi med nadgradnjo naleteli na pokvarjeno spletno me
 
 Namesto napak in pokvarjenega mesta bodo vaši obiskovalci videli nekaj takega:
 
-![Stran zaprta na mobilni napravi](/XOOPS-docs/2.7/img/installation/mobile-site-closed.png)
+![Stran zaprta na mobilni napravi](/xoops-docs/2.7/img/installation/mobile-site-closed.png)
 
 ## Varnostna kopija
 
@@ -23,7 +23,7 @@ Varnostno kopijo datotek lahko naredite z FTP, tako da kopirate vse datoteke na 
 
 Za izdelavo varnostne kopije podatkovne baze lahko uporabite vgrajene funkcije v razdelku XOOPS administracije _Vzdrževanje_. Uporabite lahko tudi funkcije _Export_ v _phpMyAdmin_, če so na voljo. Če imate dostop do ukazne lupine, lahko uporabite ukaz _mysql_ za izpis baze podatkov.Tekoče znanje varnostnega kopiranja in _obnavljanja_ baze podatkov je pomembna veščina spletnega skrbnika. Obstaja veliko spletnih virov, ki jih lahko uporabite, če želite izvedeti več o teh postopkih glede na vašo namestitev, na primer [http://webcheatsheet.com/sql/mysql_backup_restore.php](http://webcheatsheet.com/sql/mysql_backup_restore.php)
 
-![phpMyAdmin izvoz](/XOOPS-docs/2.7/img/installation/phpmyadmin-export-01.png)
+![phpMyAdmin izvoz](/xoops-docs/2.7/img/installation/phpmyadmin-export-01.png)
 
 ## Kopiraj nove datoteke na spletno mesto
 

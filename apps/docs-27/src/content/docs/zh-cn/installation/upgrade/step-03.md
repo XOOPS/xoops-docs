@@ -19,11 +19,11 @@ title: “故障排除”
 
 XOOPS升级可能需要写入之前已读取-only的文件。如果是这种情况，您将看到如下消息：
 
-![XOOPS Upgrade Make Writable Error](/XOOPS-docs/2.7/img/installation/upgrade-03-make-writable.png)
+![XOOPS Upgrade Make Writable Error](/xoops-docs/2.7/img/installation/upgrade-03-make-writable.png)
 
 解决方案是更改权限。如果您没有更直接的访问权限，可以使用FTP更改权限。以下是使用 FileZilla 的示例：
 
-![FileZilla Change Permission](/XOOPS-docs/2.7/img/installation/upgrade-04-change-permissions.png)
+![FileZilla Change Permission](/xoops-docs/2.7/img/installation/upgrade-04-change-permissions.png)
 
 ## 调试输出
 

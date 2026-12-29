@@ -5,7 +5,7 @@ Na tej strani so zbrani podatki o bazi podatkov, ki jo bo uporabljal XOOPS.
 
 Ko vnesete zahtevane informacije in odpravite morebitne težave, za nadaljevanje izberite gumb »Nadaljuj«.
 
-![XOOPS Konfiguracija zbirke podatkov namestitvenega programa](/XOOPS-docs/2.7/img/installation/installer-06.png)
+![XOOPS Konfiguracija zbirke podatkov namestitvenega programa](/xoops-docs/2.7/img/installation/installer-06.png)
 
 ## Podatki, zbrani v tem koraku
 

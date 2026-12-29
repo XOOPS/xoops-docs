@@ -9,7 +9,7 @@ Morda boste želeli uporabiti te začetne nastavitve, da omejite, kaj bo javno v
 
 Ko vnesete zahtevane informacije in odpravite morebitne težave, za nadaljevanje izberite gumb »Nadaljuj«.
 
-![XOOPS Konfiguracija mesta namestitvenega programa](/XOOPS-docs/2.7/img/installation/installer-11.png)
+![XOOPS Konfiguracija mesta namestitvenega programa](/xoops-docs/2.7/img/installation/installer-11.png)
 
 ## Podatki, zbrani v tem koraku
 

@@ -62,7 +62,7 @@ rsync -av --exclude='uploads/' --exclude='xoops_data/' \
 ### 5.更新模区块
 
 XOOPS 2.7 模区块必须兼容 PHP 8.2。
-检查[Module Ecosystem](/XOOPS-docs/2.7/module-guide/introduction/)以获取更新版本。
+检查[Module Ecosystem](/xoops-docs/2.7/module-guide/introduction/)以获取更新版本。
 
 在管理 → 模区块中，针对每个已安装的模区块单击“**更新**”。
 

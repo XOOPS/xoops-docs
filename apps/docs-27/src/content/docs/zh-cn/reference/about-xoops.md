@@ -2,7 +2,7 @@
 title: “关于XOOPSCMS”
 ---
 
-![](/XOOPS-docs/2.7/img/installation/logoXOOPS.jpg)
+![](/xoops-docs/2.7/img/installation/logoXOOPS.jpg)
 
 ## 关于XOOPS CMS
 

@@ -5,7 +5,7 @@ title: "Po nadgradnji"
 
 Po uporabi vseh potrebnih popravkov bo izbira _Nadaljuj_ nastavila vse za posodobitev **sistemskega** modula. To je zelo pomemben korak in je potreben za pravilno dokončanje nadgradnje.
 
-![XOOPS Posodobi sistemski modul](/XOOPS-docs/2.7/img/installation/upgrade-06-update-system-module.png)
+![XOOPS Posodobi sistemski modul](/xoops-docs/2.7/img/installation/upgrade-06-update-system-module.png)
 
 Izberite _Posodobi_, da izvedete posodobitev sistemskega modula.
 
@@ -13,7 +13,7 @@ Izberite _Posodobi_, da izvedete posodobitev sistemskega modula.
 
 XOOPS je dobavljen s tremi izbirnimi moduli - pm (zasebna sporočila,) profil (uporabniški profil) in zaščitnik (zaščitnik). Naredite posodobitev katerega koli od teh modulov, ki so nameščeni.
 
-![XOOPS Posodobi druge module](/XOOPS-docs/2.7/img/installation/upgrade-07-update-modules.png)
+![XOOPS Posodobi druge module](/xoops-docs/2.7/img/installation/upgrade-07-update-modules.png)
 
 ## Posodobite druge module
 

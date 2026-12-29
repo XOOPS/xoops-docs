@@ -6,4 +6,4 @@ title: “清理”
 
 您可以使用FTP客户端（例如FileZilla）来删除该目录。
 
-![Cleaning Up After Installation](/XOOPS-docs/2.7/img/installation/filezilla-04-cleanup.png)
+![Cleaning Up After Installation](/xoops-docs/2.7/img/installation/filezilla-04-cleanup.png)
