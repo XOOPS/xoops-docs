@@ -23,12 +23,12 @@ Your content, your members and your settings stay.
 2. Update to the latest XOOPS 2.5.11, and update your modules.
 3. Switch to PHP 8.2 or newer. The latest XOOPS 2.5.11 runs on it, so you find modules that are too old **before** the upgrade.
 4. Click through your site and look at the error log.
-5. Write down your modules and their versions.
+5. Write down your modules and their versions, and every file of XOOPS that you have changed yourself, for example in a theme that came with it. The upgrade replaces these files. A theme with a name of its own is safe.
 
 ## The upgrade
 
 1. Turn your site off for visitors: System > Preferences > General Settings. Make your backup now.
-2. Download the latest version from the [releases of XOOPS](https://github.com/XOOPS/xoops/releases).
+2. Download the latest XOOPS **2.7** from the [releases of XOOPS](https://github.com/XOOPS/xoops/releases). A beta version is not for a live site.
 3. Copy the content of `htdocs` over your site, but not the folder `install`. If you have moved `xoops_lib` and `xoops_data`, copy these two to their places. Your `mainfile.php` stays.
 4. Copy the folder `upgrade` to your site.
 5. Open `/upgrade/preflight.php` in the browser. It checks the templates of your themes and modules, and it can repair many of them. See [Preflight Check](../../installation/upgrade/preflight/).
