@@ -60,6 +60,8 @@ final readonly class ToolList
 }
 ```
 
+To try it, print it as plain text:
+
 ```php
 use XoopsModules\Toolshed\ToolList;
 
@@ -175,7 +177,7 @@ echo $tool->name, ' is lent.';
 
 ```text
 [CommandBus] Dispatching: XoopsModules\Toolshed\BorrowTool
-[CommandBus] Completed: XoopsModules\Toolshed\BorrowTool (39.92ms)
+[CommandBus] Completed: XoopsModules\Toolshed\BorrowTool (114.02ms)
 Hedge trimmer is lent.
 ```
 
