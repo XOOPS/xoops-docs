@@ -786,4 +786,4 @@ $db->commit();  // or $db->rollback();
 
 ---
 
-*Viz také: [XOOPS Zdrojový kód](https://github.com/XOOPS/XOOPSCore27/tree/master/htdocs/class/database)*
+*Viz také: [XOOPS Zdrojový kód](https://github.com/XOOPS/xoops/tree/2.7.x/htdocs/class/database)*

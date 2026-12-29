@@ -13,7 +13,7 @@ További információkat a [Tools of the Trade](../tools/tools.md) fejezetben ta
 
 ## Git és virtuális gazdagépek
 
-A legtöbb fejlesztő szeretne naprakészen tartani az aktuális forrásokat, és hozzájárulni a változtatásokhoz az upstream [XOOPS/XOOPSCore27 adattárhoz a GitHubon](https://github.com/XOOPS/XOOPSCore27). Ez azt jelenti, hogy a kiadási archívum letöltése helyett érdemes [fork](https://help.github.com/articles/fork-a-repo/) a XOOPS másolatát használni, és a **git** használatával [klónozni](https://help.github.com/categories/bootcamp/) azt a tárolót a fejlesztői dobozba.
+A legtöbb fejlesztő szeretne naprakészen tartani az aktuális forrásokat, és hozzájárulni a változtatásokhoz az upstream [XOOPS/xoops adattárhoz a GitHubon](https://github.com/XOOPS/xoops). Ez azt jelenti, hogy a kiadási archívum letöltése helyett érdemes [fork](https://help.github.com/articles/fork-a-repo/) a XOOPS másolatát használni, és a **git** használatával [klónozni](https://help.github.com/categories/bootcamp/) azt a tárolót a fejlesztői dobozba.
 
 Mivel a lerakatnak sajátos szerkezete van, ahelyett, hogy a _htdocs_ könyvtárból a webszerverre _másolna_ fájlokat, jobb, ha a webszervert a helyileg klónozott lerakaton belüli htdocs mappába irányítja. Ennek elérése érdekében általában létrehozunk egy új _Virtual Host_ vagy _vhost_-t, amely a git által vezérelt forráskódunkra mutat.
 
@@ -28,8 +28,8 @@ Ezzel beállíthat egy VirtualHost bejegyzést, amely közvetlenül a (még mind
 ```text
 <VirtualHost *:80>
     ServerName xoops.localhost
-    DocumentRoot "c:/users/username/documents/github/xoopscore27/htdocs"
-    <Directory  "c:/users/username/documents/github/xoopscore27/htdocs/">
+    DocumentRoot "c:/users/username/documents/github/xoops/htdocs"
+    <Directory  "c:/users/username/documents/github/xoops/htdocs/">
         Options +Indexes +Includes +FollowSymLinks +MultiViews
         AllowOverride All
         Require local

@@ -6,8 +6,8 @@ Walaupun pemasangan sebenar XOOPS untuk kegunaan pembangunan adalah serupa denga
 text
 <VirtualHost *:80>
     ServerName XOOPS.localhost
-    DocumentRoot "c:/users/username/documents/github/xoopscore27/htdocs"
-    <Directory  "c:/users/username/documents/github/xoopscore27/htdocs/">
+    DocumentRoot "c:/users/username/documents/github/xoops/htdocs"
+    <Directory  "c:/users/username/documents/github/xoops/htdocs/">
         Options +Indexes +Includes +FollowSymLinks +MultiViews
         AllowOverride All
         Require local

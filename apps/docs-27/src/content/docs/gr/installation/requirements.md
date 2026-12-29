@@ -16,7 +16,7 @@ title: "Απαιτήσεις"
 
 ## # MySQL
 
-MySQL server 5.7 or higher (MySQL Server 8.4 or higher is strongly recommended.) MySQL 9.0 is also supported. MariaDB is a backward compatible, binary drop-in replacement of MySQL, and also works fine with XOOPS.
+MySQL server 5.7.8 or higher (MySQL Server 8.4 or higher is strongly recommended.) MySQL 9.0 is also supported. MariaDB 10.6+ is a backward compatible, binary drop-in replacement of MySQL, and also works fine with XOOPS.
 
 ## # Διακομιστής Ιστού
 

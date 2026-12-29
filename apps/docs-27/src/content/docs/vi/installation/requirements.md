@@ -15,7 +15,7 @@ Mọi phiên bản PHP &gt;= 8.2.0 (Khuyến nghị sử dụng PHP 8.4 trở l�
 
 ### MySQL
 
-Máy chủ MySQL 5.7 trở lên (Khuyến nghị sử dụng MySQL Máy chủ 8.4 trở lên.) MySQL 9.0 cũng được hỗ trợ. MariaDB là phiên bản thay thế nhị phân, tương thích ngược của MySQL và cũng hoạt động tốt với XOOPS.
+Máy chủ MySQL 5.7.8 trở lên (Khuyến nghị sử dụng MySQL Máy chủ 8.4 trở lên.) MySQL 9.0 cũng được hỗ trợ. MariaDB 10.6+ là phiên bản thay thế nhị phân, tương thích ngược của MySQL và cũng hoạt động tốt với XOOPS.
 
 ### Máy chủ web
 

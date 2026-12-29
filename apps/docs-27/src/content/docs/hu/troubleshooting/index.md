@@ -370,7 +370,7 @@ diff -r /path/to/xoops /path/to/fresh-xoops
 ## 📚 Külső források
 
 - [XOOPS fórumok](https://xoops.org/modules/newbb/)
-- [GitHub-problémák](https://github.com/XOOPS/XOOPSCore27/issues)
+- [GitHub-problémák](https://github.com/XOOPS/xoops/issues)
 - [PHP hibahivatkozás](https://www.php.net/manual/en/errorfunc.constants.php)
 
 ---

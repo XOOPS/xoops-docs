@@ -44,11 +44,11 @@ XOOPS je projekt s otevřeným zdrojovým kódem, kterému se daří díky pří
 ```bash
 # Fork the repository on GitHub
 # Then clone your fork
-git clone https://github.com/YOUR_USERNAME/XOOPSCore27.git
-cd XOOPSCore27
+git clone https://github.com/YOUR_USERNAME/xoops.git
+cd xoops
 
 # Add upstream remote
-git remote add upstream https://github.com/XOOPS/XOOPSCore27.git
+git remote add upstream https://github.com/XOOPS/xoops.git
 
 # Install dependencies
 composer install
@@ -352,8 +352,8 @@ Přispěvatelé jsou uznáváni prostřednictvím:
 
 ## 📚 Zdroje
 
-- [Úložiště GitHub](https://github.com/XOOPS/XOOPSCore27)
-- [Sledování problémů](https://github.com/XOOPS/XOOPSCore27/issues)
+- [Úložiště GitHub](https://github.com/XOOPS/xoops)
+- [Sledování problémů](https://github.com/XOOPS/xoops/issues)
 – [Fóra XOOPS](https://xoops.org/modules/newbb/)
 - [Discord Community](https://discord.gg/xoops)
 

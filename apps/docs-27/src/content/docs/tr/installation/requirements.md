@@ -15,7 +15,7 @@ Herhangi bir PHP sürümü >= 8.2.0 (PHP 8.4 veya üzeri şiddetle tavsiye edili
 
 ### MySQL
 
-MySQL sunucu 5.7 veya üstü (MySQL Sunucu 8.4 veya üstü şiddetle tavsiye edilir.) MySQL 9.0 da desteklenir. MariaDB, MySQL'nin geriye dönük olarak uyumlu, ikili bir değiştirmesidir ve XOOPS ile de sorunsuz çalışır.
+MySQL sunucu 5.7.8 veya üstü (MySQL Sunucu 8.4 veya üstü şiddetle tavsiye edilir.) MySQL 9.0 da desteklenir. MariaDB 10.6+, MySQL'nin geriye dönük olarak uyumlu, ikili bir değiştirmesidir ve XOOPS ile de sorunsuz çalışır.
 
 ### Web sunucusu
 

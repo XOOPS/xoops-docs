@@ -59,9 +59,9 @@ Na primer, če premikate spletno mesto iz lokalnega računalnika v komercialno s
 
 | Ime | Stara vrednost v glavni datoteki.php | New Value in mainfile.php |
 | :--- | :--- | :--- |
-| XOOPS_ROOT_PATH | c:/wamp/xoopscore27/htdocs | /home8/example/public_html |
-| XOOPS_PATH | c:/wamp/xoopscore27/htdocs/xoops_lib | /home8/example/private/xoops_lib |
-| XOOPS_VAR_PATH | c:/wamp/xoopscore27/htdocs/xoops_data | /home8/example/private/xoops_data |
+| XOOPS_ROOT_PATH | c:/wamp/xoops/htdocs | /home8/example/public_html |
+| XOOPS_PATH | c:/wamp/xoops/htdocs/xoops_lib | /home8/example/private/xoops_lib |
+| XOOPS_VAR_PATH | c:/wamp/xoops/htdocs/xoops_data | /home8/example/private/xoops_data |
 | XOOPS_URL | http://localhost/XOOPS | https://example.com |
 | XOOPS_COOKIE_DOMAIN | lokalni gostitelj | example.com |
 

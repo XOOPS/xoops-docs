@@ -24,7 +24,7 @@ Než začnete přispívat, ujistěte se, že máte:
 
 ### Na webovém rozhraní GitHub
 
-1. Přejděte do úložiště (např. `XOOPS/XOOPSCore27`)
+1. Přejděte do úložiště (např. `XOOPS/xoops`)
 2. Klikněte na tlačítko **Fork** v pravém horním rohu
 3. Vyberte, kde se má větvit (váš osobní účet)
 4. Počkejte, až se vidlice dokončí
@@ -42,18 +42,18 @@ Než začnete přispívat, ujistěte se, že máte:
 
 ```bash
 # Clone your fork (replace YOUR_USERNAME)
-git clone https://github.com/YOUR_USERNAME/XOOPSCore27.git
-cd XOOPSCore27
+git clone https://github.com/YOUR_USERNAME/xoops.git
+cd xoops
 
 # Add upstream remote to track original repository
-git remote add upstream https://github.com/XOOPS/XOOPSCore27.git
+git remote add upstream https://github.com/XOOPS/xoops.git
 
 # Verify remotes are set correctly
 git remote -v
-# origin    https://github.com/YOUR_USERNAME/XOOPSCore27.git (fetch)
-# origin    https://github.com/YOUR_USERNAME/XOOPSCore27.git (push)
-# upstream  https://github.com/XOOPS/XOOPSCore27.git (fetch)
-# upstream  https://github.com/XOOPS/XOOPSCore27.git (nofetch)
+# origin    https://github.com/YOUR_USERNAME/xoops.git (fetch)
+# origin    https://github.com/YOUR_USERNAME/xoops.git (push)
+# upstream  https://github.com/XOOPS/xoops.git (fetch)
+# upstream  https://github.com/XOOPS/xoops.git (nofetch)
 ```
 
 ---

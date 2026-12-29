@@ -58,8 +58,8 @@ Systém motivů umožňuje administrátorům i uživatelům měnit vzhled celéh
 
 Chcete-li vidět, co se chystá, podívejte se prosím na naše úložiště GitHub:
 
-- [XOOPS 2.7.x Core](https://github.com/XOOPS/XOOPSCore27)
-- [Vydání XOOPS 2.7.x](https://github.com/XOOPS/XOOPSCore27/releases)
+- [XOOPS 2.7.x Core](https://github.com/XOOPS/xoops)
+- [Vydání XOOPS 2.7.x](https://github.com/XOOPS/xoops/releases)
 - [Moduly XOOPS](https://github.com/XOOPSModules25x) — moduly spravované komunitou. Organizace se z historických důvodů jmenuje `XOOPSModules25x`; je to kanonický domov pro moduly používané se XOOPS 2.5.xa XOOPS 2.7.x. Motivy 2.7.0 dodávané v `XOOPSCore27` (`xswatch4`, `xswatch5`) výslovně doporučují moduly z této organizace.
 - [Dokumentace XOOPS](https://github.com/XOOPSDocs)
 - [XOOPS Motivy](https://github.com/XOOPSThemes)

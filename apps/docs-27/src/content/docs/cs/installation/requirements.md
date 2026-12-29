@@ -16,7 +16,7 @@ Jakákoli verze PHP > 8.2.0 (důrazně se doporučuje PHP 8.4 nebo vyšší)
 
 ### MySQL
 
-Server MySQL 5.7 nebo vyšší (důrazně se doporučuje server MySQL 8.4 nebo vyšší.) MySQL 9.0 je také podporován. MariaDB je zpětně kompatibilní, binární drop-in náhrada MySQL a také funguje dobře se XOOPS.
+Server MySQL 5.7.8 nebo vyšší (důrazně se doporučuje server MySQL 8.4 nebo vyšší.) MySQL 9.0 je také podporován. MariaDB 10.6+ je zpětně kompatibilní, binární drop-in náhrada MySQL a také funguje dobře se XOOPS.
 
 ### Webový server
 

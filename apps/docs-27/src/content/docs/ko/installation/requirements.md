@@ -16,7 +16,7 @@ title: "요구사항"
 
 ### MySQL
 
-MySQL 서버 5.7 이상(MySQL Server 8.4 이상 권장) MySQL 9.0도 지원됩니다. MariaDB는 이전 버전과 호환되는 MySQL의 바이너리 드롭인 대체품이며 XOOPS에서도 잘 작동합니다.
+MySQL 서버 5.7.8 이상(MySQL Server 8.4 이상 권장) MySQL 9.0도 지원됩니다. MariaDB 10.6+는 이전 버전과 호환되는 MySQL의 바이너리 드롭인 대체품이며 XOOPS에서도 잘 작동합니다.
 
 ### 웹 서버
 

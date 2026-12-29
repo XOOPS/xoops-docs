@@ -15,7 +15,7 @@ Elke PHP-versie &gt;= 8.2.0 (PHP 8.4 of hoger wordt sterk aanbevolen)
 
 ### MySQL
 
-MySQL server 5.7 of hoger (MySQL Server 8.4 of hoger wordt sterk aanbevolen.) MySQL 9.0 wordt ook ondersteund. MariaDB is een achterwaarts compatibele, binaire drop-in vervanging van MySQL en werkt ook prima met XOOPS.
+MySQL server 5.7.8 of hoger (MySQL Server 8.4 of hoger wordt sterk aanbevolen.) MySQL 9.0 wordt ook ondersteund. MariaDB 10.6+ is een achterwaarts compatibele, binaire drop-in vervanging van MySQL en werkt ook prima met XOOPS.
 
 ### Webserver
 

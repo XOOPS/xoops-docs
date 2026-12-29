@@ -58,8 +58,8 @@ XOOPS 完全支持多字节语言，包括日语、简体中文、繁体中文�
 
 要了解即将发生的事情，请查看我们的 GitHub 存储库：
 
-- [XOOPS 2.7.x Core](https://github.com/XOOPS/XOOPSCore27)
-- [XOOPS 2.7.x Releases](https://github.com/XOOPS/XOOPSCore27/releases)
+- [XOOPS 2.7.x Core](https://github.com/XOOPS/xoops)
+- [XOOPS 2.7.x Releases](https://github.com/XOOPS/xoops/releases)
 - [XOOPS Modules](https://github.com/XOOPSModules25x) — 社区-maintained模区块。由于历史原因，该组织被命名为`XOOPSModules25x`；它是与 XOOPS 2.5.x 和 XOOPS 2.7.x 一起使用的模区块的规范主页。 `XOOPSCore27`（`xswatch4`、`xswatch5`）中发布的 2.7.0 主题明确推荐来自该组织的模区块。
 - [XOOPS Documentation](https://github.com/XOOPSDocs)
 - [XOOPS Themes](https://github.com/XOOPSThemes)

@@ -351,8 +351,8 @@ A közreműködők elismerése:
 
 ## 📚 Resources
 
-- [GitHub Repository](https://github.com/XOOPS/XOOPSCore27)
-- [Problémakövető](https://github.com/XOOPS/XOOPSCore27/issues)
+- [GitHub Repository](https://github.com/XOOPS/xoops)
+- [Problémakövető](https://github.com/XOOPS/xoops/issues)
 - [XOOPS fórumok](https://xoops.org/modules/newbb/)
 - [Discord Community](https://discord.gg/xoops)
 

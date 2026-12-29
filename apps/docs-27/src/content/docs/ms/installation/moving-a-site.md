@@ -15,9 +15,9 @@ Ia boleh menjadi teknik yang sangat berguna untuk membuat prototaip tapak XOOPS 
 | XOOPS_URL |  |  |
 | XOOPS_COOKIE_DOMAIN |  |  |Buka _mainfile.php_ dalam editor anda. Tukar nilai untuk takrifan yang ditunjukkan dalam carta di atas daripada nilai lama, kepada nilai yang sesuai untuk tapak baharu.Simpan nota nilai lama dan baharu, kerana kita perlu membuat perubahan serupa di tempat lain dalam beberapa langkah kemudian.Sebagai contoh, jika anda memindahkan tapak daripada PC tempatan anda kepada perkhidmatan pengehosan komersial, nilai anda mungkin kelihatan seperti ini:| Nama | Nilai Lama dalam mainfile.php | Nilai Baharu dalam mainfile.php |
 | :--- | :--- | :--- |
-| XOOPS_ROOT_PATH | c:/wamp/xoopscore27/htdocs | /home8/example/public_html |
-| XOOPS_PATH | c:/wamp/xoopscore27/htdocs/xoops_lib | /home8/example/private/xoops_lib |
-| XOOPS_VAR_PATH | c:/wamp/xoopscore27/htdocs/xoops_data | /home8/example/private/xoops_data |
+| XOOPS_ROOT_PATH | c:/wamp/xoops/htdocs | /home8/example/public_html |
+| XOOPS_PATH | c:/wamp/xoops/htdocs/xoops_lib | /home8/example/private/xoops_lib |
+| XOOPS_VAR_PATH | c:/wamp/xoops/htdocs/xoops_data | /home8/example/private/xoops_data |
 | XOOPS_URL | http://localhost/XOOPS | https://example.com |
 | XOOPS_COOKIE_DOMAIN | localhost | example.com |Selepas anda menukar _mainfile.php_, simpannya.Ada kemungkinan bahawa beberapa fail lain mungkin mengandungi rujukan berkod keras ke URL atau laluan anda. Ini lebih berkemungkinan dalam tema dan menu tersuai, tetapi dengan editor anda, anda boleh mencari merentas semua fail, hanya untuk memastikan.Dalam editor anda, lakukan carian merentas fail dalam salinan anda, cari nilai XOOPS_URL lama dan gantikannya dengan nilai baharu.Lakukan perkara yang sama untuk nilai XOOPS_ROOT_PATH lama, menggantikan semua kejadian dengan nilai baharu.Simpan nota anda, kerana kami perlu menggunakannya semula kemudian semasa kami memindahkan pangkalan data.#### data/secure.php| Nama | Nilai Lama dalam data/secure.php | Nilai Baharu dalam data/secure.php |
 | :--- | :--- | :--- |

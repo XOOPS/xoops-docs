@@ -23,7 +23,7 @@ Mielőtt elkezdené a hozzájárulást, győződjön meg arról, hogy rendelkezi
 
 ### A GitHub webes felületén
 
-1. Navigáljon a tárhoz (pl. `XOOPS/XOOPSCore27`)
+1. Navigáljon a tárhoz (pl. `XOOPS/xoops`)
 2. Kattintson a **Villa** gombra a jobb felső sarokban
 3. Válassza ki az elágazás helyét (személyes fiókja)
 4. Várja meg, amíg a villa befejeződik

@@ -24,7 +24,7 @@ description: “为XOOPS项目做出贡献的步骤-by-step指南”
 
 ### 在 GitHub Web 界面上
 
-1. 导航到存储库（例如，`XOOPS/XOOPSCore27`）
+1. 导航到存储库（例如，`XOOPS/xoops`）
 2. 单击顶部-right角的 **Fork** 按钮
 3. 选择分叉位置（您的个人账户）
 4.等待fork完成

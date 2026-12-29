@@ -14,11 +14,11 @@ description: Spusťte XOOPS 2.7 za méně než 5 minut.
 
 ## Stáhnout
 
-Stáhněte si nejnovější verzi z [GitHub Releases](https://github.com/XOOPS/XOOPSCore27/releases).
+Stáhněte si nejnovější verzi z [GitHub Releases](https://github.com/XOOPS/xoops/releases).
 
 ```bash
 # Or clone directly
-git clone https://github.com/XOOPS/XOOPSCore27.git mysite
+git clone https://github.com/XOOPS/xoops.git mysite
 cd mysite
 ```
 

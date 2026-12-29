@@ -16,7 +16,7 @@ Enhver PHP version &gt;= 8.2.0 (PHP 8.4 eller nyere anbefales kraftigt)
 
 ### MySQL
 
-MySQL server 5.7 eller højere (MySQL Server 8.4 eller højere anbefales kraftigt). MySQL 9.0 understøttes også. MariaDB er en bagudkompatibel, binær drop-in-erstatning af MySQL og fungerer også fint med XOOPS.
+MySQL server 5.7.8 eller højere (MySQL Server 8.4 eller højere anbefales kraftigt). MySQL 9.0 understøttes også. MariaDB 10.6+ er en bagudkompatibel, binær drop-in-erstatning af MySQL og fungerer også fint med XOOPS.
 
 ### Webserver
 

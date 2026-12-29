@@ -57,8 +57,8 @@ A témarendszer lehetővé teszi az adminisztrátorok és a felhasználók szám
 
 Ha látni szeretné, mi jön, kérjük, tekintse meg GitHub-tárhelyeinket:
 
-- [XOOPS 2.7.x mag](https://github.com/XOOPS/XOOPSCore27)
-- [XOOPS 2.7.x kiadások](https://github.com/XOOPS/XOOPSCore27/releases)
+- [XOOPS 2.7.x mag](https://github.com/XOOPS/xoops)
+- [XOOPS 2.7.x kiadások](https://github.com/XOOPS/xoops/releases)
 - [XOOPS modulok](https://github.com/XOOPSmodules25x) – közösség által karbantartott modulok. A szervezet neve `XOOPSmodules25x` történelmi okokból; ez a kanonikus otthona a XOOPS 2.5.x és a XOOPS 2.7.x modulokhoz. A `XOOPSCore27`-ban szállított 2.7.0-s témák (`xswatch4`, `xswatch5`) kifejezetten ajánlanak modulokat ebből a szervezetből.
 - [XOOPS dokumentáció](https://github.com/XOOPSDocs)
 - [XOOPS témák](https://github.com/XOOPSThemes)

@@ -12,7 +12,7 @@ description: "Hogyan jelenthet hatékonyan hibákat, funkciókéréseket és egy
 
 **Mindig először keressen:**
 
-1. Nyissa meg a [GitHub Issues] oldalt (https://github.com/XOOPS/XOOPSCore27/issues)
+1. Nyissa meg a [GitHub Issues] oldalt (https://github.com/XOOPS/xoops/issues)
 2. Keressen a problémájához kapcsolódó kulcsszavakra
 3. Ellenőrizze a lezárt problémákat – lehet, hogy már megoldódott
 4. Tekintse meg a lehívási kérelmeket – lehet, hogy folyamatban van

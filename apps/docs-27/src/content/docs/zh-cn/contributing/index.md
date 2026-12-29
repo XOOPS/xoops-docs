@@ -352,8 +352,8 @@ What other options were evaluated?
 
 ## 📚 资源
 
-- [GitHub Repository](https://github.com/XOOPS/XOOPSCore27)
-- [Issue Tracker](https://github.com/XOOPS/XOOPSCore27/issues)
+- [GitHub Repository](https://github.com/XOOPS/xoops)
+- [Issue Tracker](https://github.com/XOOPS/xoops/issues)
 - [XOOPS Forums](https://XOOPS.org/modules/newbb/)
 - [Discord Community](https://discord.gg/XOOPS)
 
