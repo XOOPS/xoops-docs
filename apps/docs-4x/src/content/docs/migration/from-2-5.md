@@ -21,7 +21,7 @@ XOOPS 2.5 gets security fixes until May 15, 2027. That is enough time to do this
 
 ## Before every trip
 
-- [ ] **Write down your modules and their versions**, and look for new ones.
+- [ ] **Write down your modules with their versions, your PHP version, and every file of XOOPS that you have changed yourself.** An update replaces such files. A theme with a name of its own is safe.
 - [ ] **Try it on a copy** of your site first. This also shows you that you can restore a backup.
 - [ ] **Turn the site off** for visitors: System > Preferences > General Settings.
 - [ ] **Then make a fresh backup** of all files **and** of the database. Stop cron jobs first, and ask other administrators to wait: they can still sign in while the site is off, and what they write now would be missing in the backup.
@@ -32,7 +32,7 @@ When the trip is done and everything works, turn the site on again.
 
 1. Copy the files of the latest XOOPS 2.5.11 over your site, but not the folder `install`, and copy the folder `upgrade` to it. If you have moved `xoops_lib` and `xoops_data` to another place, copy the new ones there. This version runs on PHP 7.4 to 8.5, so it is the bridge between the old and the new world.
 2. Look up your PHP version in the menu of your hosting company. If it is older than 7.4, switch to 7.4 **now**, before you open the site again. A very old XOOPS does not run on PHP 7.4, and the new one does not run on less.
-3. Open `/upgrade/preflight.php` in the browser. It checks the templates of your themes and modules, because their engine is new, too. Repair what it reports. Then search your own templates for `<{php}>` as well: this tag no longer works, and the check of 2.5.11 does not report it. After that, open `/upgrade/` and follow the wizard.
+3. Open `/upgrade/preflight.php` in the browser. It checks the templates of your themes and modules, because their engine is new, too. Repair what it reports. Then search your own templates for `<{php}>` as well: this tag no longer works, and the check of 2.5.11 does not report it. If you use a template set of your own (System > Templates), look there, too, because the check reads only files. After that, open `/upgrade/` and follow the wizard.
 4. Update your modules.
 5. Switch to PHP 8.2 or newer, best to 8.4. Most hosting companies have a menu for this, and you can switch back.
 6. Click through your site, and look at the error log.
