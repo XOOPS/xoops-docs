@@ -47,7 +47,7 @@ define('XOOPS_DEBUG', 0);  // Set to 1 for debugging
 | `XOOPS_DB_USER` | ชื่อผู้ใช้ฐานข้อมูล | `xoops_user` |
 | `XOOPS_DB_PASS` | รหัสผ่านฐานข้อมูล | [รหัสผ่านที่ปลอดภัย] |
 | `XOOPS_DB_NAME` | ชื่อฐานข้อมูล | `xoops_db` |
-| `XOOPS_DB_PREFIX` | คำนำหน้าชื่อตาราง | `xoops_` (อนุญาตหลาย XOOPS ในหนึ่ง DB¤) |
+| `XOOPS_DB_PREFIX` | คำนำหน้าชื่อตาราง | `xoops_` (อนุญาตหลาย XOOPS ในหนึ่ง DB) |
 | `XOOPS_ROOT_PATH` | เส้นทางระบบไฟล์ฟิสิคัล | `/var/www/html/xoops` |
 | `XOOPS_URL` | เข้าถึงเว็บได้ URL | `http://your-domain.com` |
 | `XOOPS_TRUST_PATH` | เส้นทางที่เชื่อถือได้ (นอกรูทเว็บ) | `/var/www/xoops_var` |

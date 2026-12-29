@@ -7,7 +7,7 @@ XOOPS 2.7.0 yalnızca İngilizce dil dosyalarıyla birlikte gelir. Diğer diller
 
 - **GitHub** — topluluk çevirileri, [XOOPS organizasyonu](https://github.com/XOOPS) altında ve bireysel katkıda bulunanların hesaplarında ayrı depolar olarak giderek daha fazla yayınlanmaktadır. Güncel paketler için GitHub'ta `xoops-language-<your-language>`'yi arayın veya XOOPS organizasyonuna göz atın.
 - **Yerel XOOPS destek siteleri** — birçok bölgesel XOOPS topluluğu çevirileri kendi sitelerinde yayınlar. [https://xoops.org](https://xoops.org) adresini ziyaret edin ve yerel topluluklara olan bağlantıları takip edin.
-- **module çevirileri** — bireysel topluluk modüllerinin çevirileri genellikle ¤PH000003 GitHub organizasyonunda modülün yanında bulunur (addaki `25x` tarihidir; buradaki modules hem XOOPS 2.5.x hem de 2.7.x için korunur).
+- **module çevirileri** — bireysel topluluk modüllerinin çevirileri genellikle PH000003 GitHub organizasyonunda modülün yanında bulunur (addaki `25x` tarihidir; buradaki modules hem XOOPS 2.5.x hem de 2.7.x için korunur).
 
 Diliniz için bir çeviri zaten mevcutsa, dil dizinlerini XOOPS kurulumunuza bırakın (aşağıdaki "Çeviri nasıl kurulur" bölümüne bakın).
 
@@ -60,7 +60,7 @@ XOOPS 2.7.0, dil dosyalarını onları tüketen kodun yanında tutar. Tam bir ç
 
 Eğer tamamlanmış bir çeviriyi dizin ağacı olarak aldıysanız:
 
-1. Her `<language>/` dizinini, XOOPS kurulumunuzda eşleşen `language/english/` üst dizinine kopyalayın. Örneğin, `language/spanish/`'yi ¤PH000007'ye, `install/language/spanish/`'yi `htdocs/install/language/`'ye vb. kopyalayın.
+1. Her `<language>/` dizinini, XOOPS kurulumunuzda eşleşen `language/english/` üst dizinine kopyalayın. Örneğin, `language/spanish/`'yi PH000007'ye, `install/language/spanish/`'yi `htdocs/install/language/`'ye vb. kopyalayın.
 2. Dosya sahipliğinin ve izinlerinin web sunucusu tarafından okunabildiğinden emin olun.
 3. Yükleme sırasında yeni dili seçin (sihirbaz mevcut diller için `htdocs/language/`'yi tarar) veya mevcut bir sitede **Yönetim → Sistem → Tercihler → Genel Ayarlar** bölümünde dili değiştirin.
 

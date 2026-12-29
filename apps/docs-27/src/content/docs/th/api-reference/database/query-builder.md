@@ -191,7 +191,7 @@ QueryBuilder::table('users')
 ```
 ### WhereIn / WhereNotIn
 
-วิธีการที่สะดวกสำหรับ IN/¤NOT IN
+วิธีการที่สะดวกสำหรับ IN/NOT IN
 ```php
 public function whereIn(string $column, array $values): self
 public function whereNotIn(string $column, array $values): self
@@ -731,7 +731,7 @@ echo 'Average order value: $' . number_format($avgOrderValue, 2);
 
 1. **ใช้การสืบค้นแบบกำหนดพารามิเตอร์** - QueryBuilder จัดการการรวมพารามิเตอร์โดยอัตโนมัติ
 2. **Chain Methods** - ใช้ประโยชน์จากอินเทอร์เฟซที่คล่องแคล่วสำหรับโค้ดที่อ่านได้
-3. **ทดสอบ SQL เอาต์พุต** - ใช้ `toSql()`¤ เพื่อยืนยันคำค้นหาที่สร้างขึ้น
+3. **ทดสอบ SQL เอาต์พุต** - ใช้ `toSql()` เพื่อยืนยันคำค้นหาที่สร้างขึ้น
 4. **ใช้ดัชนี** - ตรวจสอบให้แน่ใจว่าคอลัมน์ที่มีการสืบค้นบ่อยได้รับการจัดทำดัชนีแล้ว
 5. **จำกัดผลลัพธ์** - ใช้ `limit()` สำหรับชุดข้อมูลขนาดใหญ่เสมอ
 6. **ใช้ Aggregates** - ให้ฐานข้อมูลทำการนับ/สรุปแทน PHP
@@ -747,4 +747,4 @@ echo 'Average order value: $' . number_format($avgOrderValue, 2);
 
 ---
 
-*ดูเพิ่มเติมที่: [¤XOOPS ฐานข้อมูล API](https://github.com/XOOPS/xoops/tree/2.7.x/htdocs/class)*
+*ดูเพิ่มเติมที่: [XOOPS ฐานข้อมูล API](https://github.com/XOOPS/xoops/tree/2.7.x/htdocs/class)*

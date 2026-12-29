@@ -507,7 +507,7 @@ Kök düzeyindeki İngilizce dosyalar düzeltildikten sonra aşağıdakilerde e�
 - `de/SUMMARY.md`
 - `fr/SUMMARY.md`
 
-`en/` ağacının da incelenmesi gerekiyor çünkü ayrı bir README ve varlık seti içeriyor, ancak yalnızca kısmi bir ¤PH000208 ağacı var gibi görünüyor.
+`en/` ağacının da incelenmesi gerekiyor çünkü ayrı bir README ve varlık seti içeriyor, ancak yalnızca kısmi bir PH000208 ağacı var gibi görünüyor.
 
 ## 15. Öncelik Sırası
 

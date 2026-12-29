@@ -149,7 +149,7 @@ $fileUrl = $helper->uploadUrl('documents/manual.pdf');
 $uploadDir = $helper->uploadPath('');
 $filePath = $helper->uploadPath('images/photo.jpg');
 ```
-### เปลี่ยนเส้นทาง($url, $time, $message¤)
+### เปลี่ยนเส้นทาง($url, $time, $message)
 
 เปลี่ยนเส้นทางภายในโมดูลไปยังโมดูลสัมพันธ์ URL
 ```php

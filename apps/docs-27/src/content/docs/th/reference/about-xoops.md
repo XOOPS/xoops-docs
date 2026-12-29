@@ -59,6 +59,6 @@ XOOPS รองรับภาษาหลายไบต์อย่างส�
 
 - [XOOPS 2.7.x หลัก](https://github.com/XOOPS/xoops)
 - [XOOPS 2.7.x รุ่น](https://github.com/XOOPS/xoops/releases)
-- [XOOPS Modules](https://github.com/XoopsModules25x¤) — โมดูลที่ชุมชนดูแลรักษา องค์กรนี้มีชื่อว่า `XoopsModules25x` ด้วยเหตุผลทางประวัติศาสตร์ มันเป็นหน้าหลักสำหรับโมดูลที่ใช้กับทั้ง XOOPS 2.5.x และ XOOPS 2.7.x ธีม 2.7.0 ที่จัดส่งใน `XoopsCore27` (`xswatch4`, `xswatch5`) แนะนำโมดูลจากองค์กรนี้อย่างชัดเจน
+- [XOOPS Modules](https://github.com/XoopsModules25x) — โมดูลที่ชุมชนดูแลรักษา องค์กรนี้มีชื่อว่า `XoopsModules25x` ด้วยเหตุผลทางประวัติศาสตร์ มันเป็นหน้าหลักสำหรับโมดูลที่ใช้กับทั้ง XOOPS 2.5.x และ XOOPS 2.7.x ธีม 2.7.0 ที่จัดส่งใน `XoopsCore27` (`xswatch4`, `xswatch5`) แนะนำโมดูลจากองค์กรนี้อย่างชัดเจน
 - [XOOPS เอกสาร](https://github.com/XoopsDocs)
 - [XOOPS ธีม](https://github.com/XoopsThemes)

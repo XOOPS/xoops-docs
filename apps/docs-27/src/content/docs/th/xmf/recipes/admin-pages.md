@@ -132,7 +132,7 @@ $aboutAdmin->displayNavigation('about.php');
 \Xmf\Module\Admin::setPaypal('6XYZRW5DR3VTJ');
 $aboutAdmin->displayAbout(false);
 ```
-> **หมายเหตุ:** ในเวอร์ชัน XOOPS ในอนาคต ข้อมูล PayPal จะถูกตั้งค่าเป็น xoops_version.php การเรียก `setPaypal()`¤ ช่วยให้มั่นใจว่าเข้ากันได้กับเวอร์ชันปัจจุบัน ในขณะที่ไม่มีผลกระทบกับเวอร์ชันที่ใหม่กว่า
+> **หมายเหตุ:** ในเวอร์ชัน XOOPS ในอนาคต ข้อมูล PayPal จะถูกตั้งค่าเป็น xoops_version.php การเรียก `setPaypal()` ช่วยให้มั่นใจว่าเข้ากันได้กับเวอร์ชันปัจจุบัน ในขณะที่ไม่มีผลกระทบกับเวอร์ชันที่ใหม่กว่า
 
 ## การนำทาง
 

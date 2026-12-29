@@ -78,7 +78,7 @@ git push origin feature/my-feature
 
 ### PHP มาตรฐาน
 
-XOOPS เป็นไปตามมาตรฐานการเข้ารหัส PSR-1, PSR-4 และ PSR¤-12
+XOOPS เป็นไปตามมาตรฐานการเข้ารหัส PSR-1, PSR-4 และ PSR-12
 ```php
 <?php
 

@@ -5,7 +5,7 @@ XOOPS 2.7.0, 2.5.x serisinin önemli bir güncellemesidir. Yüklemeden veya yük
 
 ## PHP 8,2 yeni minimumdur
 
-XOOPS 2.7.0, **¤PH0000444¤ 8.2 veya daha yenisini** gerektirir. PHP 7.x ve önceki sürümler artık desteklenmemektedir. PHP 8.4 veya üzeri şiddetle tavsiye edilir.
+XOOPS 2.7.0, **PH0000444 8.2 veya daha yenisini** gerektirir. PHP 7.x ve önceki sürümler artık desteklenmemektedir. PHP 8.4 veya üzeri şiddetle tavsiye edilir.
 
 **Eylem:** Başlamadan önce barındırıcınızın PHP 8.2+ teklifini doğrulayın. Bkz. [Gereksinimler](installation/requirements.md).
 
