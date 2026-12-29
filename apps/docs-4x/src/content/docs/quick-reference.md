@@ -134,7 +134,7 @@ bool(false)
 | Save only when nobody was faster | `$tools->saveIfUnchanged($tool)`, throws `OptimisticLockException` |
 | Delete | `$tools->delete($tool)` |
 | One of several | `$tools->findOne($query)` |
-| 20 at a time, the second page | `->orderBy('name')->limit(20)->offset(20)` |
+| 20 at a time, the second page | `->orderBy('name')->orderBy('id')->limit(20)->offset(20)` |
 | All or nothing | `$tools->transaction(fn() => ...)` |
 
 ## A rule that says no
