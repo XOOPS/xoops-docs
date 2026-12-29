@@ -6,6 +6,14 @@ export default defineConfig({
 	site: 'https://xoops.github.io',
 	base: '/xoops-docs/4.x',
 
+	// Pages that are one page now
+	redirects: {
+		'/psr-standards/psr-4': '/xoops-docs/4.x/psr-standards/',
+		'/psr-standards/psr-7': '/xoops-docs/4.x/psr-standards/',
+		'/psr-standards/psr-11': '/xoops-docs/4.x/psr-standards/',
+		'/psr-standards/psr-15': '/xoops-docs/4.x/psr-standards/',
+	},
+
 	integrations: [
 		starlight({
 			title: 'XOOPS 4.x Docs',
@@ -64,18 +72,7 @@ export default defineConfig({
 					items: [
 						{ slug: 'architecture' },
 						{ slug: 'architecture/diagrams' },
-					],
-				},
-
-				// ── PSR Standards ────────────────────────────────────────────
-				{
-					label: 'PSR Standards',
-					items: [
 						{ slug: 'psr-standards' },
-						{ slug: 'psr-standards/psr-4' },
-						{ slug: 'psr-standards/psr-7' },
-						{ slug: 'psr-standards/psr-11' },
-						{ slug: 'psr-standards/psr-15' },
 					],
 				},
 
