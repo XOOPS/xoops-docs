@@ -33,7 +33,7 @@ title: "การย้ายไซต์"
 
 ### `xoops_lib` และการพึ่งพาผู้แต่ง
 
-XOOPS 2.7.0 จัดการการพึ่งพา PHP ผ่านนักแต่งเพลง ภายใน `xoops_lib/` ไดเรกทอรี `xoops_lib/vendor/`¤ มีไลบรารีบุคคลที่สามที่ XOOPS ต้องการในขณะรันไทม์ (Smarty 4, PHPMailer, HTMLPurifier ฯลฯ) เมื่อย้ายไซต์ คุณต้องคัดลอกแผนผัง `xoops_lib/` ทั้งหมด — รวมถึง `vendor/` — ไปยังโฮสต์ใหม่ อย่าพยายามสร้าง `vendor/` ใหม่บนโฮสต์เป้าหมาย เว้นแต่คุณจะเป็นนักพัฒนาที่ได้ปรับแต่ง `composer.json` และมี Composer พร้อมใช้งานบนเป้าหมาย
+XOOPS 2.7.0 จัดการการพึ่งพา PHP ผ่านนักแต่งเพลง ภายใน `xoops_lib/` ไดเรกทอรี `xoops_lib/vendor/` มีไลบรารีบุคคลที่สามที่ XOOPS ต้องการในขณะรันไทม์ (Smarty 4, PHPMailer, HTMLPurifier ฯลฯ) เมื่อย้ายไซต์ คุณต้องคัดลอกแผนผัง `xoops_lib/` ทั้งหมด — รวมถึง `vendor/` — ไปยังโฮสต์ใหม่ อย่าพยายามสร้าง `vendor/` ใหม่บนโฮสต์เป้าหมาย เว้นแต่คุณจะเป็นนักพัฒนาที่ได้ปรับแต่ง `composer.json` และมี Composer พร้อมใช้งานบนเป้าหมาย
 
 ## ตั้งค่าสภาพแวดล้อมใหม่
 
@@ -43,7 +43,7 @@ XOOPS 2.7.0 จัดการการพึ่งพา PHP ผ่านนั
 
 การย้ายไซต์ให้ประสบความสำเร็จนั้นเกี่ยวข้องกับการเปลี่ยนการอ้างอิงไปยังชื่อไฟล์และพาธ, URL, พารามิเตอร์ฐานข้อมูล และข้อมูลรับรองการเข้าถึง
 
-สองไฟล์ `mainfile.php` ในเว็บรูทของไซต์ของคุณ และ `data/secure.php`¤ ในไดเรกทอรี _xoops_data_ ของไซต์ของคุณ (เปลี่ยนชื่อและ/หรือย้ายตำแหน่ง) จะเป็นตัวกำหนดพารามิเตอร์พื้นฐานของไซต์ของคุณ เช่น URL ซึ่งอยู่ในระบบไฟล์โฮสต์ และวิธีเชื่อมต่อกับฐานข้อมูล
+สองไฟล์ `mainfile.php` ในเว็บรูทของไซต์ของคุณ และ `data/secure.php` ในไดเรกทอรี _xoops_data_ ของไซต์ของคุณ (เปลี่ยนชื่อและ/หรือย้ายตำแหน่ง) จะเป็นตัวกำหนดพารามิเตอร์พื้นฐานของไซต์ของคุณ เช่น URL ซึ่งอยู่ในระบบไฟล์โฮสต์ และวิธีเชื่อมต่อกับฐานข้อมูล
 
 คุณจะต้องรู้ว่าค่าใดอยู่ในระบบเก่า และค่าใดบ้างในระบบใหม่
 
@@ -63,9 +63,9 @@ XOOPS 2.7.0 จัดการการพึ่งพา PHP ผ่านนั
 
 | ชื่อ | ค่าเดิมใน mainfile.php | ค่าใหม่ใน mainfile.php |
 | :--- | :--- | :--- |
-| XOOPS_ROOT_PATH | c:/wamp/xoopscore27/htdocs | /home8/example/public_html |
-| XOOPS_PATH | c:/wamp/xoopscore27/htdocs/xoops_lib | /home8/example/private/xoops_lib |
-| XOOPS_VAR_PATH | c:/wamp/xoopscore27/htdocs/xoops_data | /home8/example/private/xoops_data |
+| XOOPS_ROOT_PATH | c:/wamp/xoops/htdocs | /home8/example/public_html |
+| XOOPS_PATH | c:/wamp/xoops/htdocs/xoops_lib | /home8/example/private/xoops_lib |
+| XOOPS_VAR_PATH | c:/wamp/xoops/htdocs/xoops_data | /home8/example/private/xoops_data |
 | XOOPS_URL | http://localhost/xoops | https://example.com |
 | XOOPS_COOKIE_DOMAIN | โลคอลโฮสต์ | example.com |
 
@@ -121,13 +121,13 @@ XOOPS 2.7.0 จัดการการพึ่งพา PHP ผ่านนั
 
 ### กู้คืนฐานข้อมูลไปยังเซิร์ฟเวอร์ใหม่
 
-บนโฮสต์ใหม่ของคุณ ให้ใช้ฐานข้อมูลใหม่ของคุณ กู้คืนฐานข้อมูลโดยใช้ [tools](../tools/tools.md¤) เช่น แท็บ _Import_ ใน _phpMyAdmin_ (หรือ _bigdump_ หากจำเป็น)
+บนโฮสต์ใหม่ของคุณ ให้ใช้ฐานข้อมูลใหม่ของคุณ กู้คืนฐานข้อมูลโดยใช้ [tools](../tools/tools.md) เช่น แท็บ _Import_ ใน _phpMyAdmin_ (หรือ _bigdump_ หากจำเป็น)
 
 ### อัปเดต URL และเส้นทางในฐานข้อมูล
 
 อัปเดตลิงก์ http ใด ๆ ไปยังทรัพยากรบนเว็บไซต์ของคุณในฐานข้อมูลของคุณ ซึ่งอาจต้องใช้ความพยายามอย่างมาก และมี [เครื่องมือ](../tools/tools.md) ที่ทำให้การดำเนินการนี้ง่ายขึ้นการเชื่อมต่อถึงกัน/มีผลิตภัณฑ์ชื่อ Search-Replace-DB ซึ่งสามารถช่วยได้ในเรื่องนี้ มันมาพร้อมกับการรับรู้ถึงสภาพแวดล้อม Wordpress และ Drupal ในตัว อย่างที่เคยเป็น เครื่องมือนี้มีประโยชน์มาก แต่จะดียิ่งขึ้นไปอีกเมื่อทราบถึง XOOPS ของคุณ คุณสามารถค้นหาเวอร์ชันที่ทราบ XOOPS ได้ที่ [https://github.com/geekwright/srdb](https://github.com/geekwright/srdb)
 
-ทำตามคำแนะนำในไฟล์ README.md เพื่อดาวน์โหลดและติดตั้งยูทิลิตี้นี้บนไซต์ของคุณชั่วคราว ก่อนหน้านี้ เราได้เปลี่ยนการกำหนด XOOPS_URL เมื่อคุณเรียกใช้เครื่องมือนี้ คุณต้องการแทนที่คำจำกัดความ XOOPS_URL ดั้งเดิมด้วยคำจำกัดความใหม่ นั่นคือแทนที่ [http://localhost/xoops](http://localhost/xoops) ด้วย [https://example.com](https://example.com¤)
+ทำตามคำแนะนำในไฟล์ README.md เพื่อดาวน์โหลดและติดตั้งยูทิลิตี้นี้บนไซต์ของคุณชั่วคราว ก่อนหน้านี้ เราได้เปลี่ยนการกำหนด XOOPS_URL เมื่อคุณเรียกใช้เครื่องมือนี้ คุณต้องการแทนที่คำจำกัดความ XOOPS_URL ดั้งเดิมด้วยคำจำกัดความใหม่ นั่นคือแทนที่ [http://localhost/xoops](http://localhost/xoops) ด้วย [https://example.com](https://example.com)
 
 ![การใช้การค้นหาและแทนที่ DB](/xoops-docs/2.7/img/installation/srdb-01.png)
 

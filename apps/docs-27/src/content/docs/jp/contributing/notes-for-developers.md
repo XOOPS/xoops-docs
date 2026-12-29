@@ -14,7 +14,7 @@ XOOPSの通常インストールと同様ですが、開発者用システムを
 
 ## Gitとバーチャルホスト
 
-ほとんどの開発者は現在のソースを最新に保ち、変更をアップストリーム[XOOPSのXoopsCore27リポジトリ](https://github.com/XOOPS/XoopsCore27)にコントリビュートしたいと考えています。つまり、リリースアーカイブをダウンロードするのではなく、XOOPSを[フォーク](https://help.github.com/articles/fork-a-repo/)し、**git**を使用してそのリポジトリを開発用ボックスに[クローン](https://help.github.com/categories/bootcamp/)することが必要です。
+ほとんどの開発者は現在のソースを最新に保ち、変更をアップストリーム[XOOPSのXOOPS/xoopsリポジトリ](https://github.com/XOOPS/xoops)にコントリビュートしたいと考えています。つまり、リリースアーカイブをダウンロードするのではなく、XOOPSを[フォーク](https://help.github.com/articles/fork-a-repo/)し、**git**を使用してそのリポジトリを開発用ボックスに[クローン](https://help.github.com/categories/bootcamp/)することが必要です。
 
 リポジトリは特定の構造を持っているため、_htdocs_ディレクトリからWebサーバーにファイルを_コピー_するのではなく、ローカルにクローンされたリポジトリ内のhtdocsフォルダをWebサーバーに指すほうがよいです。これを実行するには、通常、新しい_仮想ホスト_または_vhost_を作成し、git制御下のソースコードを指します。
 
@@ -29,8 +29,8 @@ XOOPSの通常インストールと同様ですが、開発者用システムを
 ```text
 <VirtualHost *:80>
     ServerName xoops.localhost
-    DocumentRoot "c:/users/username/documents/github/xoopscore27/htdocs"
-    <Directory  "c:/users/username/documents/github/xoopscore27/htdocs/">
+    DocumentRoot "c:/users/username/documents/github/xoops/htdocs"
+    <Directory  "c:/users/username/documents/github/xoops/htdocs/">
         Options +Indexes +Includes +FollowSymLinks +MultiViews
         AllowOverride All
         Require local

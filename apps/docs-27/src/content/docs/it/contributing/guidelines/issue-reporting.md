@@ -13,7 +13,7 @@ description: "Come segnalare bug, richieste di funzionalità e altri problemi in
 
 **Cerca sempre prima:**
 
-1. Vai a [GitHub Issues](https://github.com/XOOPS/XoopsCore27/issues)
+1. Vai a [GitHub Issues](https://github.com/XOOPS/xoops/issues)
 2. Cerca per parole chiave correlate al tuo problema
 3. Controlla problemi chiusi - potrebbero essere già risolti
 4. Guarda pull request - potrebbero essere in corso

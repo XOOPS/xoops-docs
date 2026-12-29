@@ -657,4 +657,4 @@ Mẫu:
 
 ---
 
-*Xem thêm: [Tài liệu Smarty](https://www.smarty.net/docs) | [XOOPS Mẫu API](https://github.com/XOOPS/XoopsCore27/tree/master/htdocs/class)*
+*Xem thêm: [Tài liệu Smarty](https://www.smarty.net/docs) | [XOOPS Mẫu API](https://github.com/XOOPS/xoops/tree/2.7.x/htdocs/class)*

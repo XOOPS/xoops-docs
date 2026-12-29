@@ -17,7 +17,7 @@ Ne može se svaki problem popraviti automatski. Nekim templates trebat će ručn
 
 ## Pokretanje skenera
 
-1. Kopirajte distribucijski direktorij `upgrade/` u korijen web-mjesta (ako to već niste učinili kao dio koraka [Pripreme za nadogradnju](ustep-01.md)).
+1. Kopirajte distribucijski direktorij `upgrade/` u korijen web-mjesta (ako to već niste učinili kao dio koraka [Pripreme za nadogradnju](../step-01/)).
 2. Usmjerite svoj preglednik na pretflight URL:
 
    
@@ -65,8 +65,8 @@ Kada je provjera završena, možete pokrenuti glavnu nadogradnju na:
 http://example.com/upgrade/
 ```
 
-Pogledajte [Nadogradnja u tijeku](ustep-02.md) za sljedeće korake.
+Pogledajte [Nadogradnja u tijeku](../step-02/) za sljedeće korake.
 
 ## Ako preskočite pregled prije leta
 
-Izričito se ne preporučuje preskakanje pregleda prije provjere, ali ako ste izvršili nadogradnju bez pokretanja i sada vidite pogreške predloška, pogledajte odjeljak Smarty 4 pogreške predloška u [Rješavanje problema](ustep-03.md). Možete pokrenuti probni pregled naknadno i izbrisati `xoops_data/caches/smarty_compile/` za oporavak.
+Izričito se ne preporučuje preskakanje pregleda prije provjere, ali ako ste izvršili nadogradnju bez pokretanja i sada vidite pogreške predloška, pogledajte odjeljak Smarty 4 pogreške predloška u [Rješavanje problema](../step-03/). Možete pokrenuti probni pregled naknadno i izbrisati `xoops_data/caches/smarty_compile/` za oporavak.

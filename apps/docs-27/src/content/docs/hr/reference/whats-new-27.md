@@ -21,7 +21,7 @@ Ovo je najveća pojedinačna promjena za postojeće stranice. XOOPS 2.7.0 korist
 
 Kako bi vam pomogao u prepoznavanju i popravljanju ovih problema, XOOPS 2.7.0 isporučuje **preflight skener** u direktoriju `upgrade/` koji ispituje vaš postojeći templates radi poznate nekompatibilnosti Smarty 4 i može automatski popraviti mnoge od njih.
 
-**Radnja:** Ako nadograđujete s 2.5.x i imate prilagođeni themes ili stariji modules, pokrenite [Preflight Check](upgrading/upgrade/preflight.md) _prije_ pokretanja glavnog programa za nadogradnju.
+**Radnja:** Ako nadograđujete s 2.5.x i imate prilagođeni themes ili stariji modules, pokrenite [Preflight Check](../../installation/upgrade/preflight/) _prije_ pokretanja glavnog programa za nadogradnju.
 
 ## Ovisnosti kojima upravlja skladatelj
 
@@ -36,7 +36,7 @@ Tijekom nadogradnje dodaju se dvije nove postavke:
 * **`session_cookie_samesite`** — kontrolira atribut SameSite na kolačićima sesije (`Lax`, `Strict` ili `None`).
 * **`session_cookie_secure`** — kada je omogućeno, kolačići sesije šalju se samo preko HTTPS-a.
 
-**Akcija:** Nakon nadogradnje, pregledajte ih pod System Options → Preferences → General Settings. Pogledajte [Nakon nadogradnje](upgrading/upgrade/ustep-04.md).
+**Akcija:** Nakon nadogradnje, pregledajte ih pod System Options → Preferences → General Settings. Pogledajte [Nakon nadogradnje](../../installation/upgrade/step-04/).
 
 ## Novi stol `tokens`
 
@@ -79,4 +79,4 @@ Sigurnosti radi, ovi dijelovi XOOPS rade na isti način u 2.7.0 kao u 2.5.x:
 ## Kamo dalje
 
 * Počinjete iznova? Nastavite na [Zahtjevi](installation/requirements.md).
-* Nadogradnja s 2.5.x? Započnite s [Nadogradnjom](upgrading/upgrade/README.md), a zatim pokrenite [Provjeru prije leta](upgrading/upgrade/preflight.md).
+* Nadogradnja s 2.5.x? Započnite s [Nadogradnjom](../../installation/upgrade/), a zatim pokrenite [Provjeru prije leta](../../installation/upgrade/preflight/).

@@ -23,7 +23,7 @@ Trước khi bạn bắt đầu đóng góp, hãy đảm bảo bạn có:
 
 ### Trên giao diện web GitHub
 
-1. Điều hướng đến kho lưu trữ (ví dụ: `XOOPS/XoopsCore27`)
+1. Điều hướng đến kho lưu trữ (ví dụ: `XOOPS/xoops`)
 2. Nhấp vào nút **Fork** ở góc trên bên phải
 3. Chọn nơi phân nhánh (tài khoản cá nhân của bạn)
 4. Đợi fork hoàn tất
@@ -41,18 +41,18 @@ Trước khi bạn bắt đầu đóng góp, hãy đảm bảo bạn có:
 
 ```bash
 # Clone your fork (replace YOUR_USERNAME)
-git clone https://github.com/YOUR_USERNAME/XoopsCore27.git
-cd XoopsCore27
+git clone https://github.com/YOUR_USERNAME/xoops.git
+cd xoops
 
 # Add upstream remote to track original repository
-git remote add upstream https://github.com/XOOPS/XoopsCore27.git
+git remote add upstream https://github.com/XOOPS/xoops.git
 
 # Verify remotes are set correctly
 git remote -v
-# origin    https://github.com/YOUR_USERNAME/XoopsCore27.git (fetch)
-# origin    https://github.com/YOUR_USERNAME/XoopsCore27.git (push)
-# upstream  https://github.com/XOOPS/XoopsCore27.git (fetch)
-# upstream  https://github.com/XOOPS/XoopsCore27.git (nofetch)
+# origin    https://github.com/YOUR_USERNAME/xoops.git (fetch)
+# origin    https://github.com/YOUR_USERNAME/xoops.git (push)
+# upstream  https://github.com/XOOPS/xoops.git (fetch)
+# upstream  https://github.com/XOOPS/xoops.git (nofetch)
 ```
 
 ---

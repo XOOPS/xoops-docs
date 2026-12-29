@@ -5,7 +5,7 @@ title: "Gereksinimler"
 
 Çoğu XOOPS üretim sitesi _LAMP_ yığınında (**A**pache, **M**ySQL ve **P**HP çalıştıran bir **L**inux sistemi) çalışır, ancak birçok farklı olası yığın vardır.
 
-Yerel bir makinede yeni bir sitenin prototipini oluşturmak genellikle en kolay yoldur. Bu durumda, birçok XOOPS kullanıcısı bir ¤PH000035 yığını seçer (işletim sistemi olarak **W**indows'u kullanır), diğerleri ise _LAMP_ veya _MAMP_ (**M**AC) yığınlarını çalıştırır.
+Yerel bir makinede yeni bir sitenin prototipini oluşturmak genellikle en kolay yoldur. Bu durumda, birçok XOOPS kullanıcısı bir PH000035 yığını seçer (işletim sistemi olarak **W**indows'u kullanır), diğerleri ise _LAMP_ veya _MAMP_ (**M**AC) yığınlarını çalıştırır.
 
 ### PHP
 
@@ -15,7 +15,7 @@ Herhangi bir PHP sürümü >= 8.2.0 (PHP 8.4 veya üzeri şiddetle tavsiye edili
 
 ### MySQL
 
-MySQL sunucu 5.7 veya üstü (MySQL Sunucu 8.4 veya üstü şiddetle tavsiye edilir.) MySQL 9.0 da desteklenir. MariaDB, MySQL'nin geriye dönük olarak uyumlu, ikili bir değiştirmesidir ve XOOPS ile de sorunsuz çalışır.
+MySQL sunucu 5.7.8 veya üstü (MySQL Sunucu 8.4 veya üstü şiddetle tavsiye edilir.) MySQL 9.0 da desteklenir. MariaDB 10.6+, MySQL'nin geriye dönük olarak uyumlu, ikili bir değiştirmesidir ve XOOPS ile de sorunsuz çalışır.
 
 ### Web sunucusu
 

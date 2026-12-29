@@ -58,8 +58,8 @@ Das Design-System ermöglicht es sowohl Administratoren als auch Benutzern, das 
 
 Um zu sehen, was kommt, besuchen Sie bitte unsere GitHub-Repositories:
 
-- [XOOPS 2.7.x Core](https://github.com/XOOPS/XoopsCore27)
-- [XOOPS 2.7.x Releases](https://github.com/XOOPS/XoopsCore27/releases)
+- [XOOPS 2.7.x Core](https://github.com/XOOPS/xoops)
+- [XOOPS 2.7.x Releases](https://github.com/XOOPS/xoops/releases)
 - [XOOPS Module](https://github.com/XoopsModules25x) — von der Community gepflegte Module. Die Organisation heißt `XoopsModules25x` aus historischen Gründen. Dies ist die kanonische Heimat für Module, die mit XOOPS 2.5.x und XOOPS 2.7.x verwendet werden. Die 2.7.0-Designs, die in `XoopsCore27` ausgeliefert werden (`xswatch4`, `xswatch5`), empfehlen ausdrücklich Module aus dieser Organisation.
 - [XOOPS-Dokumentation](https://github.com/XoopsDocs)
 - [XOOPS-Designs](https://github.com/XoopsThemes)

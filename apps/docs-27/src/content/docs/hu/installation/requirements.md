@@ -15,7 +15,7 @@ Bármely PHP verzió >= 8.2.0 (PHP 8.4 vagy újabb erősen ajánlott)
 
 ### MySQL
 
-MySQL szerver 5.7 vagy újabb (MySQL Server 8.4 vagy újabb erősen ajánlott.) A MySQL 9.0 is támogatott. A MariaDB a MySQL visszafelé kompatibilis, bináris beugró helyettesítője, és jól működik a XOOPS-val is.
+MySQL szerver 5.7.8 vagy újabb (MySQL Server 8.4 vagy újabb erősen ajánlott.) A MySQL 9.0 is támogatott. A MariaDB 10.6+ a MySQL visszafelé kompatibilis, bináris beugró helyettesítője, és jól működik a XOOPS-val is.
 
 ### Webszerver
 

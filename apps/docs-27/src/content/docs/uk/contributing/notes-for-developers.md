@@ -13,7 +13,7 @@ title: "Примітки для розробників"
 
 ## Git і віртуальні хости
 
-Більшість розробників хочуть мати можливість бути в курсі поточних джерел і вносити зміни до попередньої версії [репозиторій XOOPS/XoopsCore27 на GitHub](https://github.com/XOOPS/XoopsCore27). Це означає, що замість того, щоб завантажувати архів випуску, ви захочете [форкувати](https://help.github.com/articles/fork-a-repo/) копію XOOPS і використовувати **git**, щоб [клонувати](https://help.github.com/categories/bootcamp/) це сховище у ваші розробники.
+Більшість розробників хочуть мати можливість бути в курсі поточних джерел і вносити зміни до попередньої версії [репозиторій XOOPS/xoops на GitHub](https://github.com/XOOPS/xoops). Це означає, що замість того, щоб завантажувати архів випуску, ви захочете [форкувати](https://help.github.com/articles/fork-a-repo/) копію XOOPS і використовувати **git**, щоб [клонувати](https://help.github.com/categories/bootcamp/) це сховище у ваші розробники.
 
 Оскільки репозиторій має особливу структуру, замість _копіювання_ файлів із каталогу _htdocs_ на ваш веб-сервер, краще вказати ваш веб-сервер на папку htdocs у вашому локально клонованому сховищі. Щоб досягти цього, ми зазвичай створюємо новий _Virtual Host_ або _vhost_, який вказує на наш керований git вихідний код.
 
@@ -27,8 +27,8 @@ title: "Примітки для розробників"
 ```text
 <VirtualHost *:80>
     ServerName xoops.localhost
-    DocumentRoot "c:/users/username/documents/github/xoopscore27/htdocs"
-    <Directory  "c:/users/username/documents/github/xoopscore27/htdocs/">
+    DocumentRoot "c:/users/username/documents/github/xoops/htdocs"
+    <Directory  "c:/users/username/documents/github/xoops/htdocs/">
         Options +Indexes +Includes +FollowSymLinks +MultiViews
         AllowOverride All
         Require local

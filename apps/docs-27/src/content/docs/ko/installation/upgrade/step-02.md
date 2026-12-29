@@ -28,7 +28,7 @@ XOOPS 2.5.11에서 2.7.0으로 업그레이드할 때 업그레이드 프로그�
 2. **사용되지 않는 HTMLPurifier 폴더를 제거합니다.** 마찬가지로 Protector 모듈 내부의 이전 HTMLPurifier 폴더가 삭제됩니다. HTMLPurifier는 이제 Composer를 통해 제공됩니다.
 3. **`tokens` 테이블을 생성합니다.** 일반 범위 토큰 스토리지를 위해 새 `tokens` 테이블이 추가됩니다. 테이블에는 토큰 ID, 사용자 ID, 범위, 해시 및 발행/만료/사용 타임스탬프에 대한 열이 있으며 XOOPS 2.7.0의 토큰 기반 기능에서 사용됩니다.
 4. **`bannerclient.passwd` 확대.** `bannerclient.passwd` 열은 `VARCHAR(255)`으로 확대되어 레거시 좁은 열 대신 최신 암호 해시(bcrypt, argon2)를 저장할 수 있습니다.
-5. **세션 쿠키 기본 설정을 추가합니다.** `session_cookie_samesite`(SameSite 쿠키 속성용) 및 `session_cookie_secure`(HTTPS 전용 쿠키 강제 적용)의 두 가지 새로운 기본 설정이 삽입됩니다. 업그레이드가 완료된 후 이를 검토하는 방법은 [업그레이드 후](ustep-04.md)를 참조하세요.
+5. **세션 쿠키 기본 설정을 추가합니다.** `session_cookie_samesite`(SameSite 쿠키 속성용) 및 `session_cookie_secure`(HTTPS 전용 쿠키 강제 적용)의 두 가지 새로운 기본 설정이 삽입됩니다. 업그레이드가 완료된 후 이를 검토하는 방법은 [업그레이드 후](../step-04/)를 참조하세요.
 
 이 단계 중 어느 것도 귀하의 콘텐츠 데이터에 영향을 미치지 않습니다. 사용자, 게시물, 이미지 및 모듈 데이터는 그대로 유지됩니다.
 

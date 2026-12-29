@@ -28,7 +28,7 @@ Nadgradnja XOOPS 2.7.0 doda dve novi nastavitvi, ki nadzorujeta, kako se izdajaj
 
 ## Preverjanje tem po meri
 
-Če vaše spletno mesto uporablja temo po meri, se sprehodite skozi sprednji del in skrbniško območje, da preverite, ali se strani pravilno upodabljajo. Nadgradnja na Smarty 4 lahko vpliva na predloge po meri, tudi če je pregled pred tiskom uspel. Če opazite težave z upodabljanjem, ponovno obiščite [Odpravljanje težav](ustep-03.md).
+Če vaše spletno mesto uporablja temo po meri, se sprehodite skozi sprednji del in skrbniško območje, da preverite, ali se strani pravilno upodabljajo. Nadgradnja na Smarty 4 lahko vpliva na predloge po meri, tudi če je pregled pred tiskom uspel. Če opazite težave z upodabljanjem, ponovno obiščite [Odpravljanje težav](../step-03/).
 
 ## Počisti namestitvene in nadgradne datoteke
 

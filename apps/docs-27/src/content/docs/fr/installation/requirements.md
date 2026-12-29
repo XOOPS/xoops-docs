@@ -16,7 +16,7 @@ N'importe quelle version de PHP >= 8.2.0 (PHP 8.4 ou supérieur est fortement re
 
 ### MySQL
 
-Serveur MySQL 5.7 ou supérieur (serveur MySQL 8.4 ou supérieur est fortement recommandé.) MySQL 9.0 est également supporté. MariaDB est un remplacement compatible en arrière, compatible à la baisse de MySQL, et fonctionne également bien avec XOOPS.
+Serveur MySQL 5.7.8 ou supérieur (serveur MySQL 8.4 ou supérieur est fortement recommandé.) MySQL 9.0 est également supporté. MariaDB 10.6+ est un remplacement compatible en arrière, compatible à la baisse de MySQL, et fonctionne également bien avec XOOPS.
 
 ### Serveur web
 

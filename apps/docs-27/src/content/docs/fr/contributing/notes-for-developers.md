@@ -14,7 +14,7 @@ Vous pouvez trouver plus d'informations dans le chapitre [Outils du Métier](../
 
 ## Git et Hôtes Virtuels
 
-La plupart des développeurs veulent pouvoir rester à jour avec les sources actuelles et contribuer les modifications apportées en amont vers le référentiel [XOOPS/XoopsCore27 sur GitHub](https://github.com/XOOPS/XoopsCore27). Cela signifie qu'au lieu de télécharger une archive de version, vous voudrez [forker](https://help.github.com/articles/fork-a-repo/) une copie de XOOPS et utiliser **git** pour [cloner](https://help.github.com/categories/bootcamp/) ce référentiel sur votre boîte de développement.
+La plupart des développeurs veulent pouvoir rester à jour avec les sources actuelles et contribuer les modifications apportées en amont vers le référentiel [XOOPS/xoops sur GitHub](https://github.com/XOOPS/xoops). Cela signifie qu'au lieu de télécharger une archive de version, vous voudrez [forker](https://help.github.com/articles/fork-a-repo/) une copie de XOOPS et utiliser **git** pour [cloner](https://help.github.com/categories/bootcamp/) ce référentiel sur votre boîte de développement.
 
 Puisque le référentiel a une structure spécifique, au lieu de _copier_ les fichiers du répertoire _htdocs_ vers votre serveur web, il est préférable de pointer votre serveur web vers le dossier htdocs à l'intérieur de votre référentiel cloné localement. Pour accomplir cela, nous créons généralement un nouvel _Hôte Virtuel_, ou _vhost_, qui pointe vers notre code source contrôlé par git.
 
@@ -29,8 +29,8 @@ Voici un exemple d'entrée dans `wamp64/bin/apache/apache2.x.xx/conf/extra/httpd
 ```text
 <VirtualHost *:80>
     ServerName xoops.localhost
-    DocumentRoot "c:/users/username/documents/github/xoopscore27/htdocs"
-    <Directory  "c:/users/username/documents/github/xoopscore27/htdocs/">
+    DocumentRoot "c:/users/username/documents/github/xoops/htdocs"
+    <Directory  "c:/users/username/documents/github/xoops/htdocs/">
         Options +Indexes +Includes +FollowSymLinks +MultiViews
         AllowOverride All
         Require local

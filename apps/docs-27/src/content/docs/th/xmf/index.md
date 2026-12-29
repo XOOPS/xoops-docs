@@ -152,9 +152,9 @@ if ($permHelper->checkPermission('view', $itemId)) {
 
 ### พื้นฐาน
 
-- [เริ่มต้นใช้งาน-XMF](../05-XMF-Framework/Basics/Getting-Started-with-XMF.md¤) - การติดตั้งและการใช้งานพื้นฐาน
-- [XMF-คำขอ](../05-XMF-Framework/Basics/XMF-Request.md¤) - การจัดการคำขอและการตรวจสอบอินพุต
-- [XMF-Module-Helper](../05-XMF-Framework/Basics/XMF-Module-Helper.md¤) - การใช้คลาสตัวช่วยโมดูล
+- [เริ่มต้นใช้งาน-XMF](../05-XMF-Framework/Basics/Getting-Started-with-XMF.md) - การติดตั้งและการใช้งานพื้นฐาน
+- [XMF-คำขอ](../05-XMF-Framework/Basics/XMF-Request.md) - การจัดการคำขอและการตรวจสอบอินพุต
+- [XMF-Module-Helper](../05-XMF-Framework/Basics/XMF-Module-Helper.md) - การใช้คลาสตัวช่วยโมดูล
 
 ### สูตรอาหาร
 

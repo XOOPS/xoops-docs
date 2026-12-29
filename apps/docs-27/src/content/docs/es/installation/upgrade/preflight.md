@@ -18,7 +18,7 @@ No todos los problemas pueden ser reparados automáticamente. Algunas plantillas
 
 ## Ejecutando el Escáner
 
-1. Copia el directorio `upgrade/` de distribución en tu raíz web del sitio (si aún no lo has hecho como parte del paso [Preparaciones para Actualizar](ustep-01.md)).
+1. Copia el directorio `upgrade/` de distribución en tu raíz web del sitio (si aún no lo has hecho como parte del paso [Preparaciones para Actualizar](../step-01/)).
 2. Apunta tu navegador a la URL previa:
 
    ```text
@@ -67,8 +67,8 @@ Con lo previo completo, puedes lanzar el actualizador principal en:
 http://example.com/upgrade/
 ```
 
-Consulta [Ejecutar Actualización](ustep-02.md) para los próximos pasos.
+Consulta [Ejecutar Actualización](../step-02/) para los próximos pasos.
 
 ## Si Saltas Previa
 
-Se desaconseja fuertemente omitir lo previo, pero si actualizaste sin ejecutarlo y ahora estás viendo errores de plantilla, consulta la sección Errores de Plantilla Smarty 4 de [Solución de Problemas](ustep-03.md). Puedes ejecutar lo previo después de los hechos y limpiar `xoops_data/caches/smarty_compile/` para recuperarte.
+Se desaconseja fuertemente omitir lo previo, pero si actualizaste sin ejecutarlo y ahora estás viendo errores de plantilla, consulta la sección Errores de Plantilla Smarty 4 de [Solución de Problemas](../step-03/). Puedes ejecutar lo previo después de los hechos y limpiar `xoops_data/caches/smarty_compile/` para recuperarte.

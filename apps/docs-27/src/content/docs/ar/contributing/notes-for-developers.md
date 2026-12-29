@@ -16,7 +16,7 @@ lang: ar
 
 ## Git والمضيفون الافتراضيون
 
-يريد معظم المطورين أن يكونوا قادرين على البقاء محدثين مع المصادر الحالية والمساهمة بالتغييرات مرة أخرى إلى upstream [مستودع XOOPS/XoopsCore27 على GitHub](https://github.com/XOOPS/XoopsCore27). هذا يعني أنه بدلاً من تنزيل أرشيف إصدار، ستريد [نسخ](https://help.github.com/articles/fork-a-repo/) نسخة من XOOPS واستخدام **git** لـ [استنساخ](https://help.github.com/categories/bootcamp/) هذا المستودع إلى صندوق التطوير الخاص بك.
+يريد معظم المطورين أن يكونوا قادرين على البقاء محدثين مع المصادر الحالية والمساهمة بالتغييرات مرة أخرى إلى upstream [مستودع XOOPS/xoops على GitHub](https://github.com/XOOPS/xoops). هذا يعني أنه بدلاً من تنزيل أرشيف إصدار، ستريد [نسخ](https://help.github.com/articles/fork-a-repo/) نسخة من XOOPS واستخدام **git** لـ [استنساخ](https://help.github.com/categories/bootcamp/) هذا المستودع إلى صندوق التطوير الخاص بك.
 
 نظراً لأن المستودع له بنية محددة، بدلاً من _نسخ_ الملفات من دليل _htdocs_ إلى خادم الويب الخاص بك، من الأفضل الإشارة إلى مجلد htdocs داخل المستودع المستنسخ محلياً. لتحقيق ذلك، عادة ما ننشئ _Virtual Host_ جديد، أو _vhost_ يشير إلى أكوادنا المتحكم بها بواسطة git.
 
@@ -31,8 +31,8 @@ lang: ar
 ```text
 <VirtualHost *:80>
     ServerName xoops.localhost
-    DocumentRoot "c:/users/username/documents/github/xoopscore27/htdocs"
-    <Directory  "c:/users/username/documents/github/xoopscore27/htdocs/">
+    DocumentRoot "c:/users/username/documents/github/xoops/htdocs"
+    <Directory  "c:/users/username/documents/github/xoops/htdocs/">
         Options +Indexes +Includes +FollowSymLinks +MultiViews
         AllowOverride All
         Require local

@@ -15,7 +15,7 @@ description: "Руководство по миграции с XOOPS 2.5 на XOO
 
 ```
 PHP: 8.0+ (XOOPS 2.5 требует 5.6+)
-MySQL: 5.7+ или MariaDB 10.4+
+MySQL: 5.7.8+ или MariaDB 10.6+
 Apache/Nginx: Все версии
 Disk Space: минимум 500MB свободного места
 ```
@@ -61,13 +61,13 @@ https://xoops.org/modules/repository/
 
 ```bash
 # Загрузить XOOPS 2.7
-wget https://github.com/XOOPS/XoopsCore27/releases/download/2.7.0/xoops-2.7.0.tar.gz
+wget https://github.com/XOOPS/xoops/releases/download/2.7.0/xoops-2.7.0.tar.gz
 
 # Распаковать
 tar -xzf xoops-2.7.0.tar.gz
 
 # Или клонировать из GitHub
-git clone https://github.com/XOOPS/XoopsCore27.git xoops-2.7
+git clone https://github.com/XOOPS/xoops.git xoops-2.7
 ```
 
 ### Шаг 2: Сохранить данные 2.5

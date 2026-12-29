@@ -8,17 +8,17 @@ description: Запустите XOOPS 2.7 менее чем за 5 минут.
 | Компонент  | Минимум                 | Рекомендуемо   |
 |------------|-------------------------|---------------|
 | PHP        | 8.2                    | 8.4+         |
-| MySQL      | 5.7                     | 8.0+          |
-| MariaDB    | 10.4                    | 10.11+        |
+| MySQL      | 5.7.8                   | 8.0+          |
+| MariaDB    | 10.6                    | 10.11+        |
 | Веб-сервер | Apache 2.4 / Nginx 1.20 | Последняя стабильная |
 
 ## Загрузка
 
-Загрузите последний релиз с [GitHub Releases](https://github.com/XOOPS/XoopsCore27/releases).
+Загрузите последний релиз с [GitHub Releases](https://github.com/XOOPS/xoops/releases/latest).
 
 ```bash
 # Или клонируйте напрямую
-git clone https://github.com/XOOPS/XoopsCore27.git mysite
+git clone https://github.com/XOOPS/xoops.git mysite
 cd mysite
 ```
 

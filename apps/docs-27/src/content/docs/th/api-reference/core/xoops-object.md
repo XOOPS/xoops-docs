@@ -127,7 +127,7 @@ public function setVar(
 |-----------|-|-------------|
 | `$key` | สตริง | ชื่อตัวแปร |
 | `$value` | ผสม | ค่าที่จะตั้งค่า |
-| `$notGpc` | บูล | ถ้าเป็นจริง ค่าไม่ได้มาจาก GET/¤POST/¤COOKIE |
+| `$notGpc` | บูล | ถ้าเป็นจริง ค่าไม่ได้มาจาก GET/POST/COOKIE |
 
 **ผลตอบแทน:** `bool` - จริงถ้าสำเร็จ ถ้าอย่างอื่นเป็นเท็จ
 
@@ -197,7 +197,7 @@ public function setVars(
 | พารามิเตอร์ | พิมพ์ | คำอธิบาย |
 |-----------|-|-------------|
 | `$values` | อาร์เรย์ | อาร์เรย์ที่เชื่อมโยงของคีย์ => คู่ค่า |
-| `$notGpc` | บูล | หากเป็นจริง ค่าจะไม่ได้มาจาก GET/¤POST/¤COOKIE |
+| `$notGpc` | บูล | หากเป็นจริง ค่าจะไม่ได้มาจาก GET/POST/COOKIE |
 
 **ตัวอย่าง:**
 ```php
@@ -523,4 +523,4 @@ if ($article->validate() && $article->cleanVars()) {
 
 ---
 
-*ดูเพิ่มเติมที่: [XOOPS Source Code](https://github.com/XOOPS/XoopsCore27/blob/master/htdocs/class/xoopsobject.php)*
+*ดูเพิ่มเติมที่: [XOOPS Source Code](https://github.com/XOOPS/xoops/blob/2.7.x/htdocs/class/xoopsobject.php)*

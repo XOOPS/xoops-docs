@@ -13,7 +13,7 @@ title: "डेवलपर्स के लिए नोट्स"
 
 ## गिट और वर्चुअल होस्ट
 
-अधिकांश डेवलपर्स वर्तमान स्रोतों के साथ अद्यतित रहने में सक्षम होना चाहते हैं, और अपस्ट्रीम में परिवर्तन में योगदान देना चाहते हैं [XOOPS/XoopsCore27 रिपॉजिटरी GitHub]https://github.com/XOOPS/XoopsCore27 पर। इसका मतलब यह है कि रिलीज़ संग्रह को डाउनलोड करने के बजाय, आप XOOPS की एक प्रति [fork](@000005@@) चाहते हैं और उस रिपॉजिटरी को अपने डेव बॉक्स में **git** से [क्लोन](@000006@@) का उपयोग करना चाहेंगे।
+अधिकांश डेवलपर्स वर्तमान स्रोतों के साथ अद्यतित रहने में सक्षम होना चाहते हैं, और अपस्ट्रीम में परिवर्तन में योगदान देना चाहते हैं [XOOPS/xoops रिपॉजिटरी GitHub]https://github.com/XOOPS/xoops पर। इसका मतलब यह है कि रिलीज़ संग्रह को डाउनलोड करने के बजाय, आप XOOPS की एक प्रति [fork](@000005@@) चाहते हैं और उस रिपॉजिटरी को अपने डेव बॉक्स में **git** से [क्लोन](@000006@@) का उपयोग करना चाहेंगे।
 
 चूँकि रिपॉजिटरी की एक विशिष्ट संरचना होती है, इसलिए _htdocs_ निर्देशिका से फ़ाइलों को अपने वेब सर्वर पर कॉपी करने के बजाय, अपने वेब सर्वर को अपने स्थानीय रूप से क्लोन किए गए रिपॉजिटरी के अंदर htdocs फ़ोल्डर में इंगित करना बेहतर होता है। इसे पूरा करने के लिए, हम आम तौर पर एक नया _वर्चुअल होस्ट_ या _vhost_ बनाते हैं जो हमारे git controlled source code. की ओर इशारा करता है
 
@@ -28,8 +28,8 @@ title: "डेवलपर्स के लिए नोट्स"
 ```text
 <VirtualHost *:80>
     ServerName xoops.localhost
-    DocumentRoot "c:/users/username/documents/github/xoopscore27/htdocs"
-    <Directory  "c:/users/username/documents/github/xoopscore27/htdocs/">
+    DocumentRoot "c:/users/username/documents/github/xoops/htdocs"
+    <Directory  "c:/users/username/documents/github/xoops/htdocs/">
         Options +Indexes +Includes +FollowSymLinks +MultiViews
         AllowOverride All
         Require local

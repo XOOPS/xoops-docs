@@ -631,4 +631,4 @@ echo '</form>';
 - ../Database/QueryBuilder - Pertanyaan pangkalan data untuk data pengguna
 - ../Core/XoopsObject - Kelas objek asas---
 
-*Lihat juga: [XOOPS User API](https://github.com/XOOPS/XoopsCore27/tree/master/htdocs/class) | [Keselamatan PHP](https://www.php.net/manual/en/book.password.php)*
+*Lihat juga: [XOOPS User API](https://github.com/XOOPS/xoops/tree/2.7.x/htdocs/class) | [Keselamatan PHP](https://www.php.net/manual/en/book.password.php)*

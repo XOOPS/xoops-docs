@@ -58,8 +58,8 @@ XOOPS는 일본어, 중국어 간체 및 번체, 한국어, 아랍어(2.7.0에 R
 
 앞으로 나올 내용을 보려면 GitHub 리포지토리를 확인하세요.
 
-- [XOOPS 2.7.x 코어](https://github.com/XOOPS/XoopsCore27)
-- [XOOPS 2.7.x 릴리스](https://github.com/XOOPS/XoopsCore27/releases)
+- [XOOPS 2.7.x 코어](https://github.com/XOOPS/xoops)
+- [XOOPS 2.7.x 릴리스](https://github.com/XOOPS/xoops/releases)
 - [XOOPS 모듈](https://github.com/XoopsModules25x) — 커뮤니티가 관리하는 모듈입니다. 조직의 이름은 역사적인 이유로 `XoopsModules25x`입니다. XOOPS 2.5.x 및 XOOPS 2.7.x와 함께 사용되는 모듈의 정식 홈입니다. `XoopsCore27`(`xswatch4`, `xswatch5`)에 제공된 2.7.0 테마는 이 조직의 모듈을 명시적으로 권장합니다.
 - [XOOPS 문서](https://github.com/XoopsDocs)
 - [XOOPS 테마](https://github.com/XoopsThemes)

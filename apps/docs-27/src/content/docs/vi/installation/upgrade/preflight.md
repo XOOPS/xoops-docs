@@ -17,7 +17,7 @@ Không phải mọi vấn đề đều có thể được sửa chữa tự đ�
 
 ## Chạy máy quét
 
-1. Sao chép thư mục phân phối `upgrade/` vào web root của trang web của bạn (nếu bạn chưa làm như vậy trong bước [Chuẩn bị nâng cấp](ustep-01.md).
+1. Sao chép thư mục phân phối `upgrade/` vào web root của trang web của bạn (nếu bạn chưa làm như vậy trong bước [Chuẩn bị nâng cấp](../step-01/).
 2. Trỏ trình duyệt của bạn vào preflight URL:
 
    
@@ -66,8 +66,8 @@ Khi quá trình kiểm tra trước hoàn tất, bạn có thể khởi chạy t
 http://example.com/upgrade/
 ```
 
-Xem [Đang chạy nâng cấp](ustep-02.md) để biết các bước tiếp theo.
+Xem [Đang chạy nâng cấp](../step-02/) để biết các bước tiếp theo.
 
 ## Nếu bạn bỏ qua chuyến bay trước
 
-Việc bỏ qua ánh sáng trước không được khuyến khích nhưng nếu bạn đã nâng cấp mà không chạy nó và hiện thấy lỗi mẫu, hãy xem phần Smarty 4 Lỗi mẫu của [Khắc phục sự cố](ustep-03.md). Bạn có thể chạy preflight sau khi thực tế và xóa `xoops_data/caches/smarty_compile/` để khôi phục.
+Việc bỏ qua ánh sáng trước không được khuyến khích nhưng nếu bạn đã nâng cấp mà không chạy nó và hiện thấy lỗi mẫu, hãy xem phần Smarty 4 Lỗi mẫu của [Khắc phục sự cố](../step-03/). Bạn có thể chạy preflight sau khi thực tế và xóa `xoops_data/caches/smarty_compile/` để khôi phục.

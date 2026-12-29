@@ -24,7 +24,7 @@ description: “为XOOPS项目做出贡献的步骤-by-step指南”
 
 ### 在 GitHub Web 界面上
 
-1. 导航到存储库（例如，`XOOPS/XOOPSCore27`）
+1. 导航到存储库（例如，`XOOPS/xoops`）
 2. 单击顶部-right角的 **Fork** 按钮
 3. 选择分叉位置（您的个人账户）
 4.等待fork完成
@@ -42,18 +42,18 @@ description: “为XOOPS项目做出贡献的步骤-by-step指南”
 
 ```bash
 # Clone your fork (replace YOUR_USERNAME)
-git clone https://github.com/YOUR_USERNAME/XoopsCore27.git
-cd XoopsCore27
+git clone https://github.com/YOUR_USERNAME/xoops.git
+cd xoops
 
 # Add upstream remote to track original repository
-git remote add upstream https://github.com/XOOPS/XoopsCore27.git
+git remote add upstream https://github.com/XOOPS/xoops.git
 
 # Verify remotes are set correctly
 git remote -v
-# origin    https://github.com/YOUR_USERNAME/XoopsCore27.git (fetch)
-# origin    https://github.com/YOUR_USERNAME/XoopsCore27.git (push)
-# upstream  https://github.com/XOOPS/XoopsCore27.git (fetch)
-# upstream  https://github.com/XOOPS/XoopsCore27.git (nofetch)
+# origin    https://github.com/YOUR_USERNAME/xoops.git (fetch)
+# origin    https://github.com/YOUR_USERNAME/xoops.git (push)
+# upstream  https://github.com/XOOPS/xoops.git (fetch)
+# upstream  https://github.com/XOOPS/xoops.git (nofetch)
 ```
 
 ---

@@ -10,16 +10,16 @@ description: "XOOPS इंस्टालेशन के बारे में
 
 ### प्रश्न: न्यूनतम सर्वर आवश्यकताएँ क्या हैं?
 
-**ए:** XOOPS 2.5.x की आवश्यकता है:
-- PHP 7.4 या उच्चतर (PHP 8.x अनुशंसित)
-- MySQL 5.7+ या MariaDB 10.3+
+**ए:** XOOPS 2.7 की आवश्यकता है:
+- PHP 8.2 या उच्चतर (PHP 8.4 अनुशंसित)
+- MySQL 5.7.8+ या MariaDB 10.6+
 - mod_rewrite या Nginx के साथ अपाचे
 - कम से कम 64एमबी PHP मेमोरी सीमा (128एमबी+ अनुशंसित)
 
 ```mermaid
 graph LR
-    A[PHP 7.4+] --> D[XOOPS]
-    B[MySQL 5.7+] --> D
+    A[PHP 8.2+] --> D[XOOPS]
+    B[MySQL 5.7.8+] --> D
     C[Apache/Nginx] --> D
 ```
 

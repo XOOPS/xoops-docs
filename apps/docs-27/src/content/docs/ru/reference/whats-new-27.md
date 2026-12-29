@@ -22,7 +22,7 @@ XOOPS 2.7.0 требует **PHP 8.2 или новее**. PHP 7.x и более 
 
 Чтобы помочь вам определить и исправить эти проблемы, XOOPS 2.7.0 поставляется с **сканером предполета** в директории `upgrade/`, который проверяет ваши существующие шаблоны на известные несовместимости Smarty 4 и может автоматически исправить многие из них.
 
-**Действие:** Если вы обновляетесь с 2.5.x и имеете пользовательские темы или старые модули, запустите [Preflight Check](upgrading/upgrade/preflight.md) _перед_ запуском основного обновления.
+**Действие:** Если вы обновляетесь с 2.5.x и имеете пользовательские темы или старые модули, запустите [Preflight Check](../../installation/upgrade/preflight/) _перед_ запуском основного обновления.
 
 ## Управляемые Composer зависимости
 
@@ -37,7 +37,7 @@ XOOPS 2.7.0 использует **Composer** для управления сво
 * **`session_cookie_samesite`** — управляет атрибутом SameSite на cookies сеанса (`Lax`, `Strict`, или `None`).
 * **`session_cookie_secure`** — при включении, cookies сеанса отправляются только через HTTPS.
 
-**Действие:** После обновления просмотрите эти параметры в System Options → Preferences → General Settings. См. [After the Upgrade](upgrading/upgrade/ustep-04.md).
+**Действие:** После обновления просмотрите эти параметры в System Options → Preferences → General Settings. См. [After the Upgrade](../../installation/upgrade/step-04/).
 
 ## Новая таблица `tokens`
 
@@ -82,4 +82,4 @@ See [Select Theme](installation/installation/step-12.md) и [Modules Installatio
 ## Где идти дальше
 
 * Начинаете с нуля? Продолжайте к [Requirements](installation/requirements.md).
-* Обновляетесь с 2.5.x? Начните с [Upgrading](upgrading/upgrade/README.md), затем запустите [Preflight Check](upgrading/upgrade/preflight.md).
+* Обновляетесь с 2.5.x? Начните с [Upgrading](../../installation/upgrade/), затем запустите [Preflight Check](../../installation/upgrade/preflight/).

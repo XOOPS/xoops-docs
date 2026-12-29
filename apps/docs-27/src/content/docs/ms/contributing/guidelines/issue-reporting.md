@@ -4,7 +4,7 @@ description: "Cara melaporkan pepijat, permintaan ciri dan isu lain dengan berke
 ---
 > Laporan pepijat yang berkesan dan permintaan ciri adalah penting untuk pembangunan XOOPS. Panduan ini membantu anda mencipta isu berkualiti tinggi.---
 
-## Sebelum Melapor### Semak Isu Sedia Ada**Sentiasa cari dahulu:**1. Pergi ke [Isu GitHub](https://github.com/XOOPS/XoopsCore27/issues)
+## Sebelum Melapor### Semak Isu Sedia Ada**Sentiasa cari dahulu:**1. Pergi ke [Isu GitHub](https://github.com/XOOPS/xoops/issues)
 2. Cari kata kunci yang berkaitan dengan isu anda
 3. Semak isu tertutup - mungkin sudah diselesaikan
 4. Lihat permintaan tarik - mungkin sedang dijalankanGunakan penapis carian:

@@ -74,8 +74,8 @@ Arquivos `checksum.php` e `checksum.mdi` não são parte de XOOPS 2.7.0.
 
 ## Referências
 
-- [XOOPS 2.7.0 Core](https://github.com/XOOPS/XoopsCore27)
-- [Notas de Lançamento](https://github.com/XOOPS/XoopsCore27/releases)
+- [XOOPS 2.7.0 Core](https://github.com/XOOPS/xoops)
+- [Notas de Lançamento](https://github.com/XOOPS/xoops/releases)
 
 ---
 

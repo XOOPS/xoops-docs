@@ -18,7 +18,7 @@ Ikke alle problemer kan repareres automatisk. Nogle skabeloner har brug for manu
 
 ## Kører scanneren
 
-1. Kopier distributionskataloget `upgrade/` til dit websteds webrod (hvis du ikke allerede har gjort det som en del af trinnet [Forberedelser til opgradering](ustep-01.md)).
+1. Kopier distributionskataloget `upgrade/` til dit websteds webrod (hvis du ikke allerede har gjort det som en del af trinnet [Forberedelser til opgradering](../step-01/)).
 2. Peg din browser på preflighten URL:
 
    
@@ -69,8 +69,8 @@ Når preflight er gennemført, kan du starte hovedopgraderingen på:
 http://example.com/upgrade/
 ```
 
-Se [Running Upgrade](ustep-02.md) for de næste trin.
+Se [Running Upgrade](../step-02/) for de næste trin.
 
 ## Hvis du springer Preflight over
 
-Det frarådes kraftigt at springe forhåndskontrol over, men hvis du har opgraderet uden at køre det og nu ser skabelonfejl, skal du se afsnittet Smarty 4 Template Errors i [Fejlfinding](ustep-03.md). Du kan køre preflight efter kendsgerningen og rydde `xoops_data/caches/smarty_compile/` for at gendanne.
+Det frarådes kraftigt at springe forhåndskontrol over, men hvis du har opgraderet uden at køre det og nu ser skabelonfejl, skal du se afsnittet Smarty 4 Template Errors i [Fejlfinding](../step-03/). Du kan køre preflight efter kendsgerningen og rydde `xoops_data/caches/smarty_compile/` for at gendanne.

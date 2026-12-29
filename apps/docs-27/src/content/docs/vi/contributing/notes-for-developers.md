@@ -13,7 +13,7 @@ Bạn có thể tìm thêm thông tin trong chương [Công cụ giao dịch](..
 
 ## Git và máy chủ ảo
 
-Hầu hết các nhà phát triển đều muốn có thể cập nhật các nguồn hiện tại và đóng góp các thay đổi trở lại kho lưu trữ ngược dòng [XOOPS/XoopsCore27 trên GitHub](https://github.com/XOOPS/XoopsCore27). Điều này có nghĩa là thay vì tải xuống kho lưu trữ phát hành, bạn sẽ muốn [phân nhánh](https://help.github.com/articles/fork-a-repo/) một bản sao của XOOPS và sử dụng **git** để [sao chép](https://help.github.com/categories/bootcamp/) kho lưu trữ đó vào hộp nhà phát triển của bạn.
+Hầu hết các nhà phát triển đều muốn có thể cập nhật các nguồn hiện tại và đóng góp các thay đổi trở lại kho lưu trữ ngược dòng [XOOPS/xoops trên GitHub](https://github.com/XOOPS/xoops). Điều này có nghĩa là thay vì tải xuống kho lưu trữ phát hành, bạn sẽ muốn [phân nhánh](https://help.github.com/articles/fork-a-repo/) một bản sao của XOOPS và sử dụng **git** để [sao chép](https://help.github.com/categories/bootcamp/) kho lưu trữ đó vào hộp nhà phát triển của bạn.
 
 Vì kho lưu trữ có cấu trúc cụ thể, thay vì _copying_ tệp từ thư mục _htdocs_ đến máy chủ web của bạn, tốt hơn là trỏ máy chủ web của bạn đến thư mục htdocs bên trong kho lưu trữ được sao chép cục bộ của bạn. Để hoàn thành việc này, chúng tôi thường tạo một _Virtual Host_ hoặc _vhost_ mới trỏ đến git controlled source code. của chúng tôi
 
@@ -28,8 +28,8 @@ Bằng cách sử dụng điều này, bạn có thể thiết lập một mục
 ```text
 <VirtualHost *:80>
     ServerName xoops.localhost
-    DocumentRoot "c:/users/username/documents/github/xoopscore27/htdocs"
-    <Directory  "c:/users/username/documents/github/xoopscore27/htdocs/">
+    DocumentRoot "c:/users/username/documents/github/xoops/htdocs"
+    <Directory  "c:/users/username/documents/github/xoops/htdocs/">
         Options +Indexes +Includes +FollowSymLinks +MultiViews
         AllowOverride All
         Require local

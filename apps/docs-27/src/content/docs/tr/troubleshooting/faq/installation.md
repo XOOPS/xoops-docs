@@ -10,15 +10,15 @@ description: "XOOPS kurulumu hakkında sık sorulan sorular"
 
 ### S: Minimum sunucu gereksinimleri nelerdir?
 
-**A:** XOOPS 2.5.x şunları gerektirir:
-- PHP 7,4 veya üstü (PHP 8.x önerilir)
-- MySQL 5,7+ veya MariaDB 10,3+
+**A:** XOOPS 2.7 şunları gerektirir:
+- PHP 8.2 veya üstü (PHP 8.4 önerilir)
+- MySQL 5.7.8+ veya MariaDB 10.6+
 - mod_rewrite veya Nginx ile Apache
 - En az 64MB PHP hafıza sınırı (128MB+ önerilir)
 ```mermaid
 graph LR
-    A[PHP 7.4+] --> D[XOOPS]
-    B[MySQL 5.7+] --> D
+    A[PHP 8.2+] --> D[XOOPS]
+    B[MySQL 5.7.8+] --> D
     C[Apache/Nginx] --> D
 ```
 ### S: XOOPS'yi paylaşımlı barındırma sistemine kurabilir miyim?

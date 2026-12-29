@@ -720,4 +720,4 @@ $articleHandler->incrementViews($articleId);
 
 ---
 
-*See also: [XOOPS Source Code](https://github.com/XOOPS/XoopsCore27/blob/master/htdocs/class/xoopsobject.php)*
+*See also: [XOOPS Source Code](https://github.com/XOOPS/xoops/blob/2.7.x/htdocs/class/xoopsobject.php)*

@@ -16,7 +16,7 @@ description: "Hướng dẫn từng bước để cài đặt và khởi tạo m
 |-------------|----------|-------|
 | XOOPS | 2.5.10+ | Nền tảng CMS cốt lõi |
 | PHP | 7.1+ | Khuyến nghị PHP 8.x |
-| MySQL | 5,7+ | Máy chủ cơ sở dữ liệu |
+| MySQL | 5.7.8+ | Máy chủ cơ sở dữ liệu |
 | Máy chủ Web | Apache/Nginx | Với sự hỗ trợ viết lại |
 
 ### Tiện ích mở rộng PHP

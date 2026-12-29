@@ -62,7 +62,7 @@ Modifiche richieste:
 - Aggiorna l'anno del copyright da `2018` a `2026`.
 - Sostituisci i vecchi riferimenti a XOOPS 2.5.x e 2.6.0 dove descrivono la versione corrente.
 - Sostituisci la guida di download dell'era SourceForge con le versioni GitHub:
-  - `https://github.com/XOOPS/XoopsCore27/releases`
+  - `https://github.com/XOOPS/xoops/releases`
 
 ### 1.2 Aggiornamento collegamento
 

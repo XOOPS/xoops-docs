@@ -18,7 +18,7 @@ Nie każdy problem można naprawić automatycznie. Niektóre szablony będą wym
 
 ## Uruchomienie skanera
 
-1. Skopiuj katalog `upgrade/` dystrybucji do katalogu głównego serwera WWW witryny (jeśli nie zrobiłeś tego już jako część kroku [Przygotowania do aktualizacji](ustep-01.md)).
+1. Skopiuj katalog `upgrade/` dystrybucji do katalogu głównego serwera WWW witryny (jeśli nie zrobiłeś tego już jako część kroku [Przygotowania do aktualizacji](../step-01/)).
 2. Wskaż przeglądarkę na adres URL preflightu:
 
    ```text
@@ -67,8 +67,8 @@ Po ukończeniu preflightu możesz uruchomić główny aktualizator w:
 http://example.com/upgrade/
 ```
 
-Zapoznaj się z [Uruchomieniem aktualizacji](ustep-02.md) dla następnych kroków.
+Zapoznaj się z [Uruchomieniem aktualizacji](../step-02/) dla następnych kroków.
 
 ## Jeśli pominiesz preflight
 
-Pominięcie preflightu jest zdecydowanie odradzane, ale jeśli uaktualniłeś bez jego uruchomienia i teraz widzisz błędy szablonów, zapoznaj się z sekcją Błędy szablonów Smarty 4 [Rozwiązywania problemów](ustep-03.md). Możesz uruchomić preflight po fakcie i wyczyścić `xoops_data/caches/smarty_compile/`, aby się odwołać.
+Pominięcie preflightu jest zdecydowanie odradzane, ale jeśli uaktualniłeś bez jego uruchomienia i teraz widzisz błędy szablonów, zapoznaj się z sekcją Błędy szablonów Smarty 4 [Rozwiązywania problemów](../step-03/). Możesz uruchomić preflight po fakcie i wyczyścić `xoops_data/caches/smarty_compile/`, aby się odwołać.

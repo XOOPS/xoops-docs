@@ -68,7 +68,7 @@ $decoded = $jwt->decode($tokenString, $assertClaims);
 **`new JsonWebToken($key, $algorithm)`**
 
 สร้างตัวจัดการ JWT ใหม่
-- `$key`¤: วัตถุ `Xmf\Key\KeyAbstract`
+- `$key`: วัตถุ `Xmf\Key\KeyAbstract`
 - `$algorithm`: อัลกอริทึมการลงนาม (ค่าเริ่มต้น: 'HS256')
 
 **`create($payload, $expirationOffset)`**
@@ -107,7 +107,7 @@ $token = TokenFactory::build('my_key', $claims, 120);
 **`TokenFactory::build($key, $payload, $expirationOffset)`**
 
 - `$key`: สตริงชื่อคีย์หรือวัตถุ KeyAbstract
-- `$payload`¤: อาร์เรย์ของการอ้างสิทธิ์
+- `$payload`: อาร์เรย์ของการอ้างสิทธิ์
 - `$expirationOffset`: หมดอายุในไม่กี่วินาที
 
 โยนข้อยกเว้นสำหรับความล้มเหลว: `DomainException`, `InvalidArgumentException`, `UnexpectedValueException`

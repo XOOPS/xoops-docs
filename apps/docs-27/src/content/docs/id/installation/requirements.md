@@ -16,7 +16,7 @@ Versi PHP apa pun &gt;= 8.2.0 (PHP 8.4 atau lebih tinggi sangat disarankan)
 
 ### MySQL
 
-MySQL server 5.7 atau lebih tinggi (MySQL Server 8.4 atau lebih tinggi sangat disarankan.) MySQL 9.0 juga didukung. MariaDB adalah pengganti drop-in biner yang kompatibel dari MySQL, dan juga berfungsi baik dengan XOOPS.
+MySQL server 5.7.8 atau lebih tinggi (MySQL Server 8.4 atau lebih tinggi sangat disarankan.) MySQL 9.0 juga didukung. MariaDB 10.6+ adalah pengganti drop-in biner yang kompatibel dari MySQL, dan juga berfungsi baik dengan XOOPS.
 
 ### Server web
 

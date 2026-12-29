@@ -607,4 +607,4 @@ $xoopsTpl->registerPlugin('block', 'permission', 'smarty_block_permission');
 
 ---
 
-*ดูเพิ่มเติมที่: [เอกสารอันชาญฉลาด](https://www.smarty.net/docs) | [XOOPS เทมเพลต API](https://github.com/XOOPS/XoopsCore27/tree/master/htdocs/class)*
+*ดูเพิ่มเติมที่: [เอกสารอันชาญฉลาด](https://www.smarty.net/docs) | [XOOPS เทมเพลต API](https://github.com/XOOPS/xoops/tree/2.7.x/htdocs/class)*

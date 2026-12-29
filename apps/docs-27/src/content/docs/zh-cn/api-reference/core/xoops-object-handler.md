@@ -775,4 +775,4 @@ $articleHandler->incrementViews($articleId);
 
 ---
 
-*另见：[XOOPS Source Code](https://github.com/XOOPS/XOOPSCore27/blob/master/htdocs/class/XOOPSobject.php)*
+*另见：[XOOPS Source Code](https://github.com/XOOPS/xoops/blob/2.7.x/htdocs/class/XOOPSobject.php)*

@@ -57,8 +57,8 @@ XOOPS повністю підтримує багатобайтові мови, �
 
 Щоб дізнатися, що буде, перегляньте наші репозиторії GitHub:
 
-- [XOOPS 2.7.x Core] (https://github.com/XOOPS/XoopsCore27)
-- [Випуски XOOPS 2.7.x](https://github.com/XOOPS/XoopsCore27/releases)
+- [XOOPS 2.7.x Core] (https://github.com/XOOPS/xoops)
+- [Випуски XOOPS 2.7.x](https://github.com/XOOPS/xoops/releases)
 - [XOOPS Modules](https://github.com/XoopsModules25x) — модулі, що підтримуються спільнотою. Організація названа `XoopsModules25x` з історичних причин; це канонічний дім для модулів, які використовуються з XOOPS 2.5.x і XOOPS 2.7.x. Теми 2.7.0, що постачаються в `XoopsCore27` (`xswatch4`, `xswatch5`), явно рекомендують модулі з цієї організації.
 - [Документація XOOPS](https://github.com/XoopsDocs)
 - [XOOPS Теми](https://github.com/XoopsThemes)

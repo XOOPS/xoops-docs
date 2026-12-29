@@ -496,4 +496,4 @@ set_exception_handler(function($exception) {
 
 ---
 
-*انظر أيضاً: [كود مصدر نواة XOOPS](https://github.com/XOOPS/XoopsCore27/tree/master/htdocs/class)*
+*انظر أيضاً: [كود مصدر نواة XOOPS](https://github.com/XOOPS/xoops/tree/2.7.x/htdocs/class)*

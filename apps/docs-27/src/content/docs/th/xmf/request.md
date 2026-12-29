@@ -2,7 +2,7 @@
 title: "XMF คำขอ"
 description: 'รักษาความปลอดภัย HTTP การจัดการคำขอและการตรวจสอบอินพุตด้วยคลาส Xmf\Request'
 ---
-คลาส `Xmf\Request`¤ ให้การควบคุมการเข้าถึงตัวแปรคำขอ HTTP ด้วยการฆ่าเชื้อและการแปลงประเภทในตัว โดยจะป้องกันการฉีดที่อาจเป็นอันตรายตามค่าเริ่มต้น ในขณะที่ปรับอินพุตตามประเภทที่ระบุ
+คลาส `Xmf\Request` ให้การควบคุมการเข้าถึงตัวแปรคำขอ HTTP ด้วยการฆ่าเชื้อและการแปลงประเภทในตัว โดยจะป้องกันการฉีดที่อาจเป็นอันตรายตามค่าเริ่มต้น ในขณะที่ปรับอินพุตตามประเภทที่ระบุ
 
 ## ภาพรวม
 
@@ -62,7 +62,7 @@ $content = Request::getVar('body', '', 'POST', 'STRING', Request::MASK_ALLOW_HTM
 ```
 ## วิธีการเฉพาะประเภท
 
-### getInt($name, $default, $hash¤)
+### getInt($name, $default, $hash)
 
 ส่งกลับค่าจำนวนเต็ม อนุญาตให้ใช้เฉพาะตัวเลขเท่านั้น
 ```php
@@ -76,14 +76,14 @@ $page = Request::getInt('page', 1, 'GET');
 $price = Request::getFloat('price', 0.0);
 $rate = Request::getFloat('rate', 1.0, 'POST');
 ```
-### getBool($name, $default, $hash¤)
+### getBool($name, $default, $hash)
 
 ส่งคืนค่าบูลีน
 ```php
 $enabled = Request::getBool('enabled', false);
 $subscribe = Request::getBool('subscribe', false, 'POST');
 ```
-### getWord($name, $default, $hash¤)
+### getWord($name, $default, $hash)
 
 ส่งกลับสตริงที่มีเฉพาะตัวอักษรและขีดล่าง `[A-Za-z_]`
 ```php
@@ -96,7 +96,7 @@ $action = Request::getWord('action', 'view');
 $op = Request::getCmd('op', 'list');
 // Input "View_Item" becomes "view_item"
 ```
-### getString($name, $default, $hash, $mask¤)
+### getString($name, $default, $hash, $mask)
 
 ส่งกลับสตริงที่ล้างแล้วโดยนำโค้ด HTML ที่ไม่ถูกต้องออก (เว้นแต่จะมีการแทนที่ด้วยมาสก์)
 ```php
@@ -106,20 +106,20 @@ $description = Request::getString('description', '', 'POST');
 // Allow some HTML
 $content = Request::getString('content', '', 'POST', Request::MASK_ALLOW_HTML);
 ```
-### getArray($name, $default, $hash¤)
+### getArray($name, $default, $hash)
 
 ส่งคืนอาร์เรย์ที่ประมวลผลแบบวนซ้ำเพื่อลบ XSS และโค้ดที่ไม่ถูกต้อง
 ```php
 $items = Request::getArray('items', [], 'POST');
 $selectedIds = Request::getArray('selected', []);
 ```
-### getText($name, $default, $hash¤)
+### getText($name, $default, $hash)
 
 ส่งกลับข้อความดิบโดยไม่ต้องทำความสะอาด ใช้ด้วยความระมัดระวัง
 ```php
 $rawContent = Request::getText('raw_content', '');
 ```
-### getUrl($name, $default, $hash¤)
+### getUrl($name, $default, $hash)
 
 ส่งคืนเว็บที่ได้รับการตรวจสอบ URL (แบบสัมพันธ์, http หรือ https เท่านั้น)
 ```php
@@ -132,14 +132,14 @@ $returnUrl = Request::getUrl('return', 'index.php');
 ```php
 $filePath = Request::getPath('file', '');
 ```
-### getEmail($name, $default, $hash¤)
+### getEmail($name, $default, $hash)
 
 ส่งกลับที่อยู่อีเมลที่ตรวจสอบแล้วหรือค่าเริ่มต้น
 ```php
 $email = Request::getEmail('email', '');
 $contactEmail = Request::getEmail('contact', 'default@example.com');
 ```
-### getIP($name, $default, $hash¤)
+### getIP($name, $default, $hash)
 
 ส่งกลับที่อยู่ IPv4 หรือ IPv6 ที่ได้รับการตรวจสอบแล้ว
 ```php
@@ -167,7 +167,7 @@ if (Request::hasVar('id', 'GET')) {
     // ID parameter exists
 }
 ```
-### setVar($name, $value, $hash, $overwrite¤)
+### setVar($name, $value, $hash, $overwrite)
 
 ตั้งค่าตัวแปรในแฮชที่ระบุ ส่งคืนค่าก่อนหน้าหรือค่าว่าง
 ```php
@@ -190,7 +190,7 @@ $getData = Request::get('GET');
 // Get REQUEST data with no trimming
 $requestData = Request::get('REQUEST', Request::MASK_NO_TRIM);
 ```
-### ชุด($array, $hash, $overwrite¤)
+### ชุด($array, $hash, $overwrite)
 
 ตั้งค่าตัวแปรหลายตัวจากอาร์เรย์
 ```php

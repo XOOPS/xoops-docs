@@ -61,7 +61,7 @@ title: "इस गाइड के लिए XOOPS 2.7.0 संगतता स�
 - कॉपीराइट वर्ष को `2018` से `2026` तक अपडेट करें।
 - पुराने XOOPS 2.5.x और 2.6.0 संदर्भों को बदलें जहां वे वर्तमान रिलीज़ का वर्णन करते हैं।
 - SourceForge-युग डाउनलोड मार्गदर्शन को GitHub रिलीज़ से बदलें:
-  - `https://github.com/XOOPS/XoopsCore27/releases`
+  - `https://github.com/XOOPS/xoops/releases`
 
 ### 1.2 लिंक ताज़ा करें
 

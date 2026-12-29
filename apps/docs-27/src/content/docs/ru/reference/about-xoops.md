@@ -58,8 +58,8 @@ XOOPS полностью поддерживает многобайтовые я�
 
 Чтобы узнать, что будет дальше, пожалуйста, проверьте наши репозитории GitHub:
 
-- [XOOPS 2.7.x Core](https://github.com/XOOPS/XoopsCore27)
-- [XOOPS 2.7.x Releases](https://github.com/XOOPS/XoopsCore27/releases)
+- [XOOPS 2.7.x Core](https://github.com/XOOPS/xoops)
+- [XOOPS 2.7.x Releases](https://github.com/XOOPS/xoops/releases)
 - [XOOPS Modules](https://github.com/XoopsModules25x) — модули, поддерживаемые сообществом. Организация названа `XoopsModules25x` по историческим причинам; это каноническая домашняя страница для модулей, используемых с XOOPS 2.5.x и XOOPS 2.7.x. Темы 2.7.0, поставляемые в `XoopsCore27` (`xswatch4`, `xswatch5`), явно рекомендуют модули из этой организации.
 - [XOOPS Documentation](https://github.com/XoopsDocs)
 - [XOOPS Themes](https://github.com/XoopsThemes)

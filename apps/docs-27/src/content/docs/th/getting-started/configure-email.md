@@ -38,4 +38,4 @@ SMTP ชื่อผู้ใช้ และ SMTP รหัสผ่าน จ�
 
 ### XOOPS ใช้ PHPMailer
 
-XOOPS ใช้ไลบรารี [PHPMailer](https://github.com/PHPMailer/PHPMailer¤) เพื่อส่งอีเมล ส่วน [การแก้ไขปัญหา](https://github.com/PHPMailer/PHPMailer/wiki/Troubleshooting) ในวิกิให้ข้อมูลเชิงลึกบางประการ
+XOOPS ใช้ไลบรารี [PHPMailer](https://github.com/PHPMailer/PHPMailer) เพื่อส่งอีเมล ส่วน [การแก้ไขปัญหา](https://github.com/PHPMailer/PHPMailer/wiki/Troubleshooting) ในวิกิให้ข้อมูลเชิงลึกบางประการ

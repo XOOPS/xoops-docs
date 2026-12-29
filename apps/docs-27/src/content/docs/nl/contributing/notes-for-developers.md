@@ -13,7 +13,7 @@ Meer informatie vindt u in het hoofdstuk [Tools of the Trade](../tools/tools.md)
 
 ## Git en virtuele hosts
 
-De meeste ontwikkelaars willen op de hoogte kunnen blijven van de huidige bronnen en wijzigingen kunnen bijdragen aan de upstream [XOOPS/XoopsCore27 repository op GitHub](https://github.com/XOOPS/XoopsCore27). Dit betekent dat in plaats van een release-archief te downloaden, je een kopie van XOOPS wilt [forken](https://help.github.com/articles/fork-a-repo/) en **git** wilt gebruiken om die repository naar je dev-box te [klonen](https://help.github.com/categories/bootcamp/).
+De meeste ontwikkelaars willen op de hoogte kunnen blijven van de huidige bronnen en wijzigingen kunnen bijdragen aan de upstream [XOOPS/xoops repository op GitHub](https://github.com/XOOPS/xoops). Dit betekent dat in plaats van een release-archief te downloaden, je een kopie van XOOPS wilt [forken](https://help.github.com/articles/fork-a-repo/) en **git** wilt gebruiken om die repository naar je dev-box te [klonen](https://help.github.com/categories/bootcamp/).
 
 Omdat de repository een specifieke structuur heeft, is het beter om, in plaats van bestanden van de map _htdocs_ naar uw webserver te kopiëren, uw webserver naar de map htdocs in uw lokaal gekloonde repository te verwijzen. Om dit te bereiken maken we doorgaans een nieuwe _Virtual Host_, of _vhost_, die naar onze door Git gecontroleerde broncode verwijst.
 
@@ -28,8 +28,8 @@ Hier is een voorbeeldinvoer in `wamp64/bin/apache/apache2.x.xx/conf/extra/httpd-
 ```text
 <VirtualHost *:80>
     ServerName xoops.localhost
-    DocumentRoot "c:/users/username/documents/github/xoopscore27/htdocs"
-    <Directory  "c:/users/username/documents/github/xoopscore27/htdocs/">
+    DocumentRoot "c:/users/username/documents/github/xoops/htdocs"
+    <Directory  "c:/users/username/documents/github/xoops/htdocs/">
         Options +Indexes +Includes +FollowSymLinks +MultiViews
         AllowOverride All
         Require local

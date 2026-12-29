@@ -10,16 +10,16 @@ description: "Câu hỏi thường gặp về cài đặt XOOPS"
 
 ### Hỏi: Yêu cầu máy chủ tối thiểu là gì?
 
-**Đ:** XOOPS 2.5.x yêu cầu:
-- PHP 7.4 trở lên (khuyên dùng PHP 8.x)
-- MySQL 5.7+ hoặc MariaDB 10.3+
+**Đ:** XOOPS 2.7 yêu cầu:
+- PHP 8.2 trở lên (khuyên dùng PHP 8.4)
+- MySQL 5.7.8+ hoặc MariaDB 10.6+
 - Apache với mod_rewrite hoặc Nginx
 - Giới hạn bộ nhớ ít nhất 64 MB PHP (khuyên dùng 128 MB+)
 
 ```mermaid
 graph LR
-    A[PHP 7.4+] --> D[XOOPS]
-    B[MySQL 5.7+] --> D
+    A[PHP 8.2+] --> D[XOOPS]
+    B[MySQL 5.7.8+] --> D
     C[Apache/Nginx] --> D
 ```
 

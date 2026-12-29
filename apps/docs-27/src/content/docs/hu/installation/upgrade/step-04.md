@@ -30,7 +30,7 @@ Ezeket a beállításokat a Rendszerbeállítások → Beállítások → Által
 
 ## Egyéni témák érvényesítése
 
-Ha webhelye egyéni témát használ, menjen végig a kezelőfelületen és az adminisztrációs területen, és ellenőrizze, hogy az oldalak megfelelően jelennek-e meg. A Smarty 4-re való frissítés még akkor is érintheti az egyéni sablonokat, ha az előzetes vizsgálat sikeres volt. Ha renderelési problémákat észlel, keresse fel újra a [Hibaelhárítás](ustep-03.md) oldalt.
+Ha webhelye egyéni témát használ, menjen végig a kezelőfelületen és az adminisztrációs területen, és ellenőrizze, hogy az oldalak megfelelően jelennek-e meg. A Smarty 4-re való frissítés még akkor is érintheti az egyéni sablonokat, ha az előzetes vizsgálat sikeres volt. Ha renderelési problémákat észlel, keresse fel újra a [Hibaelhárítás](../step-03/) oldalt.
 
 ## Telepítési és frissítési fájlok tisztítása
 

@@ -16,7 +16,7 @@ title: "系統需求"
 
 ### MySQL
 
-MySQL 伺服器 5.7 或更高版本（強烈推薦 MySQL 伺服器 8.4 或更高版本。）還支援 MySQL 9.0。MariaDB 是 MySQL 的向後相容的二進位一次性替換，也適用於 XOOPS。
+MySQL 伺服器 5.7.8 或更高版本（強烈推薦 MySQL 伺服器 8.4 或更高版本。）還支援 MySQL 9.0。MariaDB 10.6+ 是 MySQL 的向後相容的二進位一次性替換，也適用於 XOOPS。
 
 ### 網頁伺服器
 

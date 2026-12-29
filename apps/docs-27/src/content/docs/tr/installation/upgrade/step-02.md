@@ -25,7 +25,7 @@ XOOPS 2.5.11'den 2.7.0'a yükseltme yaparken, yükseltici aşağıdaki yamaları
 2. **Eski HTMLPurifier klasörünü kaldırın.** Benzer şekilde, Koruyucu module içindeki eski HTMLPurifier klasörü de silinir. HTMLPurifier artık Composer aracılığıyla sağlanıyor.
 3. **`tokens` tablosunu oluşturun.** Genel kapsamlı belirteç depolama için yeni bir `tokens` tablosu eklenir. Tabloda belirteç kimliği, user kimliği, kapsam, karma ve issued/expires/used zaman damgaları için sütunlar bulunur ve XOOPS 2.7.0'daki belirteç tabanlı özellikler tarafından kullanılır.
 4. **Genişlet `bannerclient.passwd`.** `bannerclient.passwd` sütunu, eski dar sütun yerine modern parola karmalarını (bcrypt, argon2) depolayabilmesi için `VARCHAR(255)` olarak genişletilir.
-5. **Oturum çerez tercihlerini ekleyin.** İki yeni tercih eklendi: `session_cookie_samesite` (SameSite çerez özelliği için) ve `session_cookie_secure` (yalnızca HTTPS çerezlerini zorunlu kılmak için). Yükseltme tamamlandıktan sonra bunların nasıl inceleneceğini öğrenmek için [Yükseltme Sonrası](ustep-04.md) bölümüne bakın.
+5. **Oturum çerez tercihlerini ekleyin.** İki yeni tercih eklendi: `session_cookie_samesite` (SameSite çerez özelliği için) ve `session_cookie_secure` (yalnızca HTTPS çerezlerini zorunlu kılmak için). Yükseltme tamamlandıktan sonra bunların nasıl inceleneceğini öğrenmek için [Yükseltme Sonrası](../step-04/) bölümüne bakın.
 
 Bu adımların hiçbiri içerik verilerinize dokunmaz. Kullanıcılarınıza, gönderilerinize, resimlerinize ve module verilerinize dokunulmaz.
 

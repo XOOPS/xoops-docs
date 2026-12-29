@@ -57,8 +57,8 @@ theme sistemi hem yöneticilerin hem de kullanıcıların tüm sitenin görünü
 
 Nelerin geleceğini görmek için lütfen GitHub depolarımıza göz atın:
 
-- [XOOPS 2.7.x Core](https://github.com/XOOPS/XoopsCore27)
-- [XOOPS 2.7.x Sürümleri](https://github.com/XOOPS/XoopsCore27/releases)
+- [XOOPS 2.7.x Core](https://github.com/XOOPS/xoops)
+- [XOOPS 2.7.x Sürümleri](https://github.com/XOOPS/xoops/releases)
 - [XOOPS modules](https://github.com/XoopsModules25x) — topluluk tarafından sağlanan modules. Kuruluşun adı tarihsel nedenlerden dolayı `XoopsModules25x`'dir; hem XOOPS 2.5.x hem de XOOPS 2.7.x ile kullanılan modüllerin standart yuvasıdır. `XoopsCore27` (`xswatch4`, `xswatch5`) ile gönderilen 2.7.0 temaları, bu kuruluştan gelen modülleri açıkça önerir.
 - [XOOPS Belgeler](https://github.com/XoopsDocs)
 - [XOOPS themes](https://github.com/XoopsThemes)

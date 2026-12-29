@@ -10,16 +10,16 @@ description: "سوالات متداول در مورد نصب XOOPS"
 
 ### س: حداقل نیازهای سرور چیست؟
 
-**A:** XOOPS 2.5.x نیاز دارد:
-- PHP 7.4 یا بالاتر (PHP 8.x توصیه می شود)
-- MySQL 5.7+ یا MariaDB 10.3+
+**A:** XOOPS 2.7 نیاز دارد:
+- PHP 8.2 یا بالاتر (PHP 8.4 توصیه می شود)
+- MySQL 5.7.8+ یا MariaDB 10.6+
 - آپاچی با mod_rewrite یا Nginx
 - حداقل 64 مگابایت محدودیت حافظه PHP (128 مگابایت + توصیه می شود)
 
 ```mermaid
 graph LR
-    A[PHP 7.4+] --> D[XOOPS]
-    B[MySQL 5.7+] --> D
+    A[PHP 8.2+] --> D[XOOPS]
+    B[MySQL 5.7.8+] --> D
     C[Apache/Nginx] --> D
 ```
 

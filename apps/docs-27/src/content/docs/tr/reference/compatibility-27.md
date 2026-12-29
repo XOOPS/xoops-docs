@@ -61,7 +61,7 @@ Gerekli değişiklikler:
 - Telif hakkı yılını `2018`'den `2026`'ye güncelleyin.
 - Mevcut sürümü tanımladıkları eski XOOPS 2.5.x ve 2.6.0 referanslarını değiştirin.
 - SourceForge dönemi indirme kılavuzunu GitHub Sürümleriyle değiştirin:
-  - `https://github.com/XOOPS/XoopsCore27/releases`
+  - `https://github.com/XOOPS/xoops/releases`
 
 ### 1.2 Bağlantı yenileme
 
@@ -507,7 +507,7 @@ Kök düzeyindeki İngilizce dosyalar düzeltildikten sonra aşağıdakilerde e�
 - `de/SUMMARY.md`
 - `fr/SUMMARY.md`
 
-`en/` ağacının da incelenmesi gerekiyor çünkü ayrı bir README ve varlık seti içeriyor, ancak yalnızca kısmi bir ¤PH000208 ağacı var gibi görünüyor.
+`en/` ağacının da incelenmesi gerekiyor çünkü ayrı bir README ve varlık seti içeriyor, ancak yalnızca kısmi bir PH000208 ağacı var gibi görünüyor.
 
 ## 15. Öncelik Sırası
 

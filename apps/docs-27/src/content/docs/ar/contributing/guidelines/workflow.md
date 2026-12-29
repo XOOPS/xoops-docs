@@ -26,7 +26,7 @@ lang: ar
 
 ### على واجهة GitHub الويب
 
-1. انتقل إلى المستودع (مثل `XOOPS/XoopsCore27`)
+1. انتقل إلى المستودع (مثل `XOOPS/xoops`)
 2. انقر على زر **Fork** في الزاوية العلوية اليمنى
 3. اختر مكان النسخ (حسابك الشخصي)
 4. انتظر حتى يكتمل النسخ
@@ -44,18 +44,18 @@ lang: ar
 
 ```bash
 # استنسخ نسختك (استبدل YOUR_USERNAME)
-git clone https://github.com/YOUR_USERNAME/XoopsCore27.git
-cd XoopsCore27
+git clone https://github.com/YOUR_USERNAME/xoops.git
+cd xoops
 
 # أضف upstream remote لتتبع المستودع الأصلي
-git remote add upstream https://github.com/XOOPS/XoopsCore27.git
+git remote add upstream https://github.com/XOOPS/xoops.git
 
 # تحقق من أن remotes تم ضبطها بشكل صحيح
 git remote -v
-# origin    https://github.com/YOUR_USERNAME/XoopsCore27.git (fetch)
-# origin    https://github.com/YOUR_USERNAME/XoopsCore27.git (push)
-# upstream  https://github.com/XOOPS/XoopsCore27.git (fetch)
-# upstream  https://github.com/XOOPS/XoopsCore27.git (nofetch)
+# origin    https://github.com/YOUR_USERNAME/xoops.git (fetch)
+# origin    https://github.com/YOUR_USERNAME/xoops.git (push)
+# upstream  https://github.com/XOOPS/xoops.git (fetch)
+# upstream  https://github.com/XOOPS/xoops.git (nofetch)
 ```
 
 ---

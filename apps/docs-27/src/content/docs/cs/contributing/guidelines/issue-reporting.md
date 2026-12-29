@@ -13,7 +13,7 @@ description: "Jak efektivně hlásit chyby, požadavky na funkce a další probl
 
 **Vždy nejprve hledejte:**
 
-1. Přejděte na [GitHub Issues](https://github.com/XOOPS/XOOPSCore27/issues)
+1. Přejděte na [GitHub Issues](https://github.com/XOOPS/xoops/issues)
 2. Vyhledejte klíčová slova související s vaším problémem
 3. Zkontrolujte uzavřené problémy – mohou být již vyřešeny
 4. Podívejte se na žádosti o stažení – možná probíhá

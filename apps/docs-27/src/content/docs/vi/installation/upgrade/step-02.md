@@ -27,7 +27,7 @@ Khi nâng cấp từ XOOPS 2.5.11 lên 2.7.0, trình nâng cấp sẽ áp dụng
 2. **Xóa thư mục HTMLPurifier lỗi thời.** Tương tự, thư mục HTMLPurifier cũ bên trong mô-đun Protector cũng bị xóa. HTMLPurifier hiện được cung cấp thông qua Composer.
 3. **Tạo bảng `tokens`.** Một bảng `tokens` mới được thêm vào để lưu trữ mã thông báo trong phạm vi chung. Bảng này có các cột cho id mã thông báo, id người dùng, phạm vi, hàm băm và dấu thời gian đã phát hành/hết hạn/đã sử dụng và được sử dụng bởi các tính năng dựa trên mã thông báo trong XOOPS 2.7.0.
 4. **Mở rộng `bannerclient.passwd`.** Cột `bannerclient.passwd` được mở rộng thành `VARCHAR(255)` để cột này có thể lưu trữ các hàm băm mật khẩu hiện đại (bcrypt, argon2) thay vì cột hẹp truyền thống.
-5. **Thêm tùy chọn cookie phiên.** Hai tùy chọn mới được chèn: `session_cookie_samesite` (dành cho thuộc tính cookie SameSite) và `session_cookie_secure` (để buộc cookie chỉ HTTPS). Xem [Sau khi nâng cấp](ustep-04.md) để biết cách xem lại những thông tin này sau khi quá trình nâng cấp hoàn tất.
+5. **Thêm tùy chọn cookie phiên.** Hai tùy chọn mới được chèn: `session_cookie_samesite` (dành cho thuộc tính cookie SameSite) và `session_cookie_secure` (để buộc cookie chỉ HTTPS). Xem [Sau khi nâng cấp](../step-04/) để biết cách xem lại những thông tin này sau khi quá trình nâng cấp hoàn tất.
 
 Không có bước nào trong số này chạm tới dữ liệu nội dung của bạn. Người dùng, bài đăng, hình ảnh và dữ liệu mô-đun của bạn vẫn được giữ nguyên.
 

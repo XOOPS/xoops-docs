@@ -386,7 +386,7 @@ diff -r /path/to/xoops /path/to/fresh-xoops
 ## 📚 منابع خارجی
 
 - [تالارهای XOOPS](https://xoops.org/modules/newbb/)
-- [مشکلات GitHub](https://github.com/XOOPS/XoopsCore27/issues)
+- [مشکلات GitHub](https://github.com/XOOPS/xoops/issues)
 - [مرجع خطای PHP](https://www.php.net/manual/en/errorfunc.constants.php)
 
 ---

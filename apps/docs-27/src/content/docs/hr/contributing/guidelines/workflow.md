@@ -23,7 +23,7 @@ Prije nego počnete doprinositi, provjerite imate li:
 
 ### Na GitHub web sučelju
 
-1. Idite do repozitorija (npr. `XOOPS/XoopsCore27`)
+1. Idite do repozitorija (npr. `XOOPS/xoops`)
 2. Kliknite gumb **Vilica** u gornjem desnom kutu
 3. Odaberite mjesto za račvanje (vaš osobni račun)
 4. Pričekajte da se vilica završi
@@ -41,18 +41,18 @@ Prije nego počnete doprinositi, provjerite imate li:
 
 ```bash
 # Clone your fork (replace YOUR_USERNAME)
-git clone https://github.com/YOUR_USERNAME/XoopsCore27.git
-cd XoopsCore27
+git clone https://github.com/YOUR_USERNAME/xoops.git
+cd xoops
 
 # Add upstream remote to track original repository
-git remote add upstream https://github.com/XOOPS/XoopsCore27.git
+git remote add upstream https://github.com/XOOPS/xoops.git
 
 # Verify remotes are set correctly
 git remote -v
-# origin    https://github.com/YOUR_USERNAME/XoopsCore27.git (fetch)
-# origin    https://github.com/YOUR_USERNAME/XoopsCore27.git (push)
-# upstream  https://github.com/XOOPS/XoopsCore27.git (fetch)
-# upstream  https://github.com/XOOPS/XoopsCore27.git (nofetch)
+# origin    https://github.com/YOUR_USERNAME/xoops.git (fetch)
+# origin    https://github.com/YOUR_USERNAME/xoops.git (push)
+# upstream  https://github.com/XOOPS/xoops.git (fetch)
+# upstream  https://github.com/XOOPS/xoops.git (nofetch)
 ```
 
 ---

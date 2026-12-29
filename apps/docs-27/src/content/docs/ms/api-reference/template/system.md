@@ -532,4 +532,4 @@ Smarty
 - ../Kernel/Kernel-Classes - Inti dan konfigurasi
 - ../Core/XoopsObject - Kelas objek asas---
 
-*Lihat juga: [Dokumentasi Pintar](https://www.Smarty.net/docs) | [API Templat XOOPS](https://github.com/XOOPS/XoopsCore27/tree/master/htdocs/class)*
+*Lihat juga: [Dokumentasi Pintar](https://www.Smarty.net/docs) | [API Templat XOOPS](https://github.com/XOOPS/xoops/tree/2.7.x/htdocs/class)*

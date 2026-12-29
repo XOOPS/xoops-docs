@@ -61,7 +61,7 @@ Szükséges változtatások:
 - A szerzői jog évének frissítése `2018`-ról `2026`-ra.
 - Cserélje ki a régi XOOPS 2.5.x és 2.6.0 hivatkozásokat, ahol az aktuális kiadást írják le.
 - Cserélje ki a SourceForge-korszak letöltési útmutatóját GitHub-kiadásokkal:
-  - `https://github.com/XOOPS/XOOPSCore27/releases`
+  - `https://github.com/XOOPS/xoops/releases`
 
 ### 1.2 Linkfrissítés
 

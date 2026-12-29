@@ -59,9 +59,9 @@ XOOPSΤο 2.7.0 το διαχειρίζεταιPHP dependencies through Composer
 
 | Όνομα | Παλιά τιμή στο κύριο αρχείο.php | New Value in mainfile.php |
 | :--- | :--- | :--- |
-| XOOPS_ROOT_PATH| ντο:/wamp/xoopscore27/htdocs | /home8/example/public_html |
-| XOOPS_PATH| ντο:/wamp/xoopscore27/htdocs/xoops_lib | /home8/example/private/xoops_lib |
-| XOOPS_VAR_PATH| ντο:/wamp/xoopscore27/htdocs/xoops_data | /home8/example/private/xoops_data |
+| XOOPS_ROOT_PATH| ντο:/wamp/xoops/htdocs | /home8/example/public_html |
+| XOOPS_PATH| ντο:/wamp/xoops/htdocs/xoops_lib | /home8/example/private/xoops_lib |
+| XOOPS_VAR_PATH| ντο:/wamp/xoops/htdocs/xoops_data | /home8/example/private/xoops_data |
 | XOOPS_URL | http://localhost/XOOPS | https://example.com |
 | XOOPS_COOKIE_DOMAIN| localhost | example.com |
 

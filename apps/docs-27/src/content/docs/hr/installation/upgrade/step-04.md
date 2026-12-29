@@ -30,7 +30,7 @@ Ove postavke možete pregledati pod System Options → Preferences → General S
 
 ## Provjerite prilagođene teme
 
-Ako vaše web mjesto koristi prilagođenu temu, prođite kroz prednji dio i područje admin kako biste potvrdili da se stranice prikazuju ispravno. Nadogradnja na Smarty 4 može utjecati na prilagođeni templates čak i ako je skeniranje prije leta prošlo. Ako vidite probleme s renderiranjem, ponovno posjetite [Rješavanje problema](ustep-03.md).
+Ako vaše web mjesto koristi prilagođenu temu, prođite kroz prednji dio i područje admin kako biste potvrdili da se stranice prikazuju ispravno. Nadogradnja na Smarty 4 može utjecati na prilagođeni templates čak i ako je skeniranje prije leta prošlo. Ako vidite probleme s renderiranjem, ponovno posjetite [Rješavanje problema](../step-03/).
 
 ## Očisti instalacijske i nadogradne datoteke
 

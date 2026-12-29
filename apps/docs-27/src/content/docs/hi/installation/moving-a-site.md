@@ -63,9 +63,9 @@ XOOPS 2.7.0 अपनी PHP निर्भरता को `xoops_lib/` के
 
 | नाम | Mainfile.php में पुराना मान | Mainfile.php में नया मान |
 | :--- | :--- | :--- |
-| XOOPS_ROOT_PATH | c:/wamp/xoopscore27/htdocs | /home8/example/public_html |
-| XOOPS_PATH | c:/wamp/xoopscore27/htdocs/xoops_lib | /home8/example/private/xoops_lib |
-| XOOPS_VAR_PATH | c:/wamp/xoopscore27/htdocs/xoops_data | /home8/उदाहरण/निजी/xoops_data |
+| XOOPS_ROOT_PATH | c:/wamp/xoops/htdocs | /home8/example/public_html |
+| XOOPS_PATH | c:/wamp/xoops/htdocs/xoops_lib | /home8/example/private/xoops_lib |
+| XOOPS_VAR_PATH | c:/wamp/xoops/htdocs/xoops_data | /home8/उदाहरण/निजी/xoops_data |
 | XOOPS_URL | http://localhost/xoops | https://example.com |
 | XOOPS_COOKIE_DOMAIN | लोकलहोस्ट | example.com |
 

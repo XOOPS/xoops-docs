@@ -66,9 +66,9 @@ XOOPS 2.7.0은 `xoops_lib/` 내부의 Composer를 통해 PHP 종속성을 관리
 
 | 이름 | mainfile.php의 이전 값 | mainfile.php의 새로운 값 |
 | :--- | :--- | :--- |
-| XOOPS_ROOT_PATH | c:/wamp/xoopscore27/htdocs | /home8/example/public_html |
-| XOOPS_PATH | c:/wamp/xoopscore27/htdocs/xoops_lib | /home8/예제/private/xoops_lib |
-| XOOPS_VAR_PATH | c:/wamp/xoopscore27/htdocs/xoops_data | /home8/예/비공개/xoops_data |
+| XOOPS_ROOT_PATH | c:/wamp/xoops/htdocs | /home8/example/public_html |
+| XOOPS_PATH | c:/wamp/xoops/htdocs/xoops_lib | /home8/예제/private/xoops_lib |
+| XOOPS_VAR_PATH | c:/wamp/xoops/htdocs/xoops_data | /home8/예/비공개/xoops_data |
 | XOOPS_URL | http://localhost/xoops | https://example.com |
 | XOOPS_COOKIE_DOMAIN | 로컬호스트 | example.com |
 

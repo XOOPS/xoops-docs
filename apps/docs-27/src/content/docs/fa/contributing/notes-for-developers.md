@@ -13,7 +13,7 @@ title: "یادداشت هایی برای توسعه دهندگان"
 
 ## گیت و هاست مجازی
 
-بیشتر توسعه‌دهندگان می‌خواهند بتوانند با منابع فعلی به‌روز بمانند و تغییرات را در بالادست [مخزن XOOPS/XoopsCore27 در GitHub](https://github.com/XOOPS/XoopsCore27) انجام دهند. این بدان معناست که به جای دانلود بایگانی انتشار، می‌خواهید یک کپی از XOOPS را [fork](https://help.github.com/articles/fork-a-repo/) و از **git** برای [کلون کردن](https://help.github.com/categories/bootcamp/) آن مخزن را در جعبه برنامه‌نویس خود استفاده کنید.
+بیشتر توسعه‌دهندگان می‌خواهند بتوانند با منابع فعلی به‌روز بمانند و تغییرات را در بالادست [مخزن XOOPS/xoops در GitHub](https://github.com/XOOPS/xoops) انجام دهند. این بدان معناست که به جای دانلود بایگانی انتشار، می‌خواهید یک کپی از XOOPS را [fork](https://help.github.com/articles/fork-a-repo/) و از **git** برای [کلون کردن](https://help.github.com/categories/bootcamp/) آن مخزن را در جعبه برنامه‌نویس خود استفاده کنید.
 
 از آنجایی که مخزن دارای ساختار خاصی است، به جای _کپی کردن_ فایل ها از پوشه _htdocs_ به سرور وب خود، بهتر است وب سرور خود را به پوشه htdocs داخل مخزن کلون شده محلی خود هدایت کنید. برای انجام این کار، ما معمولاً یک _Virtual Host_ یا _vhost_ جدید ایجاد می کنیم که به محیط git controlled source code.
 
@@ -28,8 +28,8 @@ Here is an example (هنوز) شما در `wamp64/bin/apache/apache2.x.xx/conf/e
 ```text
 <VirtualHost *:80>
     ServerName xoops.localhost
-    DocumentRoot "c:/users/username/documents/github/xoopscore27/htdocs"
-    <Directory  "c:/users/username/documents/github/xoopscore27/htdocs/">
+    DocumentRoot "c:/users/username/documents/github/xoops/htdocs"
+    <Directory  "c:/users/username/documents/github/xoops/htdocs/">
         Options +Indexes +Includes +FollowSymLinks +MultiViews
         AllowOverride All
         Require local

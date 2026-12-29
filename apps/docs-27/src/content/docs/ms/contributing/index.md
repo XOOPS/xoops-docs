@@ -25,11 +25,11 @@ description: "Cara menyumbang kepada pembangunan, standard pengekodan dan garis 
 bash
 # Fork the repository on GitHub
 # Then clone your fork
-git clone https://github.com/YOUR_USERNAME/XoopsCore27.git
-cd XoopsCore27
+git clone https://github.com/YOUR_USERNAME/xoops.git
+cd xoops
 
 # Add upstream remote
-git remote add upstream https://github.com/XOOPS/XoopsCore27.git
+git remote add upstream https://github.com/XOOPS/xoops.git
 
 # Install dependencies
 composer install
@@ -269,8 +269,8 @@ What other options were evaluated?
 - Konsep Teras
 - Pembangunan Modul---
 
-## 📚 Sumber- [Repositori GitHub](https://github.com/XOOPS/XoopsCore27)
-- [Penjejak Isu](https://github.com/XOOPS/XoopsCore27/issues)
+## 📚 Sumber- [Repositori GitHub](https://github.com/XOOPS/xoops)
+- [Penjejak Isu](https://github.com/XOOPS/xoops/issues)
 - [Forum XOOPS](https://XOOPS.org/modules/newbb/)
 - [Komuniti Discord](https://discord.gg/XOOPS)---
 

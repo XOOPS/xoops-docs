@@ -687,4 +687,4 @@ echo 'Average order value: $' . number_format($avgOrderValue, 2);
 - ../Core/XoopsObject - Kegigihan objek data
 - ../Module/Module-System - Operasi pangkalan data modul---
 
-*Lihat juga: [API Pangkalan Data XOOPS](https://github.com/XOOPS/XoopsCore27/tree/master/htdocs/class)*
+*Lihat juga: [API Pangkalan Data XOOPS](https://github.com/XOOPS/xoops/tree/2.7.x/htdocs/class)*

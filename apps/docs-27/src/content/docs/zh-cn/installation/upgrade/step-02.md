@@ -28,7 +28,7 @@ http://example.com/upgrade/
 2. **删除过时的 HTMLPurifier 文件夹。** 同样，Protector 模区块内的旧 HTMLPurifier 文件夹也将被删除。 HTMLPurifier 现在通过 Composer 提供。
 3. **创建 `tokens` 表。** 添加新的 `tokens` 表用于通用范围令牌存储。该表包含令牌 id、用户 id、范围、哈希和 issued/expires/used 时间戳列，并由 XOOPS 2.7.0 中的令牌-based 功能使用。
 4. **加宽`bannerclient.passwd`.** `bannerclient.passwd`列被加宽为`VARCHAR(255)`，因此它可以存储现代密码哈希（bcrypt、argon2），而不是传统的窄列。
-5. **添加会话 cookie 首选项。** 插入两个新首选项：`session_cookie_samesite`（用于 SameSite cookie 属性）和 `session_cookie_secure`（强制使用 HTTPS-only cookie）。请参阅[After the Upgrade](ustep-04.md)，了解如何在升级完成后查看这些内容。
+5. **添加会话 cookie 首选项。** 插入两个新首选项：`session_cookie_samesite`（用于 SameSite cookie 属性）和 `session_cookie_secure`（强制使用 HTTPS-only cookie）。请参阅[After the Upgrade](../step-04/)，了解如何在升级完成后查看这些内容。
 
 这些步骤都不会触及您的内容数据。您的用户、帖子、图像和模区块数据保持不变。
 

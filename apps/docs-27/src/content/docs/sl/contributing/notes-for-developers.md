@@ -13,7 +13,7 @@ Več informacij najdete v poglavju [Tools of the Trade](../tools/tools.md).
 
 ## Git in virtualni gostitelji
 
-Večina razvijalcev želi biti na tekočem s trenutnimi viri in prispevati spremembe nazaj v zgornji [XOOPS/XoopsCore27 repozitorij na GitHubu](https://github.com/XOOPS/XoopsCore27). To pomeni, da boste namesto prenosa arhiva izdaje želeli [razcepiti](https://help.github.com/articles/fork-a-repo/) kopijo XOOPS in uporabiti **git** za [kloniranje](https://help.github.com/categories/bootcamp/) tega repozitorija v vaš razvojni program.Ker ima repozitorij specifično strukturo, je namesto _kopiranja_ datotek iz imenika _htdocs_ v vaš spletni strežnik bolje, da vaš spletni strežnik usmerite v mapo htdocs znotraj vašega lokalno kloniranega repozitorija. Da bi to dosegli, običajno ustvarimo novega _navideznega gostitelja_ ali _vhost_, ki kaže na naš git controlled source code.
+Večina razvijalcev želi biti na tekočem s trenutnimi viri in prispevati spremembe nazaj v zgornji [XOOPS/xoops repozitorij na GitHubu](https://github.com/XOOPS/xoops). To pomeni, da boste namesto prenosa arhiva izdaje želeli [razcepiti](https://help.github.com/articles/fork-a-repo/) kopijo XOOPS in uporabiti **git** za [kloniranje](https://help.github.com/categories/bootcamp/) tega repozitorija v vaš razvojni program.Ker ima repozitorij specifično strukturo, je namesto _kopiranja_ datotek iz imenika _htdocs_ v vaš spletni strežnik bolje, da vaš spletni strežnik usmerite v mapo htdocs znotraj vašega lokalno kloniranega repozitorija. Da bi to dosegli, običajno ustvarimo novega _navideznega gostitelja_ ali _vhost_, ki kaže na naš git controlled source code.
 
 V okolju [WAMP](http://www.wampserver.com/) ima privzeta stran [localhost](http://localhost/) v razdelku _Orodja_ povezavo do _Dodaj navideznega gostitelja_, ki vodi sem:
 
@@ -25,8 +25,8 @@ Tukaj je primer vnosa v `wamp64/bin/apache/apache2.x.xx/conf/extra/httpd-vhosts.
 ```text
 <VirtualHost *:80>
     ServerName xoops.localhost
-    DocumentRoot "c:/users/username/documents/github/xoopscore27/htdocs"
-    <Directory  "c:/users/username/documents/github/xoopscore27/htdocs/">
+    DocumentRoot "c:/users/username/documents/github/xoops/htdocs"
+    <Directory  "c:/users/username/documents/github/xoops/htdocs/">
         Options +Indexes +Includes +FollowSymLinks +MultiViews
         AllowOverride All
         Require local

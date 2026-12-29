@@ -76,7 +76,7 @@ A "core only" translation is the minimum useful unit and corresponds to the firs
 กรุณาสนับสนุนการแปลของคุณกลับไปยังชุมชน
 
 1. สร้างพื้นที่เก็บข้อมูล GitHub (หรือแยกพื้นที่เก็บข้อมูลภาษาที่มีอยู่ หากมีสำหรับภาษาของคุณ)
-2. ใช้ชื่อที่ชัดเจน เช่น `xoops-language-<language-code>` (เช่น `xoops-language-es`, `xoops-language-pt-br`¤)
+2. ใช้ชื่อที่ชัดเจน เช่น `xoops-language-<language-code>` (เช่น `xoops-language-es`, `xoops-language-pt-br`)
 3. จำลองโครงสร้างไดเรกทอรี XOOPS ภายในพื้นที่เก็บข้อมูลของคุณ เพื่อให้ไฟล์เรียงตามตำแหน่งที่คัดลอก:
 
    
@@ -93,7 +93,7 @@ A "core only" translation is the minimum useful unit and corresponds to the firs
    - XOOPS เวอร์ชันที่เข้ากันได้ (เช่น `XOOPS 2.7.0+`)
    - นักแปลและเครดิต
    - ไม่ว่าการแปลจะเป็นแบบแกนหลักเท่านั้นหรือครอบคลุมโมดูลที่รวมกลุ่ม
-5. เปิดคำขอดึงข้อมูลโมดูล/พื้นที่เก็บข้อมูลหลักที่เกี่ยวข้องบน GitHub หรือโพสต์ประกาศบน [https://xoops.org](https://xoops.org¤) เพื่อให้ชุมชนสามารถค้นพบได้
+5. เปิดคำขอดึงข้อมูลโมดูล/พื้นที่เก็บข้อมูลหลักที่เกี่ยวข้องบน GitHub หรือโพสต์ประกาศบน [https://xoops.org](https://xoops.org) เพื่อให้ชุมชนสามารถค้นพบได้
 
 > **หมายเหตุ**
 >

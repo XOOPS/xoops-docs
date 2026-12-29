@@ -17,7 +17,7 @@ description: "Trin-for-trin instruktioner til installation og initialisering af 
 |-------------|--------|-------|
 | XOOPS | 2.5.10+ | Core CMS platform |
 | PHP | 7,1+ | PHP 8.x anbefales |
-| MySQL | 5,7+ | Databaseserver |
+| MySQL | 5.7.8+ | Databaseserver |
 | Webserver | Apache/Nginx | Med støtte til omskrivning |
 
 ### PHP-udvidelser

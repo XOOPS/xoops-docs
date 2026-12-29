@@ -16,7 +16,7 @@ description: "Upute korak po korak za instaliranje i pokretanje modula Publisher
 |-------------|---------|-------|
 | XOOPS | 2.5.10+ | Osnovna CMS platforma |
 | PHP | 7.1+ | PHP 8.x preporučeno |
-| MySQL | 5,7+ | Poslužitelj baze podataka |
+| MySQL | 5.7.8+ | Poslužitelj baze podataka |
 | Web poslužitelj | Apache/Nginx | Uz podršku za prepisivanje |
 
 ### PHP Proširenja

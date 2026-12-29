@@ -44,11 +44,11 @@ XOOPS adalah proyek sumber terbuka yang berkembang berkat kontribusi komunitas. 
 ```bash
 # Fork the repository on GitHub
 # Then clone your fork
-git clone https://github.com/YOUR_USERNAME/XoopsCore27.git
-cd XoopsCore27
+git clone https://github.com/YOUR_USERNAME/xoops.git
+cd xoops
 
 # Add upstream remote
-git remote add upstream https://github.com/XOOPS/XoopsCore27.git
+git remote add upstream https://github.com/XOOPS/xoops.git
 
 # Install dependencies
 composer install
@@ -352,8 +352,8 @@ Kontributor diakui melalui:
 
 ## 📚 Sumber Daya
 
-- [Repositori GitHub](https://github.com/XOOPS/XoopsCore27)
-- [Pelacak Masalah](https://github.com/XOOPS/XoopsCore27/issues)
+- [Repositori GitHub](https://github.com/XOOPS/xoops)
+- [Pelacak Masalah](https://github.com/XOOPS/xoops/issues)
 - [Forum XOOPS](https://xoops.org/modules/newbb/)
 - [Komunitas Perselisihan](https://discord.gg/xoops)
 

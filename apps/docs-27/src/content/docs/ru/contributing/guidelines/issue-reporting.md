@@ -13,7 +13,7 @@ description: "Как эффективно сообщать об ошибках, 
 
 **Всегда сначала ищите:**
 
-1. Перейдите в [GitHub Issues](https://github.com/XOOPS/XoopsCore27/issues)
+1. Перейдите в [GitHub Issues](https://github.com/XOOPS/xoops/issues)
 2. Поищите ключевые слова, связанные с вашей проблемой
 3. Проверьте закрытые ошибки - могут быть уже решены
 4. Посмотрите pull requests - могут быть в разработке

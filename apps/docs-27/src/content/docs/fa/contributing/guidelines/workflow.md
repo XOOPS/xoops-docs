@@ -23,7 +23,7 @@ description: "راهنمای گام به گام برای مشارکت در پر�
 
 ### در رابط وب GitHub
 
-1. به مخزن بروید (به عنوان مثال، `XOOPS/XoopsCore27`)
+1. به مخزن بروید (به عنوان مثال، `XOOPS/xoops`)
 2. روی دکمه **Fork** در گوشه بالا سمت راست کلیک کنید
 3. محل فورک (حساب شخصی شما) را انتخاب کنید
 4. صبر کنید تا چنگال کامل شود
@@ -41,18 +41,18 @@ description: "راهنمای گام به گام برای مشارکت در پر�
 
 ```bash
 # Clone your fork (replace YOUR_USERNAME)
-git clone https://github.com/YOUR_USERNAME/XoopsCore27.git
-cd XoopsCore27
+git clone https://github.com/YOUR_USERNAME/xoops.git
+cd xoops
 
 # Add upstream remote to track original repository
-git remote add upstream https://github.com/XOOPS/XoopsCore27.git
+git remote add upstream https://github.com/XOOPS/xoops.git
 
 # Verify remotes are set correctly
 git remote -v
-# origin    https://github.com/YOUR_USERNAME/XoopsCore27.git (fetch)
-# origin    https://github.com/YOUR_USERNAME/XoopsCore27.git (push)
-# upstream  https://github.com/XOOPS/XoopsCore27.git (fetch)
-# upstream  https://github.com/XOOPS/XoopsCore27.git (nofetch)
+# origin    https://github.com/YOUR_USERNAME/xoops.git (fetch)
+# origin    https://github.com/YOUR_USERNAME/xoops.git (push)
+# upstream  https://github.com/XOOPS/xoops.git (fetch)
+# upstream  https://github.com/XOOPS/xoops.git (nofetch)
 ```
 
 ---

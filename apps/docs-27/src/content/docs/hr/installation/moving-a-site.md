@@ -63,9 +63,9 @@ Na primjer, ako premještate web mjesto s lokalnog računala na komercijalnu usl
 
 | Ime | Stara vrijednost u mainfile.php | Nova vrijednost u mainfile.php |
 | :--- | :--- | :--- |
-| XOOPS_ROOT_PATH | c:/wamp/xoopscore27/htdocs | /home8/example/public_html |
-| XOOPS_STAZA | c:/wamp/xoopscore27/htdocs/xoops_lib | /home8/example/private/xoops_lib |
-| XOOPS_VAR_PATH | c:/wamp/xoopscore27/htdocs/xoops_data | /home8/example/private/xoops_data |
+| XOOPS_ROOT_PATH | c:/wamp/xoops/htdocs | /home8/example/public_html |
+| XOOPS_STAZA | c:/wamp/xoops/htdocs/xoops_lib | /home8/example/private/xoops_lib |
+| XOOPS_VAR_PATH | c:/wamp/xoops/htdocs/xoops_data | /home8/example/private/xoops_data |
 | XOOPS_URL | http://localhost/xoops | https://example.com |
 | XOOPS_COOKIE_DOMAIN | lokalni domaćin | primjer.com |
 

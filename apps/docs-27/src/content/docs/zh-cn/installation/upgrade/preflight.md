@@ -18,7 +18,7 @@ XOOPS 2.7.0 将其模板引擎从 Smarty 3 升级到 Smarty 4。Smarty 4 的模�
 
 ## 运行扫描仪
 
-1. 将分发版 `upgrade/` 目录复制到您的站点 Web 根目录中（如果您尚未在 [Preparations for Upgrade](ustep-01.md) 步骤中执行此操作）。
+1. 将分发版 `upgrade/` 目录复制到您的站点 Web 根目录中（如果您尚未在 [Preparations for Upgrade](../step-01/) 步骤中执行此操作）。
 2. 将浏览器指向预检URL：
 
    ```text
@@ -68,8 +68,8 @@ XOOPS 2.7.0 将其模板引擎从 Smarty 3 升级到 Smarty 4。Smarty 4 的模�
 http://example.com/upgrade/
 ```
 
-有关后续步骤，请参阅[Running Upgrade](ustep-02.md)。
+有关后续步骤，请参阅[Running Upgrade](../step-02/)。
 
 ## 如果您跳过预检
 
-强烈建议不要跳过预检，但如果您在未运行预检的情况下进行升级，并且现在看到模板错误，请参阅 [Troubleshooting](ustep-03.md) 的 Smarty 4 模板错误部分。您可以在事后运行预检并清除 `XOOPS_data/caches/smarty_compile/` 以恢复。
+强烈建议不要跳过预检，但如果您在未运行预检的情况下进行升级，并且现在看到模板错误，请参阅 [Troubleshooting](../step-03/) 的 Smarty 4 模板错误部分。您可以在事后运行预检并清除 `XOOPS_data/caches/smarty_compile/` 以恢复。

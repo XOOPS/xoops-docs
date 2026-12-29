@@ -22,7 +22,7 @@ Dies ist die einzelne größte Änderung für bestehende Webseiten. XOOPS 2.7.0 
 
 Um Ihnen zu helfen, diese Probleme zu identifizieren und zu beheben, wird XOOPS 2.7.0 mit einem **Preflight-Scanner** im `upgrade/`-Verzeichnis ausgeliefert, der Ihre bestehenden Templates auf bekannte Smarty 4-Inkompatibilitäten überprüft und viele von ihnen automatisch reparieren kann.
 
-**Aktion:** Wenn Sie ein Upgrade von 2.5.x durchführen und benutzerdefinierte Designs oder ältere Module haben, führen Sie die [Preflight-Überprüfung](upgrading/upgrade/preflight.md) _vor_ der Ausführung des Haupt-Upgraders durch.
+**Aktion:** Wenn Sie ein Upgrade von 2.5.x durchführen und benutzerdefinierte Designs oder ältere Module haben, führen Sie die [Preflight-Überprüfung](../../installation/upgrade/preflight/) _vor_ der Ausführung des Haupt-Upgraders durch.
 
 ## Composer-verwaltete Abhängigkeiten
 
@@ -37,7 +37,7 @@ Zwei neue Einstellungen werden während des Upgrades hinzugefügt:
 * **`session_cookie_samesite`** — kontrolliert das SameSite-Attribut auf Session-Cookies (`Lax`, `Strict` oder `None`).
 * **`session_cookie_secure`** — wenn aktiviert, werden Session-Cookies nur über HTTPS gesendet.
 
-**Aktion:** Nach dem Upgrade überprüfen Sie diese unter System-Optionen → Einstellungen → Allgemeine Einstellungen. Siehe [Nach dem Upgrade](upgrading/upgrade/ustep-04.md).
+**Aktion:** Nach dem Upgrade überprüfen Sie diese unter System-Optionen → Einstellungen → Allgemeine Einstellungen. Siehe [Nach dem Upgrade](../../installation/upgrade/step-04/).
 
 ## Neue `tokens`-Tabelle
 
@@ -82,4 +82,4 @@ Zur Beruhigung funktionieren diese Teile von XOOPS in XOOPS 2.7.0 genauso wie in
 ## Wohin als nächstes
 
 * Neuer Start? Fahren Sie fort mit [Anforderungen](installation/requirements.md).
-* Upgrade von 2.5.x? Beginnen Sie mit [Upgraden](upgrading/upgrade/README.md), dann führen Sie die [Preflight-Überprüfung](upgrading/upgrade/preflight.md) aus.
+* Upgrade von 2.5.x? Beginnen Sie mit [Upgraden](../../installation/upgrade/), dann führen Sie die [Preflight-Überprüfung](../../installation/upgrade/preflight/) aus.

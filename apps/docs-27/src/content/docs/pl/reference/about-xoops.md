@@ -58,8 +58,8 @@ System motywów pozwala zarówno administratorom, jak i użytkownikom zmieniać 
 
 Aby zobaczyć, co się będzie dziać, sprawdź nasze repozytoria GitHub:
 
-- [XOOPS 2.7.x Core](https://github.com/XOOPS/XoopsCore27)
-- [XOOPS 2.7.x Releases](https://github.com/XOOPS/XoopsCore27/releases)
+- [XOOPS 2.7.x Core](https://github.com/XOOPS/xoops)
+- [XOOPS 2.7.x Releases](https://github.com/XOOPS/xoops/releases)
 - [XOOPS Modules](https://github.com/XoopsModules25x) — moduły utrzymywane przez społeczność. Organizacja nosi nazwę `XoopsModules25x` z przyczyn historycznych; jest to kanoniczna baza dla modułów używanych zarówno z XOOPS 2.5.x, jak i XOOPS 2.7.x. Motywy 2.7.0 wysłane w `XoopsCore27` (`xswatch4`, `xswatch5`) wyraźnie rekomendują moduły z tej organizacji.
 - [Dokumentacja XOOPS](https://github.com/XoopsDocs)
 - [Motywy XOOPS](https://github.com/XoopsThemes)

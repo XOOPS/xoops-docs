@@ -31,7 +31,7 @@ Anda dapat meninjau pengaturan ini di bawah Opsi Sistem → Preferensi → Penga
 
 ## Validasi theme Khusus
 
-Jika situs Anda menggunakan theme khusus, telusuri bagian depan dan area admin untuk mengonfirmasi bahwa halaman ditampilkan dengan benar. Peningkatan ke Smarty 4 dapat memengaruhi template khusus meskipun pemindaian pra-penerbangan berhasil. Jika Anda melihat masalah rendering, kunjungi kembali [Pemecahan Masalah](ustep-03.md).
+Jika situs Anda menggunakan theme khusus, telusuri bagian depan dan area admin untuk mengonfirmasi bahwa halaman ditampilkan dengan benar. Peningkatan ke Smarty 4 dapat memengaruhi template khusus meskipun pemindaian pra-penerbangan berhasil. Jika Anda melihat masalah rendering, kunjungi kembali [Pemecahan Masalah](../step-03/).
 
 ## Bersihkan Instalasi dan Tingkatkan File
 

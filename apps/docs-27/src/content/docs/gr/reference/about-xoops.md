@@ -58,8 +58,8 @@ title: "Περίπου XOOPS CMS"
 
 Για να δείτε τι έρχεται, ελέγξτε τα αποθετήρια GitHub:
 
-- [XOOPS 2.7.x Core](https://github.com/XOOPS/XoopsCore27)
-- [XOOPS 2.7.x εκδόσεις](https://github.com/XOOPS/XoopsCore27/releases)
+- [XOOPS 2.7.x Core](https://github.com/XOOPS/xoops)
+- [XOOPS 2.7.x εκδόσεις](https://github.com/XOOPS/xoops/releases)
 - [XOOPS Ενότητες](https://github.com/XoopsModules25x) — ενότητες που διατηρούνται από την κοινότητα. Ο οργανισμός ονομάζεται `XoopsModules25x ` για ιστορικούς λόγους. είναι το κανονικό σπίτι για μονάδες που χρησιμοποιούνται τόσο με το XOOPS 2.5.x και το XOOPS 2.7.x. Τα θέματα 2.7.0 που αποστέλλονται στο ` XoopsCore27 ` (` xswatch4 `, ` xswatch5`) συνιστούν ρητά ενότητες από αυτόν τον οργανισμό.
 - [XOOPS Τεκμηρίωση](https://github.com/XoopsDocs)
 - [XOOPS Θέματα](https://github.com/XoopsThemes)

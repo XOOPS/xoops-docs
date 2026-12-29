@@ -24,7 +24,7 @@ Antes de começar a contribuir, certifique-se de ter:
 
 ### Na Interface Web do GitHub
 
-1. Navegue até o repositório (ex: `XOOPS/XoopsCore27`)
+1. Navegue até o repositório (ex: `XOOPS/xoops`)
 2. Clique no botão **Fork** no canto superior direito
 3. Selecione onde fazer fork (sua conta pessoal)
 4. Aguarde o fork ser concluído
@@ -42,18 +42,18 @@ Antes de começar a contribuir, certifique-se de ter:
 
 ```bash
 # Clone seu fork (substitua SEU_USUARIO)
-git clone https://github.com/SEU_USUARIO/XoopsCore27.git
-cd XoopsCore27
+git clone https://github.com/SEU_USUARIO/xoops.git
+cd xoops
 
 # Adicionar remote upstream para rastrear repositório original
-git remote add upstream https://github.com/XOOPS/XoopsCore27.git
+git remote add upstream https://github.com/XOOPS/xoops.git
 
 # Verificar se remotes estão configurados corretamente
 git remote -v
-# origin    https://github.com/SEU_USUARIO/XoopsCore27.git (fetch)
-# origin    https://github.com/SEU_USUARIO/XoopsCore27.git (push)
-# upstream  https://github.com/XOOPS/XoopsCore27.git (fetch)
-# upstream  https://github.com/XOOPS/XoopsCore27.git (nofetch)
+# origin    https://github.com/SEU_USUARIO/xoops.git (fetch)
+# origin    https://github.com/SEU_USUARIO/xoops.git (push)
+# upstream  https://github.com/XOOPS/xoops.git (fetch)
+# upstream  https://github.com/XOOPS/xoops.git (nofetch)
 ```
 
 ---

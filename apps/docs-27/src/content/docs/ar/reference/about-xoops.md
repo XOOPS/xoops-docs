@@ -60,8 +60,8 @@ XOOPS هو اختصار لـ **eXtensible Object Oriented Portal System**. عل�
 
 لمعرفة ما يأتي، يرجى مراجعة مستودعات GitHub الخاصة بنا:
 
-- [XOOPS 2.7.x Core](https://github.com/XOOPS/XoopsCore27)
-- [XOOPS 2.7.x Releases](https://github.com/XOOPS/XoopsCore27/releases)
+- [XOOPS 2.7.x Core](https://github.com/XOOPS/xoops)
+- [XOOPS 2.7.x Releases](https://github.com/XOOPS/xoops/releases)
 - [XOOPS Modules](https://github.com/XoopsModules25x) — وحدات يتم صيانتها بواسطة المجتمع. تم تسمية المنظمة `XoopsModules25x` لأسباب تاريخية؛ إنه الموقع الرسمي للوحدات المستخدمة مع XOOPS 2.5.x و XOOPS 2.7.x. توصي مواضيع 2.7.0 التي تم شحنها في `XoopsCore27` (`xswatch4`, `xswatch5`) بشكل صريح بالوحدات من هذه المنظمة.
 - [XOOPS Documentation](https://github.com/XoopsDocs)
 - [XOOPS Themes](https://github.com/XoopsThemes)

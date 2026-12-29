@@ -23,7 +23,7 @@ Mielőtt elkezdené a hozzájárulást, győződjön meg arról, hogy rendelkezi
 
 ### A GitHub webes felületén
 
-1. Navigáljon a tárhoz (pl. `XOOPS/XOOPSCore27`)
+1. Navigáljon a tárhoz (pl. `XOOPS/xoops`)
 2. Kattintson a **Villa** gombra a jobb felső sarokban
 3. Válassza ki az elágazás helyét (személyes fiókja)
 4. Várja meg, amíg a villa befejeződik
@@ -41,18 +41,18 @@ Mielőtt elkezdené a hozzájárulást, győződjön meg arról, hogy rendelkezi
 
 ```bash
 # Clone your fork (replace YOUR_USERNAME)
-git clone https://github.com/YOUR_USERNAME/XoopsCore27.git
-cd XoopsCore27
+git clone https://github.com/YOUR_USERNAME/xoops.git
+cd xoops
 
 # Add upstream remote to track original repository
-git remote add upstream https://github.com/XOOPS/XoopsCore27.git
+git remote add upstream https://github.com/XOOPS/xoops.git
 
 # Verify remotes are set correctly
 git remote -v
-# origin    https://github.com/YOUR_USERNAME/XoopsCore27.git (fetch)
-# origin    https://github.com/YOUR_USERNAME/XoopsCore27.git (push)
-# upstream  https://github.com/XOOPS/XoopsCore27.git (fetch)
-# upstream  https://github.com/XOOPS/XoopsCore27.git (nofetch)
+# origin    https://github.com/YOUR_USERNAME/xoops.git (fetch)
+# origin    https://github.com/YOUR_USERNAME/xoops.git (push)
+# upstream  https://github.com/XOOPS/xoops.git (fetch)
+# upstream  https://github.com/XOOPS/xoops.git (nofetch)
 ```
 
 ---

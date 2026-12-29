@@ -492,4 +492,4 @@ set_exception_handler(function($exception) {
 
 ---
 
-*Viz také: [XOOPS zdroj jádra](https://github.com/XOOPS/XOOPSCore27/tree/master/htdocs/class)*
+*Viz také: [XOOPS zdroj jádra](https://github.com/XOOPS/xoops/tree/2.7.x/htdocs/class)*

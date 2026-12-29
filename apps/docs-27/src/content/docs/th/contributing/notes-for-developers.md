@@ -13,11 +13,11 @@ title: "หมายเหตุสำหรับนักพัฒนา"
 
 ## Git และโฮสต์เสมือน
 
-นักพัฒนาส่วนใหญ่ต้องการติดตามข่าวสารล่าสุดเกี่ยวกับแหล่งที่มาปัจจุบัน และสนับสนุนการเปลี่ยนแปลงกลับไปยังพื้นที่เก็บข้อมูลอัปสตรีม [XOOPS/XoopsCore27 บน GitHub](https://github.com/XOOPS/XoopsCore27¤) ซึ่งหมายความว่า แทนที่จะดาวน์โหลดไฟล์เก็บถาวร Release คุณจะต้อง [fork](https://help.github.com/articles/fork-a-repo/) สำเนาของ XOOPS และใช้ **git** เพื่อ [clone](https://help.github.com/categories/bootcamp/) ที่เก็บข้อมูลนั้นไปยังกล่อง dev ของคุณ
+นักพัฒนาส่วนใหญ่ต้องการติดตามข่าวสารล่าสุดเกี่ยวกับแหล่งที่มาปัจจุบัน และสนับสนุนการเปลี่ยนแปลงกลับไปยังพื้นที่เก็บข้อมูลอัปสตรีม [XOOPS/xoops บน GitHub](https://github.com/XOOPS/xoops) ซึ่งหมายความว่า แทนที่จะดาวน์โหลดไฟล์เก็บถาวร Release คุณจะต้อง [fork](https://help.github.com/articles/fork-a-repo/) สำเนาของ XOOPS และใช้ **git** เพื่อ [clone](https://help.github.com/categories/bootcamp/) ที่เก็บข้อมูลนั้นไปยังกล่อง dev ของคุณ
 
 เนื่องจากพื้นที่เก็บข้อมูลมีโครงสร้างเฉพาะ แทนที่จะเป็นไฟล์ _copying_ จากไดเร็กทอรี _htdocs_ ไปยังเว็บเซิร์ฟเวอร์ของคุณ จึงเป็นการดีกว่าที่จะชี้เว็บเซิร์ฟเวอร์ของคุณไปที่โฟลเดอร์ htdocs ภายในพื้นที่เก็บข้อมูลที่โคลนในเครื่องของคุณ เพื่อให้บรรลุเป้าหมายนี้ โดยทั่วไปเราจะสร้าง _Virtual Host_ ใหม่ หรือ _vhost_ ที่ชี้ไปยังซอร์สโค้ดที่ควบคุมด้วย git ของเรา
 
-ในสภาพแวดล้อม [WAMP](http://www.wampserver.com/¤) หน้า [localhost] เริ่มต้น (http://localhost/) มีในส่วน _Tools_ ลิงก์ไปยัง _Add a Virtual Host_ ซึ่งนำไปสู่ที่นี่:
+ในสภาพแวดล้อม [WAMP](http://www.wampserver.com/) หน้า [localhost] เริ่มต้น (http://localhost/) มีในส่วน _Tools_ ลิงก์ไปยัง _Add a Virtual Host_ ซึ่งนำไปสู่ที่นี่:
 
 ![WAMP เพิ่มโฮสต์เสมือน](/xoops-docs/2.7/img/installation/wamp-vhost-03.png)
 
@@ -27,8 +27,8 @@ title: "หมายเหตุสำหรับนักพัฒนา"
 ```text
 <VirtualHost *:80>
     ServerName xoops.localhost
-    DocumentRoot "c:/users/username/documents/github/xoopscore27/htdocs"
-    <Directory  "c:/users/username/documents/github/xoopscore27/htdocs/">
+    DocumentRoot "c:/users/username/documents/github/xoops/htdocs"
+    <Directory  "c:/users/username/documents/github/xoops/htdocs/">
         Options +Indexes +Includes +FollowSymLinks +MultiViews
         AllowOverride All
         Require local
@@ -55,11 +55,11 @@ XOOPS 2.7.0 ใช้ [ผู้แต่ง](https://getcomposer.org/) เพ�
 cd htdocs/xoops_lib
 composer install
 ```
-โปรดทราบว่าไม่มี `composer.json` ที่ราก repo — โปรเจ็กต์อยู่ภายใต้ `htdocs/xoops_lib/`¤ ดังนั้นคุณต้อง `cd` ลงในไดเร็กทอรีนั้นก่อนที่จะรัน Composer
+โปรดทราบว่าไม่มี `composer.json` ที่ราก repo — โปรเจ็กต์อยู่ภายใต้ `htdocs/xoops_lib/` ดังนั้นคุณต้อง `cd` ลงในไดเร็กทอรีนั้นก่อนที่จะรัน Composer
 
 Release tarballs มาพร้อมกับ `vendor/` ที่เติมไว้ล่วงหน้า แต่ git clone อาจไม่ รักษา `vendor/` ไว้ครบถ้วนในการติดตั้งเพื่อการพัฒนา — XOOPS จะโหลดการอ้างอิงจากที่นั่นขณะรันไทม์
 
-ไลบรารี [XMF (XOOPS Module Framework)](https://github.com/XOOPS/xmf¤) ไลบรารี่จัดส่งเป็นการพึ่งพา Composer ใน 2.7.0 ดังนั้นคุณสามารถใช้ `Xmf\Request` `Xmf\Database\TableLoad` และคลาสที่เกี่ยวข้องในโค้ดโมดูลของคุณโดยไม่ต้องติดตั้งเพิ่มเติม
+ไลบรารี [XMF (XOOPS Module Framework)](https://github.com/XOOPS/xmf) ไลบรารี่จัดส่งเป็นการพึ่งพา Composer ใน 2.7.0 ดังนั้นคุณสามารถใช้ `Xmf\Request` `Xmf\Database\TableLoad` และคลาสที่เกี่ยวข้องในโค้ดโมดูลของคุณโดยไม่ต้องติดตั้งเพิ่มเติม
 
 ## โมดูลแถบดีบั๊ก
 

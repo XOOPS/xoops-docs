@@ -785,4 +785,4 @@ $db->commit();  // or $db->rollback();
 
 ---
 
-*همچنین ببینید: [کد منبع XOOPS](https://github.com/XOOPS/XoopsCore27/tree/master/htdocs/class/database)*
+*همچنین ببینید: [کد منبع XOOPS](https://github.com/XOOPS/xoops/tree/2.7.x/htdocs/class/database)*

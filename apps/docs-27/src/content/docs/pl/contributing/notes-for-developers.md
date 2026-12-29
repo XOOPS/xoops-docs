@@ -14,7 +14,7 @@ Więcej informacji można znaleźć w rozdziale [Narzędzia zawodu](../tools/too
 
 ## Git i wirtualne hosty
 
-Większość programistów chce być w stanie być na bieżąco z bieżącymi źródłami i wnieść zmiany z powrotem do [repozytorium XOOPS/XoopsCore27 na GitHub](https://github.com/XOOPS/XoopsCore27). Oznacza to, że zamiast pobierać archiwum wersji, będziesz chciał [fork](https://help.github.com/articles/fork-a-repo/) kopię XOOPS i użyć **git** do [sklonowania](https://help.github.com/categories/bootcamp/) tego repozytorium na swój dev box.
+Większość programistów chce być w stanie być na bieżąco z bieżącymi źródłami i wnieść zmiany z powrotem do [repozytorium XOOPS/xoops na GitHub](https://github.com/XOOPS/xoops). Oznacza to, że zamiast pobierać archiwum wersji, będziesz chciał [fork](https://help.github.com/articles/fork-a-repo/) kopię XOOPS i użyć **git** do [sklonowania](https://help.github.com/categories/bootcamp/) tego repozytorium na swój dev box.
 
 Ponieważ repozytorium ma określoną strukturę, zamiast _kopiowania_ plików z katalogu _htdocs_ na serwer internetowy, lepiej jest wskazać serwer internetowy w folderze htdocs wewnątrz lokalnie sklonowanego repozytorium. Aby to zrobić, zwykle tworzymy nowy _Virtual Host_, lub _vhost_, który wskazuje na kod źródłowy kontrolowany przez git.
 
@@ -29,8 +29,8 @@ Oto przykładowy wpis w `wamp64/bin/apache/apache2.x.xx/conf/extra/httpd-vhosts.
 ```text
 <VirtualHost *:80>
     ServerName xoops.localhost
-    DocumentRoot "c:/users/username/documents/github/xoopscore27/htdocs"
-    <Directory  "c:/users/username/documents/github/xoopscore27/htdocs/">
+    DocumentRoot "c:/users/username/documents/github/xoops/htdocs"
+    <Directory  "c:/users/username/documents/github/xoops/htdocs/">
         Options +Indexes +Includes +FollowSymLinks +MultiViews
         AllowOverride All
         Require local

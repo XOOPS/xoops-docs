@@ -342,7 +342,7 @@ diff -r /path/to/xoops /path/to/fresh-xoops
 ## 📚 Dış Kaynaklar
 
 - [XOOPS Forumlar](https://xoops.org/modules/newbb/)
-- [GitHub Sorunları](https://github.com/XOOPS/XoopsCore27/issues)
+- [GitHub Sorunları](https://github.com/XOOPS/xoops/issues)
 - [PHP Hata Referansı](https://www.php.net/manual/en/errorfunc.constants.php)
 
 ---

@@ -491,4 +491,4 @@ set_exception_handler(function($exception) {
 
 ---
 
-*Xem thêm: [Nguồn hạt nhân XOOPS](https://github.com/XOOPS/XoopsCore27/tree/master/htdocs/class)*
+*Xem thêm: [Nguồn hạt nhân XOOPS](https://github.com/XOOPS/xoops/tree/2.7.x/htdocs/class)*

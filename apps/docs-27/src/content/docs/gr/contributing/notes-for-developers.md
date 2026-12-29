@@ -12,7 +12,7 @@ title: "Σημειώσεις για προγραμματιστές"
 
 Μπορείτε να βρείτε περισσότερες πληροφορίες στο [Tools of the Trade](../tools/tools.md) κεφάλαιο.
 
-## Git and Virtual HostsΟι περισσότεροι προγραμματιστές θέλουν να είναι σε θέση να παραμένουν ενημερωμένοι με τις τρέχουσες πηγές και να συνεισφέρουν αλλαγές στο upstream [XOOPS/XoopsCore27αποθετήριο στο GitHub](https://github.com/XOOPS/XoopsCore27). Αυτό σημαίνει ότι αντί να κάνετε λήψη ενός αρχείου έκδοσης, θα θέλετε να [fork](https://help.github.com/articles/fork-a-repo/) αντίγραφο τουXOOPSκαι χρησιμοποιήστε το **git** για [κλωνοποίηση](https://help.github.com/categories/bootcamp/) αυτό το αποθετήριο στο πλαίσιο προγραμματιστή σας.
+## Git and Virtual HostsΟι περισσότεροι προγραμματιστές θέλουν να είναι σε θέση να παραμένουν ενημερωμένοι με τις τρέχουσες πηγές και να συνεισφέρουν αλλαγές στο upstream [XOOPS/xoopsαποθετήριο στο GitHub](https://github.com/XOOPS/xoops). Αυτό σημαίνει ότι αντί να κάνετε λήψη ενός αρχείου έκδοσης, θα θέλετε να [fork](https://help.github.com/articles/fork-a-repo/) αντίγραφο τουXOOPSκαι χρησιμοποιήστε το **git** για [κλωνοποίηση](https://help.github.com/categories/bootcamp/) αυτό το αποθετήριο στο πλαίσιο προγραμματιστή σας.
 
 Εφόσον το αποθετήριο έχει μια συγκεκριμένη δομή, αντί να _αντιγράφει_ αρχεία από τον κατάλογο _htdocs_ στον διακομιστή ιστού σας, είναι καλύτερο να κατευθύνετε τον διακομιστή ιστού σας στο φάκελο htdocs μέσα στο τοπικά κλωνοποιημένο αποθετήριο. Για να το πετύχουμε αυτό, συνήθως δημιουργούμε έναν νέο _Virtual Host_, ή _vhost_ που μας οδηγείgit controlled source code.Σε ένα [WAMP](http://www.wampserver.com/) περιβάλλον, το προεπιλεγμένο [localhost](http://localhost/) η σελίδα έχει στην ενότητα _Tools_ έναν σύνδεσμο προς _Add a Virtual Host_ που οδηγεί εδώ:
 
@@ -23,8 +23,8 @@ title: "Σημειώσεις για προγραμματιστές"
 ```text
 <VirtualHost *:80>
     ServerName xoops.localhost
-    DocumentRoot "c:/users/username/documents/github/xoopscore27/htdocs"
-    <Directory  "c:/users/username/documents/github/xoopscore27/htdocs/">
+    DocumentRoot "c:/users/username/documents/github/xoops/htdocs"
+    <Directory  "c:/users/username/documents/github/xoops/htdocs/">
         Options +Indexes +Includes +FollowSymLinks +MultiViews
         AllowOverride All
         Require local

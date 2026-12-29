@@ -13,7 +13,7 @@ Daha fazla bilgiyi [Ticaret Araçları](../tools/tools.md) bölümünde bulabili
 
 ## Git ve Sanal Konaklar
 
-Çoğu geliştirici, mevcut kaynaklarla güncel kalabilmek ve değişikliklere yukarı yöndeki [GitHub'daki [XOOPS/XoopsCore27 deposuna](https://github.com/XOOPS/XoopsCore27) katkıda bulunabilmek ister. Bu, bir sürüm arşivi indirmek yerine, XOOPS'nin bir kopyasını [çatallamak](PH000003¤) isteyeceğiniz ve bu depoyu geliştirici kutunuza [klonlamak](https://help.github.com/categories/bootcamp/) için **git**'i kullanmak isteyeceğiniz anlamına gelir.
+Çoğu geliştirici, mevcut kaynaklarla güncel kalabilmek ve değişikliklere yukarı yöndeki [GitHub'daki [XOOPS/xoops deposuna](https://github.com/XOOPS/xoops) katkıda bulunabilmek ister. Bu, bir sürüm arşivi indirmek yerine, XOOPS'nin bir kopyasını [çatallamak](PH000003¤) isteyeceğiniz ve bu depoyu geliştirici kutunuza [klonlamak](https://help.github.com/categories/bootcamp/) için **git**'i kullanmak isteyeceğiniz anlamına gelir.
 
 Deponun belirli bir yapısı olduğundan, dosyaları _htdocs_ dizininden web sunucunuza _kopyalamak yerine, web sunucunuzu yerel olarak klonlanmış deponuz içindeki htdocs klasörüne yönlendirmek daha iyidir. Bunu başarmak için genellikle git kontrollü kaynak kodumuza işaret eden yeni bir _Sanal Ana Bilgisayar_ veya _vhost_ oluştururuz.
 
@@ -27,8 +27,8 @@ Bunu kullanarak, doğrudan (hala) git kontrollü deponuza düşecek bir VirtualH
 ```text
 <VirtualHost *:80>
     ServerName xoops.localhost
-    DocumentRoot "c:/users/username/documents/github/xoopscore27/htdocs"
-    <Directory  "c:/users/username/documents/github/xoopscore27/htdocs/">
+    DocumentRoot "c:/users/username/documents/github/xoops/htdocs"
+    <Directory  "c:/users/username/documents/github/xoops/htdocs/">
         Options +Indexes +Includes +FollowSymLinks +MultiViews
         AllowOverride All
         Require local

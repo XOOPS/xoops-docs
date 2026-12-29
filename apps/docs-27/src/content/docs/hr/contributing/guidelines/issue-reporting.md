@@ -12,7 +12,7 @@ description: "Kako učinkovito prijaviti greške, zahtjeve za značajkama i drug
 
 **Uvijek prvo traži:**
 
-1. Idite na [GitHub problemi](https://github.com/XOOPS/XoopsCore27/issues)
+1. Idite na [GitHub problemi](https://github.com/XOOPS/xoops/issues)
 2. Potražite ključne riječi koje se odnose na vaš problem
 3. Provjerite zatvorene probleme - možda su već riješeni
 4. Pogledajte zahtjeve za povlačenjem - možda su u tijeku

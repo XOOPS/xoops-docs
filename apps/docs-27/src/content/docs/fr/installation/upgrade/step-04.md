@@ -31,7 +31,7 @@ Vous pouvez vérifier ces paramètres sous Options système → Préférences �
 
 ## Valider les thèmes personnalisés
 
-Si votre site utilise un thème personnalisé, parcourez le frontend et la zone d'administration pour confirmer que les pages se rendent correctement. La mise à niveau vers Smarty 4 peut affecter les modèles personnalisés même si l'analyse de pré-vol est passée. Si vous voyez des problèmes de rendu, revisitez [Dépannage](ustep-03.md).
+Si votre site utilise un thème personnalisé, parcourez le frontend et la zone d'administration pour confirmer que les pages se rendent correctement. La mise à niveau vers Smarty 4 peut affecter les modèles personnalisés même si l'analyse de pré-vol est passée. Si vous voyez des problèmes de rendu, revisitez [Dépannage](../step-03/).
 
 ## Nettoyer les fichiers d'installation et de mise à niveau
 

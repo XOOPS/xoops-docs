@@ -23,7 +23,7 @@ Voordat u begint met bijdragen, moet u ervoor zorgen dat u over het volgende bes
 
 ### Op GitHub-webinterface
 
-1. Navigeer naar de repository (bijvoorbeeld `XOOPS/XoopsCore27`)
+1. Navigeer naar de repository (bijvoorbeeld `XOOPS/xoops`)
 2. Klik op de knop **Vork** in de rechterbovenhoek
 3. Selecteer waar u wilt forken (uw persoonlijke account)
 4. Wacht tot de vork klaar is
@@ -41,18 +41,18 @@ Voordat u begint met bijdragen, moet u ervoor zorgen dat u over het volgende bes
 
 ```bash
 # Clone your fork (replace YOUR_USERNAME)
-git clone https://github.com/YOUR_USERNAME/XoopsCore27.git
-cd XoopsCore27
+git clone https://github.com/YOUR_USERNAME/xoops.git
+cd xoops
 
 # Add upstream remote to track original repository
-git remote add upstream https://github.com/XOOPS/XoopsCore27.git
+git remote add upstream https://github.com/XOOPS/xoops.git
 
 # Verify remotes are set correctly
 git remote -v
-# origin    https://github.com/YOUR_USERNAME/XoopsCore27.git (fetch)
-# origin    https://github.com/YOUR_USERNAME/XoopsCore27.git (push)
-# upstream  https://github.com/XOOPS/XoopsCore27.git (fetch)
-# upstream  https://github.com/XOOPS/XoopsCore27.git (nofetch)
+# origin    https://github.com/YOUR_USERNAME/xoops.git (fetch)
+# origin    https://github.com/YOUR_USERNAME/xoops.git (push)
+# upstream  https://github.com/XOOPS/xoops.git (fetch)
+# upstream  https://github.com/XOOPS/xoops.git (nofetch)
 ```
 
 ---

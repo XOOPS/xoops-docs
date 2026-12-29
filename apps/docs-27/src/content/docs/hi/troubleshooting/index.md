@@ -354,7 +354,7 @@ diff -r /path/to/xoops /path/to/fresh-xoops
 ## 📚 बाहरी संसाधन
 
 - [XOOPS फोरम](https://xoops.org/modules/newbb/)
-- [GitHub मुद्दे]https://github.com/XOOPS/XoopsCore27/issues)
+- [GitHub मुद्दे]https://github.com/XOOPS/xoops/issues)
 - [PHP त्रुटि संदर्भ](https://www.php.net/manual/en/errorfunc.constants.php)
 
 ---

@@ -28,7 +28,7 @@ http://example.com/upgrade/
 2. **移除過時的HTMLPurifier文件夾。** 類似地，Protector模塊內的舊HTMLPurifier文件夾被刪除。HTMLPurifier現在通過Composer供應。
 3. **創建`tokens`表。** 為通用作用域令牌存儲添加了新的`tokens`表。該表具有令牌id、用戶id、作用域、哈希和發佈/過期/使用時間戳的列，由XOOPS 2.7.0中的基於令牌的功能使用。
 4. **擴寬`bannerclient.passwd`。** `bannerclient.passwd`列被擴寬為`VARCHAR(255)`，以便它可以存儲現代密碼哈希（bcrypt、argon2），而不是舊的狹窄列。
-5. **添加會話cookie偏好設置。** 插入兩個新偏好設置：`session_cookie_samesite`（用於SameSite cookie屬性）和`session_cookie_secure`（強制僅HTTPS cookie）。請參閱[升級後](ustep-04.md)瞭解如何在升級完成後檢查這些。
+5. **添加會話cookie偏好設置。** 插入兩個新偏好設置：`session_cookie_samesite`（用於SameSite cookie屬性）和`session_cookie_secure`（強制僅HTTPS cookie）。請參閱[升級後](../step-04/)瞭解如何在升級完成後檢查這些。
 
 這些步驟都不涉及您的內容數據。您的用戶、帖子、圖像和模塊數據保持不變。
 

@@ -23,7 +23,7 @@ description: "คำแนะนำทีละขั้นตอนเพื่
 
 ### บนเว็บอินเตอร์เฟส GitHub
 
-1. ไปที่พื้นที่เก็บข้อมูล (เช่น `XOOPS/XoopsCore27`)
+1. ไปที่พื้นที่เก็บข้อมูล (เช่น `XOOPS/xoops`)
 2. คลิกปุ่ม **แยก** ที่มุมขวาบน
 3. เลือกตำแหน่งที่จะแยก (บัญชีส่วนตัวของคุณ)
 4. รอให้ส้อมเสร็จ
@@ -40,18 +40,18 @@ description: "คำแนะนำทีละขั้นตอนเพื่
 ## ขั้นตอนที่ 2: โคลนส้อมของคุณในพื้นที่
 ```bash
 # Clone your fork (replace YOUR_USERNAME)
-git clone https://github.com/YOUR_USERNAME/XoopsCore27.git
-cd XoopsCore27
+git clone https://github.com/YOUR_USERNAME/xoops.git
+cd xoops
 
 # Add upstream remote to track original repository
-git remote add upstream https://github.com/XOOPS/XoopsCore27.git
+git remote add upstream https://github.com/XOOPS/xoops.git
 
 # Verify remotes are set correctly
 git remote -v
-# origin    https://github.com/YOUR_USERNAME/XoopsCore27.git (fetch)
-# origin    https://github.com/YOUR_USERNAME/XoopsCore27.git (push)
-# upstream  https://github.com/XOOPS/XoopsCore27.git (fetch)
-# upstream  https://github.com/XOOPS/XoopsCore27.git (nofetch)
+# origin    https://github.com/YOUR_USERNAME/xoops.git (fetch)
+# origin    https://github.com/YOUR_USERNAME/xoops.git (push)
+# upstream  https://github.com/XOOPS/xoops.git (fetch)
+# upstream  https://github.com/XOOPS/xoops.git (nofetch)
 ```
 ---
 

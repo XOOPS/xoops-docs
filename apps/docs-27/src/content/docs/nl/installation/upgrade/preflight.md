@@ -17,7 +17,7 @@ Niet elk probleem kan automatisch worden gerepareerd. Sommige sjablonen moeten h
 
 ## De scanner uitvoeren
 
-1. Kopieer de distributiemap `upgrade/` naar de webroot van uw site (als u dit nog niet heeft gedaan als onderdeel van de stap [Voorbereidingen voor upgrade](ustep-01.md).
+1. Kopieer de distributiemap `upgrade/` naar de webroot van uw site (als u dit nog niet heeft gedaan als onderdeel van de stap [Voorbereidingen voor upgrade](../step-01/).
 2. Ga in uw browser naar preflight URL:
 
    
@@ -68,8 +68,8 @@ Als de preflight voltooid is, kunt u de hoofdupgrade starten op:
 http://example.com/upgrade/
 ```
 
-Zie [Upgrade uitvoeren](ustep-02.md) voor de volgende stappen.
+Zie [Upgrade uitvoeren](../step-02/) voor de volgende stappen.
 
 ## Als u Preflight overslaat
 
-Het overslaan van preflight wordt ten zeerste afgeraden, maar als u een upgrade hebt uitgevoerd zonder deze uit te voeren en nu sjabloonfouten ziet, raadpleeg dan de sectie Smarty 4-sjabloonfouten van [Problemen oplossen](ustep-03.md). U kunt achteraf preflight uitvoeren en `xoops_data/caches/smarty_compile/` wissen om te herstellen.
+Het overslaan van preflight wordt ten zeerste afgeraden, maar als u een upgrade hebt uitgevoerd zonder deze uit te voeren en nu sjabloonfouten ziet, raadpleeg dan de sectie Smarty 4-sjabloonfouten van [Problemen oplossen](../step-03/). U kunt achteraf preflight uitvoeren en `xoops_data/caches/smarty_compile/` wissen om te herstellen.

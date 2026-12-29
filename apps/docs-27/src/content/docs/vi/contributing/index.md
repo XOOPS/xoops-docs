@@ -43,11 +43,11 @@ XOOPS là một dự án nguồn mở phát triển nhờ sự đóng góp của
 ```bash
 # Fork the repository on GitHub
 # Then clone your fork
-git clone https://github.com/YOUR_USERNAME/XoopsCore27.git
-cd XoopsCore27
+git clone https://github.com/YOUR_USERNAME/xoops.git
+cd xoops
 
 # Add upstream remote
-git remote add upstream https://github.com/XOOPS/XoopsCore27.git
+git remote add upstream https://github.com/XOOPS/xoops.git
 
 # Install dependencies
 composer install
@@ -349,8 +349,8 @@ Những người đóng góp được ghi nhận thông qua:- **Danh sách ngư�
 
 ## 📚 Tài nguyên
 
-- [Kho lưu trữ GitHub](https://github.com/XOOPS/XoopsCore27)
-- [Trình theo dõi vấn đề](https://github.com/XOOPS/XoopsCore27/issues)
+- [Kho lưu trữ GitHub](https://github.com/XOOPS/xoops)
+- [Trình theo dõi vấn đề](https://github.com/XOOPS/xoops/issues)
 - [Diễn đàn XOOPS](https://xoops.org/modules/newbb/)
 - [Cộng đồng Discord](https://discord.gg/xoops)
 

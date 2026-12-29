@@ -30,7 +30,7 @@ U kunt deze instellingen bekijken onder Systeemopties → Voorkeuren → Algemen
 
 ## Valideer aangepaste thema's
 
-Als uw site een aangepast thema gebruikt, loop dan door het frontend- en beheerdersgedeelte om te controleren of de pagina's correct worden weergegeven. De upgrade naar Smarty 4 kan van invloed zijn op aangepaste sjablonen, zelfs als de preflightscan is geslaagd. Als u weergaveproblemen tegenkomt, gaat u opnieuw naar [Problemen oplossen](ustep-03.md).
+Als uw site een aangepast thema gebruikt, loop dan door het frontend- en beheerdersgedeelte om te controleren of de pagina's correct worden weergegeven. De upgrade naar Smarty 4 kan van invloed zijn op aangepaste sjablonen, zelfs als de preflightscan is geslaagd. Als u weergaveproblemen tegenkomt, gaat u opnieuw naar [Problemen oplossen](../step-03/).
 
 ## Installatie- en upgradebestanden opschonen
 

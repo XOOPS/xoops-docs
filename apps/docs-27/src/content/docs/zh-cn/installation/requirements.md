@@ -16,7 +16,7 @@ title: “要求”
 
 ### MySQL
 
-MySQL服务器5.7或更高版本（强烈建议MySQL服务器8.4或更高版本。）MySQL9.0也受支持。 MariaDB 是 MySQL 的向后兼容的二进制 drop-in 替代品，并且也可以与 XOOPS 配合使用。
+MySQL服务器5.7.8或更高版本（强烈建议MySQL服务器8.4或更高版本。）MySQL9.0也受支持。 MariaDB 10.6+ 是 MySQL 的向后兼容的二进制 drop-in 替代品，并且也可以与 XOOPS 配合使用。
 
 ### 网络服务器
 

@@ -31,7 +31,7 @@ Te ustawienia możesz przejrzeć w System Options → Preferences → General Se
 
 ## Weryfikuj niestandardowe motywy
 
-Jeśli Twoja witryna używa niestandardowego motywu, przejdź przez front-end i obszar administracyjny, aby potwierdzić, że strony renderują się prawidłowo. Uaktualnienie do Smarty 4 może wpłynąć na niestandardowe szablony, nawet jeśli skan preflightu przeszedł. Jeśli widzisz problemy z renderowaniem, przejrzyj [Rozwiązywanie problemów](ustep-03.md).
+Jeśli Twoja witryna używa niestandardowego motywu, przejdź przez front-end i obszar administracyjny, aby potwierdzić, że strony renderują się prawidłowo. Uaktualnienie do Smarty 4 może wpłynąć na niestandardowe szablony, nawet jeśli skan preflightu przeszedł. Jeśli widzisz problemy z renderowaniem, przejrzyj [Rozwiązywanie problemów](../step-03/).
 
 ## Czyszczenie plików instalacji i aktualizacji
 

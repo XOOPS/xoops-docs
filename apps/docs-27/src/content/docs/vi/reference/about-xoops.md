@@ -55,8 +55,8 @@ Hệ thống chủ đề cho phép cả administrators và người dùng thay �
 
 ### Sự phát triển hiện tại là trên GitHub
 
-Để xem điều gì sắp xảy ra, vui lòng xem kho GitHub của chúng tôi:- [Lõi XOOPS 2.7.x](https://github.com/XOOPS/XoopsCore27)
-- [Bản phát hành XOOPS 2.7.x](https://github.com/XOOPS/XoopsCore27/releases)
+Để xem điều gì sắp xảy ra, vui lòng xem kho GitHub của chúng tôi:- [Lõi XOOPS 2.7.x](https://github.com/XOOPS/xoops)
+- [Bản phát hành XOOPS 2.7.x](https://github.com/XOOPS/xoops/releases)
 - [Mô-đun XOOPS](https://github.com/XoopsModules25x) — modules do cộng đồng duy trì. Tổ chức này được đặt tên là `XoopsModules25x` vì lý do lịch sử; nó là nền tảng chuẩn cho modules được sử dụng với cả XOOPS 2.5.x và XOOPS 2.7.x. 2.7.0 themes được vận chuyển trong `XoopsCore27` (`xswatch4`, `xswatch5`) khuyến nghị rõ ràng modules từ tổ chức này.
 - [Tài liệu XOOPS](https://github.com/XoopsDocs)
 - [Chủ đề XOOPS](https://github.com/XoopsThemes)

@@ -12,7 +12,7 @@ description: "Hoe u bugs, functieverzoeken en andere problemen effectief kunt me
 
 **Altijd eerst zoeken:**
 
-1. Ga naar [GitHub-problemen](https://github.com/XOOPS/XoopsCore27/issues)
+1. Ga naar [GitHub-problemen](https://github.com/XOOPS/xoops/issues)
 2. Zoek naar trefwoorden die verband houden met uw probleem
 3. Controleer gesloten problemen - mogelijk al opgelost
 4. Kijk naar pull-aanvragen: deze zijn mogelijk in uitvoering

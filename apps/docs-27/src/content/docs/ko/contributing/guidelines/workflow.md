@@ -24,7 +24,7 @@ description: "XOOPS 프로젝트에 기여하기 위한 단계별 가이드"
 
 ### GitHub 웹 인터페이스에서
 
-1. 저장소(예: `XOOPS/XoopsCore27`)로 이동합니다.
+1. 저장소(예: `XOOPS/xoops`)로 이동합니다.
 2. 오른쪽 상단에 있는 **포크** 버튼을 클릭하세요.
 3. 포크할 위치(개인 계정)를 선택하세요.
 4. 포크가 완료될 때까지 기다리세요
@@ -42,18 +42,18 @@ description: "XOOPS 프로젝트에 기여하기 위한 단계별 가이드"
 
 ```bash
 # Clone your fork (replace YOUR_USERNAME)
-git clone https://github.com/YOUR_USERNAME/XoopsCore27.git
-cd XoopsCore27
+git clone https://github.com/YOUR_USERNAME/xoops.git
+cd xoops
 
 # Add upstream remote to track original repository
-git remote add upstream https://github.com/XOOPS/XoopsCore27.git
+git remote add upstream https://github.com/XOOPS/xoops.git
 
 # Verify remotes are set correctly
 git remote -v
-# origin    https://github.com/YOUR_USERNAME/XoopsCore27.git (fetch)
-# origin    https://github.com/YOUR_USERNAME/XoopsCore27.git (push)
-# upstream  https://github.com/XOOPS/XoopsCore27.git (fetch)
-# upstream  https://github.com/XOOPS/XoopsCore27.git (nofetch)
+# origin    https://github.com/YOUR_USERNAME/xoops.git (fetch)
+# origin    https://github.com/YOUR_USERNAME/xoops.git (push)
+# upstream  https://github.com/XOOPS/xoops.git (fetch)
+# upstream  https://github.com/XOOPS/xoops.git (nofetch)
 ```
 
 ---

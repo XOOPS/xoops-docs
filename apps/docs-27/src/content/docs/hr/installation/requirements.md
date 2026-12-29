@@ -15,7 +15,7 @@ Bilo koja verzija PHP &gt;= 8.2.0 (preporuča se PHP 8.4 ili novija)
 
 ### MySQL
 
-MySQL poslužitelj 5.7 ili noviji (strogo se preporučuje MySQL poslužitelj 8.4 ili noviji.) MySQL 9.0 je također podržan. MariaDB je unatrag kompatibilna, binarna zamjena za MySQL, a dobro radi i sa XOOPS.
+MySQL poslužitelj 5.7.8 ili noviji (strogo se preporučuje MySQL poslužitelj 8.4 ili noviji.) MySQL 9.0 je također podržan. MariaDB 10.6+ je unatrag kompatibilna, binarna zamjena za MySQL, a dobro radi i sa XOOPS.
 
 ### Web poslužitelj
 

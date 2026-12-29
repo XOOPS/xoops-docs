@@ -357,7 +357,7 @@ diff -r /path/to/xoops /path/to/fresh-xoops
 ## 📚 외부 리소스
 
 - [XOOPS 포럼](https://xoops.org/modules/newbb/)
-- [GitHub 문제](https://github.com/XOOPS/XoopsCore27/issues)
+- [GitHub 문제](https://github.com/XOOPS/xoops/issues)
 - [PHP 오류 참고](https://www.php.net/manual/en/errorfunc.constants.php)
 
 ---

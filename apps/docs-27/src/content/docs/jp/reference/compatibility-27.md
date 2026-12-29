@@ -62,7 +62,7 @@ XOOPS 2.5.x から XOOPS 2.7.0 へのすべてのガイドレベルの参照を�
 - 著作権年を `2018` から `2026` に更新します。
 - 古い XOOPS 2.5.x および 2.6.0 の参照を現在のリリースを説明する場合に置き換えます。
 - SourceForge時代のダウンロードガイダンスを GitHub Releases に置き換えます:
-  - `https://github.com/XOOPS/XoopsCore27/releases`
+  - `https://github.com/XOOPS/xoops/releases`
 
 ### 1.2 リンクリフレッシュ
 

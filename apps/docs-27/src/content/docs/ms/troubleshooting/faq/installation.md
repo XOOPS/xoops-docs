@@ -10,15 +10,15 @@ description: "Soalan lazim tentang pemasangan XOOPS"
 
 ### S: Apakah keperluan pelayan minimum?
 
-**A:** XOOPS 2.5.x memerlukan:
-- PHP 7.4 atau lebih tinggi (PHP 8.x disyorkan)
-- MySQL 5.7+ atau MariaDB 10.3+
+**A:** XOOPS 2.7 memerlukan:
+- PHP 8.2 atau lebih tinggi (PHP 8.4 disyorkan)
+- MySQL 5.7.8+ atau MariaDB 10.6+
 - Apache dengan mod_rewrite atau Nginx
 - Sekurang-kurangnya 64MB PHP had memori (128MB+ disyorkan)
 ```mermaid
 graph LR
-    A[PHP 7.4+] --> D[XOOPS]
-    B[MySQL 5.7+] --> D
+    A[PHP 8.2+] --> D[XOOPS]
+    B[MySQL 5.7.8+] --> D
     C[Apache/Nginx] --> D
 ```
 ### S: Bolehkah saya memasang XOOPS pada pengehosan kongsi?

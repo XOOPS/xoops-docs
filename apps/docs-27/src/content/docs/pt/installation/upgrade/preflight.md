@@ -18,7 +18,7 @@ Nem todo problema pode ser reparado automaticamente. Alguns templates precisarã
 
 ## Executando o Scanner
 
-1. Copie o diretório de distribuição `upgrade/` para a raiz da web do seu site (se você ainda não fez isso como parte da etapa [Preparações para Atualização](ustep-01.md)).
+1. Copie o diretório de distribuição `upgrade/` para a raiz da web do seu site (se você ainda não fez isso como parte da etapa [Preparações para Atualização](../step-01/)).
 2. Aponte seu navegador para a URL de pré-voo:
 
    ```text
@@ -67,8 +67,8 @@ Com pré-voo completo, você pode iniciar o upgrade principal em:
 http://example.com/upgrade/
 ```
 
-Veja [Executando Upgrade](ustep-02.md) para as próximas etapas.
+Veja [Executando Upgrade](../step-02/) para as próximas etapas.
 
 ## Se Você Pular Pré-voo
 
-Pular pré-voo é fortemente desaconselhado, mas se você atualizou sem executá-lo e agora está vendo erros de template, veja a seção Erros de Template Smarty 4 em [Solução de Problemas](ustep-03.md). Você pode executar pré-voo depois dos fatos e limpar `xoops_data/caches/smarty_compile/` para se recuperar.
+Pular pré-voo é fortemente desaconselhado, mas se você atualizou sem executá-lo e agora está vendo erros de template, veja a seção Erros de Template Smarty 4 em [Solução de Problemas](../step-03/). Você pode executar pré-voo depois dos fatos e limpar `xoops_data/caches/smarty_compile/` para se recuperar.

@@ -22,7 +22,7 @@ Questo è il singolo cambiamento più grande per i siti esistenti. XOOPS 2.7.0 u
 
 Per aiutarti a identificare e riparare questi problemi, XOOPS 2.7.0 dispone di uno **scanner di preflight** nella directory `upgrade/` che esamina i template esistenti per le incompatibilità note di Smarty 4 e può riparare automaticamente molti di essi.
 
-**Azione:** Se stai effettuando l'upgrade da 2.5.x e hai temi personalizzati o moduli precedenti, esegui il [Controllo di preflight](upgrading/upgrade/preflight.md) _prima_ di eseguire il programma di aggiornamento principale.
+**Azione:** Se stai effettuando l'upgrade da 2.5.x e hai temi personalizzati o moduli precedenti, esegui il [Controllo di preflight](../../installation/upgrade/preflight/) _prima_ di eseguire il programma di aggiornamento principale.
 
 ## Dipendenze gestite da Composer
 
@@ -37,7 +37,7 @@ Due nuove preferenze vengono aggiunte durante l'aggiornamento:
 * **`session_cookie_samesite`** — controlla l'attributo SameSite sui cookie di sessione (`Lax`, `Strict`, o `None`).
 * **`session_cookie_secure`** — quando abilitato, i cookie di sessione vengono inviati solo su HTTPS.
 
-**Azione:** Dopo l'aggiornamento, rivedi questi in Opzioni di sistema → Preferenze → Impostazioni generali. Vedi [Dopo l'aggiornamento](upgrading/upgrade/ustep-04.md).
+**Azione:** Dopo l'aggiornamento, rivedi questi in Opzioni di sistema → Preferenze → Impostazioni generali. Vedi [Dopo l'aggiornamento](../../installation/upgrade/step-04/).
 
 ## Nuova tabella `tokens`
 
@@ -82,5 +82,5 @@ Per rassicurazione, queste parti di XOOPS funzionano nello stesso modo in 2.7.0 
 ## Dove andare dopo
 
 * Iniziando da zero? Continua a [Requisiti](installation/requirements.md).
-* Aggiornamento da 2.5.x? Inizia con [Aggiornamento](upgrading/upgrade/README.md), quindi esegui il [Controllo di preflight](upgrading/upgrade/preflight.md).
+* Aggiornamento da 2.5.x? Inizia con [Aggiornamento](../../installation/upgrade/), quindi esegui il [Controllo di preflight](../../installation/upgrade/preflight/).
 

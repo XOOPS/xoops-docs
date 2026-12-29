@@ -13,7 +13,7 @@ description: "Cara melaporkan bug, permintaan fitur, dan masalah lainnya secara 
 
 **Selalu cari dulu:**
 
-1. Buka [Masalah GitHub](https://github.com/XOOPS/XoopsCore27/issues)
+1. Buka [Masalah GitHub](https://github.com/XOOPS/xoops/issues)
 2. Cari kata kunci yang berhubungan dengan masalah Anda
 3. Periksa masalah yang sudah ditutup - mungkin sudah terselesaikan
 4. Lihat permintaan tarik - mungkin sedang berlangsung

@@ -19,7 +19,7 @@ Stara opozorila o težavah z združljivostjo PHP/MySQL 8 ne veljajo več, ker XO
 
 To je največja sprememba za obstoječa spletna mesta. XOOPS 2.7.0 uporablja **Smarty 4** kot mehanizem za predloge. Smarty 4 je strožji glede sintakse predlog kot Smarty 3 in nekatere teme po meri in predloge modulov bodo morda treba prilagoditi, preden bodo pravilno upodobljene.Za pomoč pri odkrivanju in odpravljanju teh težav XOOPS 2.7.0 pošilja **skener pred tiskom** v imenik `upgrade/`, ki pregleda vaše obstoječe predloge glede znanih nezdružljivosti Smarty 4 in lahko samodejno popravi veliko od njih.
 
-**Ukrep:** Če nadgrajujete z 2.5.x in imate teme po meri ali starejše module, zaženite [Preverjanje pred tiskom](upgrading/upgrade/preflight.md) _preden_ zaženete glavno nadgradnjo.
+**Ukrep:** Če nadgrajujete z 2.5.x in imate teme po meri ali starejše module, zaženite [Preverjanje pred tiskom](../../installation/upgrade/preflight/) _preden_ zaženete glavno nadgradnjo.
 
 ## Odvisnosti, ki jih upravlja skladatelj
 
@@ -32,7 +32,7 @@ XOOPS 2.7.0 uporablja **Composer** za upravljanje svojih PHP odvisnosti. Ti živ
 Med nadgradnjo sta dodani dve novi nastavitvi:
 
 * **`session_cookie_samesite`** — nadzoruje atribut SameSite v sejnih piškotkih (`Lax`, `Strict` ali `None`).
-* **`session_cookie_secure`** — ko je omogočeno, se sejni piškotki pošiljajo samo nad HTTPS.**Ukrep:** Po nadgradnji jih preglejte pod Sistemske možnosti → Nastavitve → Splošne nastavitve. Glejte [Po nadgradnji](upgrading/upgrade/ustep-04.md).
+* **`session_cookie_secure`** — ko je omogočeno, se sejni piškotki pošiljajo samo nad HTTPS.**Ukrep:** Po nadgradnji jih preglejte pod Sistemske možnosti → Nastavitve → Splošne nastavitve. Glejte [Po nadgradnji](../../installation/upgrade/step-04/).
 
 ## Nova tabela `tokens`
 
@@ -75,4 +75,4 @@ Za zagotovilo, ti deli XOOPS delujejo na enak način v 2.7.0 kot v 2.5.x:
 ## Kam naprej
 
 * Začeti na novo? Nadaljujte na [Zahteve](installation/requirements.md).
-* Nadgradnja z 2.5.x? Začnite z [Nadgradnja](upgrading/upgrade/README.md), nato zaženite [Preverjanje pred tiskom](upgrading/upgrade/preflight.md).
+* Nadgradnja z 2.5.x? Začnite z [Nadgradnja](../../installation/upgrade/), nato zaženite [Preverjanje pred tiskom](../../installation/upgrade/preflight/).

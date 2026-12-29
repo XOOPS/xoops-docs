@@ -44,11 +44,11 @@ XOOPS is an open-source project that thrives on community contributions. Whether
 ```bash
 # Fork the repository on GitHub
 # Then clone your fork
-git clone https://github.com/YOUR_USERNAME/XoopsCore27.git
-cd XoopsCore27
+git clone https://github.com/YOUR_USERNAME/xoops.git
+cd xoops
 
 # Add upstream remote
-git remote add upstream https://github.com/XOOPS/XoopsCore27/.git
+git remote add upstream https://github.com/XOOPS/xoops.git
 
 # Install dependencies
 composer install
@@ -352,8 +352,8 @@ Contributors are recognized through:
 
 ## 📚 Resources
 
-- [GitHub Repository](https://github.com/XOOPS/XoopsCore27/)
-- [Issue Tracker](https://github.com/XOOPS/XoopsCore27//issues)
+- [GitHub Repository](https://github.com/XOOPS/xoops/)
+- [Issue Tracker](https://github.com/XOOPS/xoops/issues)
 - [XOOPS Forums](https://xoops.org/modules/newbb/)
 - [Discord Community](https://discord.gg/xoops)
 

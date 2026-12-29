@@ -15,7 +15,7 @@ Katera koli različica PHP &gt;= 8.2.0 (PHP 8.4 ali novejša je močno priporoč
 
 ### MySQL
 
-Strežnik MySQL 5.7 ali višji (močno priporočamo strežnik MySQL 8.4 ali novejši.) Podprt je tudi MySQL 9.0. MariaDB je nazaj združljiva binarna zamenjava za MySQL in dobro deluje tudi z XOOPS.
+Strežnik MySQL 5.7.8 ali višji (močno priporočamo strežnik MySQL 8.4 ali novejši.) Podprt je tudi MySQL 9.0. MariaDB 10.6+ je nazaj združljiva binarna zamenjava za MySQL in dobro deluje tudi z XOOPS.
 
 ### Spletni strežnik
 

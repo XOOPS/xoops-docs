@@ -22,7 +22,7 @@ PHP/MySQL 8 互換性の問題に関する古い警告はもはや適用され�
 
 これらの問題を識別して修復するのに役立つように、XOOPS 2.7.0 は `upgrade/` ディレクトリに **プリフライトスキャナー** が付属しており、既存テンプレートを既知の Smarty 4 非互換性について調査し、その多くを自動的に修復できます。
 
-**アクション:** 2.5.x からアップグレードしており、カスタムテーマまたは古いモジュールがある場合は、メインアップグレーダーを実行する **前に** [プリフライトチェック](upgrading/upgrade/preflight.md)を実行してください。
+**アクション:** 2.5.x からアップグレードしており、カスタムテーマまたは古いモジュールがある場合は、メインアップグレーダーを実行する **前に** [プリフライトチェック](../../installation/upgrade/preflight/)を実行してください。
 
 ## Composer 管理の依存関係
 
@@ -37,7 +37,7 @@ XOOPS 2.7.0 は **Composer** を使用して PHP 依存関係を管理します�
 * **`session_cookie_samesite`** — セッションクッキーの SameSite 属性を制御します(`Lax`、`Strict`、または `None`)。
 * **`session_cookie_secure`** — 有効にするとセッションクッキーは HTTPS でのみ送信されます。
 
-**アクション:** アップグレード後、System Options → Preferences → General Settings でこれらを確認してください。[アップグレード後](upgrading/upgrade/ustep-04.md)を参照してください。
+**アクション:** アップグレード後、System Options → Preferences → General Settings でこれらを確認してください。[アップグレード後](../../installation/upgrade/step-04/)を参照してください。
 
 ## 新しい `tokens` テーブル
 
@@ -82,4 +82,4 @@ XOOPS 2.7.0 の管理テーマは、システム管理テンプレートを個�
 ## 次はどこへ
 
 * 新しく開始しますか? [要件](installation/requirements.md)に進んでください。
-* 2.5.x からアップグレードしますか? [アップグレード](upgrading/upgrade/README.md)から始めてから、[プリフライトチェック](upgrading/upgrade/preflight.md)を実行してください。
+* 2.5.x からアップグレードしますか? [アップグレード](../../installation/upgrade/)から始めてから、[プリフライトチェック](../../installation/upgrade/preflight/)を実行してください。

@@ -5,13 +5,13 @@ XOOPS 2.7.0, 2.5.x serisinin önemli bir güncellemesidir. Yüklemeden veya yük
 
 ## PHP 8,2 yeni minimumdur
 
-XOOPS 2.7.0, **¤PH0000444¤ 8.2 veya daha yenisini** gerektirir. PHP 7.x ve önceki sürümler artık desteklenmemektedir. PHP 8.4 veya üzeri şiddetle tavsiye edilir.
+XOOPS 2.7.0, **PH0000444 8.2 veya daha yenisini** gerektirir. PHP 7.x ve önceki sürümler artık desteklenmemektedir. PHP 8.4 veya üzeri şiddetle tavsiye edilir.
 
 **Eylem:** Başlamadan önce barındırıcınızın PHP 8.2+ teklifini doğrulayın. Bkz. [Gereksinimler](installation/requirements.md).
 
-## MySQL 5,7 yeni minimumdur
+## MySQL 5.7.8 yeni minimumdur
 
-Yeni minimum değer **MySQL 5,7**'dir (veya uyumlu bir MariaDB). MySQL 8.4 veya üzeri şiddetle tavsiye edilir. MySQL 9.0 da desteklenmektedir.
+Yeni minimum değer **MySQL 5.7.8**'dir (veya uyumlu bir MariaDB). MySQL 8.4 veya üzeri şiddetle tavsiye edilir. MySQL 9.0 da desteklenmektedir.
 
 PHP/MySQL 8 uyumluluk sorunlarıyla ilgili eski uyarılar artık geçerli değil çünkü etkilenen PHP sürümleri artık XOOPS tarafından desteklenmiyor.
 
@@ -21,7 +21,7 @@ Bu, mevcut siteler için en büyük değişikliktir. XOOPS 2.7.0, template oluş
 
 Bu sorunları belirlemenize ve onarmanıza yardımcı olmak için XOOPS 2.7.0, `upgrade/` dizininde mevcut şablonlarınızı bilinen Smarty 4 uyumsuzluklar açısından inceleyen ve çoğunu otomatik olarak onarabilen bir **ön kontrol tarayıcısı** gönderir.
 
-**Eylem:** 2.5.x'ten yükseltme yapıyorsanız ve özel temalarınız veya daha eski modülleriniz varsa, ana yükselticiyi çalıştırmadan önce [Ön Kontrol Kontrolü](upgrading/upgrade/preflight.md) _before_ çalıştırın.
+**Eylem:** 2.5.x'ten yükseltme yapıyorsanız ve özel temalarınız veya daha eski modülleriniz varsa, ana yükselticiyi çalıştırmadan önce [Ön Kontrol Kontrolü](../../installation/upgrade/preflight/) _before_ çalıştırın.
 
 ## Composer tarafından yönetilen bağımlılıklar
 
@@ -36,7 +36,7 @@ Yükseltme sırasında iki yeni tercih eklenir:
 * **`session_cookie_samesite`** — oturum çerezlerindeki SameSite özelliğini kontrol eder (`Lax`, `Strict` veya `None`).
 * **`session_cookie_secure`** — etkinleştirildiğinde, oturum çerezleri yalnızca HTTPS üzerinden gönderilir.
 
-**Eylem:** Yükseltmeden sonra bunları Sistem Seçenekleri → Tercihler → Genel Ayarlar altında inceleyin. Bkz. [Yükseltme Sonrası](upgrading/upgrade/ustep-04.md).
+**Eylem:** Yükseltmeden sonra bunları Sistem Seçenekleri → Tercihler → Genel Ayarlar altında inceleyin. Bkz. [Yükseltme Sonrası](../../installation/upgrade/step-04/).
 
 ## Yeni `tokens` tablosu
 
@@ -79,4 +79,4 @@ Güvence sağlamak için, XOOPS'nin bu kısımları 2.7.0'da 2.5.x'te olduğu gi
 ## Bundan sonra nereye gitmeli
 
 * Yeni mi başlıyorsunuz? [Gereksinimler](installation/requirements.md) ile devam edin.
-* 2.5.x'ten yükseltme mi yapıyorsunuz? [Yükseltme](upgrading/upgrade/README.md) ile başlayın, ardından [Ön Kontrol Kontrolünü](upgrading/upgrade/preflight.md) çalıştırın.
+* 2.5.x'ten yükseltme mi yapıyorsunuz? [Yükseltme](../../installation/upgrade/) ile başlayın, ardından [Ön Kontrol Kontrolünü](../../installation/upgrade/preflight/) çalıştırın.

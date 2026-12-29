@@ -570,4 +570,4 @@ if ($article->validate() && $article->cleanVars()) {
 
 ---
 
-*Viz také: [XOOPS Zdrojový kód](https://github.com/XOOPS/XOOPSCore27/blob/master/htdocs/class/xoopsobject.php)*
+*Viz také: [XOOPS Zdrojový kód](https://github.com/XOOPS/xoops/blob/2.7.x/htdocs/class/xoopsobject.php)*

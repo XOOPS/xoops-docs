@@ -23,7 +23,7 @@ description: "XOOPS परियोजनाओं में योगदान 
 
 ### GitHub वेब इंटरफ़ेस पर
 
-1. रिपॉजिटरी पर नेविगेट करें (उदाहरण के लिए, `XOOPS/XoopsCore27`)
+1. रिपॉजिटरी पर नेविगेट करें (उदाहरण के लिए, `XOOPS/xoops`)
 2. ऊपरी दाएं कोने में **फोर्क** बटन पर क्लिक करें
 3. चुनें कि कहां फोर्क करना है (आपका व्यक्तिगत खाता)
 4. कांटा पूरा होने तक प्रतीक्षा करें
@@ -41,18 +41,18 @@ description: "XOOPS परियोजनाओं में योगदान 
 
 ```bash
 # Clone your fork (replace YOUR_USERNAME)
-git clone https://github.com/YOUR_USERNAME/XoopsCore27.git
-cd XoopsCore27
+git clone https://github.com/YOUR_USERNAME/xoops.git
+cd xoops
 
 # Add upstream remote to track original repository
-git remote add upstream https://github.com/XOOPS/XoopsCore27.git
+git remote add upstream https://github.com/XOOPS/xoops.git
 
 # Verify remotes are set correctly
 git remote -v
-# origin    https://github.com/YOUR_USERNAME/XoopsCore27.git (fetch)
-# origin    https://github.com/YOUR_USERNAME/XoopsCore27.git (push)
-# upstream  https://github.com/XOOPS/XoopsCore27.git (fetch)
-# upstream  https://github.com/XOOPS/XoopsCore27.git (nofetch)
+# origin    https://github.com/YOUR_USERNAME/xoops.git (fetch)
+# origin    https://github.com/YOUR_USERNAME/xoops.git (push)
+# upstream  https://github.com/XOOPS/xoops.git (fetch)
+# upstream  https://github.com/XOOPS/xoops.git (nofetch)
 ```
 
 ---

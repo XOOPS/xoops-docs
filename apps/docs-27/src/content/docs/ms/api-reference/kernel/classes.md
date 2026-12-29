@@ -361,4 +361,4 @@ set_exception_handler(function($exception) {
 - ../User/User-System - Pengesahan dan pengurusan pengguna
 - ../Database/XoopsDatabase - Lapisan pangkalan data---
 
-*Lihat juga: [XOOPS Sumber Kernel](https://github.com/XOOPS/XoopsCore27/tree/master/htdocs/class)*
+*Lihat juga: [XOOPS Sumber Kernel](https://github.com/XOOPS/xoops/tree/2.7.x/htdocs/class)*

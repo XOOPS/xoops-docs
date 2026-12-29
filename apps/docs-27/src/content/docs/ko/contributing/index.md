@@ -44,11 +44,11 @@ XOOPS는 커뮤니티 기여를 바탕으로 성장하는 오픈 소스 프로�
 ```bash
 # Fork the repository on GitHub
 # Then clone your fork
-git clone https://github.com/YOUR_USERNAME/XoopsCore27.git
-cd XoopsCore27
+git clone https://github.com/YOUR_USERNAME/xoops.git
+cd xoops
 
 # Add upstream remote
-git remote add upstream https://github.com/XOOPS/XoopsCore27.git
+git remote add upstream https://github.com/XOOPS/xoops.git
 
 # Install dependencies
 composer install
@@ -352,8 +352,8 @@ What other options were evaluated?
 
 ## 📚 리소스
 
-- [GitHub 저장소](https://github.com/XOOPS/XoopsCore27)
-- [이슈 트래커](https://github.com/XOOPS/XoopsCore27/issues)
+- [GitHub 저장소](https://github.com/XOOPS/xoops)
+- [이슈 트래커](https://github.com/XOOPS/xoops/issues)
 - [XOOPS 포럼](https://xoops.org/modules/newbb/)
 - [디스코드 커뮤니티](https://discord.gg/xoops)
 

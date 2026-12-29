@@ -62,7 +62,7 @@ Požadované změny:
 - Aktualizujte rok autorských práv z `2018` na `2026`.
 - Nahraďte staré odkazy XOOPS 2.5.xa 2.6.0 tam, kde popisují aktuální vydání.
 - Nahraďte návod ke stažení z éry SourceForge vydáním GitHub:
-  - `https://github.com/XOOPS/XOOPSCore27/releases`
+  - `https://github.com/XOOPS/xoops/releases`
 
 ### 1.2 Obnovení odkazu
 

@@ -22,7 +22,7 @@ XOOPS 2.7.0 需要 **PHP 8.2 或更高版本**。 PHP 7.x 及更早版本不再�
 
 为了帮助您识别和修复这些问题，XOOPS 2.7.0 在 `upgrade/` 目录中提供了一个 **预检扫描仪**，它会检查您现有的模板是否存在已知的 Smarty 4 不兼容性，并可以自动修复其中的许多问题。
 
-**操作：** 如果您要从 2.5.x 升级并具有自定义主题或较旧的模区块，请在运行主升级程序之前运行 [Preflight Check](upgrading/upgrade/preflight.md) 。
+**操作：** 如果您要从 2.5.x 升级并具有自定义主题或较旧的模区块，请在运行主升级程序之前运行 [Preflight Check](../../installation/upgrade/preflight/) 。
 
 ## Composer-managed依赖项
 
@@ -37,7 +37,7 @@ XOOPS 2.7.0 使用 **Composer** 来管理其 PHP 依赖项。这些住在`XOOPS_
 * **`session_cookie_samesite`** — 控制会话 cookie 上的 SameSite 属性（`Lax`、`Strict` 或 `None`）。
 * **`session_cookie_secure`** — 启用后，会话 cookie 仅通过 HTTPS 发送。
 
-**操作：** 升级后，请在“系统选项”→“首选项”→“常规设​​置”下查看这些内容。参见[After the Upgrade](upgrading/upgrade/ustep-04.md)。
+**操作：** 升级后，请在“系统选项”→“首选项”→“常规设​​置”下查看这些内容。参见[After the Upgrade](../../installation/upgrade/step-04/)。
 
 ## 新`tokens`表
 
@@ -80,4 +80,4 @@ XOOPS 2.7.0 中的管理主题现在可以覆盖各个系统管理模板，从�
 ## 下一步去哪里
 
 * 重新开始？继续至[Requirements](installation/requirements.md)。
-* 从 2.5.x 升级？从 [Upgrading](upgrading/upgrade/README.md) 开始，然后运行 ​​[Preflight Check](upgrading/upgrade/preflight.md)。
+* 从 2.5.x 升级？从 [Upgrading](../../installation/upgrade/) 开始，然后运行 ​​[Preflight Check](../../installation/upgrade/preflight/)。

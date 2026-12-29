@@ -14,7 +14,7 @@ title: "Примечания для разработчиков"
 
 ## Git и виртуальные хосты
 
-Большинство разработчиков хотят иметь возможность быть в курсе текущих источников и вносить изменения обратно в репозиторий [XOOPS/XoopsCore27 на GitHub](https://github.com/XOOPS/XoopsCore27). Это означает, что вместо загрузки архива выпуска вы захотите [разветвить](https://help.github.com/articles/fork-a-repo/) копию XOOPS и использовать **git** для [клонирования](https://help.github.com/categories/bootcamp/) этого репозитория на вашу машину разработки.
+Большинство разработчиков хотят иметь возможность быть в курсе текущих источников и вносить изменения обратно в репозиторий [XOOPS/xoops на GitHub](https://github.com/XOOPS/xoops). Это означает, что вместо загрузки архива выпуска вы захотите [разветвить](https://help.github.com/articles/fork-a-repo/) копию XOOPS и использовать **git** для [клонирования](https://help.github.com/categories/bootcamp/) этого репозитория на вашу машину разработки.
 
 Так как репозиторий имеет определенную структуру, вместо _копирования_ файлов из каталога _htdocs_ на веб-сервер, лучше указать веб-сервер на папку htdocs внутри вашего локально клонированного репозитория. Чтобы достичь этого, мы обычно создаем новый _виртуальный хост_ или _vhost_, который указывает на наш контролируемый git исходный код.
 
@@ -29,8 +29,8 @@ title: "Примечания для разработчиков"
 ```text
 <VirtualHost *:80>
     ServerName xoops.localhost
-    DocumentRoot "c:/users/username/documents/github/xoopscore27/htdocs"
-    <Directory  "c:/users/username/documents/github/xoopscore27/htdocs/">
+    DocumentRoot "c:/users/username/documents/github/xoops/htdocs"
+    <Directory  "c:/users/username/documents/github/xoops/htdocs/">
         Options +Indexes +Includes +FollowSymLinks +MultiViews
         AllowOverride All
         Require local

@@ -14,7 +14,7 @@ title: “开发人员须知”
 
 ## Git 和虚拟主机
 
-大多数开发人员希望能够及时了解当前来源，并将更改贡献给上游[XOOPS/XOOPSCore27 repository on GitHub](https://github.com/XOOPS/XOOPSCore27)。这意味着您不需要下载发布存档，而是需要 [fork](https://help.github.com/articles/fork-a-repo/) XOOPS 的副本，并使用 **git** 将该存储库[clone](https://help.github.com/categories/bootcamp/) 保存到您的开发盒中。
+大多数开发人员希望能够及时了解当前来源，并将更改贡献给上游[XOOPS/xoops repository on GitHub](https://github.com/XOOPS/xoops)。这意味着您不需要下载发布存档，而是需要 [fork](https://help.github.com/articles/fork-a-repo/) XOOPS 的副本，并使用 **git** 将该存储库[clone](https://help.github.com/categories/bootcamp/) 保存到您的开发盒中。
 
 由于存储库具有特定的结构，因此最好将您的 Web 服务器指向本地克隆存储库内的 htdocs 文件夹，而不是从 _htdocs_ 目录_复制_ 文件到您的 Web 服务器。为了实现这一点，我们通常创建一个新的 _Virtual Host_ 或 _vhost_ 指向我们的 git 控制的源代码。
 
@@ -29,8 +29,8 @@ title: “开发人员须知”
 ```text
 <VirtualHost *:80>
     ServerName xoops.localhost
-    DocumentRoot "c:/users/username/documents/github/xoopscore27/htdocs"
-    <Directory  "c:/users/username/documents/github/xoopscore27/htdocs/">
+    DocumentRoot "c:/users/username/documents/github/xoops/htdocs"
+    <Directory  "c:/users/username/documents/github/xoops/htdocs/">
         Options +Indexes +Includes +FollowSymLinks +MultiViews
         AllowOverride All
         Require local

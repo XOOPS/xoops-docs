@@ -27,7 +27,7 @@ Bij het upgraden van XOOPS 2.5.11 naar 2.7.0 past de upgrader de volgende patche
 2. **Verwijder de verouderde HTMLPurifier-map.** Op dezelfde manier wordt de oude HTMLPurifier-map in de Protector-module verwijderd. HTMLPurifier wordt nu geleverd via Composer.
 3. **Maak de tabel `tokens`.** Er is een nieuwe tabel `tokens` toegevoegd voor algemene tokenopslag. De tabel bevat kolommen voor token-ID, gebruikers-ID, bereik, hash en uitgegeven/verloopt/gebruikte tijdstempels, en wordt gebruikt door op tokens gebaseerde functies in XOOPS 2.7.0.
 4. **Verbreed `bannerclient.passwd`.** De kolom `bannerclient.passwd` is verbreed naar `VARCHAR(255)`, zodat deze moderne wachtwoord-hashes (bcrypt, argon2) kan opslaan in plaats van de oude smalle kolom.
-5. **Voeg sessiecookievoorkeuren toe.** Er zijn twee nieuwe voorkeuren ingevoegd: `session_cookie_samesite` (voor het SameSite-cookiekenmerk) en `session_cookie_secure` (om alleen HTTPS-cookies af te dwingen). Zie [Na de upgrade](ustep-04.md) voor hoe u deze kunt bekijken nadat de upgrade is voltooid.
+5. **Voeg sessiecookievoorkeuren toe.** Er zijn twee nieuwe voorkeuren ingevoegd: `session_cookie_samesite` (voor het SameSite-cookiekenmerk) en `session_cookie_secure` (om alleen HTTPS-cookies af te dwingen). Zie [Na de upgrade](../step-04/) voor hoe u deze kunt bekijken nadat de upgrade is voltooid.
 
 Geen van deze stappen heeft invloed op uw inhoudsgegevens. Uw gebruikers, berichten, afbeeldingen en modulegegevens blijven onaangetast.
 

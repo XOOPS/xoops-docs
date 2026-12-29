@@ -2,7 +2,7 @@
 title: "คลาส XoopsObjectHandler"
 description: "คลาสตัวจัดการฐานสำหรับการดำเนินการ CRUD บนอินสแตนซ์ XoopsObject ที่มีความคงอยู่ของฐานข้อมูล"
 ---
-คลาส `XoopsObjectHandler` คลาสและส่วนขยาย `XoopsPersistableObjectHandler`¤ จัดเตรียมอินเทอร์เฟซมาตรฐานสำหรับการดำเนินการ CRUD (สร้าง อ่าน อัปเดต ลบ) บน `XoopsObject` อินสแตนซ์ สิ่งนี้ใช้รูปแบบ Data Mapper โดยแยกตรรกะโดเมนออกจากการเข้าถึงฐานข้อมูล
+คลาส `XoopsObjectHandler` คลาสและส่วนขยาย `XoopsPersistableObjectHandler` จัดเตรียมอินเทอร์เฟซมาตรฐานสำหรับการดำเนินการ CRUD (สร้าง อ่าน อัปเดต ลบ) บน `XoopsObject` อินสแตนซ์ สิ่งนี้ใช้รูปแบบ Data Mapper โดยแยกตรรกะโดเมนออกจากการเข้าถึงฐานข้อมูล
 
 ## ภาพรวมชั้นเรียน
 ```php
@@ -706,7 +706,7 @@ $articleHandler->incrementViews($articleId);
 
 4. **ใช้ธุรกรรมเมื่อจำเป็น**: รวมการดำเนินการที่ซับซ้อนไว้ในธุรกรรม
 
-5. **ใช้ประโยชน์จาก getList**: ใช้ `getList()`¤ สำหรับเมนูแบบเลื่อนลงที่เลือกเพื่อลดการสืบค้น
+5. **ใช้ประโยชน์จาก getList**: ใช้ `getList()` สำหรับเมนูแบบเลื่อนลงที่เลือกเพื่อลดการสืบค้น
 
 6. **คีย์ดัชนี**: ตรวจสอบให้แน่ใจว่าฟิลด์ฐานข้อมูลที่ใช้ในเกณฑ์ได้รับการจัดทำดัชนีแล้ว
 
@@ -720,4 +720,4 @@ $articleHandler->incrementViews($articleId);
 
 ---
 
-*ดูเพิ่มเติมที่: [XOOPS Source Code](https://github.com/XOOPS/XoopsCore27/blob/master/htdocs/class/xoopsobject.php)*
+*ดูเพิ่มเติมที่: [XOOPS Source Code](https://github.com/XOOPS/xoops/blob/2.7.x/htdocs/class/xoopsobject.php)*

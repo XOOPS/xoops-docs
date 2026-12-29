@@ -357,7 +357,7 @@ diff -r /path/to/xoops /path/to/fresh-xoops
 ## 📚 Recursos externos
 
 - [Foros de XOOPS](https://xoops.org/modules/newbb/)
-- [Problemas de GitHub](https://github.com/XOOPS/XoopsCore27/issues)
+- [Problemas de GitHub](https://github.com/XOOPS/xoops/issues)
 - [Referencia de error de PHP](https://www.php.net/manual/en/errorfunc.constants.php)
 
 ---

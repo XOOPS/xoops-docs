@@ -16,7 +16,7 @@ description: "Lépésről lépésre a Publisher modul telepítéséhez és inici
 |-------------|---------|-------|
 | XOOPS | 2.5.10+ | Core CMS platform |
 | PHP | 7,1+ | PHP 8.x ajánlott |
-| MySQL | 5,7+ | Adatbázis szerver |
+| MySQL | 5.7.8+ | Adatbázis szerver |
 | Webszerver | Apache/Nginx | Átírási támogatással |
 
 ### PHP bővítmények

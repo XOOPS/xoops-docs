@@ -31,7 +31,7 @@ Du kan gennemgå disse indstillinger under Systemindstillinger → Indstillinger
 
 ## Valider brugerdefinerede temaer
 
-Hvis dit websted bruger et tilpasset tema, skal du gå gennem frontend- og administrationsområdet for at bekræfte, at siderne gengives korrekt. Opgraderingen til Smarty 4 kan påvirke brugerdefinerede skabeloner, selvom preflight-scanningen bestod. Hvis du ser gengivelsesproblemer, skal du gense [Fejlfinding](ustep-03.md).
+Hvis dit websted bruger et tilpasset tema, skal du gå gennem frontend- og administrationsområdet for at bekræfte, at siderne gengives korrekt. Opgraderingen til Smarty 4 kan påvirke brugerdefinerede skabeloner, selvom preflight-scanningen bestod. Hvis du ser gengivelsesproblemer, skal du gense [Fejlfinding](../step-03/).
 
 ## Ryd op i installations- og opgraderingsfiler
 

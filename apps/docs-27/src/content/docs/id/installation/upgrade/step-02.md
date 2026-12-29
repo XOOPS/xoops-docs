@@ -28,7 +28,7 @@ Saat memutakhirkan dari XOOPS 2.5.11 ke 2.7.0, pemutakhiran menerapkan patch ber
 2. **Hapus folder HTMLPurifier yang sudah usang.** Demikian pula, folder HTMLPurifier lama di dalam module Protector akan dihapus. HTMLPurifier sekarang disediakan melalui Composer.
 3. **Buat tabel `tokens`.** Tabel `tokens` baru ditambahkan untuk penyimpanan token cakupan umum. Tabel ini memiliki kolom untuk id token, id pengguna, cakupan, hash, dan stempel waktu issued/expires/used, dan digunakan oleh fitur berbasis token di XOOPS 2.7.0.
 4. **Lebarkan `bannerclient.passwd`.** Kolom `bannerclient.passwd` diperlebar menjadi `VARCHAR(255)` sehingga dapat menyimpan hash kata sandi modern (bcrypt, argon2) dan bukan kolom sempit lama.
-5. **Tambahkan preferensi cookie sesi.** Dua preferensi baru dimasukkan: `session_cookie_samesite` (untuk atribut cookie SameSite) dan `session_cookie_secure` (untuk memaksa cookie khusus HTTPS). Lihat [Setelah Peningkatan](ustep-04.md) untuk mengetahui cara meninjaunya setelah peningkatan selesai.
+5. **Tambahkan preferensi cookie sesi.** Dua preferensi baru dimasukkan: `session_cookie_samesite` (untuk atribut cookie SameSite) dan `session_cookie_secure` (untuk memaksa cookie khusus HTTPS). Lihat [Setelah Peningkatan](../step-04/) untuk mengetahui cara meninjaunya setelah peningkatan selesai.
 
 Tak satu pun dari langkah-langkah ini menyentuh data konten Anda. Pengguna, postingan, gambar, dan data module Anda tetap tidak tersentuh.
 

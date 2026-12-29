@@ -14,7 +14,7 @@ Du kannst mehr Informationen im Kapitel [Tools of the Trade](../tools/tools.md) 
 
 ## Git und Virtual Hosts
 
-Die meisten Entwickler möchten mit den aktuellen Quellen auf dem neuesten Stand bleiben und Änderungen zurück zum upstream [XOOPS/XoopsCore27 Repository auf GitHub](https://github.com/XOOPS/XoopsCore27) beitragen. Das bedeutet, dass du statt ein Release-Archiv herunterzuladen, [einen Fork](https://help.github.com/articles/fork-a-repo/) von XOOPS erstellen und **git** verwenden wirst, um [diese Repository zu clonen](https://help.github.com/categories/bootcamp/) auf deinen Dev-Box.
+Die meisten Entwickler möchten mit den aktuellen Quellen auf dem neuesten Stand bleiben und Änderungen zurück zum upstream [XOOPS/xoops Repository auf GitHub](https://github.com/XOOPS/xoops) beitragen. Das bedeutet, dass du statt ein Release-Archiv herunterzuladen, [einen Fork](https://help.github.com/articles/fork-a-repo/) von XOOPS erstellen und **git** verwenden wirst, um [diese Repository zu clonen](https://help.github.com/categories/bootcamp/) auf deinen Dev-Box.
 
 Da das Repository eine spezifische Struktur hat, ist es besser, deine Dateien nicht aus dem _htdocs_ Verzeichnis auf deinen Webserver zu _kopieren_, sondern deinen Webserver auf den htdocs Ordner innerhalb deiner lokal geclonten Repository zu verweisen. Um dies zu erreichen, erstellen wir normalerweise einen neuen _Virtual Host_, oder _vhost_, der auf unseren git-gesteuerten Quellcode verweist.
 
@@ -29,8 +29,8 @@ Hier ist ein Beispiel-Eintrag in `wamp64/bin/apache/apache2.x.xx/conf/extra/http
 ```text
 <VirtualHost *:80>
     ServerName xoops.localhost
-    DocumentRoot "c:/users/username/documents/github/xoopscore27/htdocs"
-    <Directory  "c:/users/username/documents/github/xoopscore27/htdocs/">
+    DocumentRoot "c:/users/username/documents/github/xoops/htdocs"
+    <Directory  "c:/users/username/documents/github/xoops/htdocs/">
         Options +Indexes +Includes +FollowSymLinks +MultiViews
         AllowOverride All
         Require local
