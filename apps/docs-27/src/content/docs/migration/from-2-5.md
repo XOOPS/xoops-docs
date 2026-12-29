@@ -12,7 +12,7 @@ Try the upgrade on a copy of your site. Then turn the real site off and make a f
 | Area | XOOPS 2.5.11 | XOOPS 2.7 |
 |---|---|---|
 | PHP | 7.4 to 8.5 | 8.2 or newer |
-| Database | MySQL or MariaDB | MySQL 5.7 or newer, or MariaDB |
+| Database | MySQL or MariaDB | MySQL 5.7.8 or MariaDB 10.4, or newer |
 | Templates | Older themes may use tags of Smarty 3 | Smarty 4, which is stricter |
 
 Your content, your members and your settings stay.
@@ -29,19 +29,19 @@ Your content, your members and your settings stay.
 
 1. Turn your site off for visitors: System > Preferences > General Settings. Make your backup now.
 2. Download the latest XOOPS **2.7** from the [releases of XOOPS](https://github.com/XOOPS/xoops/releases). A beta version is not for a live site.
-3. Copy the content of `htdocs` over your site, but not the folder `install`. If you have moved `xoops_lib` and `xoops_data`, copy these two to their places. Your `mainfile.php` stays.
+3. Copy the content of `htdocs` over your site, but not the folder `install`. The folders `xoops_lib` and `xoops_data` are part of it. If you have moved them, copy the new ones to their places. Your `mainfile.php` stays.
 4. Copy the folder `upgrade` to your site.
 5. Open `/upgrade/preflight.php` in the browser. It checks the templates of your themes and modules, and it can repair many of them. See [Preflight Check](../../installation/upgrade/preflight/).
 6. Open `/upgrade/` and follow the wizard.
 7. Update the system module, then your other modules: System > Modules.
-8. Delete the folder `upgrade`, and an old folder `install` if there is one.
+8. Delete the folder `upgrade`, and an old folder `install` or `install_remove_...` if there is one.
 9. Turn your site on again.
 
 [Upgrading XOOPS](../../installation/upgrade/) explains each step with pictures.
 
 ## If something does not work
 
-- **A page of a module stays empty or shows an error.** Look for a new version of the module, for example in the organization [XoopsModules](https://github.com/XoopsModules). Until then, deactivate the module, and the rest of the site works.
+- **A page of a module stays empty or shows an error.** Look for a new version of the module, for example in the organization [XoopsModules](https://github.com/XoopsModules). Until then, deactivate the module, and the rest of the site works. Protector is the exception: it guards your site, so do not leave it off.
 - **The site looks broken.** Empty the cache folders: System > Maintenance. Then try another theme to find out whether your theme is the reason.
 - **Protector has locked you out, or the button Finish does not work.** The file `docs/README.txt` in the download has a section for each of them.
 - **You want to go back.** Restore the files and the database from your backup, always both together.
