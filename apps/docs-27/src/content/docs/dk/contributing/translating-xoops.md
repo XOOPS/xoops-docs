@@ -8,7 +8,7 @@ XOOPS 2.7.0 leveres kun med engelsksprogede filer. Oversættelser til andre spro
 
 - **GitHub** — fællesskabsoversættelser udgives i stigende grad som separate arkiver under [XOOPS organisationen](https://github.com/XOOPS) og på individuelle bidragyders konti. Søg i GitHub efter `xoops-language-<your-language>` eller gennemse XOOPS-organisationen for aktuelle pakker.
 - **Lokale XOOPS-supportwebsteder** — mange regionale XOOPS-fællesskaber udgiver oversættelser på deres egne websteder. Besøg [https://xoops.org](https://xoops.org) og følg links til lokalsamfund.
-- **Moduloversættelser** — oversættelser til individuelle fællesskabsmoduler findes typisk ved siden af ​​selve modulet i `XoopsModules25x` GitHub-organisationen (`25x` i navnet er historisk; moduler der opretholdes for både `XoopsModules25x` og .x200035qxz).
+- **Moduloversættelser** — oversættelser til individuelle fællesskabsmoduler findes typisk ved siden af ​​selve modulet i `XoopsModules25x` GitHub-organisationen (`25x` i navnet er historisk; modulerne der vedligeholdes for både XOOPS 2.5.x og 2.7.x).
 
 Hvis der allerede findes en oversættelse til dit sprog, skal du slippe sprogbibliotekerne i din XOOPS installation (se "Sådan installerer du en oversættelse" nedenfor).
 
