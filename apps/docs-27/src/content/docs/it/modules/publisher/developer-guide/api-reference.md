@@ -872,7 +872,7 @@ if (!$itemHandler->insert($item)) {
 ## Risorse
 
 - [Publisher GitHub](https://github.com/XoopsModules25x/publisher)
-- [XOOPS API](../../04-API-Reference/API-Reference.md)
+- [XOOPS API](../../../../api-reference/)
 - [Documentazione PHP](https://www.php.net/docs.php)
 
 ---

@@ -8,7 +8,7 @@ XOOPS 2.7.0 is a significant update from the 2.5.x series. Before installing or 
 
 XOOPS 2.7.0 requires **PHP 8.2 or newer**. PHP 7.x and earlier are no longer supported. PHP 8.4 or higher is strongly recommended.
 
-**Action:** Confirm your host offers PHP 8.2+ before you start. See [Requirements](installation/requirements.md).
+**Action:** Confirm your host offers PHP 8.2+ before you start. See [Requirements](../../installation/requirements/).
 
 ## MySQL 5.7 is the new minimum
 
@@ -28,7 +28,7 @@ To help you identify and repair these issues, XOOPS 2.7.0 ships a **preflight sc
 
 XOOPS 2.7.0 uses **Composer** to manage its PHP dependencies. These live in `xoops_lib/vendor/`. Third-party libraries that were previously bundled into the core or into modules — PHPMailer, HTMLPurifier, Smarty, and others — are now supplied through Composer.
 
-**Action:** Most site operators do not need to do anything — release tarballs ship with `vendor/` already populated. If you are moving or upgrading a site, copy the entire `xoops_lib/` tree, including `vendor/`. Developers cloning the git repository should run `composer install` inside `htdocs/xoops_lib/`. See [Notes for Developers](notes-for-developers/developers.md).
+**Action:** Most site operators do not need to do anything — release tarballs ship with `vendor/` already populated. If you are moving or upgrading a site, copy the entire `xoops_lib/` tree, including `vendor/`. Developers cloning the git repository should run `composer install` inside `htdocs/xoops_lib/`. See [Notes for Developers](../../contributing/notes-for-developers/).
 
 ## New hardened session cookie preferences
 
@@ -57,7 +57,7 @@ A new **Modern** admin theme is included alongside the existing Transition theme
 
 A new **DebugBar** module based on Symfony VarDumper ships as one of the optional installable modules. It is useful for development and staging, but is typically not installed on public production sites.
 
-See [Select Theme](installation/installation/step-12.md) and [Modules Installation](installation/installation/step-13.md).
+See [Select Theme](../../installation/wizard/step-12/) and [Modules Installation](../../installation/wizard/step-13/).
 
 ## Copying in a new release no longer overwrites configuration
 
@@ -81,5 +81,5 @@ For reassurance, these parts of XOOPS work the same way in 2.7.0 as they did in 
 
 ## Where to go next
 
-* Starting fresh? Continue to [Requirements](installation/requirements.md).
+* Starting fresh? Continue to [Requirements](../../installation/requirements/).
 * Upgrading from 2.5.x? Start with [Upgrading](../../installation/upgrade/), then run the [Preflight Check](../../installation/upgrade/preflight/).

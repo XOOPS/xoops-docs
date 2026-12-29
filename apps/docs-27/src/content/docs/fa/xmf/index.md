@@ -82,7 +82,7 @@ $helper = Helper::getHelper('mymodule');
 
 ### رسیدگی ایمن به درخواست
 
-[کلاس درخواست](../05-XMF-Framework/Basics/XMF-Request.md) دسترسی ایمن به داده های درخواست HTTP را با پاکسازی داخلی فراهم می کند:
+[کلاس درخواست](request/) دسترسی ایمن به داده های درخواست HTTP را با پاکسازی داخلی فراهم می کند:
 
 ```mermaid
 flowchart LR
@@ -128,7 +128,7 @@ $email = Request::getEmail('email', '');
 
 ### سیستم کمکی ماژول
 
-[Helper Module](../05-XMF-Framework/Basics/XMF-Module-Helper.md) دسترسی راحت به عملکردهای مرتبط با ماژول را فراهم می کند:
+[Helper Module](module-helper/) دسترسی راحت به عملکردهای مرتبط با ماژول را فراهم می کند:
 
 ```php
 $helper = \XMF\Module\Helper::getHelper('mymodule');
@@ -145,7 +145,7 @@ $handler = $helper->getHandler('items');
 
 ### مدیریت مجوز
 
-[Permission-Helper](../05-XMF-Framework/Recipes/Permission-Helper.md) مدیریت مجوز XOOPS را ساده می کند:
+[Permission-Helper](recipes/permission-helper/) مدیریت مجوز XOOPS را ساده می کند:
 
 ```php
 $permHelper = new \XMF\Module\Helper\Permission();
@@ -160,20 +160,20 @@ if ($permHelper->checkPermission('view', $itemId)) {
 
 ### اصول
 
-- [Getting-Started-with-XMF](../05-XMF-Framework/Basics/Getting-Started-with-XMF.md) - نصب و استفاده اولیه
-- [XMF-Request](../05-XMF-Framework/Basics/XMF-Request.md) - رسیدگی به درخواست و اعتبارسنجی ورودی
-- [XMF-Module-Helper](../05-XMF-Framework/Basics/XMF-Module-Helper.md) - استفاده از کلاس کمکی ماژول
+- [Getting-Started-with-XMF](getting-started/) - نصب و استفاده اولیه
+- [XMF-Request](request/) - رسیدگی به درخواست و اعتبارسنجی ورودی
+- [XMF-Module-Helper](module-helper/) - استفاده از کلاس کمکی ماژول
 
 ### دستور پخت
 
-- [Permission-Helper](../05-XMF-Framework/Recipes/Permission-Helper.md) - کار با مجوزها
-- [Module-Admin-Pages](../05-XMF-Framework/Recipes/Module-Admin-Pages.md) - ایجاد رابط های مدیریت استاندارد
+- [Permission-Helper](recipes/permission-helper/) - کار با مجوزها
+- [Module-Admin-Pages](recipes/admin-pages/) - ایجاد رابط های مدیریت استاندارد
 
 ### مرجع
 
-- [JWT](../05-XMF-Framework/Reference/JWT.md) - پیاده سازی JSON Web Token
-- [پایگاه داده](../05-XMF-Framework/Reference/Database.md) - ابزارهای پایگاه داده و مدیریت طرحواره
-- [Metagen](Reference/Metagen.md) - ابزارهای ابرداده و SEO
+- [JWT](reference/jwt/) - پیاده سازی JSON Web Token
+- [پایگاه داده](reference/database/) - ابزارهای پایگاه داده و مدیریت طرحواره
+- [Metagen](reference/metagen/) - ابزارهای ابرداده و SEO
 
 ## الزامات
 

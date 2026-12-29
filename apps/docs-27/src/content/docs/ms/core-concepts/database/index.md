@@ -3,7 +3,7 @@ title: "Lapisan Pangkalan Data"
 description: "Panduan komprehensif untuk abstraksi pangkalan data XOOPS, XoopsObject, pengendali dan sistem Kriteria"
 ---
 # 🗄️ Lapisan Pangkalan Data<span class="version-badge version-25x">2.5.x ✅</span> <span class="version-badge version-40x">4.0.x ✅</span>> Memahami pengabstrakan pangkalan data XOOPS, kegigihan objek dan pembinaan pertanyaan.:::tip[Bukti Masa Depan Akses Data Anda]
-Corak handler/Criteria berfungsi dalam kedua-dua versi. Untuk menyediakan XOOPS 4.0, pertimbangkan untuk membalut pengendali dalam [Kelas repositori](../../03-Module-Development/Patterns/Repository-Pattern.md) untuk kebolehujian yang lebih baik. Lihat [Memilih Corak Akses Data](../../03-Module-Development/Choosing-Data-Access-Pattern.md).
+Corak handler/Criteria berfungsi dalam kedua-dua versi. Untuk menyediakan XOOPS 4.0, pertimbangkan untuk membalut pengendali dalam [Kelas repositori](../../module-guide/patterns/repository/) untuk kebolehujian yang lebih baik. Lihat [Memilih Corak Akses Data](../../module-guide/data-access-patterns/).
 :::---
 
 ## Gambaran KeseluruhanLapisan pangkalan data XOOPS menyediakan abstraksi yang mantap ke atas MySQL/MariaDB, yang menampilkan:- **Corak Kilang** - Pengurusan sambungan pangkalan data berpusat
@@ -498,9 +498,9 @@ CREATE TABLE `{PREFIX}_mymodule_articles` (
 ```
 ---
 
-## 🔗 Dokumentasi Berkaitan- [Selam Dalam Sistem Kriteria](../../04-API-Reference/Kernel/Criteria.md)
-- [Corak Reka Bentuk - Kilang](../Architecture/Design-Patterns.md)
-- [Pencegahan Suntikan SQL](../Security/SQL-Injection-Prevention.md)
-- [Rujukan API XoopsDatabase](../../04-API-Reference/Database/XoopsDatabase.md)---
+## 🔗 Dokumentasi Berkaitan- [Selam Dalam Sistem Kriteria](../../api-reference/kernel/criteria/)
+- [Corak Reka Bentuk - Kilang](../design-patterns/)
+- [Pencegahan Suntikan SQL](../security/sql-injection/)
+- [Rujukan API XoopsDatabase](../../api-reference/database/xoops-database/)---
 
 #XOOPS #database #orm #criteria #handlers #mysql

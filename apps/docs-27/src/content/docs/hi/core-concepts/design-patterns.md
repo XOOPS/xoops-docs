@@ -8,8 +8,8 @@ description: "एमवीसी, सिंगलटन, फैक्ट्र�
 
 :::नोट[त्वरित पैटर्न चयन]
 निश्चित नहीं है कि किस पैटर्न का उपयोग करें? देखें:
-- [डेटा एक्सेस पैटर्न चुनना](../../03-Module-Development/Choosing-Data-Access-Pattern.md) - हैंडलर बनाम रिपॉजिटरी बनाम सेवा बनाम CQRS
-- [एक इवेंट सिस्टम चुनना](../Choosing-Event-System.md) - प्रीलोड बनाम PSR-14 इवेंट
+- [डेटा एक्सेस पैटर्न चुनना](../../module-guide/data-access-patterns/) - हैंडलर बनाम रिपॉजिटरी बनाम सेवा बनाम CQRS
+- [एक इवेंट सिस्टम चुनना](../event-system/) - प्रीलोड बनाम PSR-14 इवेंट
 :::
 
 ## अवलोकन
@@ -893,9 +893,9 @@ class ArticleServiceTest extends \PHPUnit\Framework\TestCase
 
 ## संबंधित दस्तावेज़ीकरण
 
-- [XOOPS-आर्किटेक्चर](XOOPS-Architecture.md) - समग्र सिस्टम आर्किटेक्चर
-- [डेटाबेस परत](../Database/Database-Layer.md) - डेटा दृढ़ता पैटर्न
-- [सुरक्षा सर्वोत्तम अभ्यास](../Security/Security-Best-Practices.md) - सुरक्षित पैटर्न कार्यान्वयन
+- [XOOPS-आर्किटेक्चर](../architecture/) - समग्र सिस्टम आर्किटेक्चर
+- [डेटाबेस परत](../database/) - डेटा दृढ़ता पैटर्न
+- [सुरक्षा सर्वोत्तम अभ्यास](../security/best-practices/) - सुरक्षित पैटर्न कार्यान्वयन
 
 ---
 

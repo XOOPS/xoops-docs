@@ -8,7 +8,7 @@ description: "XOOPSシステムアーキテクチャの包括的な概要。コ�
 
 **バージョン固有の詳細について:**
 - **XOOPS 2.5.x 現在:** `mainfile.php`、グローバル（`$xoopsDB`、`$xoopsUser`）、プリロード、ハンドラパターンを使用
-- **XOOPS 4.0 目標:** PSR-15ミドルウェア、DIコンテナ、ルーター - [ロードマップ](../../07-XOOPS-4.0/XOOPS-4.0-Roadmap.md)を参照
+- **XOOPS 4.0 目標:** PSR-15ミドルウェア、DIコンテナ、ルーター - [ロードマップ](/xoops-docs/4.x/roadmap/)を参照
 :::
 
 このドキュメントはXOOPSシステムアーキテクチャの包括的な概要を提供し、さまざまなコンポーネントがどのように連携して柔軟で拡張可能なコンテンツ管理システムを作成するかを説明しています。
@@ -153,7 +153,7 @@ sequenceDiagram
 | `$xoopsConfig` | `array` | 設定読み込み | システム設定 |
 
 :::note[XOOPS 4.0 比較]
-XOOPS 4.0では、ページコントローラーパターンは**PSR-15ミドルウェアパイプライン**とルーターベースのディスパッチに置き換えられます。グローバルは依存性注入で置き換えられます。移行時の互換性保証については、[ハイブリッドモード契約](../../07-XOOPS-4.0/Specifications/Hybrid-Mode-Contract.md)を参照してください。
+XOOPS 4.0では、ページコントローラーパターンは**PSR-15ミドルウェアパイプライン**とルーターベースのディスパッチに置き換えられます。グローバルは依存性注入で置き換えられます。移行時の互換性保証については、[ハイブリッドモード契約](/xoops-docs/4.x/reference/hybrid-mode/)を参照してください。
 :::
 
 ### 1. ブートストラップフェーズ
@@ -505,10 +505,10 @@ $content = $myts->displayTarea($rawContent, 1, 1, 1);
 
 ## 関連ドキュメント
 
-- [Design-Patterns](Design-Patterns.md) - XOOPSで使用される設計パターン
-- [Database Layer](../Database/Database-Layer.md) - データベース抽象化の詳細
-- [Smarty Basics](../Templates/Smarty-Basics.md) - テンプレートシステムドキュメント
-- [Security Best Practices](../Security/Security-Best-Practices.md) - セキュリティガイドライン
+- [Design-Patterns](../design-patterns/) - XOOPSで使用される設計パターン
+- [Database Layer](../database/) - データベース抽象化の詳細
+- [Smarty Basics](../templates/smarty-basics/) - テンプレートシステムドキュメント
+- [Security Best Practices](../security/best-practices/) - セキュリティガイドライン
 
 ---
 

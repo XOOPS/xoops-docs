@@ -38,6 +38,6 @@ Sau khi thiết lập, hãy truy cập:
 
 ## Các bước tiếp theo
 
-- [Hướng dẫn cài đặt đầy đủ](./installation/) — cấu hình máy chủ, quyền, khắc phục sự cố
-- [Hướng dẫn mô-đun](./module-guide/introduction/) — xây dựng mô-đun đầu tiên của bạn
-- [Hướng dẫn chủ đề](./theme-guide/introduction/) — tạo hoặc tùy chỉnh chủ đề
+- [Hướng dẫn cài đặt đầy đủ](../installation/) — cấu hình máy chủ, quyền, khắc phục sự cố
+- [Hướng dẫn mô-đun](../module-guide/introduction/) — xây dựng mô-đun đầu tiên của bạn
+- [Hướng dẫn chủ đề](../theme-guide/introduction/) — tạo hoặc tùy chỉnh chủ đề

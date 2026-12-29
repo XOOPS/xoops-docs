@@ -10,7 +10,7 @@ description: "Panduan komprehensif untuk abstraksi database XOOPS, XoopsObject, 
 > Memahami abstraksi database XOOPS, persistensi objek, dan pembuatan kueri.
 
 :::tip[Membuktikan Akses Data Anda di Masa Depan]
-Pola handler/Criteria berfungsi di kedua versi. Untuk mempersiapkan XOOPS 4.0, pertimbangkan untuk membungkus handler di [Kelas repositori](../../03-Module-Development/Patterns/Repository-Pattern.md) agar dapat diuji dengan lebih baik. Lihat [Memilih Pola Akses Data](../../03-Module-Development/Choosing-Data-Access-Pattern.md).
+Pola handler/Criteria berfungsi di kedua versi. Untuk mempersiapkan XOOPS 4.0, pertimbangkan untuk membungkus handler di [Kelas repositori](../../module-guide/patterns/repository/) agar dapat diuji dengan lebih baik. Lihat [Memilih Pola Akses Data](../../module-guide/data-access-patterns/).
 :::
 
 ---
@@ -564,10 +564,10 @@ CREATE TABLE `{PREFIX}_mymodule_articles` (
 
 ## 🔗 Dokumentasi Terkait
 
-- [Penyelaman Mendalam Sistem Kriteria](../../04-API-Reference/Kernel/Criteria.md)
-- [Pola Desain - Pabrik](../Architecture/Design-Patterns.md)
-- [SQL Pencegahan Injeksi](../Security/SQL-Injection-Prevention.md)
-- [Referensi XoopsDatabase API](../../04-API-Reference/Database/XoopsDatabase.md)
+- [Penyelaman Mendalam Sistem Kriteria](../../api-reference/kernel/criteria/)
+- [Pola Desain - Pabrik](../design-patterns/)
+- [SQL Pencegahan Injeksi](../security/sql-injection/)
+- [Referensi XoopsDatabase API](../../api-reference/database/xoops-database/)
 
 ---
 

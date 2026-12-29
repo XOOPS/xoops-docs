@@ -78,7 +78,7 @@ $helper = Helper::getHelper('mymodule');
 ```
 ### Güvenli İstek İşleme
 
-[Request sınıfı](../05-XMF-Framework/Basics/XMF-Request.md), yerleşik temizleme özelliğiyle HTTP istek verilerine tür açısından güvenli erişim sağlar:
+[Request sınıfı](request/), yerleşik temizleme özelliğiyle HTTP istek verilerine tür açısından güvenli erişim sağlar:
 ```mermaid
 flowchart LR
     subgraph Input["Raw Input"]
@@ -122,7 +122,7 @@ $email = Request::getEmail('email', '');
 ```
 ### module Yardımcı Sistemi
 
-[module Yardımcısı](../05-XMF-Framework/Basics/XMF-Module-Helper.md) modülle ilgili işlevlere kolay erişim sağlar:
+[module Yardımcısı](module-helper/) modülle ilgili işlevlere kolay erişim sağlar:
 ```php
 $helper = \Xmf\Module\Helper::getHelper('mymodule');
 
@@ -137,7 +137,7 @@ $handler = $helper->getHandler('items');
 ```
 ### İzin Yönetimi
 
-[İzin Yardımcısı](../05-XMF-Framework/Recipes/Permission-Helper.md), XOOPS izin işlemeyi basitleştirir:
+[İzin Yardımcısı](recipes/permission-helper/), XOOPS izin işlemeyi basitleştirir:
 ```php
 $permHelper = new \Xmf\Module\Helper\Permission();
 
@@ -150,20 +150,20 @@ if ($permHelper->checkPermission('view', $itemId)) {
 
 ### Temel Bilgiler
 
-- [Başlarken-XMF](../05-XMF-Framework/Basics/Getting-Started-with-XMF.md) - Kurulum ve temel kullanım
-- [XMF-Request](../05-XMF-Framework/Basics/XMF-Request.md) - İstek işleme ve giriş doğrulama
-- [XMF-Module-Helper](../05-XMF-Framework/Basics/XMF-Module-Helper.md) - module yardımcı sınıfı kullanımı
+- [Başlarken-XMF](getting-started/) - Kurulum ve temel kullanım
+- [XMF-Request](request/) - İstek işleme ve giriş doğrulama
+- [XMF-Module-Helper](module-helper/) - module yardımcı sınıfı kullanımı
 
 ### Tarifler
 
-- [Permission-Helper](../05-XMF-Framework/Recipes/Permission-Helper.md) - İzinlerle çalışma
-- [module-Yönetici-Sayfaları](../05-XMF-Framework/Recipes/Module-Admin-Pages.md) - Standartlaştırılmış yönetici arayüzleri oluşturma
+- [Permission-Helper](recipes/permission-helper/) - İzinlerle çalışma
+- [module-Yönetici-Sayfaları](recipes/admin-pages/) - Standartlaştırılmış yönetici arayüzleri oluşturma
 
 ### Referans
 
-- [JWT](../05-XMF-Framework/Reference/JWT.md) - JSON Web Token uygulaması
-- [database](../05-XMF-Framework/Reference/Database.md) - database yardımcı programları ve şema yönetimi
-- [Metagen](Reference/Metagen.md) - Meta veriler ve SEO yardımcı programları
+- [JWT](reference/jwt/) - JSON Web Token uygulaması
+- [database](reference/database/) - database yardımcı programları ve şema yönetimi
+- [Metagen](reference/metagen/) - Meta veriler ve SEO yardımcı programları
 
 ## Gereksinimler
 

@@ -8,7 +8,7 @@ XOOPS 2.7.0 是 2.5.x 系列的重大更新。在安装或升级之前，请查�
 
 XOOPS 2.7.0 需要 **PHP 8.2 或更高版本**。 PHP 7.x 及更早版本不再受支持。强烈建议使用PHP8.4 或更高版本。
 
-**操作：** 在开始之前确认您的主机提供 PHP 8.2+。参见[Requirements](installation/requirements.md)。
+**操作：** 在开始之前确认您的主机提供 PHP 8.2+。参见[Requirements](../../installation/requirements/)。
 
 ## MySQL 5.7 是新的最小值
 
@@ -28,7 +28,7 @@ XOOPS 2.7.0 需要 **PHP 8.2 或更高版本**。 PHP 7.x 及更早版本不再�
 
 XOOPS 2.7.0 使用 **Composer** 来管理其 PHP 依赖项。这些住在`XOOPS_lib/vendor/`。之前捆绑到核心或模区块中的第三个-party库——PHPMailer、HTMLPurifier、Smarty等——现在通过Composer提供。
 
-**操作：** 大多数站点运营商不需要执行任何操作 - 发布已填充 `vendor/` 的 tarball。如果您要移动或升级站点，请复制整个 `XOOPS_lib/` 树，包括 `vendor/`。克隆 git 存储库的开发人员应在 `htdocs/XOOPS_lib/` 内运行 `composer install`。参见[Notes for Developers](notes-for-developers/developers.md)。
+**操作：** 大多数站点运营商不需要执行任何操作 - 发布已填充 `vendor/` 的 tarball。如果您要移动或升级站点，请复制整个 `XOOPS_lib/` 树，包括 `vendor/`。克隆 git 存储库的开发人员应在 `htdocs/XOOPS_lib/` 内运行 `composer install`。参见[Notes for Developers](../../contributing/notes-for-developers/)。
 
 ## 新的强化会话 cookie 首选项
 
@@ -57,7 +57,7 @@ XOOPS 2.7.0 附带更新的前-end 主题：
 
 基于 Symfony VarDumper 的新 **DebugBar** 模区块作为可选可安装模区块之一提供。它对于开发和登台很有用，但通常不安装在公共生产站点上。
 
-参见[Select Theme](installation/installation/step-12.md)和[Modules Installation](installation/installation/step-13.md)。
+参见[Select Theme](../../installation/wizard/step-12/)和[Modules Installation](../../installation/wizard/step-13/)。
 
 ## 在新版本中复制不再覆盖配置以前，在现有站点之上复制新的 XOOPS 发行版需要小心避免覆盖 `mainfile.php` 和其他配置文件。在 2.7.0 中，复制过程会完整保留现有配置文件，这使得升级明显更安全。
 
@@ -79,5 +79,5 @@ XOOPS 2.7.0 中的管理主题现在可以覆盖各个系统管理模板，从�
 
 ## 下一步去哪里
 
-* 重新开始？继续至[Requirements](installation/requirements.md)。
+* 重新开始？继续至[Requirements](../../installation/requirements/)。
 * 从 2.5.x 升级？从 [Upgrading](../../installation/upgrade/) 开始，然后运行 ​​[Preflight Check](../../installation/upgrade/preflight/)。

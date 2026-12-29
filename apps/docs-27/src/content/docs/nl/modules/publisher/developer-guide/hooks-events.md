@@ -816,8 +816,8 @@ function log_publisher_events($data) {
 ## Bronnen
 
 - [Uitgever GitHub](https://github.com/XoopsModules25x/publisher)
-- [XOOPS-gebeurtenissensysteem](../../03-Module-Development/Module-Development.md)
-- [Plug-inontwikkeling](../../03-Module-Development/Module-Development.md)
+- [XOOPS-gebeurtenissensysteem](../../../../module-guide/introduction/)
+- [Plug-inontwikkeling](../../../../module-guide/introduction/)
 
 ---
 

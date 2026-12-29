@@ -901,7 +901,7 @@ block_latest.tpl   → publisher_block_latest.tpl Rename, check
 
 - [Smarty Documentation](https://www.smarty.net/documentation)
 - [Publisher GitHub](https://github.com/XOOPSmodules25x/publisher)
-- [XOOPS sablon útmutató](../../02-Core-Concepts/Templates/Smarty-Basics.md)
+- [XOOPS sablon útmutató](../../../../core-concepts/templates/smarty-basics/)
 
 ---
 

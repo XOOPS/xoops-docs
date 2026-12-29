@@ -6,7 +6,7 @@ description: "Implementación de arquitectura Modelo-Vista-Controlador en módul
 <span class="version-badge version-xmf">XMF Requerido</span> <span class="version-badge version-40x">4.0.x Nativo</span>
 
 :::note[¿No está seguro de si este es el patrón correcto?]
-Vea [Elegir un patrón de acceso a datos](../Choosing-Data-Access-Pattern.md) para obtener orientación sobre cuándo usar MVC versus patrones más simples.
+Vea [Elegir un patrón de acceso a datos](../../data-access-patterns/) para obtener orientación sobre cuándo usar MVC versus patrones más simples.
 :::
 
 :::caution[Aclaración: Arquitectura XOOPS]
@@ -16,7 +16,7 @@ Vea [Elegir un patrón de acceso a datos](../Choosing-Data-Access-Pattern.md) pa
 
 **XOOPS 4.0** admitirá de forma nativa MVC con middleware PSR-15 y enrutamiento adecuado.
 
-Ver también: [Arquitectura XOOPS actual](../../02-Core-Concepts/Architecture/XOOPS-Architecture.md)
+Ver también: [Arquitectura XOOPS actual](../../../core-concepts/architecture/)
 :::
 
 El patrón Modelo-Vista-Controlador (MVC) es un patrón arquitectónico fundamental para separar preocupaciones en módulos XOOPS. Este patrón divide una aplicación en tres componentes interconectados.
@@ -105,10 +105,10 @@ class UserController
 ## Related Documentation
 
 See also:
-- [Repository-Pattern](../Patterns/Repository-Pattern.md) for advanced data access
-- [Service-Layer](../Patterns/Service-Layer.md) for business logic abstraction
-- [Code-Organization](../Best-Practices/Code-Organization.md) for project structure
-- [Testing](../Best-Practices/Testing.md) for MVC testing strategies
+- [Repository-Pattern](../repository/) for advanced data access
+- [Service-Layer](../service-layer/) for business logic abstraction
+- [Code-Organization](../../best-practices/code-organization/) for project structure
+- [Testing](../../best-practices/testing/) for MVC testing strategies
 
 ---
 

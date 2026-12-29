@@ -76,8 +76,8 @@ $tpl->assign('my_variable', $value);
 
 ## Похожие руководства
 
-- [Smarty отладка](debugging/smarty.md)
-- [Белый экран](white-screen.md)
+- [Smarty отладка](../debugging/smarty/)
+- [Белый экран](../white-screen/)
 
 ---
 

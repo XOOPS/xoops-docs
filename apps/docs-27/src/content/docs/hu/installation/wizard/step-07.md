@@ -63,4 +63,4 @@ chmod g+w mainfile.php
 
 ### SELinux környezetek
 
-A SELinux biztonsági környezet problémák forrása lehet. Ha ez igaz, kérjük, olvassa el a [Speciális témák](../specialtopics.md) című részt további információkért.
+A SELinux biztonsági környezet problémák forrása lehet. Ha ez igaz, kérjük, olvassa el a [Speciális témák](../../special-topics/) című részt további információkért.

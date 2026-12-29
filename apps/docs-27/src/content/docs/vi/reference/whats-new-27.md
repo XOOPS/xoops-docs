@@ -7,7 +7,7 @@ XOOPS 2.7.0 là bản cập nhật quan trọng từ dòng 2.5.x. Trước khi c
 
 XOOPS 2.7.0 yêu cầu **PHP 8.2 hoặc mới hơn**. PHP 7.x trở về trước không còn được hỗ trợ. Khuyến khích sử dụng PHP 8.4 trở lên.
 
-**Hành động:** Xác nhận máy chủ của bạn cung cấp PHP 8.2+ trước khi bạn bắt đầu. Xem [Yêu cầu](installation/requirements.md).
+**Hành động:** Xác nhận máy chủ của bạn cung cấp PHP 8.2+ trước khi bạn bắt đầu. Xem [Yêu cầu](../../installation/requirements/).
 
 ## MySQL 5.7 là mức tối thiểu mới
 
@@ -27,7 +27,7 @@ Các cảnh báo cũ về vấn đề tương thích PHP/MySQL 8 không còn áp
 
 XOOPS 2.7.0 sử dụng **Trình soạn thảo** để quản lý các phần phụ thuộc PHP của nó. Chúng sống trong `xoops_lib/vendor/`. Các thư viện của bên thứ ba trước đây được gói vào lõi hoặc vào modules — PHPMailer, HTMLPurifier, Smarty và các thư viện khác — hiện được cung cấp thông qua Composer.
 
-**Hành động:** Hầu hết các nhà điều hành trang web không cần phải làm bất cứ điều gì — phát hành tarball đi kèm với `vendor/` đã được điền sẵn. Nếu bạn đang di chuyển hoặc nâng cấp một trang web, hãy sao chép toàn bộ cây `xoops_lib/`, bao gồm `vendor/`. Các nhà phát triển nhân bản git repository should run `composer install` inside `htdocs/xoops_lib/`. See [Notes for Developers](notes-for-developers/developers.md).
+**Hành động:** Hầu hết các nhà điều hành trang web không cần phải làm bất cứ điều gì — phát hành tarball đi kèm với `vendor/` đã được điền sẵn. Nếu bạn đang di chuyển hoặc nâng cấp một trang web, hãy sao chép toàn bộ cây `xoops_lib/`, bao gồm `vendor/`. Các nhà phát triển nhân bản git repository should run `composer install` inside `htdocs/xoops_lib/`. See [Notes for Developers](../../contributing/notes-for-developers/).
 
 ## Tùy chọn cookie phiên cứng mới
 
@@ -54,7 +54,7 @@ Chủ đề **Hiện đại** admin mới là included cùng với chủ đề C
 
 Mô-đun **DebugBar** mới dựa trên Symfony VarDumper được cung cấp dưới dạng một trong những modules có thể cài đặt tùy chọn. Nó rất hữu ích cho việc phát triển và dàn dựng, nhưng thường không được cài đặt trên các trang sản xuất công cộng.
 
-Xem [Chọn chủ đề](installation/installation/step-12.md) và [Cài đặt mô-đun](installation/installation/step-13.md).
+Xem [Chọn chủ đề](../../installation/wizard/step-12/) và [Cài đặt mô-đun](../../installation/wizard/step-13/).
 
 ## Sao chép trong bản phát hành mới không còn ghi đè cấu hình
 
@@ -78,5 +78,5 @@ Quản trị viên themes trong XOOPS 2.7.0 hiện có thể ghi đè hệ thố
 
 ## Đi đâu tiếp theo
 
-* Bắt đầu mới? Tiếp tục tới [Yêu cầu](installation/requirements.md).
+* Bắt đầu mới? Tiếp tục tới [Yêu cầu](../../installation/requirements/).
 * Nâng cấp từ 2.5.x? Bắt đầu với [Nâng cấp](../../installation/upgrade/), sau đó chạy [Kiểm tra trước chuyến bay](../../installation/upgrade/preflight/).

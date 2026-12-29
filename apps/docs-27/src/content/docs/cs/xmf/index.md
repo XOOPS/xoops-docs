@@ -83,7 +83,7 @@ $helper = Helper::getHelper('mymodule');
 
 ### Bezpečné vyřizování požadavků
 
-[Třída požadavku](../05-XMF-Framework/Basics/XMF-Request.md) poskytuje typově bezpečný přístup k datům požadavků HTTP s vestavěnou dezinfekcí:
+[Třída požadavku](request/) poskytuje typově bezpečný přístup k datům požadavků HTTP s vestavěnou dezinfekcí:
 
 ```mermaid
 flowchart LR
@@ -129,7 +129,7 @@ $email = Request::getEmail('email', '');
 
 ### Pomocný modulový systém
 
-[Module Helper](../05-XMF-Framework/Basics/XMF-Module-Helper.md) poskytuje pohodlný přístup k funkcím souvisejícím s modulem:
+[Module Helper](module-helper/) poskytuje pohodlný přístup k funkcím souvisejícím s modulem:
 
 ```php
 $helper = \XMF\Module\Helper::getHelper('mymodule');
@@ -146,7 +146,7 @@ $handler = $helper->getHandler('items');
 
 ### Správa oprávnění
 
-[Permission-Helper](../05-XMF-Framework/Recipes/Permission-Helper.md) zjednodušuje zpracování oprávnění XOOPS:
+[Permission-Helper](recipes/permission-helper/) zjednodušuje zpracování oprávnění XOOPS:
 
 ```php
 $permHelper = new \XMF\Module\Helper\Permission();
@@ -161,20 +161,20 @@ if ($permHelper->checkPermission('view', $itemId)) {
 
 ### Základy
 
-- [Začínáme-s-XMF](../05-XMF-Framework/Basics/Getting-Started-with-XMF.md) - Instalace a základní použití
-- [XMF-Request](../05-XMF-Framework/Basics/XMF-Request.md) - Zpracování požadavků a ověření vstupu
-- [XMF-Module-Helper](../05-XMF-Framework/Basics/XMF-Module-Helper.md) - Použití pomocné třídy modulu
+- [Začínáme-s-XMF](getting-started/) - Instalace a základní použití
+- [XMF-Request](request/) - Zpracování požadavků a ověření vstupu
+- [XMF-Module-Helper](module-helper/) - Použití pomocné třídy modulu
 
 ### Recepty
 
-- [Permission-Helper](../05-XMF-Framework/Recipes/Permission-Helper.md) - Práce s oprávněními
-- [Module-Admin-Pages](../05-XMF-Framework/Recipes/Module-Admin-Pages.md) - Vytváření standardizovaných rozhraní pro správu
+- [Permission-Helper](recipes/permission-helper/) - Práce s oprávněními
+- [Module-Admin-Pages](recipes/admin-pages/) - Vytváření standardizovaných rozhraní pro správu
 
 ### Reference
 
-- [JWT](../05-XMF-Framework/Reference/JWT.md) - Implementace webového tokenu JSON
-- [Databáze](../05-XMF-Framework/Reference/Database.md) - Databázové nástroje a správa schémat
-- [Metagen](Reference/Metagen.md) - Metadata a nástroje SEO
+- [JWT](reference/jwt/) - Implementace webového tokenu JSON
+- [Databáze](reference/database/) - Databázové nástroje a správa schémat
+- [Metagen](reference/metagen/) - Metadata a nástroje SEO
 
 ## Požadavky
 

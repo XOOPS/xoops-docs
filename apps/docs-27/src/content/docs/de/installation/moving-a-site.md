@@ -4,7 +4,7 @@ title: "Verschieben einer Website"
 
 Es kann eine sehr nützliche Technik sein, eine neue XOOPS-Website auf einem lokalen System oder einem Entwicklungsserver zu prototypisieren. Es kann auch sehr klug sein, zunächst ein XOOPS-Upgrade auf einer Kopie Ihrer Produktionssite zu testen, falls etwas schiefgeht. Dazu müssen Sie in der Lage sein, Ihre XOOPS-Website von einer Website zu einer anderen zu verschieben. Hier erfahren Sie, was Sie wissen müssen, um Ihre XOOPS-Website erfolgreich zu verschieben.
 
-The first step is to establish your new site environment. The same items that are covered in the section [Advance Preparations](../installation/preparations/) apply here as well.
+The first step is to establish your new site environment. The same items that are covered in the section [Advance Preparations](../preparations/) apply here as well.
 
 In review, those steps are:
 
@@ -38,7 +38,7 @@ XOOPS 2.7.0 manages its PHP dependencies through Composer, inside `xoops_lib/`. 
 
 ## Setup the New Environment
 
-The same items that are covered in the section [Advance Preparations](../installation/preparations/) apply here as well. We will assume here that you have whatever hosting you will need for the site you are moving.
+The same items that are covered in the section [Advance Preparations](../preparations/) apply here as well. We will assume here that you have whatever hosting you will need for the site you are moving.
 
 ### Key Information (mainfile.php and secure.php)
 
@@ -106,7 +106,7 @@ Changing these types of associations cannot easily be automated, as the connecti
 
 ### Copy the Files to the New Site
 
-Copy your now modified files to your new site. The techniques are the same as were used during [Installation](../installation/installation/), i.e. using FTP.
+Copy your now modified files to your new site. The techniques are the same as were used during [Installation](../wizard/), i.e. using FTP.
 
 ## Copy the Existing Site Database
 
@@ -124,11 +124,11 @@ If you have tables in your database that are not from XOOPS or its modules, and 
 
 ### Restore the Database to the New Server
 
-On your new host, using your new database, restore the database using [tools](../tools/tools.md) such as the _Import_ tab in _phpMyAdmin_ (or _bigdump_ if needed.)
+On your new host, using your new database, restore the database using [tools](../../getting-started/tools/) such as the _Import_ tab in _phpMyAdmin_ (or _bigdump_ if needed.)
 
 ### Update URLs and Paths in the Database
 
-Update any http links to resources on your site in your database. This can be a huge effort, and there is a [tool](../tools/tools.md) to make this easier.
+Update any http links to resources on your site in your database. This can be a huge effort, and there is a [tool](../../getting-started/tools/) to make this easier.
 
 Interconnect/it has a product called Search-Replace-DB which can help with this. It comes with awareness of Wordpress and Drupal environments built in. As is, this tool can be very helpful, but it is even better when it is aware of your XOOPS. You can find a XOOPS aware version at [https://github.com/geekwright/srdb](https://github.com/geekwright/srdb)
 

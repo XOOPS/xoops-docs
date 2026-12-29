@@ -9,8 +9,8 @@ Padrões de design são soluções reutilizáveis para problemas comuns de desig
 
 :::note[Seleção Rápida de Padrão]
 Não tem certeza de qual padrão usar? Veja:
-- [Escolhendo um Padrão de Acesso a Dados](../../03-Module-Development/Choosing-Data-Access-Pattern.md) — handlers vs repository vs service vs CQRS
-- [Escolhendo um Sistema de Eventos](../Choosing-Event-System.md) — preloads vs eventos PSR-14
+- [Escolhendo um Padrão de Acesso a Dados](../../module-guide/data-access-patterns/) — handlers vs repository vs service vs CQRS
+- [Escolhendo um Sistema de Eventos](../event-system/) — preloads vs eventos PSR-14
 :::
 
 ## Visão Geral
@@ -896,9 +896,9 @@ class ArticleServiceTest extends \PHPUnit\Framework\TestCase
 
 ## Documentação Relacionada
 
-- [XOOPS-Architecture](XOOPS-Architecture.md) - Arquitetura geral do sistema
-- [Database Layer](../Database/Database-Layer.md) - Padrões de persistência de dados
-- [Security Best Practices](../Security/Security-Best-Practices.md) - Implementação segura de padrões
+- [XOOPS-Architecture](../architecture/) - Arquitetura geral do sistema
+- [Database Layer](../database/) - Padrões de persistência de dados
+- [Security Best Practices](../security/best-practices/) - Implementação segura de padrões
 
 ---
 

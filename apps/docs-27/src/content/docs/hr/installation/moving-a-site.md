@@ -3,7 +3,7 @@ title: "Premještanje stranice"
 ---
 Može biti vrlo korisna tehnika napraviti prototip nove XOOPS stranice na lokalnom sustavu ili razvojnom poslužitelju. Također može biti vrlo mudro prvo testirati XOOPS nadogradnju na kopiji vaše proizvodne stranice, samo u slučaju da nešto pođe po zlu. Da biste to postigli, morate biti u mogućnosti premjestiti svoje XOOPS mjesto s jednog mjesta na drugo. Evo što trebate znati kako biste uspješno premjestili svoju XOOPS stranicu.
 
-Prvi korak je uspostavljanje vašeg novog okruženja stranice. Iste stavke koje su pokrivene u odjeljku [Napredne pripreme](../installation/preparations/) vrijede i ovdje.
+Prvi korak je uspostavljanje vašeg novog okruženja stranice. Iste stavke koje su pokrivene u odjeljku [Napredne pripreme](../preparations/) vrijede i ovdje.
 
 U pregledu, ti su koraci sljedeći:
 
@@ -35,7 +35,7 @@ Kako bi stvari bile glatke, trebali biste eliminirati cache i Smarty kompilirane
 
 XOOPS 2.7.0 upravlja svojim ovisnostima PHP putem Composer-a, unutar `xoops_lib/`. Direktorij `xoops_lib/vendor/` sadrži biblioteke trećih strana koje su XOOPS potrebne za vrijeme izvođenja (Smarty 4, PHPMailer, HTMLPurifier itd.). Kada premještate web mjesto, morate kopirati cijelo stablo `xoops_lib/` — uključujući `vendor/` — na novi host. Ne pokušavajte ponovno generirati `vendor/` na ciljnom hostu osim ako niste programer koji je prilagodio `composer.json` i ima Composer dostupan na ciljnom računalu.
 
-## Postavite novo okruženjeIste stavke koje su pokrivene u odjeljku [Napredne pripreme](../installation/preparations/) vrijede i ovdje. Ovdje ćemo pretpostaviti da imate bilo kakav hosting koji vam je potreban za web mjesto koje premještate.
+## Postavite novo okruženjeIste stavke koje su pokrivene u odjeljku [Napredne pripreme](../preparations/) vrijede i ovdje. Ovdje ćemo pretpostaviti da imate bilo kakav hosting koji vam je potreban za web mjesto koje premještate.
 
 ### Ključne informacije (mainfile.php i secure.php)
 
@@ -101,7 +101,7 @@ Možda postoje druge datoteke na koje treba obratiti pažnju kada se vaše web m
 
 ### Kopirajte datoteke na novo mjesto
 
-Kopirajte svoje sada izmijenjene datoteke na svoju novu stranicu. Tehnike su iste koje su korištene tijekom [Instalacije](../installation/installation/), tj. koristeći FTP.
+Kopirajte svoje sada izmijenjene datoteke na svoju novu stranicu. Tehnike su iste koje su korištene tijekom [Instalacije](../wizard/), tj. koristeći FTP.
 
 ## Kopirajte postojeću bazu podataka stranice
 
@@ -119,11 +119,11 @@ Ako imate tablice u svojoj bazi podataka koje nisu iz XOOPS ili njegovog modules
 
 ### Vratite bazu podataka na novi poslužitelj
 
-Na vašem novom hostu, pomoću vaše nove baze podataka, vratite bazu podataka pomoću [alata](../tools/tools.md) kao što je kartica _Import_ u _phpMyAdmin_ (ili _bigdump_ ako je potrebno.)
+Na vašem novom hostu, pomoću vaše nove baze podataka, vratite bazu podataka pomoću [alata](../../getting-started/tools/) kao što je kartica _Import_ u _phpMyAdmin_ (ili _bigdump_ ako je potrebno.)
 
 ### Ažurirajte URL-ove i staze u bazi podataka
 
-Ažurirajte sve http veze na resurse na vašoj web stranici u vašoj bazi podataka. To može biti veliki napor, a postoji [alat](../tools/tools.md) koji to olakšava.
+Ažurirajte sve http veze na resurse na vašoj web stranici u vašoj bazi podataka. To može biti veliki napor, a postoji [alat](../../getting-started/tools/) koji to olakšava.
 
 Interconnect/it ima proizvod pod nazivom Search-Replace-DB koji može pomoći u tome. Dolazi s ugrađenim okruženjima Wordpress i Drupal. Ovako, ovaj alat može biti od velike pomoći, ali je još bolji kada je svjestan vašeg XOOPS. Možete pronaći XOOPS svjesnu verziju na [https://github.com/geekwright/srdb](https://github.com/geekwright/srdb)
 

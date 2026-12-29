@@ -59,4 +59,4 @@ chmod g+w mainfile.php
 ```
 ### SELinux Ortamları
 
-SELinux güvenlik bağlamları sorunların kaynağı olabilir. Bu geçerliyse daha fazla bilgi için lütfen [Özel Konular](../specialtopics.md)'a bakın.
+SELinux güvenlik bağlamları sorunların kaynağı olabilir. Bu geçerliyse daha fazla bilgi için lütfen [Özel Konular](../../special-topics/)'a bakın.

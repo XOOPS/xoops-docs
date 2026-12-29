@@ -8,7 +8,7 @@ XOOPS 2.7.0 ist ein signifikantes Update der 2.5.x-Reihe. Bevor Sie installieren
 
 XOOPS 2.7.0 erfordert **PHP 8.2 oder neuer**. PHP 7.x und früher werden nicht mehr unterstützt. PHP 8.4 oder höher ist stark empfohlen.
 
-**Aktion:** Bestätigen Sie, dass Ihr Host PHP 8.2+ anbietet, bevor Sie beginnen. Siehe [Anforderungen](installation/requirements.md).
+**Aktion:** Bestätigen Sie, dass Ihr Host PHP 8.2+ anbietet, bevor Sie beginnen. Siehe [Anforderungen](../../installation/requirements/).
 
 ## MySQL 5.7 ist das neue Minimum
 
@@ -28,7 +28,7 @@ Um Ihnen zu helfen, diese Probleme zu identifizieren und zu beheben, wird XOOPS 
 
 XOOPS 2.7.0 verwendet **Composer** zum Verwalten seiner PHP-Abhängigkeiten. Diese leben in `xoops_lib/vendor/`. Drittanbieter-Bibliotheken, die zuvor im Core oder in Modulen gebündelt waren — PHPMailer, HTMLPurifier, Smarty und andere — werden jetzt über Composer bereitgestellt.
 
-**Aktion:** Die meisten Webseiten-Operatoren müssen nichts tun — Release-Tarballs werden mit `vendor/` bereits gefüllt ausgeliefert. Wenn Sie eine Webseite verschieben oder aktualisieren, kopieren Sie den gesamten `xoops_lib/`-Baum, einschließlich `vendor/`. Entwickler, die das git-Repository klonen, sollten `composer install` in `htdocs/xoops_lib/` ausführen. Siehe [Hinweise für Entwickler](notes-for-developers/developers.md).
+**Aktion:** Die meisten Webseiten-Operatoren müssen nichts tun — Release-Tarballs werden mit `vendor/` bereits gefüllt ausgeliefert. Wenn Sie eine Webseite verschieben oder aktualisieren, kopieren Sie den gesamten `xoops_lib/`-Baum, einschließlich `vendor/`. Entwickler, die das git-Repository klonen, sollten `composer install` in `htdocs/xoops_lib/` ausführen. Siehe [Hinweise für Entwickler](../../contributing/notes-for-developers/).
 
 ## Neue gehärtete Session-Cookie-Einstellungen
 
@@ -57,7 +57,7 @@ Ein neues **Modern** Admin-Design ist neben dem bestehenden Transition-Design en
 
 Ein neues **DebugBar**-Modul basierend auf Symfony VarDumper wird als eines der optionalen installierbaren Module ausgeliefert. Es ist nützlich für Entwicklungs- und Staging-Umgebungen, wird aber typischerweise nicht auf öffentlichen Produktions-Webseiten installiert.
 
-Siehe [Design wählen](installation/installation/step-12.md) und [Module-Installation](installation/installation/step-13.md).
+Siehe [Design wählen](../../installation/wizard/step-12/) und [Module-Installation](../../installation/wizard/step-13/).
 
 ## Kopieren einer neuen Version überschreibt Konfiguration nicht mehr
 
@@ -81,5 +81,5 @@ Zur Beruhigung funktionieren diese Teile von XOOPS in XOOPS 2.7.0 genauso wie in
 
 ## Wohin als nächstes
 
-* Neuer Start? Fahren Sie fort mit [Anforderungen](installation/requirements.md).
+* Neuer Start? Fahren Sie fort mit [Anforderungen](../../installation/requirements/).
 * Upgrade von 2.5.x? Beginnen Sie mit [Upgraden](../../installation/upgrade/), dann führen Sie die [Preflight-Überprüfung](../../installation/upgrade/preflight/) aus.

@@ -61,4 +61,4 @@ chgrp www-data mainfile.php
 chmod g+w mainfile.php
 ```
 
-### SELinux okruženjaSELinux sigurnosni konteksti mogu biti izvor problema. Ako se ovo odnosi, pogledajte [Posebne teme](../specialtopics.md) za više informacija.
+### SELinux okruženjaSELinux sigurnosni konteksti mogu biti izvor problema. Ako se ovo odnosi, pogledajte [Posebne teme](../../special-topics/) za više informacija.

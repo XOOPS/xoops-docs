@@ -83,7 +83,7 @@ $helper = Helper::getHelper('mymodule');
 
 ### 안전한 요청 처리
 
-[요청 클래스](../05-XMF-Framework/Basics/XMF-Request.md)는 내장된 삭제 기능을 통해 HTTP 요청 데이터에 대한 유형이 안전한 액세스를 제공합니다.
+[요청 클래스](request/)는 내장된 삭제 기능을 통해 HTTP 요청 데이터에 대한 유형이 안전한 액세스를 제공합니다.
 
 ```mermaid
 flowchart LR
@@ -129,7 +129,7 @@ $email = Request::getEmail('email', '');
 
 ### 모듈 도우미 시스템
 
-[모듈 도우미](../05-XMF-Framework/Basics/XMF-Module-Helper.md)는 모듈 관련 기능에 대한 편리한 액세스를 제공합니다.
+[모듈 도우미](module-helper/)는 모듈 관련 기능에 대한 편리한 액세스를 제공합니다.
 
 ```php
 $helper = \Xmf\Module\Helper::getHelper('mymodule');
@@ -146,7 +146,7 @@ $handler = $helper->getHandler('items');
 
 ### 권한 관리
 
-[Permission-Helper](../05-XMF-Framework/Recipes/Permission-Helper.md)는 XOOPS 권한 처리를 단순화합니다.
+[Permission-Helper](recipes/permission-helper/)는 XOOPS 권한 처리를 단순화합니다.
 
 ```php
 $permHelper = new \Xmf\Module\Helper\Permission();
@@ -161,20 +161,20 @@ if ($permHelper->checkPermission('view', $itemId)) {
 
 ### 기본 사항
 
-- [XMF 시작하기](../05-XMF-Framework/Basics/Getting-Started-with-XMF.md) - 설치 및 기본 사용법
-- [XMF-요청](../05-XMF-Framework/Basics/XMF-Request.md) - 요청 처리 및 입력 유효성 검사
-- [XMF-Module-Helper](../05-XMF-Framework/Basics/XMF-Module-Helper.md) - 모듈 헬퍼 클래스 사용법
+- [XMF 시작하기](getting-started/) - 설치 및 기본 사용법
+- [XMF-요청](request/) - 요청 처리 및 입력 유효성 검사
+- [XMF-Module-Helper](module-helper/) - 모듈 헬퍼 클래스 사용법
 
 ### 조리법
 
-- [권한 도우미](../05-XMF-Framework/Recipes/Permission-Helper.md) - 권한 작업
-- [모듈-관리-페이지](../05-XMF-Framework/Recipes/Module-Admin-Pages.md) - 표준화된 관리 인터페이스 생성
+- [권한 도우미](recipes/permission-helper/) - 권한 작업
+- [모듈-관리-페이지](recipes/admin-pages/) - 표준화된 관리 인터페이스 생성
 
 ### 참고자료
 
-- [JWT](../05-XMF-Framework/Reference/JWT.md) - JSON 웹 토큰 구현
-- [데이터베이스](../05-XMF-Framework/Reference/Database.md) - 데이터베이스 유틸리티 및 스키마 관리
-- [Metagen](Reference/Metagen.md) - 메타데이터 및 SEO 유틸리티
+- [JWT](reference/jwt/) - JSON 웹 토큰 구현
+- [데이터베이스](reference/database/) - 데이터베이스 유틸리티 및 스키마 관리
+- [Metagen](reference/metagen/) - 메타데이터 및 SEO 유틸리티
 
 ## 요구 사항
 

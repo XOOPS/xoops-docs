@@ -39,6 +39,6 @@ Después de la configuración, visite:
 
 ## Próximos Pasos
 
-- [Guía de Instalación Completa](./installation/) — configuración del servidor, permisos, solución de problemas
-- [Guía de Módulos](./module-guide/introduction/) — cree su primer módulo
-- [Guía de Temas](./theme-guide/introduction/) — cree o personalice un tema
+- [Guía de Instalación Completa](../installation/) — configuración del servidor, permisos, solución de problemas
+- [Guía de Módulos](../module-guide/introduction/) — cree su primer módulo
+- [Guía de Temas](../theme-guide/introduction/) — cree o personalice un tema

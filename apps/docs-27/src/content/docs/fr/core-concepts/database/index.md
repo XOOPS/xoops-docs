@@ -10,7 +10,7 @@ description: "Guide complet de l'abstraction de base de données XOOPS, XoopsObj
 > Comprendre l'abstraction de base de données XOOPS, la persistance d'objets et la construction de requêtes.
 
 :::tip[Pérennisez votre accès aux données]
-Le modèle handler/Criteria fonctionne dans les deux versions. Pour préparer XOOPS 4.0, envisagez d'envelopper les handlers dans des [classes Repository](../../03-Module-Development/Patterns/Repository-Pattern.md) pour une meilleure testabilité. Voir [Choosing a Data Access Pattern](../../03-Module-Development/Choosing-Data-Access-Pattern.md).
+Le modèle handler/Criteria fonctionne dans les deux versions. Pour préparer XOOPS 4.0, envisagez d'envelopper les handlers dans des [classes Repository](../../module-guide/patterns/repository/) pour une meilleure testabilité. Voir [Choosing a Data Access Pattern](../../module-guide/data-access-patterns/).
 :::
 
 ---
@@ -564,10 +564,10 @@ CREATE TABLE `{PREFIX}_mymodule_articles` (
 
 ## 🔗 Documentation connexe
 
-- [Criteria System Deep Dive](../../04-API-Reference/Kernel/Criteria.md)
-- [Design Patterns - Factory](../Architecture/Design-Patterns.md)
-- [SQL Injection Prevention](../Security/SQL-Injection-Prevention.md)
-- [XoopsDatabase API Reference](../../04-API-Reference/Database/XoopsDatabase.md)
+- [Criteria System Deep Dive](../../api-reference/kernel/criteria/)
+- [Design Patterns - Factory](../design-patterns/)
+- [SQL Injection Prevention](../security/sql-injection/)
+- [XoopsDatabase API Reference](../../api-reference/database/xoops-database/)
 
 ---
 

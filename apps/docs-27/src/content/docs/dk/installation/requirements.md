@@ -96,8 +96,8 @@ Du har muligvis brug for nogle ekstra værktøjer til at opsætte og tilpasse di
 
 * FTP klientsoftware
 * Teksteditor
-* Arkivsoftware til at arbejde med XOOPS-udgivelsesfiler (_.zip_ eller _.tar.gz_).Se afsnittet [Tools of the Trade](../tools/tools.md) for nogle forslag til passende værktøjer og webserverstakke, hvis det er nødvendigt.
+* Arkivsoftware til at arbejde med XOOPS-udgivelsesfiler (_.zip_ eller _.tar.gz_).Se afsnittet [Tools of the Trade](../../getting-started/tools/) for nogle forslag til passende værktøjer og webserverstakke, hvis det er nødvendigt.
 
 ## Særlige emner
 
-Nogle specifikke systemsoftwarekombinationer kan kræve nogle yderligere konfigurationer for at fungere med XOOPS. Hvis du bruger et SELinux-miljø eller opgraderer et ældre websted med brugerdefinerede temaer, se venligst [Special Topics](specialtopics.md) for mere information.
+Nogle specifikke systemsoftwarekombinationer kan kræve nogle yderligere konfigurationer for at fungere med XOOPS. Hvis du bruger et SELinux-miljø eller opgraderer et ældre websted med brugerdefinerede temaer, se venligst [Special Topics](../special-topics/) for mere information.

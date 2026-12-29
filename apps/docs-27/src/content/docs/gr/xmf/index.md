@@ -83,7 +83,7 @@ $helper = Helper::getHelper('mymodule');
 
 ## # Ασφαλής χειρισμός αιτημάτων
 
-Η [Request class](../05-XMF-Framework/Basics/XMF-Request.md) παρέχει πρόσβαση με ασφάλεια τύπου σε δεδομένα αιτήματος HTTP με ενσωματωμένη απολύμανση:
+Η [Request class](request/) παρέχει πρόσβαση με ασφάλεια τύπου σε δεδομένα αιτήματος HTTP με ενσωματωμένη απολύμανση:
 
 ```mermaid
 flowchart LR
@@ -129,7 +129,7 @@ $email = Request::getEmail('email', '');
 
 ## # Σύστημα βοήθειας ενότητας
 
-Το [Module Helper](../05-XMF-Framework/Basics/XMF-Module-Helper.md) παρέχει εύκολη πρόσβαση σε λειτουργίες που σχετίζονται με την ενότητα:
+Το [Module Helper](module-helper/) παρέχει εύκολη πρόσβαση σε λειτουργίες που σχετίζονται με την ενότητα:
 
 ```php
 $helper = \Xmf\Module\Helper::getHelper('mymodule');
@@ -146,7 +146,7 @@ $handler = $helper->getHandler('items');
 
 ## # Διαχείριση δικαιωμάτων
 
-Το [Permission-Helper](../05-XMF-Framework/Recipes/Permission-Helper.md) απλοποιεί τον χειρισμό αδειών XOOPS:
+Το [Permission-Helper](recipes/permission-helper/) απλοποιεί τον χειρισμό αδειών XOOPS:
 
 ```php
 $permHelper = new \Xmf\Module\Helper\Permission();
@@ -161,20 +161,20 @@ if ($permHelper->checkPermission('view', $itemId)) {
 
 ## # Βασικά
 
-- [Getting-Started-with-XMF](../05-XMF-Framework/Basics/Getting-Started-with-XMF.md) - Εγκατάσταση και βασική χρήση
-- [XMF-Request](../05-XMF-Framework/Basics/XMF-Request.md) - Διαχείριση αιτημάτων και επικύρωση εισόδου
-- [XMF-Module-Helper](../05-XMF-Framework/Basics/XMF-Module-Helper.md) - Χρήση της βοηθητικής ενότητας
+- [Getting-Started-with-XMF](getting-started/) - Εγκατάσταση και βασική χρήση
+- [XMF-Request](request/) - Διαχείριση αιτημάτων και επικύρωση εισόδου
+- [XMF-Module-Helper](module-helper/) - Χρήση της βοηθητικής ενότητας
 
 ## # Συνταγές
 
-- [Permission-Helper](../05-XMF-Framework/Recipes/Permission-Helper.md) - Εργασία με δικαιώματα
-- [Module-Admin-Pages](../05-XMF-Framework/Recipes/Module-Admin-Pages.md) - Δημιουργία τυποποιημένων διεπαφών διαχειριστή
+- [Permission-Helper](recipes/permission-helper/) - Εργασία με δικαιώματα
+- [Module-Admin-Pages](recipes/admin-pages/) - Δημιουργία τυποποιημένων διεπαφών διαχειριστή
 
 ## # Αναφορά
 
-- [JWT](../05-XMF-Framework/Reference/JWT.md) - JSON Υλοποίηση Web Token
-- [Βάση δεδομένων](../05-XMF-Framework/Reference/Database.md) - Βοηθητικά προγράμματα βάσεων δεδομένων και διαχείριση σχημάτων
-- [Metagen](Reference/Metagen.md) - Μεταδεδομένα και SEO βοηθητικά προγράμματα
+- [JWT](reference/jwt/) - JSON Υλοποίηση Web Token
+- [Βάση δεδομένων](reference/database/) - Βοηθητικά προγράμματα βάσεων δεδομένων και διαχείριση σχημάτων
+- [Metagen](reference/metagen/) - Μεταδεδομένα και SEO βοηθητικά προγράμματα
 
 ## Απαιτήσεις
 

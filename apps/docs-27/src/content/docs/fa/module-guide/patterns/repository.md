@@ -5,7 +5,7 @@ description: "اجرای لایه انتزاعی دسترسی به داده"
 <span class="version-badge version-25x">2.5.x ✅</span> <span class="version-badge version-40x">4.0.x ✅</span>
 
 :::note[مطمئن نیستم این الگوی درستی است؟]
-[انتخاب الگوی دسترسی به داده](../Choosing-Data-Access-Pattern.md) را برای مقایسه یک درخت تصمیم که کنترل کننده ها، مخازن، خدمات و CQRS را مقایسه می کند، ببینید.
+[انتخاب الگوی دسترسی به داده](../../data-access-patterns/) را برای مقایسه یک درخت تصمیم که کنترل کننده ها، مخازن، خدمات و CQRS را مقایسه می کند، ببینید.
 :::
 
 :::tip [امروز و فردا کار می کند]
@@ -120,10 +120,10 @@ class UserService
 ## مستندات مرتبط
 
 همچنین ببینید:
-- [MVC-Pattern](../Patterns/MVC-Pattern.md) برای ادغام کنترلر
-- [Service-Layer](../Patterns/Service-Layer.md) برای اجرای سرویس
-- [DTO-Pattern](DTO-Pattern.md) برای اشیاء انتقال داده
-- [تست](../Best-Practices/Testing.md) برای آزمایش مخزن
+- [MVC-Pattern](../mvc/) برای ادغام کنترلر
+- [Service-Layer](../service-layer/) برای اجرای سرویس
+- [DTO-Pattern](../dto/) برای اشیاء انتقال داده
+- [تست](../../best-practices/testing/) برای آزمایش مخزن
 
 ---
 

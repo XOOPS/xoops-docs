@@ -8,7 +8,7 @@ Questa pagina descrive l'**architettura concettuale** di XOOPS che si applica si
 
 **Per dettagli specifici della versione:**
 - **XOOPS 2.5.x Oggi:** Utilizza `mainfile.php`, globali (`$xoopsDB`, `$xoopsUser`), preload e pattern handler
-- **XOOPS 4.0 Obiettivo:** Middleware PSR-15, contenitore DI, router - vedi [Roadmap](../../07-XOOPS-4.0/XOOPS-4.0-Roadmap.md)
+- **XOOPS 4.0 Obiettivo:** Middleware PSR-15, contenitore DI, router - vedi [Roadmap](/xoops-docs/4.x/roadmap/)
 :::
 
 Questo documento fornisce una panoramica completa dell'architettura del sistema XOOPS, spiegando come i vari componenti lavorano insieme per creare un sistema di gestione dei contenuti flessibile ed estensibile.
@@ -153,7 +153,7 @@ sequenceDiagram
 | `$xoopsConfig` | `array` | Caricamento config | Configurazione del sistema |
 
 :::note[Confronto XOOPS 4.0]
-In XOOPS 4.0, il pattern Page Controller è sostituito da una **PSR-15 Middleware Pipeline** e routing basato su router. I globali sono sostituiti dall'iniezione di dipendenze. Vedi [Contratto di modalità ibrida](../../07-XOOPS-4.0/Specifications/Hybrid-Mode-Contract.md) per le garanzie di compatibilità durante la migrazione.
+In XOOPS 4.0, il pattern Page Controller è sostituito da una **PSR-15 Middleware Pipeline** e routing basato su router. I globali sono sostituiti dall'iniezione di dipendenze. Vedi [Contratto di modalità ibrida](/xoops-docs/4.x/reference/hybrid-mode/) per le garanzie di compatibilità durante la migrazione.
 :::
 
 ### 1. Fase di bootstrap
@@ -505,10 +505,10 @@ $content = $myts->displayTarea($rawContent, 1, 1, 1);
 
 ## Documentazione correlata
 
-- [Design-Patterns](Design-Patterns.md) - Pattern di design utilizzati in XOOPS
-- [Database Layer](../Database/Database-Layer.md) - Dettagli di astrazione del database
-- [Smarty Basics](../Templates/Smarty-Basics.md) - Documentazione del sistema di template
-- [Security Best Practices](../Security/Security-Best-Practices.md) - Linee guida sulla sicurezza
+- [Design-Patterns](../design-patterns/) - Pattern di design utilizzati in XOOPS
+- [Database Layer](../database/) - Dettagli di astrazione del database
+- [Smarty Basics](../templates/smarty-basics/) - Documentazione del sistema di template
+- [Security Best Practices](../security/best-practices/) - Linee guida sulla sicurezza
 
 ---
 

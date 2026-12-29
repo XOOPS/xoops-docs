@@ -8,7 +8,7 @@ description: "סקירה מקיפה של ארכיטקטורת המערכת XOOPS
 
 **לפרטים ספציפיים לגרסה:**
 - **XOOPS 2.5.x היום:** משתמש ב-`mainfile.php`, גלובליות (`$xoopsDB`, `$xoopsUser`), טעינות מוקדמות ודפוס מטפל
-- **XOOPS 4.0 יעד:** תוכנת ביניים PSR-15, מיכל DI, נתב - ראה [מפת דרכים](../../07-XOOPS-4.0/XOOPS-4.0-Roadmap.md)
+- **XOOPS 4.0 יעד:** תוכנת ביניים PSR-15, מיכל DI, נתב - ראה [מפת דרכים](/xoops-docs/4.x/roadmap/)
 :::
 
 מסמך זה מספק סקירה מקיפה של ארכיטקטורת המערכת XOOPS, ומסביר כיצד הרכיבים השונים פועלים יחד ליצירת מערכת ניהול תוכן גמישה וניתנת להרחבה.
@@ -153,7 +153,7 @@ sequenceDiagram
 | `$xoopsConfig` | `array` | טעינת תצורה | תצורת מערכת |
 
 :::הערה[השוואה XOOPS 4.0]
-ב-XOOPS 4.0, דפוס בקר העמודים מוחלף ב-**PSR-15 Middleware Pipeline** ושיגור מבוסס נתב. גלובלים מוחלפים בהזרקת תלות. ראה [חוזה מצב היברידי](../../07-XOOPS-4.0/Specifications/Hybrid-Mode-Contract.md) לקבלת ערבויות תאימות במהלך ההגירה.
+ב-XOOPS 4.0, דפוס בקר העמודים מוחלף ב-**PSR-15 Middleware Pipeline** ושיגור מבוסס נתב. גלובלים מוחלפים בהזרקת תלות. ראה [חוזה מצב היברידי](/xoops-docs/4.x/reference/hybrid-mode/) לקבלת ערבויות תאימות במהלך ההגירה.
 :::
 
 ### 1. Bootstrap Phase
@@ -505,10 +505,10 @@ $content = $myts->displayTarea($rawContent, 1, 1, 1);
 
 ## תיעוד קשור
 
-- [Design-Patterns](Design-Patterns.md) - דפוסי עיצוב בשימוש ב-XOOPS
-- [שכבת מסד נתונים](../Database/Database-Layer.md) - פרטי הפשטת מסד נתונים
-- [יסודות Smarty](../Templates/Smarty-Basics.md) - תיעוד מערכת תבניות
-- [שיטות אבטחה מומלצות](../Security/Security-Best-Practices.md) - הנחיות אבטחה
+- [Design-Patterns](../design-patterns/) - דפוסי עיצוב בשימוש ב-XOOPS
+- [שכבת מסד נתונים](../database/) - פרטי הפשטת מסד נתונים
+- [יסודות Smarty](../templates/smarty-basics/) - תיעוד מערכת תבניות
+- [שיטות אבטחה מומלצות](../security/best-practices/) - הנחיות אבטחה
 
 ---
 

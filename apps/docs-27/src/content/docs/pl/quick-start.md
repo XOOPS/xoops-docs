@@ -39,6 +39,6 @@ Po skonfigurowaniu odwiedź:
 
 ## Następne kroki
 
-- [Pełny przewodnik instalacji](./installation/) — konfiguracja serwera, uprawnienia, rozwiązywanie problemów
-- [Przewodnik modułu](./module-guide/introduction/) — utwórz swój pierwszy moduł
-- [Przewodnik motywu](./theme-guide/introduction/) — utwórz lub dostosuj motyw
+- [Pełny przewodnik instalacji](../installation/) — konfiguracja serwera, uprawnienia, rozwiązywanie problemów
+- [Przewodnik modułu](../module-guide/introduction/) — utwórz swój pierwszy moduł
+- [Przewodnik motywu](../theme-guide/introduction/) — utwórz lub dostosuj motyw

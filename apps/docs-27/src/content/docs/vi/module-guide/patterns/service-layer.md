@@ -5,7 +5,7 @@ description: "Tóm tắt logic nghiệp vụ và chèn phụ thuộc"
 <span class="version-badge version-25x">2.5.x ✅</span> <span class="version-badge version-40x">4.0.x ✅</span>
 
 :::note[Không chắc đây có phải là mẫu phù hợp không?]
-Xem [Chọn mẫu truy cập dữ liệu](../Choosing-Data-Access-Pattern.md) để biết cây quyết định so sánh trình xử lý, kho lưu trữ, dịch vụ và CQRS.
+Xem [Chọn mẫu truy cập dữ liệu](../../data-access-patterns/) để biết cây quyết định so sánh trình xử lý, kho lưu trữ, dịch vụ và CQRS.
 :::
 
 :::tip[Hoạt động hôm nay và ngày mai]
@@ -187,10 +187,10 @@ class UserController
 ## Tài liệu liên quan
 
 Xem thêm:
-- [MVC-Pattern](../Patterns/MVC-Pattern.md) để tích hợp bộ điều khiển
-- [Repository-Pattern](../Patterns/Repository-Pattern.md) để truy cập dữ liệu
-- [DTO-Pattern](DTO-Pattern.md) cho các đối tượng truyền dữ liệu
-- [Thử nghiệm](../Best-Practices/Testing.md) để thử nghiệm dịch vụ
+- [MVC-Pattern](../mvc/) để tích hợp bộ điều khiển
+- [Repository-Pattern](../repository/) để truy cập dữ liệu
+- [DTO-Pattern](../dto/) cho các đối tượng truyền dữ liệu
+- [Thử nghiệm](../../best-practices/testing/) để thử nghiệm dịch vụ
 
 ---
 

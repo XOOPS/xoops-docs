@@ -8,7 +8,7 @@ Diese Seite beschreibt die **konzeptionelle Architektur** von XOOPS, die für di
 
 **Für versionsspezifische Details:**
 - **XOOPS 2.5.x Heute:** Nutzt `mainfile.php`, Globals (`$xoopsDB`, `$xoopsUser`), Preloads und Handler-Pattern
-- **XOOPS 4.0 Ziel:** PSR-15 Middleware, DI Container, Router - siehe [Roadmap](../../07-XOOPS-4.0/XOOPS-4.0-Roadmap.md)
+- **XOOPS 4.0 Ziel:** PSR-15 Middleware, DI Container, Router - siehe [Roadmap](/xoops-docs/4.x/roadmap/)
 :::
 
 Dieses Dokument bietet einen umfassenden Überblick über die XOOPS-Systemarchitektur und erläutert, wie die verschiedenen Komponenten zusammenarbeiten, um ein flexibles und erweiterbares Content-Management-System zu schaffen.
@@ -153,7 +153,7 @@ sequenceDiagram
 | `$xoopsConfig` | `array` | Config-Laden | Systemkonfiguration |
 
 :::note[XOOPS 4.0 Vergleich]
-In XOOPS 4.0 wird das Page Controller Pattern durch eine **PSR-15 Middleware Pipeline** und Router-basierte Verteilung ersetzt. Globals werden durch Dependency Injection ersetzt. Siehe [Hybrid Mode Contract](../../07-XOOPS-4.0/Specifications/Hybrid-Mode-Contract.md) für Kompatibilitätsgarantien während der Migration.
+In XOOPS 4.0 wird das Page Controller Pattern durch eine **PSR-15 Middleware Pipeline** und Router-basierte Verteilung ersetzt. Globals werden durch Dependency Injection ersetzt. Siehe [Hybrid Mode Contract](/xoops-docs/4.x/reference/hybrid-mode/) für Kompatibilitätsgarantien während der Migration.
 :::
 
 ### 1. Bootstrap-Phase
@@ -505,10 +505,10 @@ $content = $myts->displayTarea($rawContent, 1, 1, 1);
 
 ## Verwandte Dokumentation
 
-- [Design-Patterns](Design-Patterns.md) - Design Patterns in XOOPS
-- [Database Layer](../Database/Database-Layer.md) - Datenbankabstraktions-Details
-- [Smarty Basics](../Templates/Smarty-Basics.md) - Template-System-Dokumentation
-- [Security Best Practices](../Security/Security-Best-Practices.md) - Sicherheitsrichtlinien
+- [Design-Patterns](../design-patterns/) - Design Patterns in XOOPS
+- [Database Layer](../database/) - Datenbankabstraktions-Details
+- [Smarty Basics](../templates/smarty-basics/) - Template-System-Dokumentation
+- [Security Best Practices](../security/best-practices/) - Sicherheitsrichtlinien
 
 ---
 

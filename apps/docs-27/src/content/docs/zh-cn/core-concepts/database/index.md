@@ -10,7 +10,7 @@ description: “XOOPS数据库抽象、XOOPSObject、处理程序和 Criteria �
 > 了解XOOPS数据库抽象、对象持久性和查询构建。
 
 :::提示[未来-Proof您的数据访问]
-handler/Criteria 模式适用于两个版本。为了准备 XOOPS 4.0，请考虑将处理程序包装在 [Repository classes](../../03-Module-Development/Patterns/Repository-Pattern.md) 中以获得更好的可测试性。参见[Choosing a Data Access Pattern](../../03-Module-Development/Choosing-Data-Access-Pattern.md)。
+handler/Criteria 模式适用于两个版本。为了准备 XOOPS 4.0，请考虑将处理程序包装在 [Repository classes](../../module-guide/patterns/repository/) 中以获得更好的可测试性。参见[Choosing a Data Access Pattern](../../module-guide/data-access-patterns/)。
 :::
 
 ---
@@ -564,10 +564,10 @@ CREATE TABLE `{PREFIX}_mymodule_articles` (
 
 ## 🔗 相关文档
 
-- [Criteria System Deep Dive](../../04-API-Reference/Kernel/Criteria.md)
-- [Design Patterns - Factory](../Architecture/Design-Patterns.md)
-- [SQL Injection Prevention](../Security/SQL-Injection-Prevention.md)
-- [XOOPSDatabase API Reference](../../04-API-Reference/Database/XOOPSDatabase.md)
+- [Criteria System Deep Dive](../../api-reference/kernel/criteria/)
+- [Design Patterns - Factory](../design-patterns/)
+- [SQL Injection Prevention](../security/sql-injection/)
+- [XOOPSDatabase API Reference](../../api-reference/database/xoops-database/)
 
 ---
 

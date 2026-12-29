@@ -58,8 +58,8 @@ tail /var/log/mysql/slow-query.log
 
 ## Похожие руководства
 
-- [Режим отладки](debug-mode.md)
-- [Соединение БД](../database-connection.md)
+- [Режим отладки](../debug-mode/)
+- [Соединение БД](../../database-connection/)
 
 ---
 

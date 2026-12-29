@@ -93,8 +93,8 @@ Za nastavitev in prilagajanje namestitve XOOPS boste morda potrebovali nekaj dod
 * Urejevalnik besedil
 * Programska oprema za arhiviranje za delo z datotekami izdaje XOOPS (_.zip_ ali _.tar.gz_).
 
-Glejte razdelek [Tools of the Trade](../tools/tools.md) za nekaj predlogov za primerna orodja in nize spletnih strežnikov, če so potrebni.
+Glejte razdelek [Tools of the Trade](../../getting-started/tools/) za nekaj predlogov za primerna orodja in nize spletnih strežnikov, če so potrebni.
 
 ## Posebne teme
 
-Nekatere posebne kombinacije sistemske programske opreme lahko zahtevajo nekaj dodatnih konfiguracij za delovanje z XOOPS. Če uporabljate okolje SELinux ali nadgrajujete starejše spletno mesto s temami po meri, glejte [Posebne teme](specialtopics.md) za več informacij.
+Nekatere posebne kombinacije sistemske programske opreme lahko zahtevajo nekaj dodatnih konfiguracij za delovanje z XOOPS. Če uporabljate okolje SELinux ali nadgrajujete starejše spletno mesto s temami po meri, glejte [Posebne teme](../special-topics/) za več informacij.

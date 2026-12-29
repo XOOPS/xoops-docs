@@ -39,6 +39,6 @@ cd mysite
 
 ## 後續步驟
 
-- [完整安裝指南](./installation/) — 伺服器配置、權限、故障排除
-- [模組指南](./module-guide/introduction/) — 構建您的第一個模組
-- [主題指南](./theme-guide/introduction/) — 建立或自訂主題
+- [完整安裝指南](../installation/) — 伺服器配置、權限、故障排除
+- [模組指南](../module-guide/introduction/) — 構建您的第一個模組
+- [主題指南](../theme-guide/introduction/) — 建立或自訂主題

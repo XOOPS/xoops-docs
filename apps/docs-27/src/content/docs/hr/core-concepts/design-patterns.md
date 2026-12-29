@@ -8,8 +8,8 @@ Uzorci dizajna su rješenja za uobičajene probleme dizajna softvera koja se mog
 
 :::note[Brzi odabir uzorka]
 Niste sigurni koji uzorak koristiti? vidi:
-- [Odabir uzorka pristupa podacima](../../03-Module-Development/Choosing-Data-Access-Pattern.md) — rukovatelji vs repozitorij vs usluga vs CQRS
-- [Odabir sustava događaja](../Choosing-Event-System.md) — predučitavanja u odnosu na događaje PSR-14
+- [Odabir uzorka pristupa podacima](../../module-guide/data-access-patterns/) — rukovatelji vs repozitorij vs usluga vs CQRS
+- [Odabir sustava događaja](../event-system/) — predučitavanja u odnosu na događaje PSR-14
 :::
 
 ## Pregled
@@ -893,9 +893,9 @@ class ArticleServiceTest extends \PHPUnit\Framework\TestCase
 
 ## Povezana dokumentacija
 
-- [XOOPS-Arhitektura](XOOPS-Architecture.md) - Sveukupna arhitektura sustava
-- [Sloj baze podataka](../Database/Database-Layer.md) - Obrasci postojanosti podataka
-- [Najbolje sigurnosne prakse](../Security/Security-Best-Practices.md) - Implementacija sigurnog uzorka
+- [XOOPS-Arhitektura](../architecture/) - Sveukupna arhitektura sustava
+- [Sloj baze podataka](../database/) - Obrasci postojanosti podataka
+- [Najbolje sigurnosne prakse](../security/best-practices/) - Implementacija sigurnog uzorka
 
 ---
 

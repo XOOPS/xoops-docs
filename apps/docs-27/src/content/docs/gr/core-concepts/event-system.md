@@ -5,7 +5,7 @@ title: "XOOPS Σύστημα εκδηλώσεων"
 <span class="version-badge version-25x">2.5.x: Προφορτώσεις</span> <span class="version-badge version-40x">4.0.x: PSR-14</span>
 
 :::note[Δεν είμαι σίγουρος ποιο σύστημα συμβάντων να χρησιμοποιήσω;]
-Δείτε [Επιλογή συστήματος συμβάντων](Choosing-Event-System.md) για ένα δέντρο αποφάσεων με παραδείγματα κώδικα και για τις δύο προσεγγίσεις.
+Δείτε [Επιλογή συστήματος συμβάντων](./) για ένα δέντρο αποφάσεων με παραδείγματα κώδικα και για τις δύο προσεγγίσεις.
 :::
 
 :::note[Δύο συστήματα συμβάντων στο XOOPS]
@@ -260,7 +260,7 @@ final class ContentModerationListener
 
 ## Σχετική τεκμηρίωση
 
-- [Module-Development](../03-Module-Development/Module-Development.md) - Ανάπτυξη ενότητας
-- [Event-System-Guide](../07-XOOPS-4.0/Implementation-Guides/Event-System-Guide.md) - PSR-14 οδηγός
-- [Hoks-Events](Hooks-Events.md) - Άγκιστρα παλαιού τύπου
-- [Events-and-Hoks](../10-Vision2026-Module/Developer-Guide/Events-and-Hooks.md) - Παραδείγματα συμβάντων
+- [Module-Development](../../module-guide/introduction/) - Ανάπτυξη ενότητας
+- [Event-System-Guide](/xoops-docs/4.x/implementation/event-system/) - PSR-14 οδηγός
+- [Hoks-Events](../hooks-events/) - Άγκιστρα παλαιού τύπου
+- [Events-and-Hoks](../../modules/publisher/developer-guide/hooks-events/) - Παραδείγματα συμβάντων

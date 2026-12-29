@@ -8,7 +8,7 @@ XOOPS 2.7.0 je významnou aktualizací z řady 2.5.x. Před instalací nebo upgr
 
 XOOPS 2.7.0 vyžaduje **PHP 8.2 nebo novější**. PHP 7.xa starší již nejsou podporovány. Důrazně se doporučuje PHP 8.4 nebo vyšší.
 
-**Akce:** Než začnete, potvrďte, že váš hostitel nabízí PHP 8.2+. Viz [Požadavky](installation/requirements.md).
+**Akce:** Než začnete, potvrďte, že váš hostitel nabízí PHP 8.2+. Viz [Požadavky](../../installation/requirements/).
 
 ## MySQL 5.7 je nové minimum
 
@@ -28,7 +28,7 @@ Aby vám pomohl identifikovat a opravit tyto problémy, XOOPS 2.7.0 dodává **p
 
 XOOPS 2.7.0 používá **Composer** ke správě svých závislostí PHP. Tyto žijí v `xoops_lib/vendor/`. Knihovny třetích stran, které byly dříve součástí jádra nebo modulů – PHPMailer, HTMLPurifier, Smarty a další – jsou nyní dodávány prostřednictvím Composer.
 
-**Akce:** Většina provozovatelů stránek nemusí nic dělat – tarbally se dodávají s již vyplněným `vendor/`. Pokud přesouváte nebo upgradujete web, zkopírujte celý strom `xoops_lib/`, včetně `vendor/`. Vývojáři klonující git repository should run `composer install` inside `htdocs/xoops_lib/`. See [Notes for Developers](notes-for-developers/developers.md).
+**Akce:** Většina provozovatelů stránek nemusí nic dělat – tarbally se dodávají s již vyplněným `vendor/`. Pokud přesouváte nebo upgradujete web, zkopírujte celý strom `xoops_lib/`, včetně `vendor/`. Vývojáři klonující git repository should run `composer install` inside `htdocs/xoops_lib/`. See [Notes for Developers](../../contributing/notes-for-developers/).
 
 ## Nové předvolby souborů cookie relace
 
@@ -57,7 +57,7 @@ Vedle stávajícího motivu Přechod je zahrnuto nové **Moderní** téma pro sp
 
 Nový modul **DebugBar** založený na Symfony VarDumper se dodává jako jeden z volitelných instalovatelných modulů. Je užitečný pro vývoj a přípravu, ale obvykle se neinstaluje na veřejných produkčních místech.
 
-Viz [Vybrat motiv](installation/installation/step-12.md) a [Instalace modulů](installation/installation/step-13.md).
+Viz [Vybrat motiv](../../installation/wizard/step-12/) a [Instalace modulů](../../installation/wizard/step-13/).
 
 ## Kopírování v nové verzi již nepřepisuje konfiguraci
 
@@ -79,5 +79,5 @@ Pro jistotu, tyto části XOOPS fungují ve verzi 2.7.0 stejným způsobem jako 
 
 ## Kam dál
 
-* Začínáte znovu? Pokračujte na [Požadavky](installation/requirements.md).
+* Začínáte znovu? Pokračujte na [Požadavky](../../installation/requirements/).
 * Upgrade z 2.5.x? Začněte s [Upgrading](../../installation/upgrade/), poté spusťte [Preflight Check](../../installation/upgrade/preflight/).

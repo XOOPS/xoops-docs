@@ -83,7 +83,7 @@ $helper = Helper::getHelper('mymodule');
 
 ### セキュアなリクエスト処理
 
-[Requestクラス](../05-XMF-Framework/Basics/XMF-Request.md) は、組み込みのサニタイゼーション付きHTTPリクエストデータへの型安全なアクセスを提供します:
+[Requestクラス](request/) は、組み込みのサニタイゼーション付きHTTPリクエストデータへの型安全なアクセスを提供します:
 
 ```mermaid
 flowchart LR
@@ -129,7 +129,7 @@ $email = Request::getEmail('email', '');
 
 ### モジュールヘルパーシステム
 
-[モジュールヘルパー](../05-XMF-Framework/Basics/XMF-Module-Helper.md) はモジュール関連機能への便利なアクセスを提供します:
+[モジュールヘルパー](module-helper/) はモジュール関連機能への便利なアクセスを提供します:
 
 ```php
 $helper = \Xmf\Module\Helper::getHelper('mymodule');
@@ -146,7 +146,7 @@ $handler = $helper->getHandler('items');
 
 ### 権限管理
 
-[権限ヘルパー](../05-XMF-Framework/Recipes/Permission-Helper.md) はXOOPS権限処理を簡素化します:
+[権限ヘルパー](recipes/permission-helper/) はXOOPS権限処理を簡素化します:
 
 ```php
 $permHelper = new \Xmf\Module\Helper\Permission();
@@ -161,20 +161,20 @@ if ($permHelper->checkPermission('view', $itemId)) {
 
 ### 基本
 
-- [XMF入門](../05-XMF-Framework/Basics/Getting-Started-with-XMF.md) - インストールと基本的な使用方法
-- [XMF-Request](../05-XMF-Framework/Basics/XMF-Request.md) - リクエスト処理と入力検証
-- [XMF-Module-Helper](../05-XMF-Framework/Basics/XMF-Module-Helper.md) - モジュールヘルパークラス使用
+- [XMF入門](getting-started/) - インストールと基本的な使用方法
+- [XMF-Request](request/) - リクエスト処理と入力検証
+- [XMF-Module-Helper](module-helper/) - モジュールヘルパークラス使用
 
 ### レシピ
 
-- [権限ヘルパー](../05-XMF-Framework/Recipes/Permission-Helper.md) - 権限の操作
-- [モジュール管理ページ](../05-XMF-Framework/Recipes/Module-Admin-Pages.md) - 標準化された管理インターフェースの作成
+- [権限ヘルパー](recipes/permission-helper/) - 権限の操作
+- [モジュール管理ページ](recipes/admin-pages/) - 標準化された管理インターフェースの作成
 
 ### リファレンス
 
-- [JWT](../05-XMF-Framework/Reference/JWT.md) - JSON Web Token実装
-- [Database](../05-XMF-Framework/Reference/Database.md) - データベースユーティリティとスキーマ管理
-- [Metagen](Reference/Metagen.md) - メタデータとSEOユーティリティ
+- [JWT](reference/jwt/) - JSON Web Token実装
+- [Database](reference/database/) - データベースユーティリティとスキーマ管理
+- [Metagen](reference/metagen/) - メタデータとSEOユーティリティ
 
 ## 必要条件
 

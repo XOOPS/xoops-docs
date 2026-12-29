@@ -1,7 +1,7 @@
 ---
 title: "Teče nadgradnja"
 ---
-Preden zaženete glavno nadgradnjo, se prepričajte, da ste opravili [Preverjanje pred tiskom](preflight.md). Uporabniški vmesnik za nadgradnjo zahteva, da se pred tiskom zažene vsaj enkrat in vas bo usmeril tja, če tega niste storili.
+Preden zaženete glavno nadgradnjo, se prepričajte, da ste opravili [Preverjanje pred tiskom](../preflight/). Uporabniški vmesnik za nadgradnjo zahteva, da se pred tiskom zažene vsaj enkrat in vas bo usmeril tja, če tega niste storili.
 
 Zaženite nadgradnjo tako, da brskalnik usmerite v imenik _upgrade_ vašega spletnega mesta:
 ```text

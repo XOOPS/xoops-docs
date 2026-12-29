@@ -901,7 +901,7 @@ block_latest.tpl   → publisher_block_latest.tpl Rename, check
 
 - [Smarty दस्तावेज़ीकरण](@000029@@)
 - [प्रकाशक GitHub](@000030@@)
-- [XOOPS टेम्प्लेट गाइड](../../02-Core-Concepts/Templates/Smarty-Basics.md)
+- [XOOPS टेम्प्लेट गाइड](../../../../core-concepts/templates/smarty-basics/)
 
 ---
 

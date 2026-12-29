@@ -872,7 +872,7 @@ if (!$itemHandler->insert($item)) {
 ## 리소스
 
 - [출판사 GitHub](https://github.com/XoopsModules25x/publisher)
-- [XOOPS API](../../04-API-Reference/API-Reference.md)
+- [XOOPS API](../../../../api-reference/)
 - [PHP 문서](https://www.php.net/docs.php)
 
 ---

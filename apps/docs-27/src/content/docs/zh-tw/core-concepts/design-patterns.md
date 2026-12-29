@@ -9,8 +9,8 @@ description: "XOOPS 開發中使用的設計模式的綜合指南，包括 MVC�
 
 :::note[快速模式選擇]
 不確定使用哪種模式？請參閱：
-- [選擇資料存取模式](../../03-Module-Development/Choosing-Data-Access-Pattern.md) — 處理程序 vs 儲存庫 vs 服務 vs CQRS
-- [選擇事件系統](../Choosing-Event-System.md) — 預加載 vs PSR-14 事件
+- [選擇資料存取模式](../../module-guide/data-access-patterns/) — 處理程序 vs 儲存庫 vs 服務 vs CQRS
+- [選擇事件系統](../event-system/) — 預加載 vs PSR-14 事件
 :::
 
 ## 概述
@@ -896,9 +896,9 @@ class ArticleServiceTest extends \PHPUnit\Framework\TestCase
 
 ## 相關文檔
 
-- [XOOPS 架構](XOOPS-Architecture.md) - 整體系統架構
-- [資料庫層](../Database/Database-Layer.md) - 資料持久化模式
-- [安全最佳實踐](../Security/Security-Best-Practices.md) - 安全模式實現
+- [XOOPS 架構](../architecture/) - 整體系統架構
+- [資料庫層](../database/) - 資料持久化模式
+- [安全最佳實踐](../security/best-practices/) - 安全模式實現
 
 ---
 

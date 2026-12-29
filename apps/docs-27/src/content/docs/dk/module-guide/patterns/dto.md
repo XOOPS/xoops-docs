@@ -199,10 +199,10 @@ class ApiController
 ## Relateret dokumentation
 
 Se også:
-- [Service-Layer](../Patterns/Service-Layer.md) til serviceintegration
-- [Repository-Pattern](../Patterns/Repository-Pattern.md) til dataadgang
-- [MVC-Pattern](../Patterns/MVC-Pattern.md) til controllerbrug
-- [Test](../Best-Practices/Testing.md) til DTO-test
+- [Service-Layer](../service-layer/) til serviceintegration
+- [Repository-Pattern](../repository/) til dataadgang
+- [MVC-Pattern](../mvc/) til controllerbrug
+- [Test](../../best-practices/testing/) til DTO-test
 
 ---
 

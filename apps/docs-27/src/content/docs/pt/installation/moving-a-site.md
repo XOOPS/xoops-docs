@@ -4,7 +4,7 @@ title: "Movendo um Site"
 
 Pode ser uma técnica muito útil fazer um protótipo de um novo site XOOPS em um sistema local ou em um servidor de desenvolvimento. Também pode ser muito prudente testar uma atualização do XOOPS em uma cópia do seu site de produção primeiro, apenas no caso de algo dar errado. Para fazer isso, você precisa ser capaz de mover seu site XOOPS de um site para outro. Aqui está o que você precisa saber para mover com sucesso seu site XOOPS.
 
-O primeiro passo é estabelecer seu novo ambiente de site. Os mesmos itens cobertos na seção [Preparações Avançadas](../installation/preparations/) também se aplicam aqui.
+O primeiro passo é estabelecer seu novo ambiente de site. Os mesmos itens cobertos na seção [Preparações Avançadas](../preparations/) também se aplicam aqui.
 
 Em resumo, essas etapas são:
 
@@ -38,7 +38,7 @@ O XOOPS 2.7.0 gerencia suas dependências PHP através do Composer, dentro de `x
 
 ## Configurar o Novo Ambiente
 
-Os mesmos itens cobertos na seção [Preparações Avançadas](../installation/preparations/) também se aplicam aqui. Assumiremos aqui que você tem qualquer hospedagem que precisar para o site que está movendo.
+Os mesmos itens cobertos na seção [Preparações Avançadas](../preparations/) também se aplicam aqui. Assumiremos aqui que você tem qualquer hospedagem que precisar para o site que está movendo.
 
 ### Informações Chave (mainfile.php e secure.php)
 
@@ -106,7 +106,7 @@ Alterar esses tipos de associações não pode ser facilmente automatizado, pois
 
 ### Copiar os Arquivos para o Novo Site
 
-Copie seus arquivos agora modificados para o seu novo site. As técnicas são as mesmas que foram usadas durante a [Instalação](../installation/installation/), ou seja, usando FTP.
+Copie seus arquivos agora modificados para o seu novo site. As técnicas são as mesmas que foram usadas durante a [Instalação](../wizard/), ou seja, usando FTP.
 
 ## Copiar o Banco de Dados do Site Existente
 
@@ -124,11 +124,11 @@ Se você tiver tabelas no seu banco de dados que não são do XOOPS ou de seus m
 
 ### Restaurar o Banco de Dados para o Novo Servidor
 
-No seu novo host, usando seu novo banco de dados, restaure o banco de dados usando [ferramentas](../tools/tools.md) como a aba _Importar_ no _phpMyAdmin_ (ou _bigdump_ se necessário.)
+No seu novo host, usando seu novo banco de dados, restaure o banco de dados usando [ferramentas](../../getting-started/tools/) como a aba _Importar_ no _phpMyAdmin_ (ou _bigdump_ se necessário.)
 
 ### Atualizar URLs e Caminhos no Banco de Dados
 
-Atualize todos os links HTTP para recursos no seu site no seu banco de dados. Isso pode ser um esforço enorme, e há uma [ferramenta](../tools/tools.md) para facilitar isso.
+Atualize todos os links HTTP para recursos no seu site no seu banco de dados. Isso pode ser um esforço enorme, e há uma [ferramenta](../../getting-started/tools/) para facilitar isso.
 
 Interconnect/it tem um produto chamado Search-Replace-DB que pode ajudar com isso. Ele vem com conscientização dos ambientes Wordpress e Drupal integrados. Como está, essa ferramenta pode ser muito útil, mas é ainda melhor quando está ciente de seu XOOPS. Você pode encontrar uma versão ciente do XOOPS em [https://github.com/geekwright/srdb](https://github.com/geekwright/srdb)
 

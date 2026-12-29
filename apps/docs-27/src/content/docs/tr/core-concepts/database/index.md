@@ -9,7 +9,7 @@ description: "XOOPS database soyutlaması, XoopsObject, işleyiciler ve Kriterle
 > XOOPS database soyutlamasını, nesne kalıcılığını ve sorgu oluşturmayı anlama.
 
 :::tip[Veri Erişiminizi Geleceğe Hazırlayın]
-handler/Criteria modeli her iki versiyonda da çalışır. XOOPS 4.0'a hazırlanmak için, daha iyi test edilebilirlik amacıyla işleyicileri [Depo sınıfları](../../03-Module-Development/Patterns/Repository-Pattern.md) içine sarmayı düşünün. Bkz. [Veri Erişim Modeli Seçme](../../03-Module-Development/Choosing-Data-Access-Pattern.md).
+handler/Criteria modeli her iki versiyonda da çalışır. XOOPS 4.0'a hazırlanmak için, daha iyi test edilebilirlik amacıyla işleyicileri [Depo sınıfları](../../module-guide/patterns/repository/) içine sarmayı düşünün. Bkz. [Veri Erişim Modeli Seçme](../../module-guide/data-access-patterns/).
 :::
 
 ---
@@ -525,10 +525,10 @@ CREATE TABLE `{PREFIX}_mymodule_articles` (
 
 ## 🔗 İlgili Belgeler
 
-- [Kriter Sisteminin Ayrıntılı İncelemesi](../../04-API-Reference/Kernel/Criteria.md)
-- [Tasarım Desenleri - Fabrika](../Architecture/Design-Patterns.md)
-- [SQL Enjeksiyon Önleme](../Security/SQL-Injection-Prevention.md)
-- [XoopsDatabase API Referans](../../04-API-Reference/Database/XoopsDatabase.md)
+- [Kriter Sisteminin Ayrıntılı İncelemesi](../../api-reference/kernel/criteria/)
+- [Tasarım Desenleri - Fabrika](../design-patterns/)
+- [SQL Enjeksiyon Önleme](../security/sql-injection/)
+- [XoopsDatabase API Referans](../../api-reference/database/xoops-database/)
 
 ---
 

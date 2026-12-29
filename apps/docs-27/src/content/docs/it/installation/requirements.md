@@ -98,8 +98,8 @@ Potresti aver bisogno di alcuni strumenti aggiuntivi per configurare e personali
 * Editor di testo
 * Software di archivio per lavorare con file di rilascio XOOPS (_.zip_ o _.tar.gz_).
 
-Vedi la sezione [Strumenti del mestiere](../tools/tools.md) per alcuni suggerimenti su strumenti e stack di server web appropriati se necessario.
+Vedi la sezione [Strumenti del mestiere](../../getting-started/tools/) per alcuni suggerimenti su strumenti e stack di server web appropriati se necessario.
 
 ## Argomenti speciali
 
-Alcune combinazioni specifiche di software di sistema potrebbero richiedere configurazioni aggiuntive per funzionare con XOOPS. Se stai utilizzando un ambiente SELinux o aggiornando un sito precedente con temi personalizzati, fai riferimento a [Argomenti speciali](specialtopics.md) per ulteriori informazioni.
+Alcune combinazioni specifiche di software di sistema potrebbero richiedere configurazioni aggiuntive per funzionare con XOOPS. Se stai utilizzando un ambiente SELinux o aggiornando un sito precedente con temi personalizzati, fai riferimento a [Argomenti speciali](../special-topics/) per ulteriori informazioni.

@@ -6,7 +6,7 @@ description: "Abstrakce obchodní logiky a injekce závislosti"
 <span class="version-badge version-25x">2.5.x ✅</span> <span class="version-badge version-40x">4.0.x ✅</span>
 
 :::poznámka[Nejste si jisti, zda je to správný vzor?]
-Viz [Volba vzoru přístupu k datům](../Choosing-Data-Access-Pattern.md), kde najdete strom rozhodování porovnávající obslužné programy, úložiště, služby a CQRS.
+Viz [Volba vzoru přístupu k datům](../../data-access-patterns/), kde najdete strom rozhodování porovnávající obslužné programy, úložiště, služby a CQRS.
 :::
 
 :::tip[Pracuje dnes a zítra]
@@ -188,10 +188,10 @@ class UserController
 ## Související dokumentace
 
 Viz také:
-- [MVC-Pattern](../Patterns/MVC-Pattern.md) pro integraci ovladače
-- [Repository-Pattern](../Patterns/Repository-Pattern.md) pro přístup k datům
-- [DTO-Pattern](DTO-Pattern.md) pro objekty přenosu dat
-- [Testování](../Best-Practices/Testing.md) pro servisní testování
+- [MVC-Pattern](../mvc/) pro integraci ovladače
+- [Repository-Pattern](../repository/) pro přístup k datům
+- [DTO-Pattern](../dto/) pro objekty přenosu dat
+- [Testování](../../best-practices/testing/) pro servisní testování
 
 ---
 

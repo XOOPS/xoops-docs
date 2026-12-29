@@ -31,7 +31,7 @@ Puoi rivedere queste impostazioni in Opzioni di sistema → Preferenze → Impos
 
 ## Convalida temi personalizzati
 
-Se il tuo sito utilizza un tema personalizzato, procedi attraverso la parte anteriore e l'area admin per confermare che le pagine vengono visualizzate correttamente. L'aggiornamento a Smarty 4 potrebbe influire sui modelli personalizzati anche se la scansione di preflight è passata. Se vedi problemi di rendering, rivisita [Risoluzione dei problemi](step-03.md).
+Se il tuo sito utilizza un tema personalizzato, procedi attraverso la parte anteriore e l'area admin per confermare che le pagine vengono visualizzate correttamente. L'aggiornamento a Smarty 4 potrebbe influire sui modelli personalizzati anche se la scansione di preflight è passata. Se vedi problemi di rendering, rivisita [Risoluzione dei problemi](../step-03/).
 
 ## Pulisci file di installazione e aggiornamento
 

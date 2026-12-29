@@ -8,8 +8,8 @@ Ontwerppatronen zijn herbruikbare oplossingen voor veel voorkomende softwareontw
 
 :::note[Snelle patroonselectie]
 Weet u niet zeker welk patroon u moet gebruiken? Zie:
-- [Een patroon voor gegevenstoegang kiezen](../../03-Module-Development/Choosing-Data-Access-Pattern.md) — handlers versus repository versus service versus CQRS
-- [Een evenementensysteem kiezen](../Choosing-Event-System.md) — vooraf geladen versus PSR-14-evenementen
+- [Een patroon voor gegevenstoegang kiezen](../../module-guide/data-access-patterns/) — handlers versus repository versus service versus CQRS
+- [Een evenementensysteem kiezen](../event-system/) — vooraf geladen versus PSR-14-evenementen
 :::
 
 ## Overzicht
@@ -893,9 +893,9 @@ class ArticleServiceTest extends \PHPUnit\Framework\TestCase
 
 ## Gerelateerde documentatie
 
-- [XOOPS-architectuur](XOOPS-Architecture.md) - Algemene systeemarchitectuur
-- [Databaselaag](../Database/Database-Layer.md) - Gegevenspersistentiepatronen
-- [Beste praktijken op het gebied van beveiliging](../Security/Security-Best-Practices.md) - Implementatie van veilige patronen
+- [XOOPS-architectuur](../architecture/) - Algemene systeemarchitectuur
+- [Databaselaag](../database/) - Gegevenspersistentiepatronen
+- [Beste praktijken op het gebied van beveiliging](../security/best-practices/) - Implementatie van veilige patronen
 
 ---
 

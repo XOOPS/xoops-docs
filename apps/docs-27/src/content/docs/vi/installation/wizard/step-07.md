@@ -61,4 +61,4 @@ chgrp www-data mainfile.php
 chmod g+w mainfile.php
 ```
 
-### Môi trường SELinuxBối cảnh bảo mật SELinux có thể là nguồn gốc của vấn đề. Nếu điều này có thể áp dụng, vui lòng tham khảo [Chủ đề đặc biệt](../specialtopics.md) để biết thêm thông tin.
+### Môi trường SELinuxBối cảnh bảo mật SELinux có thể là nguồn gốc của vấn đề. Nếu điều này có thể áp dụng, vui lòng tham khảo [Chủ đề đặc biệt](../../special-topics/) để biết thêm thông tin.

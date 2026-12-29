@@ -3,7 +3,7 @@ title: "Rješavanje problema"
 ---
 ## Smarty 4 pogreške predloška
 
-Najčešći class problem prilikom nadogradnje sa XOOPS 2.5.x na 2.7.0 je nekompatibilnost predloška Smarty 4. Ako ste preskočili ili niste dovršili [Provjeru prije leta](preflight.md), možda ćete vidjeti pogreške predloška na prednjoj strani ili u području admin nakon nadogradnje.
+Najčešći class problem prilikom nadogradnje sa XOOPS 2.5.x na 2.7.0 je nekompatibilnost predloška Smarty 4. Ako ste preskočili ili niste dovršili [Provjeru prije leta](../preflight/), možda ćete vidjeti pogreške predloška na prednjoj strani ili u području admin nakon nadogradnje.
 
 Za oporavak:
 
@@ -12,7 +12,7 @@ Za oporavak:
 3. **Privremeno prijeđite na isporučenu temu.** Iz područja admin odaberite `xbootstrap5` ili `default` kao aktivnu temu. Ovo će potvrditi je li problem ograničen na prilagođenu temu ili se odnosi na cijelo web-mjesto.
 4. **Validirajte sve prilagođene themes i modul templates** prije ponovnog uključivanja proizvodnog prometa. Obratite posebnu pozornost na templates koji koristi blokove `{php}`, zastarjele modifikatore ili nestandardnu ​​sintaksu razdjelnika — ovo su najčešći kvarovi Smarty 4.
 
-Također pogledajte odjeljak Smarty 4 u [Posebne teme](../../installation/specialtopics.md).
+Također pogledajte odjeljak Smarty 4 u [Posebne teme](../../special-topics/).
 
 ## Problemi s dozvolama
 

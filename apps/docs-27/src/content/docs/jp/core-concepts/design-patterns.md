@@ -9,8 +9,8 @@ description: "MVC、Singleton、Factory、Observer など、XOOPS開発で使用
 
 :::note[クイックパターン選択]
 どのパターンを使うかわかりませんか？参照してください:
-- [データアクセスパターン選択](../../03-Module-Development/Choosing-Data-Access-Pattern.md) — ハンドラー対リポジトリ対サービス対CQRS
-- [イベントシステム選択](../Choosing-Event-System.md) — プリロード対PSR-14イベント
+- [データアクセスパターン選択](../../module-guide/data-access-patterns/) — ハンドラー対リポジトリ対サービス対CQRS
+- [イベントシステム選択](../event-system/) — プリロード対PSR-14イベント
 :::
 
 ## 概要
@@ -896,9 +896,9 @@ class ArticleServiceTest extends \PHPUnit\Framework\TestCase
 
 ## 関連ドキュメント
 
-- [XOOPS-Architecture](XOOPS-Architecture.md) - 全体的なシステムアーキテクチャ
-- [Database Layer](../Database/Database-Layer.md) - データ永続化パターン
-- [Security Best Practices](../Security/Security-Best-Practices.md) - セキュアなパターン実装
+- [XOOPS-Architecture](../architecture/) - 全体的なシステムアーキテクチャ
+- [Database Layer](../database/) - データ永続化パターン
+- [Security Best Practices](../security/best-practices/) - セキュアなパターン実装
 
 ---
 

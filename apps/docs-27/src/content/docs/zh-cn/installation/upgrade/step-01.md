@@ -30,7 +30,7 @@ title: “升级准备”
 
 ## 将新文件复制到站点
 
-将新文件复制到您的站点实际上与安装过程中的[Preparations](../../installation/preparations/)步骤相同。您应该将 _XOOPS_data_ 和 _XOOPS_lib_ 目录复制到安装过程中重新定位的位置。然后，将发行版 _htdocs_ 目录的其余内容（下一节中介绍的一些例外情况）复制到 Web 根目录中的现有文件和目录上。
+将新文件复制到您的站点实际上与安装过程中的[Preparations](../../preparations/)步骤相同。您应该将 _XOOPS_data_ 和 _XOOPS_lib_ 目录复制到安装过程中重新定位的位置。然后，将发行版 _htdocs_ 目录的其余内容（下一节中介绍的一些例外情况）复制到 Web 根目录中的现有文件和目录上。
 
 在XOOPS 2.7.0 中，在现有站点上复制新发行版**不会覆盖现有配置文件**，例如`mainfile.php` 或`XOOPS_data/data/secure.php`。与早期版本相比，这是一个值得欢迎的更改，但您仍然应该在开始之前进行完整备份。
 
@@ -47,7 +47,7 @@ title: “升级准备”
 5. 重新-run扫描，直至干净为止
 6.然后才继续主升级
 
-有关完整演练，请参阅[Preflight Check](preflight.md)页面。
+有关完整演练，请参阅[Preflight Check](../preflight/)页面。
 
 ### 你可能不想复制的东西
 

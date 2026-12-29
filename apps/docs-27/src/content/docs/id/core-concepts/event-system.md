@@ -5,7 +5,7 @@ title: "Sistem Acara XOOPS"
 <span class="version-badge version-25x">2.5.x: Pramuat</span> <span class="version-badge version-40x">4.0.x: PSR-14</span>
 
 :::note[Tidak yakin sistem acara mana yang akan digunakan?]
-Lihat [Memilih Sistem Acara](Choosing-Event-System.md) untuk pohon keputusan dengan contoh kode untuk kedua pendekatan.
+Lihat [Memilih Sistem Acara](./) untuk pohon keputusan dengan contoh kode untuk kedua pendekatan.
 :::
 
 :::catatan[Dua Sistem Acara di XOOPS]
@@ -260,7 +260,7 @@ final class ContentModerationListener
 
 ## Dokumentasi Terkait
 
-- [Pengembangan module](../03-Module-Development/Module-Development.md) - Pengembangan module
-- [Panduan Sistem Acara](../07-XOOPS-4.0/Implementation-Guides/Event-System-Guide.md) - Panduan PSR-14
-- [Acara Kait](Hooks-Events.md) - Kait lama
-- [Event-and-Hooks](../10-Vision2026-Module/Developer-Guide/Events-and-Hooks.md) - Contoh event
+- [Pengembangan module](../../module-guide/introduction/) - Pengembangan module
+- [Panduan Sistem Acara](/xoops-docs/4.x/implementation/event-system/) - Panduan PSR-14
+- [Acara Kait](../hooks-events/) - Kait lama
+- [Event-and-Hooks](../../modules/publisher/developer-guide/hooks-events/) - Contoh event

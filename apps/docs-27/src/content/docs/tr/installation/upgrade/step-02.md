@@ -1,7 +1,7 @@
 ---
 title: "Yükseltme Çalıştırılıyor"
 ---
-Ana yükselticiyi çalıştırmadan önce [Ön Kontrol Kontrolü](preflight.md) işlemini tamamladığınızdan emin olun. Yükseltme user arayüzü, ön kontrolün en az bir kez çalıştırılmasını gerektirir ve çalıştırmadıysanız sizi oraya yönlendirecektir.
+Ana yükselticiyi çalıştırmadan önce [Ön Kontrol Kontrolü](../preflight/) işlemini tamamladığınızdan emin olun. Yükseltme user arayüzü, ön kontrolün en az bir kez çalıştırılmasını gerektirir ve çalıştırmadıysanız sizi oraya yönlendirecektir.
 
 Tarayıcınızı sitenizin _upgrade_ dizinine yönlendirerek yükseltme işlemini başlatın:
 ```text

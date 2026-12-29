@@ -816,7 +816,7 @@ function log_publisher_events($data) {
 ## Resursi
 
 - [Izdavač GitHub](https://github.com/XoopsModules25x/publisher)
-- [XOOPS Sustav događaja](../../03-Module-Development/Module-Development.md)
-- [Razvoj dodatka](../../03-Module-Development/Module-Development.md)
+- [XOOPS Sustav događaja](../../../../module-guide/introduction/)
+- [Razvoj dodatka](../../../../module-guide/introduction/)
 
 ---#publisher #hooks #events #plugins #extensions #customization #xoops

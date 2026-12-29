@@ -83,7 +83,7 @@ XOOPS 2.7.0 将其模板引擎从 Smarty 3 升级到 **Smarty 4**。 Smarty 4 �
 在将实时流量切换到升级站点之前，请运行预检扫描程序
 `/upgrade/`目录。它扫描 `/themes/` 和 `/modules/` 查找 Smarty 4 个不兼容性
 并且可以自动修复其中的许多问题。请参阅
-[Preflight Check](../upgrading/upgrade/preflight.md)页面了解详情。
+[Preflight Check](../upgrade/preflight/)页面了解详情。
 
 如果您在安装或升级后遇到模板错误：
 

@@ -902,7 +902,7 @@ block_latest.tpl   → publisher_block_latest.tpl 名前変更、チェック
 
 - [Smarty Documentation](https://www.smarty.net/documentation)
 - [Publisher GitHub](https://github.com/XoopsModules25x/publisher)
-- [XOOPSテンプレートガイド](../../02-Core-Concepts/Templates/Smarty-Basics.md)
+- [XOOPSテンプレートガイド](../../../../core-concepts/templates/smarty-basics/)
 
 ---
 

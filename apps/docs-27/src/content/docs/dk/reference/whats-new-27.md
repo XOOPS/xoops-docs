@@ -8,7 +8,7 @@ XOOPS 2.7.0 er en væsentlig opdatering fra 2.5.x-serien. Før du installerer el
 
 XOOPS 2.7.0 kræver **PHP 8.2 eller nyere**. PHP 7.x og tidligere understøttes ikke længere. PHP 8.4 eller højere anbefales kraftigt.
 
-**Handling:** Bekræft, at din vært tilbyder PHP 8.2+, før du starter. Se [Krav](installation/requirements.md).
+**Handling:** Bekræft, at din vært tilbyder PHP 8.2+, før du starter. Se [Krav](../../installation/requirements/).
 
 ## MySQL 5.7 er det nye minimum
 
@@ -28,7 +28,7 @@ For at hjælpe dig med at identificere og reparere disse problemer, sender XOOPS
 
 XOOPS 2.7.0 bruger **Composer** til at administrere sine PHP-afhængigheder. Disse bor i `xoops_lib/vendor/`. Tredjepartsbiblioteker, der tidligere var samlet i kernen eller i moduler - PHPMailer, HTMLPurifier, Smarty og andre - leveres nu gennem Composer.
 
-**Handling:** De fleste webstedsoperatører behøver ikke at gøre noget - frigiv tarballs, der leveres med `vendor/` allerede udfyldt. Hvis du flytter eller opgraderer et websted, skal du kopiere hele `xoops_lib/`-træet, inklusive `vendor/`. Udviklere, der kloner git-lageret, bør køre `composer install` inde i `htdocs/xoops_lib/`. Se [Noter for Developers](notes-for-developers/developers.md).
+**Handling:** De fleste webstedsoperatører behøver ikke at gøre noget - frigiv tarballs, der leveres med `vendor/` allerede udfyldt. Hvis du flytter eller opgraderer et websted, skal du kopiere hele `xoops_lib/`-træet, inklusive `vendor/`. Udviklere, der kloner git-lageret, bør køre `composer install` inde i `htdocs/xoops_lib/`. Se [Noter for Developers](../../contributing/notes-for-developers/).
 
 ## Nye hærdede sessions-cookie-præferencer
 
@@ -57,7 +57,7 @@ Et nyt **Moderne** administratortema er inkluderet sammen med det eksisterende o
 
 Et nyt **DebugBar**-modul baseret på Symfony VarDumper leveres som et af de valgfri installerbare moduler. Det er nyttigt til udvikling og iscenesættelse, men er typisk ikke installeret på offentlige produktionssteder.
 
-Se [Vælg tema](installation/installation/step-12.md) og [Moduler Installation](installation/installation/step-13.md).
+Se [Vælg tema](../../installation/wizard/step-12/) og [Moduler Installation](../../installation/wizard/step-13/).
 
 ## Kopiering i en ny udgivelse overskriver ikke længere konfigurationenTidligere krævede kopiering af en ny XOOPS-distribution oven på et eksisterende websted omhu for at undgå overskrivning af `mainfile.php` og andre konfigurationsfiler. I 2.7.0 efterlader kopieringsprocessen eksisterende konfigurationsfiler intakte, hvilket gør opgraderinger mærkbart sikrere.
 
@@ -79,5 +79,5 @@ Af hensyn til sikkerheden fungerer disse dele af XOOPS på samme måde i 2.7.0, 
 
 ## Hvor skal man hen næste gang
 
-* Starter du på en frisk? Fortsæt til [Requirements](installation/requirements.md).
+* Starter du på en frisk? Fortsæt til [Requirements](../../installation/requirements/).
 * Opgradering fra 2.5.x? Start med [Opgradering](../../installation/upgrade/), kør derefter [Preflight Check](../../installation/upgrade/preflight/).

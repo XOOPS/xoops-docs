@@ -6,7 +6,7 @@ description: "XOOPS 모듈에서 모델-뷰-컨트롤러 아키텍처 구현"
 <span class="version-badge version-xmf">XMF 필수</span> <span class="version-badge version-40x">4.0.x 네이티브</span>
 
 :::참고[이 패턴이 맞는지 확실하지 않나요?]
-MVC와 더 간단한 패턴을 사용하는 경우에 대한 지침은 [데이터 액세스 패턴 선택](../Choosing-Data-Access-Pattern.md)을 참조하세요.
+MVC와 더 간단한 패턴을 사용하는 경우에 대한 지침은 [데이터 액세스 패턴 선택](../../data-access-patterns/)을 참조하세요.
 :::
 
 :::주의[설명: XOOPS 아키텍처]
@@ -16,7 +16,7 @@ MVC와 더 간단한 패턴을 사용하는 경우에 대한 지침은 [데이�
 
 **XOOPS 4.0**은 기본적으로 PSR-15 미들웨어 및 적절한 라우팅을 통해 MVC를 지원합니다.
 
-참조: [현재 XOOPS 아키텍처](../../02-Core-Concepts/Architecture/XOOPS-Architecture.md)
+참조: [현재 XOOPS 아키텍처](../../../core-concepts/architecture/)
 :::
 
 MVC(Model-View-Controller) 패턴은 XOOPS 모듈에서 문제를 분리하기 위한 기본 아키텍처 패턴입니다. 이 패턴은 애플리케이션을 세 개의 상호 연결된 구성 요소로 나눕니다.
@@ -105,10 +105,10 @@ class UserController
 ## 관련 문서
 
 참조:
-- 고급 데이터 접근을 위한 [Repository-Pattern](../Patterns/Repository-Pattern.md)
-- 비즈니스 로직 추상화를 위한 [서비스 계층](../Patterns/Service-Layer.md)
-- 프로젝트 구조를 위한 [코드 구성](../Best-Practices/Code-Organization.md)
-- MVC 테스트 전략을 위한 [테스트](../Best-Practices/Testing.md)
+- 고급 데이터 접근을 위한 [Repository-Pattern](../repository/)
+- 비즈니스 로직 추상화를 위한 [서비스 계층](../service-layer/)
+- 프로젝트 구조를 위한 [코드 구성](../../best-practices/code-organization/)
+- MVC 테스트 전략을 위한 [테스트](../../best-practices/testing/)
 
 ---
 

@@ -30,7 +30,7 @@ Essere fluenti nel backup e _ripristino_ del tuo database è un'abilità importa
 
 ## Copia nuovi file nel sito
 
-La copia dei nuovi file nel tuo sito è quasi identica al passaggio [Preparazioni](../../installation/preparations/) durante l'installazione. Dovresti copiare le directory _xoops_data_ e _xoops_lib_ in qualunque luogo questi siano stati traslocati durante l'installazione. Quindi, copia il resto del contenuto della directory _htdocs_ della distribuzione (con poche eccezioni coperte nella sezione successiva) sui file e le directory esistenti nella tua radice web.
+La copia dei nuovi file nel tuo sito è quasi identica al passaggio [Preparazioni](../../preparations/) durante l'installazione. Dovresti copiare le directory _xoops_data_ e _xoops_lib_ in qualunque luogo questi siano stati traslocati durante l'installazione. Quindi, copia il resto del contenuto della directory _htdocs_ della distribuzione (con poche eccezioni coperte nella sezione successiva) sui file e le directory esistenti nella tua radice web.
 
 In XOOPS 2.7.0, copiare una nuova distribuzione su un sito esistente **non sovrascriverà i file di configurazione esistenti** come `mainfile.php` o `xoops_data/data/secure.php`. Questo è un cambiamento benvenuto dalle versioni precedenti, ma dovresti comunque eseguire un backup completo prima di iniziare.
 
@@ -47,7 +47,7 @@ Prima di avviare il flusso di lavoro principale `/upgrade/`, devi eseguire lo sc
 5. Ri-esegui la scansione finché non è pulita
 6. Solo allora continua all'aggiornamento principale
 
-Vedi la pagina [Controllo di preflight](preflight.md) per una procedura dettagliata completa.
+Vedi la pagina [Controllo di preflight](../preflight/) per una procedura dettagliata completa.
 
 ### Cose che potresti non voler copiare
 

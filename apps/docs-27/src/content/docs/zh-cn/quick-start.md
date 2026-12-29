@@ -39,6 +39,6 @@ cd mysite
 
 ## 后续步骤
 
-- [Full Installation Guide](./installation/) — 服务器配置、权限、故障排除
-- [Module Guide](./module-guide/introduction/) — 构建你的第一个模区块
-- [Theme Guide](./theme-guide/introduction/) — 创建或自定义主题
+- [Full Installation Guide](../installation/) — 服务器配置、权限、故障排除
+- [Module Guide](../module-guide/introduction/) — 构建你的第一个模区块
+- [Theme Guide](../theme-guide/introduction/) — 创建或自定义主题

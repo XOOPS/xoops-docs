@@ -55,4 +55,4 @@ Attraverso la finestra di dialogo CHMOD del client FTP (o SSH), rendi le directo
 
 ## 5. Avvia il programma di installazione
 
-Punta il tuo browser all'URL pubblico del sito. Se tutti i file sono in posizione, la procedura guidata di installazione XOOPS si avvia e puoi seguire il resto di questa guida da [Capitolo 2](chapter-2-introduction.md) in poi.
+Punta il tuo browser all'URL pubblico del sito. Se tutti i file sono in posizione, la procedura guidata di installazione XOOPS si avvia e puoi seguire il resto di questa guida da [Capitolo 2](../) in poi.

@@ -57,4 +57,4 @@ Prostřednictvím dialogu CHMOD klienta FTP (nebo SSH) udělejte do adresářů 
 
 ## 5. Spusťte instalační program
 
-Nasměrujte svůj prohlížeč na veřejný URL webu. Pokud jsou všechny soubory na svém místě, spustí se Průvodce instalací XOOPS a můžete postupovat podle zbytku této příručky od [Kapitola 2](chapter-2-introduction.md) dále.
+Nasměrujte svůj prohlížeč na veřejný URL webu. Pokud jsou všechny soubory na svém místě, spustí se Průvodce instalací XOOPS a můžete postupovat podle zbytku této příručky od [Kapitola 2](../) dále.

@@ -190,10 +190,10 @@ class ApiController
 ## תיעוד קשור
 
 ראה גם:
-- [שכבת שירות](../Patterns/Service-Layer.md) לשילוב שירותים
-- [Repository-Pattern](../Patterns/Repository-Pattern.md) לגישה לנתונים
-- [MVC-Pattern](../Patterns/MVC-Pattern.md) לשימוש בבקר
-- [בדיקה](../Best-Practices/Testing.md) לבדיקת DTO
+- [שכבת שירות](../service-layer/) לשילוב שירותים
+- [Repository-Pattern](../repository/) לגישה לנתונים
+- [MVC-Pattern](../mvc/) לשימוש בבקר
+- [בדיקה](../../best-practices/testing/) לבדיקת DTO
 
 ---
 

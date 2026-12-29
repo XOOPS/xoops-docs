@@ -7,7 +7,7 @@ XOOPS 2.7.0, 2.5.x serisinin önemli bir güncellemesidir. Yüklemeden veya yük
 
 XOOPS 2.7.0, **PH0000444 8.2 veya daha yenisini** gerektirir. PHP 7.x ve önceki sürümler artık desteklenmemektedir. PHP 8.4 veya üzeri şiddetle tavsiye edilir.
 
-**Eylem:** Başlamadan önce barındırıcınızın PHP 8.2+ teklifini doğrulayın. Bkz. [Gereksinimler](installation/requirements.md).
+**Eylem:** Başlamadan önce barındırıcınızın PHP 8.2+ teklifini doğrulayın. Bkz. [Gereksinimler](../../installation/requirements/).
 
 ## MySQL 5.7.8 yeni minimumdur
 
@@ -27,7 +27,7 @@ Bu sorunları belirlemenize ve onarmanıza yardımcı olmak için XOOPS 2.7.0, `
 
 XOOPS 2.7.0, PHP bağımlılıklarını yönetmek için **Composer**'ı kullanır. Bunlar `xoops_lib/vendor/`'de yaşıyor. Daha önce çekirdeğe veya modüllere (PHPMailer, HTMLPurifier, Smarty ve diğerleri) paketlenen üçüncü taraf kitaplıklar artık Composer aracılığıyla sağlanıyor.
 
-**Eylem:** Çoğu site operatörünün herhangi bir şey yapmasına gerek yoktur; önceden doldurulmuş `vendor/` ile gönderilen tarball'ları serbest bırakın. Bir siteyi taşıyorsanız veya yükseltiyorsanız, `vendor/` dahil `xoops_lib/` ağacının tamamını kopyalayın. Git deposunu klonlayan geliştiriciler `composer install`'yi `htdocs/xoops_lib/` içinde çalıştırmalıdır. Bkz. [Geliştiriciler için Notlar](notes-for-developers/developers.md).
+**Eylem:** Çoğu site operatörünün herhangi bir şey yapmasına gerek yoktur; önceden doldurulmuş `vendor/` ile gönderilen tarball'ları serbest bırakın. Bir siteyi taşıyorsanız veya yükseltiyorsanız, `vendor/` dahil `xoops_lib/` ağacının tamamını kopyalayın. Git deposunu klonlayan geliştiriciler `composer install`'yi `htdocs/xoops_lib/` içinde çalıştırmalıdır. Bkz. [Geliştiriciler için Notlar](../../contributing/notes-for-developers/).
 
 ## Yeni güçlendirilmiş oturum çerezi tercihleri
 
@@ -54,7 +54,7 @@ XOOPS 2.7.0, güncellenmiş ön uç temalarıyla birlikte gelir:
 
 Mevcut Geçiş temasının yanı sıra yeni bir **Modern** yönetici teması eklenmiştir.Symfony VarDumper'ı temel alan yeni bir **DebugBar** modülü, isteğe bağlı kurulabilir modüllerden biri olarak gönderilir. Geliştirme ve aşamalandırma için kullanışlıdır ancak genellikle kamuya açık üretim sahalarına kurulmaz.
 
-Bkz. [theme Seçin](installation/installation/step-12.md) ve [module Kurulumu](installation/installation/step-13.md).
+Bkz. [theme Seçin](../../installation/wizard/step-12/) ve [module Kurulumu](../../installation/wizard/step-13/).
 
 ## Yeni bir sürümde kopyalamak artık yapılandırmanın üzerine yazmıyor
 
@@ -78,5 +78,5 @@ Güvence sağlamak için, XOOPS'nin bu kısımları 2.7.0'da 2.5.x'te olduğu gi
 
 ## Bundan sonra nereye gitmeli
 
-* Yeni mi başlıyorsunuz? [Gereksinimler](installation/requirements.md) ile devam edin.
+* Yeni mi başlıyorsunuz? [Gereksinimler](../../installation/requirements/) ile devam edin.
 * 2.5.x'ten yükseltme mi yapıyorsunuz? [Yükseltme](../../installation/upgrade/) ile başlayın, ardından [Ön Kontrol Kontrolünü](../../installation/upgrade/preflight/) çalıştırın.

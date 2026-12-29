@@ -6,7 +6,7 @@ description: "Implementace architektury Model-View-Controller v modulech XOOPS"
 <span class="version-badge version-xmf">Vyžadováno XMF</span> <span class="version-badge version-40x">4.0.x Nativní</span>
 
 :::poznámka[Nejste si jisti, zda je to správný vzor?]
-Pokyny k použití MVC a jednodušších vzorů naleznete v části [Výběr vzoru přístupu k datům](../Choosing-Data-Access-Pattern.md).
+Pokyny k použití MVC a jednodušších vzorů naleznete v části [Výběr vzoru přístupu k datům](../../data-access-patterns/).
 :::
 
 :::upozornění[Upřesnění: Architektura XOOPS]
@@ -16,7 +16,7 @@ Pokyny k použití MVC a jednodušších vzorů naleznete v části [Výběr vzo
 
 **XOOPS 4.0** bude nativně podporovat MVC s middlewarem PSR-15 a správným směrováním.
 
-Viz také: [Aktuální architektura XOOPS](../../02-Core-Concepts/Architecture/XOOPS-Architecture.md)
+Viz také: [Aktuální architektura XOOPS](../../../core-concepts/architecture/)
 :::
 
 Vzor Model-View-Controller (MVC) je základním architektonickým vzorem pro oddělení zájmů v modulech XOOPS. Tento vzor rozděluje aplikaci na tři vzájemně propojené komponenty.
@@ -105,10 +105,10 @@ class UserController
 ## Související dokumentace
 
 Viz také:
-- [Repository-Pattern](../Patterns/Repository-Pattern.md) pro pokročilý přístup k datům
-- [Service-Layer](../Patterns/Service-Layer.md) pro abstrakci obchodní logiky
-- [Code-Organization](../Best-Practices/Code-Organization.md) pro strukturu projektu
-- [Testování](../Best-Practices/Testing.md) pro strategie testování MVC
+- [Repository-Pattern](../repository/) pro pokročilý přístup k datům
+- [Service-Layer](../service-layer/) pro abstrakci obchodní logiky
+- [Code-Organization](../../best-practices/code-organization/) pro strukturu projektu
+- [Testování](../../best-practices/testing/) pro strategie testování MVC
 
 ---
 

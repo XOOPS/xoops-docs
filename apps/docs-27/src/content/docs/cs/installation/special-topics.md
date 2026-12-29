@@ -83,7 +83,7 @@ Obava platí, když jste:
 Před přepnutím živého provozu na aktualizovaný web spusťte předletový skener, který je součástí dodávky
 Adresář `/upgrade/`. Skenuje `/themes/` a `/modules/` a hledá nekompatibility Smarty 4
 a mnoho z nich dokáže automaticky opravit. Viz
-Podrobnosti na stránce [Předletová kontrola](../upgrading/upgrade/preflight.md).
+Podrobnosti na stránce [Předletová kontrola](../upgrade/preflight/).
 
 Pokud po instalaci nebo upgradu narazíte na chyby šablony:
 

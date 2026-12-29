@@ -49,8 +49,8 @@ mysql -u xoops_user -p xoops_db < modules/publisher/sql/mysql.sql
 
 ## Похожие руководства
 
-- [Соединение БД](database-connection.md)
-- [Установка Publisher](../modules/publisher/user-guide/installation.md)
+- [Соединение БД](../database-connection/)
+- [Установка Publisher](../../modules/publisher/user-guide/installation/)
 
 ---
 

@@ -67,7 +67,7 @@ La préoccupation s'applique lorsque vous êtes :
 - Mise à niveau d'un site XOOPS 2.5.x existant qui a des thèmes personnalisés, ou
 - Installation de thèmes personnalisés ou de modules tiers plus anciens dans XOOPS 2.7.0.
 
-Avant de basculer le trafic actif vers un site mis à niveau, exécutez le scanner de pré-vol livré dans le répertoire `/upgrade/`. Il scanne `/themes/` et `/modules/` à la recherche d'incompatibilités Smarty 4 et peut réparer automatiquement beaucoup d'entre elles. Consultez la page [Vérification de pré-vol](../upgrading/upgrade/preflight.md) pour les détails.
+Avant de basculer le trafic actif vers un site mis à niveau, exécutez le scanner de pré-vol livré dans le répertoire `/upgrade/`. Il scanne `/themes/` et `/modules/` à la recherche d'incompatibilités Smarty 4 et peut réparer automatiquement beaucoup d'entre elles. Consultez la page [Vérification de pré-vol](../upgrade/preflight/) pour les détails.
 
 Si vous rencontrez des erreurs de modèle après une installation ou une mise à niveau :
 

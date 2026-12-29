@@ -9,7 +9,7 @@ description: "Obsežen vodnik za XOOPS abstrakcijo baze podatkov, XoopsObject, o
 > Razumevanje abstrakcije baze podatkov XOOPS, obstojnosti objektov in gradnje poizvedb.
 
 :::tip[Zagotovite dostop do podatkov za prihodnost]
-Vzorec handler/Criteria deluje v obeh različicah. Za pripravo na XOOPS 4.0 razmislite o obdelovalcih ovoja v [Razredi skladišč](../../03-Module-Development/Patterns/Repository-Pattern.md) za boljšo možnost testiranja. Glejte [Izbira vzorca dostopa do podatkov](../../03-Module-Development/Choosing-Data-Access-Pattern.md).
+Vzorec handler/Criteria deluje v obeh različicah. Za pripravo na XOOPS 4.0 razmislite o obdelovalcih ovoja v [Razredi skladišč](../../module-guide/patterns/repository/) za boljšo možnost testiranja. Glejte [Izbira vzorca dostopa do podatkov](../../module-guide/data-access-patterns/).
 :::
 
 ---
@@ -526,9 +526,9 @@ CREATE TABLE `{PREFIX}_mymodule_articles` (
 ## 🔗 Povezana dokumentacija
 
 - [Poglobljeni potop v sistem meril] (../../04-API-Reference/Kernel/Criteria.md)
-- [Vzorci oblikovanja - Tovarna](../Architecture/Design-Patterns.md)
-- [SQL Preprečevanje vbrizgavanja](../Security/SQL-Injection-Prevention.md)
-- [XoopsDatabase API Referenca](../../04-API-Reference/Database/XoopsDatabase.md)
+- [Vzorci oblikovanja - Tovarna](../design-patterns/)
+- [SQL Preprečevanje vbrizgavanja](../security/sql-injection/)
+- [XoopsDatabase API Referenca](../../api-reference/database/xoops-database/)
 
 ---
 

@@ -9,8 +9,8 @@ description: “XOOPS开发中使用的设计模式的综合指南，包括MVC�
 
 :::注意[快速选择图案]
 不确定使用哪种模式？参见：
-- [Choosing a Data Access Pattern](../../03-Module-Development/Choosing-Data-Access-Pattern.md) — 处理程序 vs 存储库 vs 服务 vs CQRS
-- [Choosing an Event System](../Choosing-Event-System.md) — 预加载与 PSR-14 事件
+- [Choosing a Data Access Pattern](../../module-guide/data-access-patterns/) — 处理程序 vs 存储库 vs 服务 vs CQRS
+- [Choosing an Event System](../event-system/) — 预加载与 PSR-14 事件
 :::
 
 ## 概述
@@ -894,9 +894,9 @@ class ArticleServiceTest extends \PHPUnit\Framework\TestCase
 
 ## 相关文档
 
-- [XOOPS-Architecture](XOOPS-Architecture.md) - 整体系统架构
-- [Database Layer](../Database/Database-Layer.md) - 数据持久化模式
-- [Security Best Practices](../Security/Security-Best-Practices.md) - 安全模式实施
+- [XOOPS-Architecture](../architecture/) - 整体系统架构
+- [Database Layer](../database/) - 数据持久化模式
+- [Security Best Practices](../security/best-practices/) - 安全模式实施
 
 ---
 

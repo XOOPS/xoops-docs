@@ -901,7 +901,7 @@ block_latest.tpl   → publisher_block_latest.tpl Rename, check
 
 - [اسناد هوشمند](https://www.smarty.net/documentation)
 - [Publisher GitHub](https://github.com/XoopsModules25x/publisher)
-- [راهنمای الگوی XOOPS](../../02-Core-Concepts/Templates/Smarty-Basics.md)
+- [راهنمای الگوی XOOPS](../../../../core-concepts/templates/smarty-basics/)
 
 ---
 

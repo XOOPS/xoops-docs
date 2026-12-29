@@ -844,7 +844,7 @@ block_latest.tpl   → publisher_block_latest.tpl Rename, check
 
 - [เอกสารอันชาญฉลาด](https://www.smarty.net/documentation)
 - [ผู้เผยแพร่ GitHub](https://github.com/XoopsModules25x/publisher)
-- [XOOPS คู่มือเทมเพลต](../../02-Core-Concepts/Templates/Smarty-Basics.md)
+- [XOOPS คู่มือเทมเพลต](../../../../core-concepts/templates/smarty-basics/)
 
 ---
 

@@ -4,7 +4,7 @@ title: "Dépannage"
 
 ## Erreurs de modèle Smarty 4
 
-La classe de problèmes la plus courante lors de la mise à niveau de XOOPS 2.5.x vers 2.7.0 est l'incompatibilité du modèle Smarty 4. Si vous avez sauté ou n'avez pas terminé la [Vérification de pré-vol](preflight.md), vous pouvez voir des erreurs de modèle sur le front-end ou dans la zone d'administration après la mise à niveau.
+La classe de problèmes la plus courante lors de la mise à niveau de XOOPS 2.5.x vers 2.7.0 est l'incompatibilité du modèle Smarty 4. Si vous avez sauté ou n'avez pas terminé la [Vérification de pré-vol](../preflight/), vous pouvez voir des erreurs de modèle sur le front-end ou dans la zone d'administration après la mise à niveau.
 
 Pour récupérer :
 
@@ -13,7 +13,7 @@ Pour récupérer :
 3. **Basculez temporairement vers un thème livré.** À partir de la zone d'administration, sélectionnez `xbootstrap5` ou `default` comme thème actif. Cela confirmera si le problème est limité à un thème personnalisé ou l'ensemble du site.
 4. **Validez tous les thèmes personnalisés et les modèles de modules** avant de remettre le trafic de production en marche. Portez une attention particulière aux modèles qui utilisent les blocs `{php}`, les modificateurs dépréciés ou la syntaxe délimitée non-standard — ce sont les casses Smarty 4 les plus courants.
 
-Consultez également la section Smarty 4 dans [Sujets spéciaux](../../installation/specialtopics.md).
+Consultez également la section Smarty 4 dans [Sujets spéciaux](../../special-topics/).
 
 ## Problèmes d'autorisation
 

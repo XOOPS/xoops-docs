@@ -54,8 +54,8 @@ tail /var/log/mysql/slow-query.log
 
 ## Похожие FAQ
 
-- [Installation FAQ](installation.md)
-- [Modules FAQ](modules.md)
+- [Installation FAQ](../../../installation/)
+- [Modules FAQ](../modules/)
 
 ---
 

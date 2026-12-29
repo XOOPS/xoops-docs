@@ -223,10 +223,10 @@ flowchart LR
 
 ## เอกสารที่เกี่ยวข้อง
 
-- [คำแนะนำรูปแบบพื้นที่เก็บข้อมูล](Patterns/Repository-Pattern.md)
-- [คำแนะนำรูปแบบเลเยอร์บริการ](Patterns/Service-Layer-Pattern.md)
-- [CQRS คู่มือรูปแบบ](../07-XOOPS-4.0/Implementation-Guides/CQRS-Pattern-Guide.md) *(ขั้นสูง)*
-- [สัญญาโหมดไฮบริด](../07-XOOPS-4.0/Specifications/Hybrid-Mode-Contract.md)
+- [คำแนะนำรูปแบบพื้นที่เก็บข้อมูล](../patterns/repository/)
+- [คำแนะนำรูปแบบเลเยอร์บริการ](../patterns/service-layer/)
+- [CQRS คู่มือรูปแบบ](/xoops-docs/4.x/implementation/cqrs/) *(ขั้นสูง)*
+- [สัญญาโหมดไฮบริด](/xoops-docs/4.x/reference/hybrid-mode/)
 
 ---
 

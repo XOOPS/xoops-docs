@@ -38,6 +38,6 @@ A beállítás után látogasson el:
 
 ## Következő lépések
 
-- [Teljes telepítési útmutató](./installation/) – szerverkonfiguráció, engedélyek, hibaelhárítás
-- [modul útmutató](./module-guide/introduction/) – készítse el első modulját
-- [Téma útmutató](./theme-guide/introduction/) – téma létrehozása vagy testreszabása
+- [Teljes telepítési útmutató](../installation/) – szerverkonfiguráció, engedélyek, hibaelhárítás
+- [modul útmutató](../module-guide/introduction/) – készítse el első modulját
+- [Téma útmutató](../theme-guide/introduction/) – téma létrehozása vagy testreszabása

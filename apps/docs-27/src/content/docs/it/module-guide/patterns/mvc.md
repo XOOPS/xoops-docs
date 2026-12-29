@@ -6,7 +6,7 @@ description: "Implementazione dell'architettura Model-View-Controller nei moduli
 <span class="version-badge version-xmf">XMF Required</span> <span class="version-badge version-40x">4.0.x Native</span>
 
 :::note[Non sei sicuro se questo sia il pattern giusto?]
-Vedi [Scelta di un Modello di Accesso ai Dati](../Choosing-Data-Access-Pattern.md) per una guida su quando usare MVC vs pattern più semplici.
+Vedi [Scelta di un Modello di Accesso ai Dati](../../data-access-patterns/) per una guida su quando usare MVC vs pattern più semplici.
 :::
 
 :::caution[Chiarimento: Architettura XOOPS]
@@ -16,7 +16,7 @@ Vedi [Scelta di un Modello di Accesso ai Dati](../Choosing-Data-Access-Pattern.m
 
 **XOOPS 4.0** supporterà nativamente MVC con middleware PSR-15 e routing appropriato.
 
-Vedi anche: [Architettura XOOPS Attuale](../../02-Core-Concepts/Architecture/XOOPS-Architecture.md)
+Vedi anche: [Architettura XOOPS Attuale](../../../core-concepts/architecture/)
 :::
 
 Il pattern Model-View-Controller (MVC) è un pattern architetturale fondamentale per la separazione dei compiti nei moduli XOOPS. Questo pattern divide un'applicazione in tre componenti interconnessi.
@@ -105,10 +105,10 @@ class UserController
 ## Documentazione Correlata
 
 Vedi anche:
-- [Repository-Pattern](../Patterns/Repository-Pattern.md) per l'accesso ai dati avanzato
-- [Service-Layer](../Patterns/Service-Layer.md) per l'astrazione della logica di business
-- [Code-Organization](../Best-Practices/Code-Organization.md) per la struttura del progetto
-- [Testing](../Best-Practices/Testing.md) per le strategie di testing MVC
+- [Repository-Pattern](../repository/) per l'accesso ai dati avanzato
+- [Service-Layer](../service-layer/) per l'astrazione della logica di business
+- [Code-Organization](../../best-practices/code-organization/) per la struttura del progetto
+- [Testing](../../best-practices/testing/) per le strategie di testing MVC
 
 ---
 

@@ -8,7 +8,7 @@ XOOPS 2.7.0 הוא עדכון משמעותי מסדרת 2.5.x. לפני התקנ
 
 XOOPS 2.7.0 דורש **PHP 8.2 ומעלה**. PHP 7.x ומעלה אינם נתמכים עוד. PHP מומלץ בחום 8.4 ומעלה.
 
-**פעולה:** אשר את הצעות המארח שלך PHP 8.2+ לפני שתתחיל. לִרְאוֹת [Requirements](installation/requirements.md).
+**פעולה:** אשר את הצעות המארח שלך PHP 8.2+ לפני שתתחיל. לִרְאוֹת [Requirements](../../installation/requirements/).
 
 ## MySQL 5.7 הוא המינימום החדש
 
@@ -28,7 +28,7 @@ XOOPS 2.7.0 דורש **PHP 8.2 ומעלה**. PHP 7.x ומעלה אינם נתמ�
 
 XOOPS 2.7.0 שימושים **Composer** לנהל את זה PHP תלות. אלה חיים ב `xoops_lib/vendor/`. ספריות של צד שלישי שקובצו בעבר לליבה או למודולים - PHPMailer, HTMLPurifier, Smarty, ואחרים - מסופקים כעת דרך Composer.
 
-**פעולה:** רוב מפעילי האתר לא צריכים לעשות שום דבר - לשחרר כדורי טרבול `vendor/` כבר מאוכלס. אם אתה מעביר או משדרג אתר, העתק את כולו `xoops_lib/` עץ, כולל `vendor/`. מפתחים המשבטים את מאגר git צריכים לפעול `composer install` בְּתוֹך `htdocs/xoops_lib/`. לִרְאוֹת [Notes for Developers](notes-for-developers/developers.md).
+**פעולה:** רוב מפעילי האתר לא צריכים לעשות שום דבר - לשחרר כדורי טרבול `vendor/` כבר מאוכלס. אם אתה מעביר או משדרג אתר, העתק את כולו `xoops_lib/` עץ, כולל `vendor/`. מפתחים המשבטים את מאגר git צריכים לפעול `composer install` בְּתוֹך `htdocs/xoops_lib/`. לִרְאוֹת [Notes for Developers](../../contributing/notes-for-developers/).
 
 ## העדפות קובצי Cookie של הפעלה מוקשות חדשות
 
@@ -57,7 +57,7 @@ XOOPS 2.7.0 נשלח עם ערכות נושא חזיתיות מעודכנות:
 
 מודול **DebugBar** חדש המבוסס על Symfony VarDumper נשלח כאחד מהמודולים האופציונליים הניתנים להתקנה. זה שימושי לפיתוח והיערכות, אך בדרך כלל אינו מותקן באתרי הפקה ציבוריים.
 
-לִרְאוֹת [Select Theme](installation/installation/step-12.md) ו [Modules Installation](installation/installation/step-13.md).
+לִרְאוֹת [Select Theme](../../installation/wizard/step-12/) ו [Modules Installation](../../installation/wizard/step-13/).
 
 ## העתקה במהדורה חדשה כבר לא מחליפה את התצורה
 
@@ -81,5 +81,5 @@ XOOPS 2.7.0 נשלח עם ערכות נושא חזיתיות מעודכנות:
 
 ## לאן ללכת הלאה
 
-* מתחילים טריים? המשך ל [Requirements](installation/requirements.md).
+* מתחילים טריים? המשך ל [Requirements](../../installation/requirements/).
 * שדרוג מ-2.5.x? התחל עם [Upgrading](../../installation/upgrade/), ואז הפעל את [Preflight Check](../../installation/upgrade/preflight/).

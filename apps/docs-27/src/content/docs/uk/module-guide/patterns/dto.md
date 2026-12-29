@@ -190,10 +190,10 @@ class ApiController
 ## Пов'язана документація
 
 Дивіться також:
-- [Service-Layer](../Patterns/Service-Layer.md) для інтеграції служби
-- [Шаблон сховища](../Patterns/Repository-Pattern.md) для доступу до даних
-- [MVC-шаблон](../Patterns/MVC-Pattern.md) для використання контролера
-- [Тестування](../Best-Practices/Testing.md) для тестування DTO
+- [Service-Layer](../service-layer/) для інтеграції служби
+- [Шаблон сховища](../repository/) для доступу до даних
+- [MVC-шаблон](../mvc/) для використання контролера
+- [Тестування](../../best-practices/testing/) для тестування DTO
 
 ---
 

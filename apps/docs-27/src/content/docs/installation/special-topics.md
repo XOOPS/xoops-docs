@@ -83,7 +83,7 @@ The concern applies when you are:
 Before switching live traffic to an upgraded site, run the preflight scanner that ships in the
 `/upgrade/` directory. It scans `/themes/` and `/modules/` looking for Smarty 4 incompatibilities
 and can automatically repair many of them. See the
-[Preflight Check](../upgrading/upgrade/preflight.md) page for details.
+[Preflight Check](../upgrade/preflight/) page for details.
 
 If you hit template errors after an install or upgrade:
 

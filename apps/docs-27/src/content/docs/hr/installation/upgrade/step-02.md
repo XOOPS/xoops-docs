@@ -1,7 +1,7 @@
 ---
 title: "Nadogradnja u tijeku"
 ---
-Prije pokretanja glavnog programa za nadogradnju, provjerite jeste li dovršili [Provjeru prije leta](preflight.md). Korisničko sučelje za nadogradnju zahtijeva barem jednom pokretanje predispitivanja i uputit će vas tamo ako niste.
+Prije pokretanja glavnog programa za nadogradnju, provjerite jeste li dovršili [Provjeru prije leta](../preflight/). Korisničko sučelje za nadogradnju zahtijeva barem jednom pokretanje predispitivanja i uputit će vas tamo ako niste.
 
 Pokrenite nadogradnju usmjeravanjem preglednika na direktorij _upgrade_ vaše web stranice:
 

@@ -231,10 +231,10 @@ flowchart LR
 
 ## Tài liệu liên quan
 
-- [Hướng dẫn mẫu kho lưu trữ](Patterns/Repository-Pattern.md)
-- [Hướng dẫn mẫu lớp dịch vụ](Patterns/Service-Layer-Pattern.md)
-- [Hướng dẫn mẫu CQRS](../07-XOOPS-4.0/Implementation-Guides/CQRS-Pattern-Guide.md) *(nâng cao)*
-- [Hợp đồng chế độ kết hợp](../07-XOOPS-4.0/Specifications/Hybrid-Mode-Contract.md)
+- [Hướng dẫn mẫu kho lưu trữ](../patterns/repository/)
+- [Hướng dẫn mẫu lớp dịch vụ](../patterns/service-layer/)
+- [Hướng dẫn mẫu CQRS](/xoops-docs/4.x/implementation/cqrs/) *(nâng cao)*
+- [Hợp đồng chế độ kết hợp](/xoops-docs/4.x/reference/hybrid-mode/)
 
 ---
 

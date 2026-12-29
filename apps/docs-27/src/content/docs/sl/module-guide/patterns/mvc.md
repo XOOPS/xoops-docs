@@ -5,7 +5,7 @@ description: "Implementacija arhitekture Model-View-Controller v XOOPS modulih"
 <span class="version-badge version-XMF">XMF Zahtevano</span> <span class="version-badge version-40x">4.0.x Native</span>
 
 :::opomba[Niste prepričani, ali je to pravi vzorec?]
-Glejte [Izbira vzorca za dostop do podatkov](../Choosing-Data-Access-Pattern.md) za navodila o tem, kdaj uporabiti MVC v primerjavi s preprostejšimi vzorci.
+Glejte [Izbira vzorca za dostop do podatkov](../../data-access-patterns/) za navodila o tem, kdaj uporabiti MVC v primerjavi s preprostejšimi vzorci.
 :::
 
 :::pozor [Pojasnilo: XOOPS Arhitektura]
@@ -15,7 +15,7 @@ Glejte [Izbira vzorca za dostop do podatkov](../Choosing-Data-Access-Pattern.md)
 
 **XOOPS 4.0** bo izvorno podpiral MVC z vmesno programsko opremo PSR-15 in pravilnim usmerjanjem.
 
-Glej tudi: [Trenutna XOOPS arhitektura](../../02-Core-Concepts/Architecture/XOOPS-Architecture.md)
+Glej tudi: [Trenutna XOOPS arhitektura](../../../core-concepts/architecture/)
 :::
 
 Vzorec Model-View-Controller (MVC) je temeljni arhitekturni vzorec za ločevanje zadev v modulih XOOPS. Ta vzorec razdeli aplikacijo na tri med seboj povezane komponente.
@@ -99,10 +99,10 @@ class UserController
 ## Povezana dokumentacija
 
 Glej tudi:
-- [Repository-Pattern](../Patterns/Repository-Pattern.md) za napreden dostop do podatkov
-- [Storitvena plast](../Patterns/Service-Layer.md) za abstrakcijo poslovne logike
-- [Code-Organization](../Best-Practices/Code-Organization.md) za strukturo projekta
-- [Testiranje](../Best-Practices/Testing.md) za MVC strategije testiranja
+- [Repository-Pattern](../repository/) za napreden dostop do podatkov
+- [Storitvena plast](../service-layer/) za abstrakcijo poslovne logike
+- [Code-Organization](../../best-practices/code-organization/) za strukturo projekta
+- [Testiranje](../../best-practices/testing/) za MVC strategije testiranja
 
 ---
 

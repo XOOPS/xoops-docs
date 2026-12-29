@@ -2,7 +2,7 @@
 title: "Exécution de la mise à niveau"
 ---
 
-Avant d'exécuter le principal upgraded, assurez-vous d'avoir terminé la [Vérification de pré-vol](preflight.md). L'interface de mise à niveau nécessite que le pré-vol soit exécuté au moins une fois et vous y dirigera si vous ne l'avez pas.
+Avant d'exécuter le principal upgraded, assurez-vous d'avoir terminé la [Vérification de pré-vol](../preflight/). L'interface de mise à niveau nécessite que le pré-vol soit exécuté au moins une fois et vous y dirigera si vous ne l'avez pas.
 
 Lancez la mise à niveau en pointant votre navigateur vers le répertoire _upgrade_ de votre site :
 

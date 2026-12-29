@@ -9,7 +9,7 @@ Egy másik különbség az, hogy a _xoops_data_ és _xoops_lib_ könyvtárak ál
 
 A legtöbb fejlesztő egy _localhost_ rendszeren dolgozik, amely rendelkezik a forráskóddal, egy webszerver veremmel és minden olyan eszközzel, amely a kóddal és az adatbázissal való munkához szükséges.
 
-További információkat a [Tools of the Trade](../tools/tools.md) fejezetben talál.
+További információkat a [Tools of the Trade](../../getting-started/tools/) fejezetben talál.
 
 ## Git és virtuális gazdagépek
 

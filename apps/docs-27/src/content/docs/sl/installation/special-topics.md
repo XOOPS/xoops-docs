@@ -70,7 +70,7 @@ Zaskrbljenost velja, ko ste:
 Preden promet v živo preklopite na nadgrajeno spletno mesto, zaženite optični bralnik pred tiskom, ki je dobavljen v
 Imenik `/upgrade/`. Pregleduje `/themes/` in `/modules/` ter išče nekompatibilnosti Smarty 4
 in lahko samodejno popravi veliko od njih. Glej
-Stran [Preverjanje pred letom](../upgrading/upgrade/preflight.md) za podrobnosti.
+Stran [Preverjanje pred letom](../upgrade/preflight/) za podrobnosti.
 
 Če po namestitvi ali nadgradnji naletite na napake predloge:
 

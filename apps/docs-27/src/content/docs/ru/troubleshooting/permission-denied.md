@@ -61,8 +61,8 @@ find /var/www/xoops -type f ! -perm 644 -ls
 
 ## Похожие руководства
 
-- [Установка](../modules/publisher/user-guide/installation.md)
-- [Белый экран](white-screen.md)
+- [Установка](../../modules/publisher/user-guide/installation/)
+- [Белый экран](../white-screen/)
 
 ---
 

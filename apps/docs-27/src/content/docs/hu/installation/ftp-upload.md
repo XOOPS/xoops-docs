@@ -55,4 +55,4 @@ A FTP kliens CHMOD párbeszédpaneljén (vagy SSH) keresztül tegye írhatóvá 
 
 ## 5. Indítsa el a telepítőt
 
-Irányítsa böngészőjét a webhely nyilvános URL-jára. Ha minden fájl a helyén van, elindul a XOOPS telepítővarázsló, és követheti az útmutató további részét a [2. fejezettől](chapter-2-introduction.md) kezdve.
+Irányítsa böngészőjét a webhely nyilvános URL-jára. Ha minden fájl a helyén van, elindul a XOOPS telepítővarázsló, és követheti az útmutató további részét a [2. fejezettől](../) kezdve.

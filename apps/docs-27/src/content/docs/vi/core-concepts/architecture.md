@@ -7,7 +7,7 @@ Trang này mô tả **kiến trúc khái niệm** của XOOPS áp dụng cho c�
 
 **Để biết thông tin chi tiết về từng phiên bản:**
 - **XOOPS 2.5.x Hôm nay:** Sử dụng `mainfile.php`, toàn cầu (`$xoopsDB`, `$xoopsUser`), tải trước và mẫu trình xử lý
-- **XOOPS 4.0 Mục tiêu:** PSR-15 phần mềm trung gian, bộ chứa DI, bộ định tuyến - xem [Lộ trình](../../07-XOOPS-4.0/XOOPS-4.0-Roadmap.md)
+- **XOOPS 4.0 Mục tiêu:** PSR-15 phần mềm trung gian, bộ chứa DI, bộ định tuyến - xem [Lộ trình](/xoops-docs/4.x/roadmap/)
 :::
 
 Tài liệu này cung cấp cái nhìn tổng quan toàn diện về kiến trúc hệ thống XOOPS, giải thích cách các thành phần khác nhau phối hợp với nhau để tạo ra một hệ thống quản lý nội dung linh hoạt và có thể mở rộng.
@@ -150,7 +150,7 @@ sequenceDiagram
 | `$xoopsTpl` | `XoopsTpl` | Mẫu khởi tạo | Công cụ tạo mẫu Smarty |
 | `$xoopsModule` | `XoopsModule` | Tải mô-đun | Bối cảnh mô-đun hiện tại |
 | `$xoopsConfig` | `array` | Tải cấu hình | Cấu hình hệ thống |:::lưu ý[So sánh XOOPS 4.0]
-Trong XOOPS 4.0, mẫu Bộ điều khiển trang được thay thế bằng **PSR-15 Middleware Pipeline** và điều phối dựa trên bộ định tuyến. Toàn cầu được thay thế bằng nội xạ phụ thuộc. Xem [Hợp đồng chế độ kết hợp](../../07-XOOPS-4.0/Specifications/Hybrid-Mode-Contract.md) để biết đảm bảo tính tương thích trong quá trình di chuyển.
+Trong XOOPS 4.0, mẫu Bộ điều khiển trang được thay thế bằng **PSR-15 Middleware Pipeline** và điều phối dựa trên bộ định tuyến. Toàn cầu được thay thế bằng nội xạ phụ thuộc. Xem [Hợp đồng chế độ kết hợp](/xoops-docs/4.x/reference/hybrid-mode/) để biết đảm bảo tính tương thích trong quá trình di chuyển.
 :::
 
 ### 1. Giai đoạn khởi động
@@ -504,10 +504,10 @@ $content = $myts->displayTarea($rawContent, 1, 1, 1);
 
 ## Tài liệu liên quan
 
-- [Các mẫu thiết kế](Design-Patterns.md) - Các mẫu thiết kế được sử dụng trong XOOPS
-- [Lớp cơ sở dữ liệu](../Database/Database-Layer.md) - Chi tiết trừu tượng hóa cơ sở dữ liệu
-- [Smarty Thông tin cơ bản](../Templates/Smarty-Basics.md) - Tài liệu hệ thống mẫu
-- [Các phương pháp bảo mật tốt nhất](../Security/Security-Best-Practices.md) - Nguyên tắc bảo mật
+- [Các mẫu thiết kế](../design-patterns/) - Các mẫu thiết kế được sử dụng trong XOOPS
+- [Lớp cơ sở dữ liệu](../database/) - Chi tiết trừu tượng hóa cơ sở dữ liệu
+- [Smarty Thông tin cơ bản](../templates/smarty-basics/) - Tài liệu hệ thống mẫu
+- [Các phương pháp bảo mật tốt nhất](../security/best-practices/) - Nguyên tắc bảo mật
 
 ---
 

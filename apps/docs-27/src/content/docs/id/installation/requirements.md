@@ -96,8 +96,8 @@ Anda mungkin memerlukan beberapa alat tambahan untuk menyiapkan dan menyesuaikan
 * Penyunting Teks
 * Perangkat Lunak Arsip untuk bekerja dengan file rilis XOOPS (_.zip_ atau _.tar.gz_).
 
-Lihat bagian [Alat Perdagangan](../tools/tools.md) untuk beberapa saran mengenai alat dan tumpukan server web yang sesuai jika diperlukan.
+Lihat bagian [Alat Perdagangan](../../getting-started/tools/) untuk beberapa saran mengenai alat dan tumpukan server web yang sesuai jika diperlukan.
 
 ## Topik Khusus
 
-Beberapa kombinasi perangkat lunak sistem tertentu mungkin memerlukan beberapa konfigurasi tambahan agar dapat berfungsi dengan XOOPS. Jika Anda menggunakan lingkungan SELinux, atau mengupgrade situs lama dengan theme khusus, silakan lihat [Topik Khusus](specialtopics.md) untuk informasi lebih lanjut.
+Beberapa kombinasi perangkat lunak sistem tertentu mungkin memerlukan beberapa konfigurasi tambahan agar dapat berfungsi dengan XOOPS. Jika Anda menggunakan lingkungan SELinux, atau mengupgrade situs lama dengan theme khusus, silakan lihat [Topik Khusus](../special-topics/) untuk informasi lebih lanjut.

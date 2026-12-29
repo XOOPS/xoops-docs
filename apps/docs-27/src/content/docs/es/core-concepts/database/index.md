@@ -10,7 +10,7 @@ description: "Guía completa de la abstracción de base de datos de XOOPS, Xoops
 > Entendiendo la abstracción de base de datos de XOOPS, persistencia de objetos y construcción de consultas.
 
 :::tip[Asegure su acceso a datos para el futuro]
-El patrón controlador/Criterios funciona en ambas versiones. Para prepararse para XOOPS 4.0, considere envolver controladores en [clases del patrón de repositorio](../../03-Module-Development/Patterns/Repository-Pattern.md) para mejor capacidad de prueba. Consulte [Elegir un patrón de acceso a datos](../../03-Module-Development/Choosing-Data-Access-Pattern.md).
+El patrón controlador/Criterios funciona en ambas versiones. Para prepararse para XOOPS 4.0, considere envolver controladores en [clases del patrón de repositorio](../../module-guide/patterns/repository/) para mejor capacidad de prueba. Consulte [Elegir un patrón de acceso a datos](../../module-guide/data-access-patterns/).
 :::
 
 ---
@@ -564,10 +564,10 @@ CREATE TABLE `{PREFIX}_mymodule_articles` (
 
 ## 🔗 Documentación relacionada
 
-- [Análisis profundo del sistema de criterios](../../04-API-Reference/Kernel/Criteria.md)
-- [Patrones de diseño - Fábrica](../Architecture/Design-Patterns.md)
-- [Prevención de inyección SQL](../Security/SQL-Injection-Prevention.md)
-- [Referencia de API de XoopsDatabase](../../04-API-Reference/Database/XoopsDatabase.md)
+- [Análisis profundo del sistema de criterios](../../api-reference/kernel/criteria/)
+- [Patrones de diseño - Fábrica](../design-patterns/)
+- [Prevención de inyección SQL](../security/sql-injection/)
+- [Referencia de API de XoopsDatabase](../../api-reference/database/xoops-database/)
 
 ---
 

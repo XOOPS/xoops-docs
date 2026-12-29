@@ -2,7 +2,7 @@
 title: "Executando Upgrade"
 ---
 
-Antes de executar o upgrade principal, certifique-se de ter concluído a [Verificação de Pré-voo](preflight.md). A interface do upgrade exige que o pré-voo seja executado pelo menos uma vez e o direcionará lá se você não tiver.
+Antes de executar o upgrade principal, certifique-se de ter concluído a [Verificação de Pré-voo](../preflight/). A interface do upgrade exige que o pré-voo seja executado pelo menos uma vez e o direcionará lá se você não tiver.
 
 Inicie o upgrade apontando seu navegador para o diretório _upgrade_ do seu site:
 

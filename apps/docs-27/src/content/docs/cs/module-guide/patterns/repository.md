@@ -6,7 +6,7 @@ description: "Implementace vrstvy abstrakce přístupu k datům"
 <span class="version-badge version-25x">2.5.x ✅</span> <span class="version-badge version-40x">4.0.x ✅</span>
 
 :::poznámka[Nejste si jisti, zda je to správný vzor?]
-Viz [Volba vzoru přístupu k datům](../Choosing-Data-Access-Pattern.md) pro rozhodovací strom porovnávající obslužné programy, úložiště, služby a CQRS.
+Viz [Volba vzoru přístupu k datům](../../data-access-patterns/) pro rozhodovací strom porovnávající obslužné programy, úložiště, služby a CQRS.
 :::
 
 :::tip[Pracuje dnes a zítra]
@@ -121,10 +121,10 @@ class UserService
 ## Související dokumentace
 
 Viz také:
-- [MVC-Pattern](../Patterns/MVC-Pattern.md) pro integraci ovladače
-- [Service-Layer](../Patterns/Service-Layer.md) pro implementaci služby
-- [DTO-Pattern](DTO-Pattern.md) pro objekty přenosu dat
-- [Testování](../Best-Practices/Testing.md) pro testování úložiště
+- [MVC-Pattern](../mvc/) pro integraci ovladače
+- [Service-Layer](../service-layer/) pro implementaci služby
+- [DTO-Pattern](../dto/) pro objekty přenosu dat
+- [Testování](../../best-practices/testing/) pro testování úložiště
 
 ---
 

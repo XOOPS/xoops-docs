@@ -805,7 +805,7 @@ if (!$itemHandler->insert($item)) {
 ## แหล่งข้อมูล
 
 - [ผู้เผยแพร่ GitHub](https://github.com/XoopsModules25x/publisher)
-- [XOOPS API](../../04-API-Reference/API-Reference.md)
+- [XOOPS API](../../../../api-reference/)
 - [PHP เอกสารประกอบ](https://www.php.net/docs.php)
 
 ---

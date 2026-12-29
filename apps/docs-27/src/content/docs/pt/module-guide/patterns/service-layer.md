@@ -6,7 +6,7 @@ description: "Abstração de lógica de negócio e injeção de dependência"
 <span class="version-badge version-25x">2.5.x ✅</span> <span class="version-badge version-40x">4.0.x ✅</span>
 
 :::note[Não tem certeza se este é o padrão certo?]
-Veja [Choosing a Data Access Pattern](../Choosing-Data-Access-Pattern.md) para árvore de decisão comparando handlers, repositórios, serviços e CQRS.
+Veja [Choosing a Data Access Pattern](../../data-access-patterns/) para árvore de decisão comparando handlers, repositórios, serviços e CQRS.
 :::
 
 :::tip[Funciona Hoje e Amanhã]
@@ -188,10 +188,10 @@ class UserController
 ## Documentação Relacionada
 
 Veja também:
-- [MVC-Pattern](../Patterns/MVC-Pattern.md) para integração de controlador
-- [Repository-Pattern](../Patterns/Repository-Pattern.md) para acesso de dados
-- [DTO-Pattern](DTO-Pattern.md) para data transfer objects
-- [Testing](../Best-Practices/Testing.md) para teste de serviço
+- [MVC-Pattern](../mvc/) para integração de controlador
+- [Repository-Pattern](../repository/) para acesso de dados
+- [DTO-Pattern](../dto/) para data transfer objects
+- [Testing](../../best-practices/testing/) para teste de serviço
 
 ---
 

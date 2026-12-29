@@ -7,7 +7,7 @@ description: "نمای کلی جامع از معماری سیستم XOOPS، شا
 
 **برای جزئیات مربوط به نسخه:**
 - **XOOPS 2.5.x امروز:** از `mainfile.php`، جهانی ها (`$xoopsDB`، `$xoopsUser`)، پیش بارگیری ها و الگوی کنترل کننده استفاده می کند
-- **هدف XOOPS 4.0:** میان افزار PSR-15، ظرف DI، روتر - به [نقشه راه](../../07-XOOPS-4.0/XOOPS-4.0-Roadmap.md) مراجعه کنید
+- **هدف XOOPS 4.0:** میان افزار PSR-15، ظرف DI، روتر - به [نقشه راه](/xoops-docs/4.x/roadmap/) مراجعه کنید
 :::
 
 این سند یک نمای کلی از معماری سیستم XOOPS ارائه می دهد و توضیح می دهد که چگونه اجزای مختلف با هم کار می کنند تا یک سیستم مدیریت محتوای منعطف و توسعه پذیر ایجاد کنند.
@@ -152,7 +152,7 @@ sequenceDiagram
 | `$xoopsConfig` | `array` | بار پیکربندی | پیکربندی سیستم |
 
 :::note[مقایسه XOOPS 4.0]
-در XOOPS 4.0، الگوی Page Controller با **PSR-15 Middleware Pipeline** و دیسپاچینگ مبتنی بر روتر جایگزین شده است. جهانی ها با تزریق وابستگی جایگزین می شوند. برای تضمین سازگاری در طول مهاجرت به [قرارداد حالت ترکیبی](../../07-XOOPS-4.0/Specifications/Hybrid-Mode-Contract.md) مراجعه کنید.
+در XOOPS 4.0، الگوی Page Controller با **PSR-15 Middleware Pipeline** و دیسپاچینگ مبتنی بر روتر جایگزین شده است. جهانی ها با تزریق وابستگی جایگزین می شوند. برای تضمین سازگاری در طول مهاجرت به [قرارداد حالت ترکیبی](/xoops-docs/4.x/reference/hybrid-mode/) مراجعه کنید.
 :::
 
 ### 1. فاز بوت استرپ
@@ -506,10 +506,10 @@ $content = $myts->displayTarea($rawContent, 1, 1, 1);
 
 ## مستندات مرتبط
 
-- [Design-Patterns](Design-Patterns.md) - الگوهای طراحی مورد استفاده در XOOPS
-- [لایه پایگاه داده](../Database/Database-Layer.md) - جزئیات انتزاع پایگاه داده
-- [Smarty Basics](../Templates/Smarty-Basics.md) - اسناد سیستم الگو
-- [بهترین شیوه های امنیتی](../Security/Security-Best-Practices.md) - دستورالعمل های امنیتی
+- [Design-Patterns](../design-patterns/) - الگوهای طراحی مورد استفاده در XOOPS
+- [لایه پایگاه داده](../database/) - جزئیات انتزاع پایگاه داده
+- [Smarty Basics](../templates/smarty-basics/) - اسناد سیستم الگو
+- [بهترین شیوه های امنیتی](../security/best-practices/) - دستورالعمل های امنیتی
 
 ---
 

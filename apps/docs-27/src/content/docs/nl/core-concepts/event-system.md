@@ -4,7 +4,7 @@ title: "XOOPS-gebeurtenissysteem"
 <span class="version-badge versie-25x">2.5.x: vooraf geladen</span> <span class="version-badge versie-40x">4.0.x: PSR-14</span>
 
 :::note[Weet u niet zeker welk evenementensysteem u moet gebruiken?]
-Zie [Een gebeurtenissysteem kiezen](Choosing-Event-System.md) voor een beslissingsboom met codevoorbeelden voor beide benaderingen.
+Zie [Een gebeurtenissysteem kiezen](./) voor een beslissingsboom met codevoorbeelden voor beide benaderingen.
 :::
 
 :::note[Twee gebeurtenissystemen in XOOPS]
@@ -259,7 +259,7 @@ final class ContentModerationListener
 
 ## Gerelateerde documentatie
 
-- [Module-ontwikkeling](../03-Module-Development/Module-Development.md) - Module-ontwikkeling
-- [Event-System-Guide](../07-XOOPS-4.0/Implementation-Guides/Event-System-Guide.md) - PSR-14 gids
-- [Haken-evenementen](Hooks-Events.md) - Legacy-haken
-- [Evenementen-en-haken](../10-Vision2026-Module/Developer-Guide/Events-and-Hooks.md) - Voorbeelden van evenementen
+- [Module-ontwikkeling](../../module-guide/introduction/) - Module-ontwikkeling
+- [Event-System-Guide](/xoops-docs/4.x/implementation/event-system/) - PSR-14 gids
+- [Haken-evenementen](../hooks-events/) - Legacy-haken
+- [Evenementen-en-haken](../../modules/publisher/developer-guide/hooks-events/) - Voorbeelden van evenementen

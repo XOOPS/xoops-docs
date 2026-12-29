@@ -39,6 +39,6 @@ Efter opsætning, besøg:
 
 ## Næste trin
 
-- [Fuld installationsvejledning](./installation/) — serverkonfiguration, tilladelser, fejlfinding
-- [Modulvejledning](./module-guide/introduction/) — byg dit første modul
-- [Temaguide](./theme-guide/introduction/) — opret eller tilpas et tema
+- [Fuld installationsvejledning](../installation/) — serverkonfiguration, tilladelser, fejlfinding
+- [Modulvejledning](../module-guide/introduction/) — byg dit første modul
+- [Temaguide](../theme-guide/introduction/) — opret eller tilpas et tema

@@ -6,7 +6,7 @@ description: "Model-View-Controller-arkitekturimplementering i XOOPS-moduler"
 <span class="version-badge version-xmf">XMF Påkrævet</span> <span class="version-badge version-40x">4.0.x Native</span>
 
 :::note[Ikke sikker på om dette er det rigtige mønster?]
-Se [Valg af et dataadgangsmønster](../Choosing-Data-Access-Pattern.md) for vejledning om, hvornår du skal bruge MVC vs. enklere mønstre.
+Se [Valg af et dataadgangsmønster](../../data-access-patterns/) for vejledning om, hvornår du skal bruge MVC vs. enklere mønstre.
 :::
 
 :::forsigtig[Afklaring: XOOPS arkitektur]
@@ -16,7 +16,7 @@ Se [Valg af et dataadgangsmønster](../Choosing-Data-Access-Pattern.md) for vejl
 
 **XOOPS 4.0** vil indbygget understøtte MVC med PSR-15 middleware og korrekt routing.
 
-Se også: [Nuværende XOOPS-arkitektur](../../02-Core-Concepts/Architecture/XOOPS-Architecture.md)
+Se også: [Nuværende XOOPS-arkitektur](../../../core-concepts/architecture/)
 :::
 
 Model-View-Controller-mønsteret (MVC) er et grundlæggende arkitektonisk mønster til at adskille bekymringer i XOOPS-moduler. Dette mønster opdeler en applikation i tre indbyrdes forbundne komponenter.
@@ -105,10 +105,10 @@ class UserController
 ## Relateret dokumentation
 
 Se også:
-- [Repository-Pattern](../Patterns/Repository-Pattern.md) til avanceret dataadgang
-- [Service-Layer](../Patterns/Service-Layer.md) til abstraktion af forretningslogik
-- [Code-Organisation](../Best-Practices/Code-Organization.md) til projektstruktur
-- [Test](../Best-Practices/Testing.md) for MVC teststrategier
+- [Repository-Pattern](../repository/) til avanceret dataadgang
+- [Service-Layer](../service-layer/) til abstraktion af forretningslogik
+- [Code-Organisation](../../best-practices/code-organization/) til projektstruktur
+- [Test](../../best-practices/testing/) for MVC teststrategier
 
 ---
 

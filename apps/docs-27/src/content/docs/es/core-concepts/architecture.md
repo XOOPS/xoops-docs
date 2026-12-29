@@ -8,7 +8,7 @@ Esta página describe la **arquitectura conceptual** de XOOPS que se aplica tant
 
 **Para detalles específicos de la versión:**
 - **XOOPS 2.5.x Hoy:** Utiliza `mainfile.php`, variables globales (`$xoopsDB`, `$xoopsUser`), precargas y patrón de controlador
-- **XOOPS 4.0 Destino:** Middleware PSR-15, contenedor DI, enrutador - ver [Roadmap](../../07-XOOPS-4.0/XOOPS-4.0-Roadmap.md)
+- **XOOPS 4.0 Destino:** Middleware PSR-15, contenedor DI, enrutador - ver [Roadmap](/xoops-docs/4.x/roadmap/)
 :::
 
 Este documento proporciona una descripción general de la arquitectura del sistema XOOPS, explicando cómo los diversos componentes trabajan juntos para crear un sistema de gestión de contenidos flexible y extensible.
@@ -153,7 +153,7 @@ sequenceDiagram
 | `$xoopsConfig` | `array` | Carga de configuración | Configuración del sistema |
 
 :::note[Comparación XOOPS 4.0]
-En XOOPS 4.0, el patrón del Controlador de Página se reemplaza con un **Pipeline de Middleware PSR-15** y enrutamiento basado en router. Las variables globales se reemplazan con inyección de dependencias. Consulte [Contrato de modo híbrido](../../07-XOOPS-4.0/Specifications/Hybrid-Mode-Contract.md) para garantías de compatibilidad durante la migración.
+En XOOPS 4.0, el patrón del Controlador de Página se reemplaza con un **Pipeline de Middleware PSR-15** y enrutamiento basado en router. Las variables globales se reemplazan con inyección de dependencias. Consulte [Contrato de modo híbrido](/xoops-docs/4.x/reference/hybrid-mode/) para garantías de compatibilidad durante la migración.
 :::
 
 ### 1. Fase de Bootstrap
@@ -505,10 +505,10 @@ $content = $myts->displayTarea($rawContent, 1, 1, 1);
 
 ## Documentación relacionada
 
-- [Patrones de diseño](Design-Patterns.md) - Patrones de diseño utilizados en XOOPS
-- [Capa de base de datos](../Database/Database-Layer.md) - Detalles de abstracción de base de datos
-- [Conceptos básicos de Smarty](../Templates/Smarty-Basics.md) - Documentación del sistema de plantillas
-- [Mejores prácticas de seguridad](../Security/Security-Best-Practices.md) - Directrices de seguridad
+- [Patrones de diseño](../design-patterns/) - Patrones de diseño utilizados en XOOPS
+- [Capa de base de datos](../database/) - Detalles de abstracción de base de datos
+- [Conceptos básicos de Smarty](../templates/smarty-basics/) - Documentación del sistema de plantillas
+- [Mejores prácticas de seguridad](../security/best-practices/) - Directrices de seguridad
 
 ---
 

@@ -30,7 +30,7 @@ Biegłość w tworzeniu kopii zapasowych i _przywracaniu_ bazy danych jest ważn
 
 ## Skopiuj nowe pliki do witryny
 
-Kopiowanie nowych plików do witryny jest praktycznie identyczne z krokiem [Przygotowania](../../installation/preparations/) podczas instalacji. Powinieneś skopiować katalogi _xoops_data_ i _xoops_lib_ do miejsca, gdzie zostały przeniesione podczas instalacji. Następnie skopiuj resztę zawartości katalogu _htdocs_ dystrybucji (z kilkoma wyjątkami omówionymi w następnej sekcji) na istniejące pliki i katalogi w katalogu głównym serwera WWW.
+Kopiowanie nowych plików do witryny jest praktycznie identyczne z krokiem [Przygotowania](../../preparations/) podczas instalacji. Powinieneś skopiować katalogi _xoops_data_ i _xoops_lib_ do miejsca, gdzie zostały przeniesione podczas instalacji. Następnie skopiuj resztę zawartości katalogu _htdocs_ dystrybucji (z kilkoma wyjątkami omówionymi w następnej sekcji) na istniejące pliki i katalogi w katalogu głównym serwera WWW.
 
 W XOOPS 2.7.0, skopiowanie nowej dystrybucji na istniejącą witrynę **nie będzie nadpisywać istniejących plików konfiguracyjnych**, takich jak `mainfile.php` lub `xoops_data/data/secure.php`. To jest mile widziana zmiana w stosunku do wcześniejszych wersji, ale powinieneś nadal wykonać pełną kopię zapasową przed rozpoczęciem.
 
@@ -47,7 +47,7 @@ Przed uruchomieniem głównego przepływu `/upgrade/`, musisz uruchomić skaner 
 5. Ponownie uruchom skan aż będzie czysty
 6. Dopiero wtedy kontynuuj do głównej aktualizacji
 
-Zapoznaj się ze stroną [Sprawdzenie preflightu](preflight.md) dla pełnego instruktażu.
+Zapoznaj się ze stroną [Sprawdzenie preflightu](../preflight/) dla pełnego instruktażu.
 
 ### Rzeczy, których możesz nie chcieć kopiować
 

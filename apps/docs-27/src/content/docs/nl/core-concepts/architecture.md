@@ -7,7 +7,7 @@ Deze pagina beschrijft de **conceptuele architectuur** van XOOPS die van toepass
 
 **Voor versiespecifieke details:**
 - **XOOPS 2.5.x Vandaag:** Maakt gebruik van `mainfile.php`, globals (`$xoopsDB`, `$xoopsUser`), preloads en handlerpatroon
-- **XOOPS 4.0 Doel:** PSR-15 middleware, DI-container, router - zie [Roadmap](../../07-XOOPS-4.0/XOOPS-4.0-Roadmap.md)
+- **XOOPS 4.0 Doel:** PSR-15 middleware, DI-container, router - zie [Roadmap](/xoops-docs/4.x/roadmap/)
 :::
 
 Dit document biedt een uitgebreid overzicht van de XOOPS-systeemarchitectuur en legt uit hoe de verschillende componenten samenwerken om een flexibel en uitbreidbaar contentmanagementsysteem te creëren.
@@ -152,7 +152,7 @@ sequenceDiagram
 | `$xoopsConfig` | `array` | Configuratie laden | Systeemconfiguratie |
 
 :::opmerking[XOOPS 4.0 vergelijking]
-In XOOPS 4.0 is het Page Controller-patroon vervangen door een **PSR-15 Middleware Pipeline** en routergebaseerde dispatching. Globals worden vervangen door afhankelijkheidsinjectie. Zie [Hybridemoduscontract](../../07-XOOPS-4.0/Specifications/Hybrid-Mode-Contract.md) voor compatibiliteitsgaranties tijdens de migratie.
+In XOOPS 4.0 is het Page Controller-patroon vervangen door een **PSR-15 Middleware Pipeline** en routergebaseerde dispatching. Globals worden vervangen door afhankelijkheidsinjectie. Zie [Hybridemoduscontract](/xoops-docs/4.x/reference/hybrid-mode/) voor compatibiliteitsgaranties tijdens de migratie.
 :::
 
 ### 1. Bootstrap-fase
@@ -506,10 +506,10 @@ $content = $myts->displayTarea($rawContent, 1, 1, 1);
 
 ## Gerelateerde documentatie
 
-- [Ontwerppatronen](Design-Patterns.md) - Ontwerppatronen gebruikt in XOOPS
-- [Databaselaag](../Database/Database-Layer.md) - Details van databaseabstractie
-- [Smarty Basics](../Templates/Smarty-Basics.md) - Sjabloonsysteemdocumentatie
-- [Beste praktijken op het gebied van beveiliging](../Security/Security-Best-Practices.md) - Beveiligingsrichtlijnen
+- [Ontwerppatronen](../design-patterns/) - Ontwerppatronen gebruikt in XOOPS
+- [Databaselaag](../database/) - Details van databaseabstractie
+- [Smarty Basics](../templates/smarty-basics/) - Sjabloonsysteemdocumentatie
+- [Beste praktijken op het gebied van beveiliging](../security/best-practices/) - Beveiligingsrichtlijnen
 
 ---
 

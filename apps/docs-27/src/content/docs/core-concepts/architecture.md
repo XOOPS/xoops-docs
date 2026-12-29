@@ -8,7 +8,7 @@ This page describes the **conceptual architecture** of XOOPS that applies to bot
 
 **For version-specific details:**
 - **XOOPS 2.5.x Today:** Uses `mainfile.php`, globals (`$xoopsDB`, `$xoopsUser`), preloads, and handler pattern
-- **XOOPS 4.0 Target:** PSR-15 middleware, DI container, router - see [Roadmap](../../07-XOOPS-4.0/XOOPS-4.0-Roadmap.md)
+- **XOOPS 4.0 Target:** PSR-15 middleware, DI container, router - see [Roadmap](/xoops-docs/4.x/roadmap/)
 :::
 
 This document provides a comprehensive overview of the XOOPS system architecture, explaining how the various components work together to create a flexible and extensible content management system.
@@ -153,7 +153,7 @@ sequenceDiagram
 | `$xoopsConfig` | `array` | Config load | System configuration |
 
 :::note[XOOPS 4.0 Comparison]
-In XOOPS 4.0, the Page Controller pattern is replaced with a **PSR-15 Middleware Pipeline** and router-based dispatching. Globals are replaced with dependency injection. See [Hybrid Mode Contract](../../07-XOOPS-4.0/Specifications/Hybrid-Mode-Contract.md) for compatibility guarantees during migration.
+In XOOPS 4.0, the Page Controller pattern is replaced with a **PSR-15 Middleware Pipeline** and router-based dispatching. Globals are replaced with dependency injection. See [Hybrid Mode Contract](/xoops-docs/4.x/reference/hybrid-mode/) for compatibility guarantees during migration.
 :::
 
 ### 1. Bootstrap Phase
@@ -505,10 +505,10 @@ $content = $myts->displayTarea($rawContent, 1, 1, 1);
 
 ## Related Documentation
 
-- [Design-Patterns](Design-Patterns.md) - Design patterns used in XOOPS
-- [Database Layer](../Database/Database-Layer.md) - Database abstraction details
-- [Smarty Basics](../Templates/Smarty-Basics.md) - Template system documentation
-- [Security Best Practices](../Security/Security-Best-Practices.md) - Security guidelines
+- [Design-Patterns](../design-patterns/) - Design patterns used in XOOPS
+- [Database Layer](../database/) - Database abstraction details
+- [Smarty Basics](../templates/smarty-basics/) - Template system documentation
+- [Security Best Practices](../security/best-practices/) - Security guidelines
 
 ---
 

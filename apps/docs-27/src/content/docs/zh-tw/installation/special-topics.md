@@ -67,7 +67,7 @@ XOOPS 2.7.0 將其範本引擎從 Smarty 3 升級到 **Smarty 4**。Smarty 4 對
 - 升級具有自訂主題的現有 XOOPS 2.5.x 網站，或
 - 將自訂主題或舊版第三方模組安裝到 XOOPS 2.7.0。
 
-在將實時流量切換到升級的網站之前，執行 `/upgrade/` 目錄中隨附的預檢掃描器。它掃描 `/themes/` 和 `/modules/` 以查找 Smarty 4 不相容的問題，並且可以自動修復許多問題。有關詳細信息，請參閱[預檢檢查](../upgrading/upgrade/preflight.md)頁面。
+在將實時流量切換到升級的網站之前，執行 `/upgrade/` 目錄中隨附的預檢掃描器。它掃描 `/themes/` 和 `/modules/` 以查找 Smarty 4 不相容的問題，並且可以自動修復許多問題。有關詳細信息，請參閱[預檢檢查](../upgrade/preflight/)頁面。
 
 如果在安裝或升級後遇到範本錯誤：
 

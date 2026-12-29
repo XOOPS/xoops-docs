@@ -5,7 +5,7 @@ description: "Implementacija sloja apstrakcije pristupa podacima"
 <span class="version-badge version-25x">2.5.x ✅</span> <span class="version-badge version-40x">4.0.x ✅</span>
 
 :::note[Niste sigurni je li ovo pravi uzorak?]
-Pogledajte [Odabir uzorka pristupa podacima](../Choosing-Data-Access-Pattern.md) za stablo odlučivanja koje uspoređuje rukovatelje, spremišta, usluge i CQRS.
+Pogledajte [Odabir uzorka pristupa podacima](../../data-access-patterns/) za stablo odlučivanja koje uspoređuje rukovatelje, spremišta, usluge i CQRS.
 :::
 
 :::savjet[Radi danas i sutra]
@@ -120,10 +120,10 @@ class UserService
 ## Povezana dokumentacija
 
 Vidi također:
-- [MVC-uzorak](../Patterns/MVC-Pattern.md) za integraciju kontrolera
-- [Sloj usluge](../Patterns/Service-Layer.md) za implementaciju usluge
-- [DTO-uzorak](DTO-Pattern.md) za objekte prijenosa podataka
-- [Testiranje](../Best-Practices/Testing.md) za testiranje repozitorija
+- [MVC-uzorak](../mvc/) za integraciju kontrolera
+- [Sloj usluge](../service-layer/) za implementaciju usluge
+- [DTO-uzorak](../dto/) za objekte prijenosa podataka
+- [Testiranje](../../best-practices/testing/) za testiranje repozitorija
 
 ---
 

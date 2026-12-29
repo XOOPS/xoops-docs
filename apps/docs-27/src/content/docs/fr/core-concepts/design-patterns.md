@@ -9,8 +9,8 @@ Les modèles de conception sont des solutions réutilisables aux problèmes cour
 
 :::note[Sélection rapide de modèles]
 Vous ne savez pas quel modèle utiliser ? Consultez :
-- [Choisir un modèle d'accès aux données](../../03-Module-Development/Choosing-Data-Access-Pattern.md) — handlers vs repository vs service vs CQRS
-- [Choisir un système d'événements](../Choosing-Event-System.md) — preloads vs événements PSR-14
+- [Choisir un modèle d'accès aux données](../../module-guide/data-access-patterns/) — handlers vs repository vs service vs CQRS
+- [Choisir un système d'événements](../event-system/) — preloads vs événements PSR-14
 :::
 
 ## Vue d'ensemble
@@ -896,9 +896,9 @@ class ArticleServiceTest extends \PHPUnit\Framework\TestCase
 
 ## Documentation associée
 
-- [Architecture XOOPS](XOOPS-Architecture.md) - Architecture globale du système
-- [Couche de base de données](../Database/Database-Layer.md) - Modèles de persistance des données
-- [Bonnes pratiques de sécurité](../Security/Security-Best-Practices.md) - Implémentation sécurisée des modèles
+- [Architecture XOOPS](../architecture/) - Architecture globale du système
+- [Couche de base de données](../database/) - Modèles de persistance des données
+- [Bonnes pratiques de sécurité](../security/best-practices/) - Implémentation sécurisée des modèles
 
 ---
 

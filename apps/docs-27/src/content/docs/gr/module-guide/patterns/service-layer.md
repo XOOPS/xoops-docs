@@ -6,7 +6,7 @@ description: "Αφαίρεση επιχειρησιακής λογικής κα�
 <span class="version-badge version-25x">2.5.x ✅</span> <span class="version-badge version-40x">4.0.x ✅</span>
 
 :::note[Δεν είμαι σίγουρος αν αυτό είναι το σωστό μοτίβο;]
-Ανατρέξτε στην ενότητα [Επιλογή μοτίβου πρόσβασης δεδομένων](../Choosing-Data-Access-Pattern.md) για ένα δέντρο αποφάσεων που συγκρίνει χειριστές, αποθετήρια, υπηρεσίες και CQRS.
+Ανατρέξτε στην ενότητα [Επιλογή μοτίβου πρόσβασης δεδομένων](../../data-access-patterns/) για ένα δέντρο αποφάσεων που συγκρίνει χειριστές, αποθετήρια, υπηρεσίες και CQRS.
 :::
 
 :::tip [Δουλεύει σήμερα και αύριο]
@@ -188,10 +188,10 @@ class UserController
 ## Σχετική τεκμηρίωση
 
 Δείτε επίσης:
-- [MVC-Pattern](../Patterns/MVC-Pattern.md) για ενσωμάτωση ελεγκτή
-- [Repository-Pattern](../Patterns/Repository-Pattern.md) για πρόσβαση σε δεδομένα
-- [DTO-Pattern](DTO-Pattern.md) για αντικείμενα μεταφοράς δεδομένων
-- [Testing](../Best-Practices/Testing.md) για δοκιμή σέρβις
+- [MVC-Pattern](../mvc/) για ενσωμάτωση ελεγκτή
+- [Repository-Pattern](../repository/) για πρόσβαση σε δεδομένα
+- [DTO-Pattern](../dto/) για αντικείμενα μεταφοράς δεδομένων
+- [Testing](../../best-practices/testing/) για δοκιμή σέρβις
 
 ---
 

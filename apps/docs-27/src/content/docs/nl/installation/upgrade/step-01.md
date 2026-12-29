@@ -29,7 +29,7 @@ Vloeiend zijn in het maken van back-ups en het herstellen van uw database is een
 
 ## Kopieer nieuwe bestanden naar de site
 
-Het kopiëren van de nieuwe bestanden naar uw site is vrijwel identiek aan de stap [Voorbereidingen](../../installation/preparations/) tijdens de installatie. U moet de mappen _xoops_data_ en _xoops_lib_ kopiëren naar de locatie waar deze tijdens de installatie zijn verplaatst. Kopieer vervolgens de rest van de inhoud van de map _htdocs_ van de distributie (met een paar uitzonderingen die in de volgende sectie worden behandeld) over de bestaande bestanden en mappen in uw webroot.
+Het kopiëren van de nieuwe bestanden naar uw site is vrijwel identiek aan de stap [Voorbereidingen](../../preparations/) tijdens de installatie. U moet de mappen _xoops_data_ en _xoops_lib_ kopiëren naar de locatie waar deze tijdens de installatie zijn verplaatst. Kopieer vervolgens de rest van de inhoud van de map _htdocs_ van de distributie (met een paar uitzonderingen die in de volgende sectie worden behandeld) over de bestaande bestanden en mappen in uw webroot.
 
 In XOOPS 2.7.0 zal het kopiëren van een nieuwe distributie bovenop een bestaande site **bestaande configuratiebestanden niet overschrijven** zoals `mainfile.php` of `xoops_data/data/secure.php`. Dit is een welkome verandering ten opzichte van eerdere versies, maar u moet nog steeds een volledige back-up maken voordat u begint.
 
@@ -46,7 +46,7 @@ Voordat u de hoofdworkflow `/upgrade/` start, moet u de preflightscanner uitvoer
 5. Voer de scan opnieuw uit totdat deze schoon is
 6. Ga dan pas verder met de hoofdupgrade
 
-Zie de pagina [Preflightcontrole](preflight.md) voor een volledig overzicht.
+Zie de pagina [Preflightcontrole](../preflight/) voor een volledig overzicht.
 
 ### Dingen die u misschien niet wilt kopiëren
 

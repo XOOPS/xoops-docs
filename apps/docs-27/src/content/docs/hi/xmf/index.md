@@ -82,7 +82,7 @@ $helper = Helper::getHelper('mymodule');
 
 ### सुरक्षित अनुरोध प्रबंधन
 
-[अनुरोध वर्ग](../05-XMF-Framework/Basics/XMF-Request.md) अंतर्निहित स्वच्छता के साथ HTTP अनुरोध डेटा तक प्रकार-सुरक्षित पहुंच प्रदान करता है:
+[अनुरोध वर्ग](request/) अंतर्निहित स्वच्छता के साथ HTTP अनुरोध डेटा तक प्रकार-सुरक्षित पहुंच प्रदान करता है:
 
 ```mermaid
 flowchart LR
@@ -128,7 +128,7 @@ $email = Request::getEmail('email', '');
 
 ### मॉड्यूल हेल्पर सिस्टम
 
-[मॉड्यूल हेल्पर](../05-XMF-Framework/Basics/XMF-Module-Helper.md) मॉड्यूल-संबंधित कार्यक्षमता तक सुविधाजनक पहुंच प्रदान करता है:
+[मॉड्यूल हेल्पर](module-helper/) मॉड्यूल-संबंधित कार्यक्षमता तक सुविधाजनक पहुंच प्रदान करता है:
 
 ```php
 $helper = \Xmf\Module\Helper::getHelper('mymodule');
@@ -145,7 +145,7 @@ $handler = $helper->getHandler('items');
 
 ### अनुमति प्रबंधन
 
-[अनुमति-सहायक](../05-XMF-Framework/Recipes/Permission-Helper.md) XOOPS अनुमति प्रबंधन को सरल बनाता है:
+[अनुमति-सहायक](recipes/permission-helper/) XOOPS अनुमति प्रबंधन को सरल बनाता है:
 
 ```php
 $permHelper = new \Xmf\Module\Helper\Permission();
@@ -160,20 +160,20 @@ if ($permHelper->checkPermission('view', $itemId)) {
 
 ### मूल बातें
 
-- [XMF के साथ शुरुआत करना](../05-XMF-Framework/Basics/Getting-Started-with-XMF.md) - स्थापना और बुनियादी उपयोग
-- [XMF-अनुरोध](../05-XMF-Framework/Basics/XMF-Request.md) - अनुरोध प्रबंधन और इनपुट सत्यापन
-- [XMF-मॉड्यूल-हेल्पर](../05-XMF-Framework/Basics/XMF-Module-Helper.md) - मॉड्यूल सहायक वर्ग का उपयोग
+- [XMF के साथ शुरुआत करना](getting-started/) - स्थापना और बुनियादी उपयोग
+- [XMF-अनुरोध](request/) - अनुरोध प्रबंधन और इनपुट सत्यापन
+- [XMF-मॉड्यूल-हेल्पर](module-helper/) - मॉड्यूल सहायक वर्ग का उपयोग
 
 ### रेसिपी
 
-- [अनुमति-सहायक](../05-XMF-Framework/Recipes/Permission-Helper.md) - अनुमतियों के साथ कार्य करना
-- [मॉड्यूल-एडमिन-पेज](../05-XMF-Framework/Recipes/Module-Admin-Pages.md) - मानकीकृत एडमिन इंटरफेस बनाना
+- [अनुमति-सहायक](recipes/permission-helper/) - अनुमतियों के साथ कार्य करना
+- [मॉड्यूल-एडमिन-पेज](recipes/admin-pages/) - मानकीकृत एडमिन इंटरफेस बनाना
 
 ### संदर्भ
 
-- [JWT](../05-XMF-Framework/Reference/JWT.md) - JSON वेब टोकन कार्यान्वयन
-- [डेटाबेस](../05-XMF-Framework/Reference/Database.md) - डेटाबेस उपयोगिताएँ और स्कीमा प्रबंधन
-- [मेटाजेन](Reference/Metagen.md) - मेटाडेटा और एसईओ उपयोगिताएँ
+- [JWT](reference/jwt/) - JSON वेब टोकन कार्यान्वयन
+- [डेटाबेस](reference/database/) - डेटाबेस उपयोगिताएँ और स्कीमा प्रबंधन
+- [मेटाजेन](reference/metagen/) - मेटाडेटा और एसईओ उपयोगिताएँ
 
 ## आवश्यकताएँ
 

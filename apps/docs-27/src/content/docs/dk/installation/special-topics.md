@@ -83,7 +83,7 @@ Bekymringen gælder, når du er:
 Før du skifter direkte trafik til et opgraderet websted, skal du køre preflight-scanneren, der leveres i
 `/upgrade/` bibliotek. Den scanner `/themes/` og `/modules/` på udkig efter Smarty 4-inkompatibiliteter
 og kan automatisk reparere mange af dem. Se den
-[Preflight Check](../upgrading/upgrade/preflight.md) side for detaljer.
+[Preflight Check](../upgrade/preflight/) side for detaljer.
 
 Hvis du rammer skabelonfejl efter en installation eller opgradering:
 

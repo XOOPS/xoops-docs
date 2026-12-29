@@ -36,6 +36,6 @@ Po nastavitvi obiščite:
 
 ## Naslednji koraki
 
-- [Celoten vodnik za namestitev](./installation/) — konfiguracija strežnika, dovoljenja, odpravljanje težav
-- [Vodnik po modulih](./module-guide/introduction/) — sestavite svoj prvi modul
-- [Tematski vodnik](./theme-guide/introduction/) — ustvarite ali prilagodite temo
+- [Celoten vodnik za namestitev](../installation/) — konfiguracija strežnika, dovoljenja, odpravljanje težav
+- [Vodnik po modulih](../module-guide/introduction/) — sestavite svoj prvi modul
+- [Tematski vodnik](../theme-guide/introduction/) — ustvarite ali prilagodite temo

@@ -8,7 +8,7 @@ XOOPS 2.7.0 merupakan pembaruan signifikan dari seri 2.5.x. Sebelum memasang ata
 
 XOOPS 2.7.0 memerlukan **PHP 8.2 atau lebih baru**. PHP 7.x dan versi lebih lama tidak lagi didukung. PHP 8.4 atau lebih tinggi sangat disarankan.
 
-**Tindakan:** Konfirmasikan penawaran host Anda PHP 8.2+ sebelum Anda memulai. Lihat [Persyaratan](installation/requirements.md).
+**Tindakan:** Konfirmasikan penawaran host Anda PHP 8.2+ sebelum Anda memulai. Lihat [Persyaratan](../../installation/requirements/).
 
 ## MySQL 5.7 adalah minimum baru
 
@@ -28,7 +28,7 @@ Untuk membantu Anda mengidentifikasi dan memperbaiki masalah ini, XOOPS 2.7.0 me
 
 XOOPS 2.7.0 menggunakan **Composer** untuk mengelola dependensi PHP-nya. Ini tinggal di `xoops_lib/vendor/`. Pustaka pihak ketiga yang sebelumnya digabungkan ke dalam core atau ke dalam module — PHPMailer, HTMLPurifier, Smarty, dan lainnya — kini disediakan melalui Komposer.
 
-**Tindakan:** Sebagian besar operator situs tidak perlu melakukan apa pun — tarball rilis dikirimkan dengan `vendor/` yang sudah terisi. Jika Anda memindahkan atau meningkatkan versi situs, salin seluruh pohon `xoops_lib/`, termasuk `vendor/`. Pengembang yang mengkloning repositori git harus menjalankan `composer install` di dalam `htdocs/xoops_lib/`. Lihat [Catatan untuk Pengembang](notes-for-developers/developers.md).
+**Tindakan:** Sebagian besar operator situs tidak perlu melakukan apa pun — tarball rilis dikirimkan dengan `vendor/` yang sudah terisi. Jika Anda memindahkan atau meningkatkan versi situs, salin seluruh pohon `xoops_lib/`, termasuk `vendor/`. Pengembang yang mengkloning repositori git harus menjalankan `composer install` di dalam `htdocs/xoops_lib/`. Lihat [Catatan untuk Pengembang](../../contributing/notes-for-developers/).
 
 ## Preferensi cookie sesi baru yang diperkeras
 
@@ -57,7 +57,7 @@ theme admin **Modern** baru disertakan bersama theme Transisi yang sudah ada.
 
 module **DebugBar** baru berdasarkan Symfony VarDumper dikirimkan sebagai salah satu module opsional yang dapat diinstal. Ini berguna untuk pengembangan dan pementasan, tetapi biasanya tidak dipasang di lokasi produksi publik.
 
-Lihat [Pilih theme](installation/installation/step-12.md) dan [Instalasi module](installation/installation/step-13.md).
+Lihat [Pilih theme](../../installation/wizard/step-12/) dan [Instalasi module](../../installation/wizard/step-13/).
 
 ## Menyalin dalam rilis baru tidak lagi menimpa konfigurasiSebelumnya, menyalin distribusi XOOPS baru di atas situs yang sudah ada memerlukan kehati-hatian untuk menghindari penimpaan `mainfile.php` dan file konfigurasi lainnya. Di 2.7.0, proses penyalinan membiarkan file konfigurasi yang ada tetap utuh, sehingga membuat pemutakhiran terasa lebih aman.
 
@@ -79,5 +79,5 @@ Untuk meyakinkan, bagian XOOPS ini bekerja dengan cara yang sama di 2.7.0 sepert
 
 ## Ke mana harus pergi selanjutnya
 
-* Mulai baru? Lanjutkan ke [Persyaratan](installation/requirements.md).
+* Mulai baru? Lanjutkan ke [Persyaratan](../../installation/requirements/).
 * Meningkatkan dari 2.5.x? Mulailah dengan [Peningkatan](../../installation/upgrade/), lalu jalankan [Pemeriksaan Preflight](../../installation/upgrade/preflight/).

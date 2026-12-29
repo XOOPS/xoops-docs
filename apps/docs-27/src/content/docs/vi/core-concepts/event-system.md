@@ -4,7 +4,7 @@ title: "Hệ thống sự kiện XOOPS"
 <span class="version-badge version-25x">2.5.x: Tải trước</span> <span class="version-badge version-40x">4.0.x: PSR-14</span>
 
 :::note[Không chắc nên sử dụng hệ thống sự kiện nào?]
-Xem [Chọn hệ thống sự kiện](Choosing-Event-System.md) để biết cây quyết định với các ví dụ về mã cho cả hai phương pháp.
+Xem [Chọn hệ thống sự kiện](./) để biết cây quyết định với các ví dụ về mã cho cả hai phương pháp.
 :::
 
 :::note[Hai hệ thống sự kiện trong XOOPS]
@@ -259,7 +259,7 @@ final class ContentModerationListener
 
 ## Tài liệu liên quan
 
-- [Phát triển mô-đun](../03-Module-Development/Module-Development.md) - Phát triển mô-đun
-- [Hướng dẫn hệ thống sự kiện](../07-XOOPS-4.0/Implementation-Guides/Event-System-Guide.md) - Hướng dẫn PSR-14
-- [Hooks-Events](Hooks-Events.md) - Móc kế thừa
-- [Sự kiện và móc câu](../10-Vision2026-Module/Developer-Guide/Events-and-Hooks.md) - Ví dụ về sự kiện
+- [Phát triển mô-đun](../../module-guide/introduction/) - Phát triển mô-đun
+- [Hướng dẫn hệ thống sự kiện](/xoops-docs/4.x/implementation/event-system/) - Hướng dẫn PSR-14
+- [Hooks-Events](../hooks-events/) - Móc kế thừa
+- [Sự kiện và móc câu](../../modules/publisher/developer-guide/hooks-events/) - Ví dụ về sự kiện

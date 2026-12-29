@@ -39,6 +39,6 @@ After setup, visit:
 
 ## Next Steps
 
-- [Full Installation Guide](./installation/) — server config, permissions, troubleshooting
-- [Module Guide](./module-guide/introduction/) — build your first module
-- [Theme Guide](./theme-guide/introduction/) — create or customize a theme
+- [Full Installation Guide](../installation/) — server config, permissions, troubleshooting
+- [Module Guide](../module-guide/introduction/) — build your first module
+- [Theme Guide](../theme-guide/introduction/) — create or customize a theme

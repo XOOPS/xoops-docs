@@ -5,7 +5,7 @@ description: "יישום ארכיטקטורת Model-View-Controller במודול
 <span class="version-badge version-xmf">XMF נדרש</span> <span class="version-badge version-40x">4.0.x מקורי</span>
 
 :::הערה[לא בטוח אם זה התבנית הנכונה?]
-ראה [בחירת דפוס גישה לנתונים](../Choosing-Data-Access-Pattern.md) לקבלת הדרכה לגבי מתי להשתמש ב-MVC לעומת דפוסים פשוטים יותר.
+ראה [בחירת דפוס גישה לנתונים](../../data-access-patterns/) לקבלת הדרכה לגבי מתי להשתמש ב-MVC לעומת דפוסים פשוטים יותר.
 :::
 
 :::זהירות[הבהרה: XOOPS אדריכלות]
@@ -15,7 +15,7 @@ description: "יישום ארכיטקטורת Model-View-Controller במודול
 
 **XOOPS 4.0** יתמוך באופן טבעי ב-MVC עם PSR-15 תוכנת ביניים וניתוב מתאים.
 
-ראה גם: [אדריכלות XOOPS נוכחית](../../02-Core-Concepts/Architecture/XOOPS-Architecture.md)
+ראה גם: [אדריכלות XOOPS נוכחית](../../../core-concepts/architecture/)
 :::
 
 דפוס ה-Model-View-Controller (MVC) הוא דפוס ארכיטקטוני בסיסי להפרדת חששות במודולים XOOPS. דפוס זה מחלק יישום לשלושה רכיבים מחוברים זה לזה.
@@ -101,10 +101,10 @@ class UserController
 ## תיעוד קשור
 
 ראה גם:
-- [Repository-Pattern](../Patterns/Repository-Pattern.md) לגישה מתקדמת לנתונים
-- [שכבת שירות](../Patterns/Service-Layer.md) להפשטה של לוגיקה עסקית
-- [קוד-ארגון](../Best-Practices/Code-Organization.md) עבור מבנה הפרויקט
-- [בדיקה](../Best-Practices/Testing.md) עבור אסטרטגיות בדיקה של MVC
+- [Repository-Pattern](../repository/) לגישה מתקדמת לנתונים
+- [שכבת שירות](../service-layer/) להפשטה של לוגיקה עסקית
+- [קוד-ארגון](../../best-practices/code-organization/) עבור מבנה הפרויקט
+- [בדיקה](../../best-practices/testing/) עבור אסטרטגיות בדיקה של MVC
 
 ---
 

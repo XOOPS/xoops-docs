@@ -58,8 +58,8 @@ description: "Часто задаваемые вопросы по темам о�
 
 ## Похожие FAQ
 
-- [Installation FAQ](installation.md)
-- [Modules FAQ](modules.md)
+- [Installation FAQ](../../../installation/)
+- [Modules FAQ](../modules/)
 
 ---
 

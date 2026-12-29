@@ -199,10 +199,10 @@ class ApiController
 ## Related Documentation
 
 See also:
-- [Service-Layer](../Patterns/Service-Layer.md) for service integration
-- [Repository-Pattern](../Patterns/Repository-Pattern.md) for data access
-- [MVC-Pattern](../Patterns/MVC-Pattern.md) for controller usage
-- [Testing](../Best-Practices/Testing.md) for DTO testing
+- [Service-Layer](../service-layer/) for service integration
+- [Repository-Pattern](../repository/) for data access
+- [MVC-Pattern](../mvc/) for controller usage
+- [Testing](../../best-practices/testing/) for DTO testing
 
 ---
 

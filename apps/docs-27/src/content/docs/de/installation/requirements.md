@@ -98,8 +98,8 @@ You may need some additional tools to setup and customize your XOOPS installatio
 * Text Editor
 * Archive Software to work with XOOPS release (_.zip_ or _.tar.gz_) files.
 
-See the [Tools of the Trade](../tools/tools.md) section for some suggestions for suitable tools and web server stacks if needed.
+See the [Tools of the Trade](../../getting-started/tools/) section for some suggestions for suitable tools and web server stacks if needed.
 
 ## Special Topics
 
-Some specific system software combinations may require some additional configurations to work with XOOPS. If you are using an SELinux environment, or upgrading an older site with custom themes, please refer to [Special Topics](specialtopics.md) for more information.
+Some specific system software combinations may require some additional configurations to work with XOOPS. If you are using an SELinux environment, or upgrading an older site with custom themes, please refer to [Special Topics](../special-topics/) for more information.

@@ -6,7 +6,7 @@ description: "Implementación de la capa de abstracción de acceso a datos"
 <span class="version-badge version-25x">2.5.x ✅</span> <span class="version-badge version-40x">4.0.x ✅</span>
 
 :::note[¿No está seguro de si este es el patrón correcto?]
-Vea [Elegir un patrón de acceso a datos](../Choosing-Data-Access-Pattern.md) para un árbol de decisión que compare controladores, repositorios, servicios y CQRS.
+Vea [Elegir un patrón de acceso a datos](../../data-access-patterns/) para un árbol de decisión que compare controladores, repositorios, servicios y CQRS.
 :::
 
 :::tip[Funciona hoy y mañana]
@@ -121,10 +121,10 @@ class UserService
 ## Related Documentation
 
 See also:
-- [MVC-Pattern](../Patterns/MVC-Pattern.md) for controller integration
-- [Service-Layer](../Patterns/Service-Layer.md) for service implementation
-- [DTO-Pattern](DTO-Pattern.md) for data transfer objects
-- [Testing](../Best-Practices/Testing.md) for repository testing
+- [MVC-Pattern](../mvc/) for controller integration
+- [Service-Layer](../service-layer/) for service implementation
+- [DTO-Pattern](../dto/) for data transfer objects
+- [Testing](../../best-practices/testing/) for repository testing
 
 ---
 

@@ -871,7 +871,7 @@ if (!$itemHandler->insert($item)) {
 ## Tài nguyên
 
 - [Nhà xuất bản GitHub](https://github.com/XoopsModules25x/publisher)
-- [XOOPS API](../../04-API-Reference/API-Reference.md)
+- [XOOPS API](../../../../api-reference/)
 - [Tài liệu PHP](https://www.php.net/docs.php)
 
 ---

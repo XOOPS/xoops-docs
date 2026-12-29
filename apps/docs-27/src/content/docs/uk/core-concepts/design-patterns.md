@@ -8,8 +8,8 @@ description: "Вичерпний посібник із шаблонів прое
 
 :::note[Швидкий вибір шаблону]
 Не знаєте, який шаблон використовувати? Дивіться:
-- [Вибір шаблону доступу до даних](../../03-Module-Development/Choosing-Data-Access-Pattern.md) — обробники vs репозиторій vs служба vs CQRS
-- [Вибір системи подій](../Choosing-Event-System.md) — попередні завантаження та події PSR-14
+- [Вибір шаблону доступу до даних](../../module-guide/data-access-patterns/) — обробники vs репозиторій vs служба vs CQRS
+- [Вибір системи подій](../event-system/) — попередні завантаження та події PSR-14
 :::
 
 ## Огляд
@@ -865,9 +865,9 @@ class ArticleServiceTest extends \PHPUnit\Framework\TestCase
 ```
 ## Пов'язана документація
 
-- [XOOPS-Architecture](XOOPS-Architecture.md) - Загальна архітектура системи
-- [Рівень бази даних](../Database/Database-Layer.md) - Шаблони збереження даних
-- [Найкращі методи безпеки](../Security/Security-Best-Practices.md) - Впровадження безпечного шаблону
+- [XOOPS-Architecture](../architecture/) - Загальна архітектура системи
+- [Рівень бази даних](../database/) - Шаблони збереження даних
+- [Найкращі методи безпеки](../security/best-practices/) - Впровадження безпечного шаблону
 
 ---
 

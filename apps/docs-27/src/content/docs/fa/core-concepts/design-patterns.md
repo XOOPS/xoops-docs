@@ -8,8 +8,8 @@ description: "راهنمای جامع طراحی الگوهای مورد است�
 
 :::note[انتخاب سریع الگو]
 مطمئن نیستید از کدام الگو استفاده کنید؟ ببینید:
-- [انتخاب الگوی دسترسی به داده](../../03-Module-Development/Choosing-Data-Access-Pattern.md) - کنترل کننده ها در مقابل مخزن در مقابل سرویس در مقابل CQRS
-- [انتخاب یک سیستم رویداد](../Choosing-Event-System.md) - بارگیری در مقابل رویدادهای PSR-14
+- [انتخاب الگوی دسترسی به داده](../../module-guide/data-access-patterns/) - کنترل کننده ها در مقابل مخزن در مقابل سرویس در مقابل CQRS
+- [انتخاب یک سیستم رویداد](../event-system/) - بارگیری در مقابل رویدادهای PSR-14
 :::
 
 ## بررسی اجمالی
@@ -893,9 +893,9 @@ class ArticleServiceTest extends \PHPUnit\Framework\TestCase
 
 ## مستندات مرتبط
 
-- [XOOPS-Architecture](XOOPS-Architecture.md) - معماری کلی سیستم
-- [لایه پایگاه داده](../Database/Database-Layer.md) - الگوهای پایداری داده
-- [بهترین شیوه های امنیتی](../Security/Security-Best-Practices.md) - اجرای الگوی امن
+- [XOOPS-Architecture](../architecture/) - معماری کلی سیستم
+- [لایه پایگاه داده](../database/) - الگوهای پایداری داده
+- [بهترین شیوه های امنیتی](../security/best-practices/) - اجرای الگوی امن
 
 ---
 

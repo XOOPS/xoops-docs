@@ -5,7 +5,7 @@ description: "Üzleti logikai absztrakció és függőségi injekció"
 <span class="version-badge version-25x">2.5.x ✅</span> <span class="version-badge version-40x">4.0.x ✅</span>
 
 :::megjegyzés[Nem biztos benne, hogy ez a megfelelő minta?]
-Tekintse meg az [Adat-hozzáférési minta kiválasztása](../Choosing-Data-Access-Pattern.md) című részt a kezelők, adattárak, szolgáltatások és CQRS összehasonlító döntési fáért.
+Tekintse meg az [Adat-hozzáférési minta kiválasztása](../../data-access-patterns/) című részt a kezelők, adattárak, szolgáltatások és CQRS összehasonlító döntési fáért.
 :::
 
 :::tipp [Ma és holnap működik]
@@ -187,10 +187,10 @@ class UserController
 ## Kapcsolódó dokumentáció
 
 Lásd még:
-- [MVC-Pattern](../Patterns/MVC-Pattern.md) a vezérlő integrációjához
-- [Repository-Pattern](../Patterns/Repository-Pattern.md) az adathozzáféréshez
-- [DTO-Pattern](DTO-Pattern.md) adatátviteli objektumokhoz
-- [Tesztelés](../Best-Practices/Testing.md) a szolgáltatás teszteléséhez
+- [MVC-Pattern](../mvc/) a vezérlő integrációjához
+- [Repository-Pattern](../repository/) az adathozzáféréshez
+- [DTO-Pattern](../dto/) adatátviteli objektumokhoz
+- [Tesztelés](../../best-practices/testing/) a szolgáltatás teszteléséhez
 
 ---
 

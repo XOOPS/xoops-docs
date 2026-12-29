@@ -3,7 +3,7 @@ title: "Premikanje spletnega mesta"
 ---
 Zelo uporabna tehnika je lahko prototip novega XOOPS mesta v lokalnem sistemu ali razvojnem strežniku. Prav tako je lahko zelo preudarno, da nadgradnjo XOOPS najprej preizkusite na kopiji svojega proizvodnega mesta, če gre kaj narobe. Da bi to dosegli, morate imeti možnost premikanja svojega mesta XOOPS z enega mesta na drugega. Tukaj je tisto, kar morate vedeti, da uspešno premaknete svoje spletno mesto XOOPS.
 
-Prvi korak je vzpostavitev vašega novega okolja spletnega mesta. Ista postavka, ki je zajeta v poglavju [Predhodne priprave](../installation/preparations/), velja tudi tukaj.
+Prvi korak je vzpostavitev vašega novega okolja spletnega mesta. Ista postavka, ki je zajeta v poglavju [Predhodne priprave](../preparations/), velja tudi tukaj.
 
 Pri pregledu so ti koraki:
 
@@ -33,7 +33,7 @@ Da bodo stvari bolj gladke, morate iz svoje kopije odstraniti predpomnilnik in d
 
 XOOPS 2.7.0 upravlja svoje odvisnosti PHP prek Composerja, znotraj `xoops_lib/`. Imenik `xoops_lib/vendor/` vsebuje knjižnice tretjih oseb, ki jih XOOPS potrebuje med izvajanjem (Smarty 4, PHPMailer, HTMLPurifier itd.). Ko premikate spletno mesto, morate kopirati celotno drevo `xoops_lib/` – vključno z `vendor/` – na novega gostitelja. Ne poskušajte znova generirati `vendor/` na ciljnem gostitelju, razen če ste razvijalec, ki je prilagodil `composer.json` in ima Composer na voljo na cilju.## Nastavite novo okolje
 
-Ista postavka, ki je zajeta v poglavju [Predhodne priprave](../installation/preparations/), velja tudi tukaj. Predvidevamo, da imate gostovanje, ki ga potrebujete za spletno mesto, ki ga premikate.
+Ista postavka, ki je zajeta v poglavju [Predhodne priprave](../preparations/), velja tudi tukaj. Predvidevamo, da imate gostovanje, ki ga potrebujete za spletno mesto, ki ga premikate.
 
 ### Ključne informacije (glavna datoteka.php and secure.php)
 
@@ -97,7 +97,7 @@ Spreminjanja teh vrst povezav ni mogoče preprosto avtomatizirati, saj so poveza
 
 ### Kopirajte datoteke na novo mesto
 
-Kopirajte zdaj spremenjene datoteke na novo spletno mesto. Tehnike so enake, kot so bile uporabljene med [Namestitvijo](../installation/installation/), tj. z uporabo FTP.## Kopirajte obstoječo bazo podatkov mesta
+Kopirajte zdaj spremenjene datoteke na novo spletno mesto. Tehnike so enake, kot so bile uporabljene med [Namestitvijo](../wizard/), tj. z uporabo FTP.## Kopirajte obstoječo bazo podatkov mesta
 
 ### Varnostno kopirajte bazo podatkov iz starega strežnika
 
@@ -113,11 +113,11 @@ Za prenos varnostne kopije baze podatkov uporabite gumb _Go_.
 
 ### Obnovite bazo podatkov na nov strežnik
 
-Na vašem novem gostitelju z vašo novo bazo podatkov obnovite bazo podatkov z [orodji](../tools/tools.md), kot je zavihek _Import_ v _phpMyAdmin_ (ali _bigdump_, če je potrebno.)
+Na vašem novem gostitelju z vašo novo bazo podatkov obnovite bazo podatkov z [orodji](../../getting-started/tools/), kot je zavihek _Import_ v _phpMyAdmin_ (ali _bigdump_, če je potrebno.)
 
 ### Posodobite URL-je in poti v zbirki podatkov
 
-Posodobite vse http povezave do virov na vašem spletnem mestu v vaši bazi podatkov. To je lahko velik napor in obstaja [orodje](../tools/tools.md), ki to olajša.Interconnect/it ima izdelek z imenom Search-Replace-DB, ki lahko pomaga pri tem. Prihaja z vgrajeno zavestjo o okoljih Wordpress in Drupal. Kot je, je to orodje lahko zelo koristno, vendar je še boljše, če se zaveda vašega XOOPS. Različico, ki pozna XOOPS, najdete na [https://github.com/geekwright/srdb](https://github.com/geekwright/srdb)
+Posodobite vse http povezave do virov na vašem spletnem mestu v vaši bazi podatkov. To je lahko velik napor in obstaja [orodje](../../getting-started/tools/), ki to olajša.Interconnect/it ima izdelek z imenom Search-Replace-DB, ki lahko pomaga pri tem. Prihaja z vgrajeno zavestjo o okoljih Wordpress in Drupal. Kot je, je to orodje lahko zelo koristno, vendar je še boljše, če se zaveda vašega XOOPS. Različico, ki pozna XOOPS, najdete na [https://github.com/geekwright/srdb](https://github.com/geekwright/srdb)
 
 Sledite navodilom v datoteki README.md za prenos in začasno namestitev tega pripomočka na vaše spletno mesto. Prej smo spremenili definicijo XOOPS_URL. Ko zaženete to orodje, želite prvotno definicijo XOOPS_URL zamenjati z novo definicijo, tj. zamenjati [http://localhost/XOOPS](http://localhost/XOOPS) z [https://example.com](https://example.com)
 

@@ -9,7 +9,7 @@ Druga je razlika u tome što direktoriji _xoops_data_ i _xoops_lib_ obično mogu
 
 Većina programera radi na _localhost_ sustavu, koji ima izvorni kod, hrpu web poslužitelja i sve alate potrebne za rad s kodom i bazom podataka.
 
-Više informacija možete pronaći u poglavlju [Alati zanata](../tools/tools.md).
+Više informacija možete pronaći u poglavlju [Alati zanata](../../getting-started/tools/).
 
 ## Git i virtualni hostovi
 

@@ -6,7 +6,7 @@ description: "Abstraksi logika bisnis dan injeksi ketergantungan"
 <span class="version-badge version-25x">2.5.x ✅</span> <span class="version-badge version-40x">4.0.x ✅</span>
 
 :::note[Tidak yakin apakah ini pola yang benar?]
-Lihat [Memilih Pola Akses Data](../Choosing-Data-Access-Pattern.md) untuk pohon keputusan yang membandingkan handler, repositori, layanan, dan CQRS.
+Lihat [Memilih Pola Akses Data](../../data-access-patterns/) untuk pohon keputusan yang membandingkan handler, repositori, layanan, dan CQRS.
 :::
 
 :::tip[Bekerja Hari Ini & Besok]
@@ -188,10 +188,10 @@ class UserController
 ## Dokumentasi Terkait
 
 Lihat juga:
-- [MVC-Pattern](../Patterns/MVC-Pattern.md) untuk integrasi pengontrol
-- [Pola-Repositori](../Patterns/Repository-Pattern.md) untuk akses data
-- [DTO-Pattern](DTO-Pattern.md) untuk objek transfer data
-- [Pengujian](../Best-Practices/Testing.md) untuk pengujian layanan
+- [MVC-Pattern](../mvc/) untuk integrasi pengontrol
+- [Pola-Repositori](../repository/) untuk akses data
+- [DTO-Pattern](../dto/) untuk objek transfer data
+- [Pengujian](../../best-practices/testing/) untuk pengujian layanan
 
 ---
 

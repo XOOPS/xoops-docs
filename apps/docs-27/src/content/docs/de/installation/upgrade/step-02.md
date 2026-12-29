@@ -2,7 +2,7 @@
 title: "Upgrade ausführen"
 ---
 
-Bevor Sie das Hauptupgrade ausführen, stellen Sie sicher, dass Sie den [Preflight-Check](preflight.md) abgeschlossen haben. Die Upgrade-Benutzeroberfläche erfordert, dass Preflight mindestens einmal ausgeführt wird, und leitet Sie dorthin weiter, wenn Sie dies nicht getan haben.
+Bevor Sie das Hauptupgrade ausführen, stellen Sie sicher, dass Sie den [Preflight-Check](../preflight/) abgeschlossen haben. Die Upgrade-Benutzeroberfläche erfordert, dass Preflight mindestens einmal ausgeführt wird, und leitet Sie dorthin weiter, wenn Sie dies nicht getan haben.
 
 Starten Sie das Upgrade, indem Sie Ihren Browser auf das _upgrade_-Verzeichnis Ihrer Website zeigen:
 

@@ -843,7 +843,7 @@ block_latest.tpl   → publisher_block_latest.tpl Rename, check
 
 - [Dokumentasi Pintar](https://www.Smarty.net/documentation)
 - [GitHub Penerbit](https://github.com/XoopsModules25x/publisher)
-- [XOOPS Panduan Templat](../../02-Core-Concepts/Templates/Smarty-Basics.md)
+- [XOOPS Panduan Templat](../../../../core-concepts/templates/smarty-basics/)
 
 ---
 

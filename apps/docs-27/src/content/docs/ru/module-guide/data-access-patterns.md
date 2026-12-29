@@ -234,10 +234,10 @@ flowchart LR
 
 ## Связанная документация
 
-- [Руководство по паттерну Repository](Patterns/Repository-Pattern.md)
-- [Руководство по паттерну Service Layer](Patterns/Service-Layer-Pattern.md)
-- [Руководство по паттерну CQRS](../07-XOOPS-4.0/Implementation-Guides/CQRS-Pattern-Guide.md) *(продвинуто)*
-- [Контракт гибридного режима](../07-XOOPS-4.0/Specifications/Hybrid-Mode-Contract.md)
+- [Руководство по паттерну Repository](../patterns/repository/)
+- [Руководство по паттерну Service Layer](../patterns/service-layer/)
+- [Руководство по паттерну CQRS](/xoops-docs/4.x/implementation/cqrs/) *(продвинуто)*
+- [Контракт гибридного режима](/xoops-docs/4.x/reference/hybrid-mode/)
 
 ---
 

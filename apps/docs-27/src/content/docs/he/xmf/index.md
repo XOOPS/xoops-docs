@@ -83,7 +83,7 @@ $helper = Helper::getHelper('mymodule');
 
 ### טיפול בטוח בבקשות
 
-[מחלקת הבקשה](../05-XMF-Framework/Basics/XMF-Request.md) מספקת גישה בטוחה לפי סוג לנתוני בקשות HTTP עם חיטוי מובנה:
+[מחלקת הבקשה](request/) מספקת גישה בטוחה לפי סוג לנתוני בקשות HTTP עם חיטוי מובנה:
 
 ```mermaid
 flowchart LR
@@ -129,7 +129,7 @@ $email = Request::getEmail('email', '');
 
 ### מערכת עוזר מודול
 
-[מסייע המודול](../05-XMF-Framework/Basics/XMF-Module-Helper.md) מספק גישה נוחה לפונקציונליות הקשורה למודול:
+[מסייע המודול](module-helper/) מספק גישה נוחה לפונקציונליות הקשורה למודול:
 
 ```php
 $helper = \Xmf\Module\Helper::getHelper('mymodule');
@@ -146,7 +146,7 @@ $handler = $helper->getHandler('items');
 
 ### ניהול הרשאות
 
-ה-[Permission-Helper](../05-XMF-Framework/Recipes/Permission-Helper.md) מפשט את הטיפול בהרשאות XOOPS:
+ה-[Permission-Helper](recipes/permission-helper/) מפשט את הטיפול בהרשאות XOOPS:
 
 ```php
 $permHelper = new \Xmf\Module\Helper\Permission();
@@ -161,20 +161,20 @@ if ($permHelper->checkPermission('view', $itemId)) {
 
 ### יסודות
 
-- [תחילת העבודה-עם-XMF](../05-XMF-Framework/Basics/Getting-Started-with-XMF.md) - התקנה ושימוש בסיסי
-- [XMF-Request](../05-XMF-Framework/Basics/XMF-Request.md) - טיפול בבקשות ואימות קלט
-- [XMF-Module-Helper](../05-XMF-Framework/Basics/XMF-Module-Helper.md) - שימוש בכיתה עוזר מודול
+- [תחילת העבודה-עם-XMF](getting-started/) - התקנה ושימוש בסיסי
+- [XMF-Request](request/) - טיפול בבקשות ואימות קלט
+- [XMF-Module-Helper](module-helper/) - שימוש בכיתה עוזר מודול
 
 ### מתכונים
 
-- [Permission-Helper](../05-XMF-Framework/Recipes/Permission-Helper.md) - עבודה עם הרשאות
-- [Module-Admin-Pages](../05-XMF-Framework/Recipes/Module-Admin-Pages.md) - יצירת ממשקי ניהול סטנדרטיים
+- [Permission-Helper](recipes/permission-helper/) - עבודה עם הרשאות
+- [Module-Admin-Pages](recipes/admin-pages/) - יצירת ממשקי ניהול סטנדרטיים
 
 ### הפניה
 
-- [JWT](../05-XMF-Framework/Reference/JWT.md) - JSON יישום אסימון אינטרנט
-- [מסד נתונים](../05-XMF-Framework/Reference/Database.md) - כלי עזר למסד נתונים וניהול סכימה
-- [Metagen](Reference/Metagen.md) - מטא נתונים ו-SEO כלי עזר
+- [JWT](reference/jwt/) - JSON יישום אסימון אינטרנט
+- [מסד נתונים](reference/database/) - כלי עזר למסד נתונים וניהול סכימה
+- [Metagen](reference/metagen/) - מטא נתונים ו-SEO כלי עזר
 
 ## דרישות
 

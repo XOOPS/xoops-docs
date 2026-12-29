@@ -1,7 +1,7 @@
 ---
 title: "Futó frissítés"
 ---
-A fő frissítő futtatása előtt győződjön meg arról, hogy elvégezte a [Futtatás előtti ellenőrzést](preflight.md). A frissítési felhasználói felület megköveteli, hogy az elővizsgálatot legalább egyszer lefusson, és ha még nem tette meg, akkor oda irányítja.
+A fő frissítő futtatása előtt győződjön meg arról, hogy elvégezte a [Futtatás előtti ellenőrzést](../preflight/). A frissítési felhasználói felület megköveteli, hogy az elővizsgálatot legalább egyszer lefusson, és ha még nem tette meg, akkor oda irányítja.
 
 Indítsa el a frissítést úgy, hogy böngészőjét webhelye _upgrade_ könyvtárára irányítja:
 

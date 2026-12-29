@@ -8,7 +8,7 @@ description: "XOOPS 系統架構的綜合概述，包括核心元件、請求生
 
 **版本特定詳細資訊：**
 - **XOOPS 2.5.x 當前：** 使用 `mainfile.php`、全域變數 (`$xoopsDB`、`$xoopsUser`)、預加載和處理程序模式
-- **XOOPS 4.0 目標：** PSR-15 中間件、DI 容器、路由器 - 請查看 [路線圖](../../07-XOOPS-4.0/XOOPS-4.0-Roadmap.md)
+- **XOOPS 4.0 目標：** PSR-15 中間件、DI 容器、路由器 - 請查看 [路線圖](/xoops-docs/4.x/roadmap/)
 :::
 
 本文檔提供了 XOOPS 系統架構的綜合概述，說明各種元件如何協同工作以建立靈活且可擴展的內容管理系統。
@@ -153,7 +153,7 @@ sequenceDiagram
 | `$xoopsConfig` | `array` | 設定載入 | 系統設定 |
 
 :::note[XOOPS 4.0 比較]
-在 XOOPS 4.0 中，頁面控制器模式被替換為 **PSR-15 中間件管道**和基於路由器的分派。全域變數被替換為依賴注入。請查看 [混合模式契約](../../07-XOOPS-4.0/Specifications/Hybrid-Mode-Contract.md) 以了解遷移過程中的相容性保證。
+在 XOOPS 4.0 中，頁面控制器模式被替換為 **PSR-15 中間件管道**和基於路由器的分派。全域變數被替換為依賴注入。請查看 [混合模式契約](/xoops-docs/4.x/reference/hybrid-mode/) 以了解遷移過程中的相容性保證。
 :::
 
 ### 1. 啟動階段
@@ -505,10 +505,10 @@ $content = $myts->displayTarea($rawContent, 1, 1, 1);
 
 ## 相關文檔
 
-- [設計模式](Design-Patterns.md) - XOOPS 中使用的設計模式
-- [資料庫層](../Database/Database-Layer.md) - 資料庫抽象詳細資訊
-- [Smarty 基礎](../Templates/Smarty-Basics.md) - 模板系統文檔
-- [安全最佳實踐](../Security/Security-Best-Practices.md) - 安全指南
+- [設計模式](../design-patterns/) - XOOPS 中使用的設計模式
+- [資料庫層](../database/) - 資料庫抽象詳細資訊
+- [Smarty 基礎](../templates/smarty-basics/) - 模板系統文檔
+- [安全最佳實踐](../security/best-practices/) - 安全指南
 
 ---
 

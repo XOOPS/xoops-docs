@@ -8,8 +8,8 @@ Načrtovalni vzorci so rešitve za pogoste težave pri načrtovanju programske o
 
 :::opomba[Hitra izbira vzorca]
 Niste prepričani, kateri vzorec uporabiti? Glej:
-- [Izbira vzorca dostopa do podatkov](../../03-Module-Development/Choosing-Data-Access-Pattern.md) — upravljavci vs. repozitorij vs. storitev vs. CQRS
-- [Izbira sistema dogodkov](../Choosing-Event-System.md) — prednalaganja v primerjavi z dogodki PSR-14
+- [Izbira vzorca dostopa do podatkov](../../module-guide/data-access-patterns/) — upravljavci vs. repozitorij vs. storitev vs. CQRS
+- [Izbira sistema dogodkov](../event-system/) — prednalaganja v primerjavi z dogodki PSR-14
 :::
 
 ## Pregled
@@ -863,9 +863,9 @@ class ArticleServiceTest extends \PHPUnit\Framework\TestCase
 ```
 ## Povezana dokumentacija
 
-- [XOOPS-Arhitektura](XOOPS-Architecture.md) - Celotna sistemska arhitektura
-- [Sloj baze podatkov](../Database/Database-Layer.md) - Vzorci obstojnosti podatkov
-- [Najboljše varnostne prakse](../Security/Security-Best-Practices.md) - Implementacija varnega vzorca
+- [XOOPS-Arhitektura](../architecture/) - Celotna sistemska arhitektura
+- [Sloj baze podatkov](../database/) - Vzorci obstojnosti podatkov
+- [Najboljše varnostne prakse](../security/best-practices/) - Implementacija varnega vzorca
 
 ---
 

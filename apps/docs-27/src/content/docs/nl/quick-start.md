@@ -38,6 +38,6 @@ Ga na het instellen naar:
 
 ## Volgende stappen
 
-- [Volledige installatiehandleiding](./installation/) — serverconfiguratie, machtigingen, probleemoplossing
-- [Modulegids](./module-guide/introduction/) — bouw uw eerste module
-- [Themagids](./theme-guide/introduction/) — maak een thema of pas het aan
+- [Volledige installatiehandleiding](../installation/) — serverconfiguratie, machtigingen, probleemoplossing
+- [Modulegids](../module-guide/introduction/) — bouw uw eerste module
+- [Themagids](../theme-guide/introduction/) — maak een thema of pas het aan

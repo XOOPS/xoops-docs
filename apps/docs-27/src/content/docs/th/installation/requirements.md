@@ -95,8 +95,8 @@ XOOPS จะต้องสร้าง แก้ไข และสืบค้
 * โปรแกรมแก้ไขข้อความ
 * ซอฟต์แวร์เก็บถาวรเพื่อทำงานกับไฟล์ XOOPS release (_.zip_ หรือ _.tar.gz_)
 
-ดูส่วน [เครื่องมือทางการค้า](../tools/tools.md) เพื่อดูคำแนะนำเกี่ยวกับเครื่องมือที่เหมาะสมและสแต็กของเว็บเซิร์ฟเวอร์ หากจำเป็น
+ดูส่วน [เครื่องมือทางการค้า](../../getting-started/tools/) เพื่อดูคำแนะนำเกี่ยวกับเครื่องมือที่เหมาะสมและสแต็กของเว็บเซิร์ฟเวอร์ หากจำเป็น
 
 ## หัวข้อพิเศษ
 
-Some specific system software combinations may require some additional configurations to work with XOOPS. หากคุณใช้สภาพแวดล้อม SELinux หรืออัปเกรดไซต์เก่าด้วยธีมที่กำหนดเอง โปรดดูข้อมูลเพิ่มเติมที่ [หัวข้อพิเศษ](specialtopics.md)
+Some specific system software combinations may require some additional configurations to work with XOOPS. หากคุณใช้สภาพแวดล้อม SELinux หรืออัปเกรดไซต์เก่าด้วยธีมที่กำหนดเอง โปรดดูข้อมูลเพิ่มเติมที่ [หัวข้อพิเศษ](../special-topics/)

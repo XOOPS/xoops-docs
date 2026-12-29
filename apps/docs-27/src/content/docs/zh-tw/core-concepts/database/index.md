@@ -10,7 +10,7 @@ description: "XOOPS 資料庫抽象、XoopsObject、處理程序和 Criteria 系
 > 理解 XOOPS 資料庫抽象、物件持久化和查詢建構。
 
 :::tip[為未來做準備]
-處理程序/Criteria 模式在兩個版本中都有效。要為 XOOPS 4.0 做準備，考慮在 [Repository 類別](../../03-Module-Development/Patterns/Repository-Pattern.md) 中包裝處理程序以獲得更好的可測試性。請參閱 [選擇資料存取模式](../../03-Module-Development/Choosing-Data-Access-Pattern.md)。
+處理程序/Criteria 模式在兩個版本中都有效。要為 XOOPS 4.0 做準備，考慮在 [Repository 類別](../../module-guide/patterns/repository/) 中包裝處理程序以獲得更好的可測試性。請參閱 [選擇資料存取模式](../../module-guide/data-access-patterns/)。
 :::
 
 ---
@@ -564,10 +564,10 @@ CREATE TABLE `{PREFIX}_mymodule_articles` (
 
 ## 🔗 相關文檔
 
-- [Criteria 系統深度探討](../../04-API-Reference/Kernel/Criteria.md)
-- [設計模式 - 工廠](../Architecture/Design-Patterns.md)
-- [SQL 注入預防](../Security/SQL-Injection-Prevention.md)
-- [XoopsDatabase API 參考](../../04-API-Reference/Database/XoopsDatabase.md)
+- [Criteria 系統深度探討](../../api-reference/kernel/criteria/)
+- [設計模式 - 工廠](../design-patterns/)
+- [SQL 注入預防](../security/sql-injection/)
+- [XoopsDatabase API 參考](../../api-reference/database/xoops-database/)
 
 ---
 

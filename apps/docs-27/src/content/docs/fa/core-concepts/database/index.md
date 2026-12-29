@@ -9,7 +9,7 @@ description: "راهنمای جامع انتزاع پایگاه داده XOOPS،
 > درک انتزاع پایگاه داده XOOPS، ماندگاری شی و ساخت پرس و جو.
 
 :::tip [دسترسی به داده های خود را اثبات کنید]
-الگوی handler/Criteria در هر دو نسخه کار می کند. برای آماده شدن برای XOOPS 4.0، دسته‌های بسته بندی را در [کلاس‌های مخزن](../../03-Module-Development/Patterns/Repository-Pattern.md) برای آزمایش‌پذیری بهتر در نظر بگیرید. [انتخاب الگوی دسترسی به داده](../../03-Module-Development/Choosing-Data-Access-Pattern.md) را ببینید.
+الگوی handler/Criteria در هر دو نسخه کار می کند. برای آماده شدن برای XOOPS 4.0، دسته‌های بسته بندی را در [کلاس‌های مخزن](../../module-guide/patterns/repository/) برای آزمایش‌پذیری بهتر در نظر بگیرید. [انتخاب الگوی دسترسی به داده](../../module-guide/data-access-patterns/) را ببینید.
 :::
 
 ---
@@ -563,10 +563,10 @@ CREATE TABLE `{PREFIX}_mymodule_articles` (
 
 ## 🔗 مستندات مرتبط
 
-- [شیرج عمیق سیستم معیار](../../04-API-Reference/Kernel/Criteria.md)
-- [الگوهای طراحی - کارخانه](../Architecture/Design-Patterns.md)
-- [پیشگیری از تزریق SQL](../Security/SQL-Injection-Prevention.md)
-- [XoopsDatabase مرجع API](../../04-API-Reference/Database/XoopsDatabase.md)
+- [شیرج عمیق سیستم معیار](../../api-reference/kernel/criteria/)
+- [الگوهای طراحی - کارخانه](../design-patterns/)
+- [پیشگیری از تزریق SQL](../security/sql-injection/)
+- [XoopsDatabase مرجع API](../../api-reference/database/xoops-database/)
 
 ---
 

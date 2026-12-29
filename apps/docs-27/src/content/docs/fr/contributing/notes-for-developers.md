@@ -10,7 +10,7 @@ Une autre différence est que les répertoires _xoops_data_ et _xoops_lib_ peuve
 
 La plupart des développeurs travaillent sur un système _localhost_, qui contient le code source, une pile de serveur web et tous les outils nécessaires pour travailler avec le code et la base de données.
 
-Vous pouvez trouver plus d'informations dans le chapitre [Outils du Métier](../tools/tools.md).
+Vous pouvez trouver plus d'informations dans le chapitre [Outils du Métier](../../getting-started/tools/).
 
 ## Git et Hôtes Virtuels
 

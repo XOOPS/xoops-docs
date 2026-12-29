@@ -67,9 +67,9 @@ define('XOOPS_DEBUG_MODE', 0);  // Отключить
 
 ## Похожие руководства
 
-- [Ray отладчик](ray.md)
-- [Smarty отладка](smarty.md)
-- [Белый экран](../white-screen.md)
+- [Ray отладчик](../ray/)
+- [Smarty отладка](../smarty/)
+- [Белый экран](../../white-screen/)
 
 ---
 

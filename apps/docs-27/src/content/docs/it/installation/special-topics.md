@@ -67,7 +67,7 @@ Il problema si applica quando tu sei:
 - aggiornamento di un sito XOOPS 2.5.x esistente che ha temi personalizzati, o
 - installazione di temi personalizzati o moduli di terze parti più vecchi in XOOPS 2.7.0.
 
-Prima di commutare il traffico dal vivo su un sito aggiornato, esegui lo scanner di preflight spedito nella directory `/upgrade/`. Scansiona `/themes/` e `/modules/` cercando incompatibilità di Smarty 4 e può riparare automaticamente molte di esse. Vedi la pagina [Controllo di preflight](../upgrading/upgrade/preflight.md) per i dettagli.
+Prima di commutare il traffico dal vivo su un sito aggiornato, esegui lo scanner di preflight spedito nella directory `/upgrade/`. Scansiona `/themes/` e `/modules/` cercando incompatibilità di Smarty 4 e può riparare automaticamente molte di esse. Vedi la pagina [Controllo di preflight](../upgrade/preflight/) per i dettagli.
 
 Se riscontri errori di modello dopo un'installazione o un aggiornamento:
 

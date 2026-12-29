@@ -5,7 +5,7 @@ title: "XOOPS 이벤트 시스템"
 <span class="version-badge version-25x">2.5.x: 사전 로드</span> <span class="version-badge version-40x">4.0.x: PSR-14</span>
 
 :::note[어떤 이벤트 시스템을 사용해야 할지 모르시나요?]
-두 접근 방식에 대한 코드 예제가 포함된 의사결정 트리는 [이벤트 시스템 선택](Choosing-Event-System.md)을 참조하세요.
+두 접근 방식에 대한 코드 예제가 포함된 의사결정 트리는 [이벤트 시스템 선택](./)을 참조하세요.
 :::
 
 :::note[XOOPS의 두 가지 이벤트 시스템]
@@ -260,7 +260,7 @@ final class ContentModerationListener
 
 ## 관련 문서
 
-- [모듈 개발](../03-Module-Development/Module-Development.md) - 모듈 개발
-- [이벤트-시스템-가이드](../07-XOOPS-4.0/Implementation-Guides/Event-System-Guide.md) - PSR-14 가이드
-- [후크-이벤트](Hooks-Events.md) - 레거시 후크
-- [이벤트 및 후크](../10-Vision2026-Module/Developer-Guide/Events-and-Hooks.md) - 이벤트 예
+- [모듈 개발](../../module-guide/introduction/) - 모듈 개발
+- [이벤트-시스템-가이드](/xoops-docs/4.x/implementation/event-system/) - PSR-14 가이드
+- [후크-이벤트](../hooks-events/) - 레거시 후크
+- [이벤트 및 후크](../../modules/publisher/developer-guide/hooks-events/) - 이벤트 예

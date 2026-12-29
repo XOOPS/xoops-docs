@@ -6,7 +6,7 @@ description: "データアクセス抽象化レイヤー実装"
 <span class="version-badge version-25x">2.5.x ✅</span> <span class="version-badge version-40x">4.0.x ✅</span>
 
 :::note[正しいパターンか不確かですか?]
-[データアクセスパターンの選択](../Choosing-Data-Access-Pattern.md) でハンドラー、リポジトリ、サービス、CQRSを比較した判定木を参照してください。
+[データアクセスパターンの選択](../../data-access-patterns/) でハンドラー、リポジトリ、サービス、CQRSを比較した判定木を参照してください。
 :::
 
 :::tip[今日そして明日も機能]
@@ -121,10 +121,10 @@ class UserService
 ## 関連ドキュメント
 
 関連トピック:
-- [MVC-Pattern](../Patterns/MVC-Pattern.md) - コントローラー統合
-- [Service-Layer](../Patterns/Service-Layer.md) - サービス実装
-- [DTO-Pattern](DTO-Pattern.md) - データ転送オブジェクト
-- [Testing](../Best-Practices/Testing.md) - リポジトリテスト
+- [MVC-Pattern](../mvc/) - コントローラー統合
+- [Service-Layer](../service-layer/) - サービス実装
+- [DTO-Pattern](../dto/) - データ転送オブジェクト
+- [Testing](../../best-practices/testing/) - リポジトリテスト
 
 ---
 

@@ -30,7 +30,7 @@ Umět plynule zálohovat a _obnovovat_ databázi je důležitá dovednost webmas
 
 ## Zkopírujte nové soubory na web
 
-Kopírování nových souborů na váš web je prakticky totožné s krokem [Přípravy](../../installation/preparations/) během instalace. Adresáře _xoops_data_ a _xoops_lib_ byste měli zkopírovat kamkoli, kam byly během instalace přemístěny. Poté zkopírujte zbytek obsahu adresáře _htdocs_ distribuce (s několika výjimkami uvedenými v další části) přes existující soubory a adresáře ve vašem webovém kořenovém adresáři.
+Kopírování nových souborů na váš web je prakticky totožné s krokem [Přípravy](../../preparations/) během instalace. Adresáře _xoops_data_ a _xoops_lib_ byste měli zkopírovat kamkoli, kam byly během instalace přemístěny. Poté zkopírujte zbytek obsahu adresáře _htdocs_ distribuce (s několika výjimkami uvedenými v další části) přes existující soubory a adresáře ve vašem webovém kořenovém adresáři.
 
 V XOOPS 2.7.0 kopírování nové distribuce nad existující web **nepřepíše existující konfigurační soubory**, jako je `mainfile.php` nebo `xoops_data/data/secure.php`. Toto je vítaná změna oproti dřívějším verzím, ale přesto byste měli před spuštěním provést úplnou zálohu.
 
@@ -47,7 +47,7 @@ Před spuštěním hlavního pracovního postupu `/upgrade/` musíte spustit ske
 5. Znovu spusťte kontrolu, dokud nebude čistá
 6. Teprve poté pokračujte k hlavní aktualizaci
 
-Úplný návod najdete na stránce [Preflight Check](preflight.md).
+Úplný návod najdete na stránce [Preflight Check](../preflight/).
 
 ### Věci, které byste možná nechtěli kopírovat
 

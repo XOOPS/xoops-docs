@@ -5,7 +5,7 @@ description: "انتزاع منطق کسب و کار و تزریق وابستگ�
 <span class="version-badge version-25x">2.5.x ✅</span> <span class="version-badge version-40x">4.0.x ✅</span>
 
 :::note[مطمئن نیستم این الگوی درستی است؟]
-[انتخاب الگوی دسترسی به داده](../Choosing-Data-Access-Pattern.md) را برای درخت تصمیمی که هندلرها، مخازن، سرویس‌ها و CQRS را مقایسه می‌کند، ببینید.
+[انتخاب الگوی دسترسی به داده](../../data-access-patterns/) را برای درخت تصمیمی که هندلرها، مخازن، سرویس‌ها و CQRS را مقایسه می‌کند، ببینید.
 :::
 
 :::tip [امروز و فردا کار می کند]
@@ -187,10 +187,10 @@ class UserController
 ## مستندات مرتبط
 
 همچنین ببینید:
-- [MVC-Pattern](../Patterns/MVC-Pattern.md) برای ادغام کنترلر
-- [Repository-Pattern](../Patterns/Repository-Pattern.md) برای دسترسی به داده ها
-- [DTO-Pattern](DTO-Pattern.md) برای اشیاء انتقال داده
-- [تست](../Best-Practices/Testing.md) برای آزمایش خدمات
+- [MVC-Pattern](../mvc/) برای ادغام کنترلر
+- [Repository-Pattern](../repository/) برای دسترسی به داده ها
+- [DTO-Pattern](../dto/) برای اشیاء انتقال داده
+- [تست](../../best-practices/testing/) برای آزمایش خدمات
 
 ---
 

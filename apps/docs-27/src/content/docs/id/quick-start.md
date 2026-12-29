@@ -39,6 +39,6 @@ Setelah pengaturan, kunjungi:
 
 ## Langkah Selanjutnya
 
-- [Panduan Instalasi Lengkap](./installation/) — konfigurasi server, izin, pemecahan masalah
-- [Panduan module](./module-guide/introduction/) — buat module pertama Anda
-- [Panduan theme](./theme-guide/introduction/) — membuat atau menyesuaikan theme
+- [Panduan Instalasi Lengkap](../installation/) — konfigurasi server, izin, pemecahan masalah
+- [Panduan module](../module-guide/introduction/) — buat module pertama Anda
+- [Panduan theme](../theme-guide/introduction/) — membuat atau menyesuaikan theme

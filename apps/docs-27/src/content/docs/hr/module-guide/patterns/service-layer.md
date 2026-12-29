@@ -5,7 +5,7 @@ description: "Apstrakcija poslovne logike i uvođenje ovisnosti"
 <span class="version-badge version-25x">2.5.x ✅</span> <span class="version-badge version-40x">4.0.x ✅</span>
 
 :::note[Niste sigurni je li ovo pravi uzorak?]
-Pogledajte [Odabir uzorka pristupa podacima](../Choosing-Data-Access-Pattern.md) za stablo odlučivanja koje uspoređuje rukovatelje, spremišta, usluge i CQRS.
+Pogledajte [Odabir uzorka pristupa podacima](../../data-access-patterns/) za stablo odlučivanja koje uspoređuje rukovatelje, spremišta, usluge i CQRS.
 :::
 
 :::savjet[Radi danas i sutra]
@@ -187,10 +187,10 @@ class UserController
 ## Povezana dokumentacija
 
 Vidi također:
-- [MVC-uzorak](../Patterns/MVC-Pattern.md) za integraciju kontrolera
-- [Repository-Pattern](../Patterns/Repository-Pattern.md) za pristup podacima
-- [DTO-uzorak](DTO-Pattern.md) za objekte prijenosa podataka
-- [Testiranje](../Best-Practices/Testing.md) za testiranje usluge
+- [MVC-uzorak](../mvc/) za integraciju kontrolera
+- [Repository-Pattern](../repository/) za pristup podacima
+- [DTO-uzorak](../dto/) za objekte prijenosa podataka
+- [Testiranje](../../best-practices/testing/) za testiranje usluge
 
 ---
 

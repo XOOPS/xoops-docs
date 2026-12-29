@@ -231,10 +231,10 @@ flowchart LR
 
 ## Povezana dokumentacija
 
-- [Vodič za uzorke spremišta](Patterns/Repository-Pattern.md)
-- [Vodič za uzorak sloja usluge](Patterns/Service-Layer-Pattern.md)
-- [Vodič za uzorke CQRS](../07-XOOPS-4.0/Implementation-Guides/CQRS-Pattern-Guide.md) *(napredno)*
-- [Ugovor o hibridnom načinu](../07-XOOPS-4.0/Specifications/Hybrid-Mode-Contract.md)
+- [Vodič za uzorke spremišta](../patterns/repository/)
+- [Vodič za uzorak sloja usluge](../patterns/service-layer/)
+- [Vodič za uzorke CQRS](/xoops-docs/4.x/implementation/cqrs/) *(napredno)*
+- [Ugovor o hibridnom načinu](/xoops-docs/4.x/reference/hybrid-mode/)
 
 ---
 

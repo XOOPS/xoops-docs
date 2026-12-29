@@ -6,7 +6,7 @@ description: "Forretningslogikabstraktion og afhængighedsinjektion"
 <span class="version-badge version-25x">2.5.x ✅</span> <span class="version-badge version-40x">4.0.x ✅</span>
 
 :::note[Ikke sikker på om dette er det rigtige mønster?]
-Se [Valg af et dataadgangsmønster](../Choosing-Data-Access-Pattern.md) for et beslutningstræ, der sammenligner handlere, lagre, tjenester og CQRS.
+Se [Valg af et dataadgangsmønster](../../data-access-patterns/) for et beslutningstræ, der sammenligner handlere, lagre, tjenester og CQRS.
 :::
 
 :::tip[Virker i dag og i morgen]
@@ -188,10 +188,10 @@ class UserController
 ## Relateret dokumentation
 
 Se også:
-- [MVC-Pattern](../Patterns/MVC-Pattern.md) til controllerintegration
-- [Repository-Pattern](../Patterns/Repository-Pattern.md) til dataadgang
-- [DTO-Pattern](DTO-Pattern.md) til dataoverførselsobjekter
-- [Test](../Best-Practices/Testing.md) til servicetest
+- [MVC-Pattern](../mvc/) til controllerintegration
+- [Repository-Pattern](../repository/) til dataadgang
+- [DTO-Pattern](../dto/) til dataoverførselsobjekter
+- [Test](../../best-practices/testing/) til servicetest
 
 ---
 

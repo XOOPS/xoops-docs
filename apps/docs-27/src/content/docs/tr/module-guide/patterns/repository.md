@@ -5,7 +5,7 @@ description: "Veri erişimi soyutlama katmanı uygulaması"
 <span class="version-badge version-25x">2.5.x ✅</span> <span class="version-badge version-40x">4.0.x ✅</span>
 
 :::note[Bunun doğru model olup olmadığından emin değil misiniz?]
-İşleyicileri, depoları, hizmetleri ve CQRS'yi karşılaştıran bir karar ağacı için bkz. [Bir Veri Erişim Modeli Seçme](../Choosing-Data-Access-Pattern.md).
+İşleyicileri, depoları, hizmetleri ve CQRS'yi karşılaştıran bir karar ağacı için bkz. [Bir Veri Erişim Modeli Seçme](../../data-access-patterns/).
 :::
 
 :::ipucu[Bugün ve Yarın Çalışıyor]
@@ -116,10 +116,10 @@ class UserService
 ## İlgili Belgeler
 
 Ayrıca bakınız:
-- Denetleyici entegrasyonu için [MVC-Pattern](../Patterns/MVC-Pattern.md)
-- Hizmet uygulaması için [Hizmet Katmanı](../Patterns/Service-Layer.md)
-- Veri aktarım nesneleri için [DTO-Pattern](DTO-Pattern.md)
-- Depo testi için [Test ediliyor](../Best-Practices/Testing.md)
+- Denetleyici entegrasyonu için [MVC-Pattern](../mvc/)
+- Hizmet uygulaması için [Hizmet Katmanı](../service-layer/)
+- Veri aktarım nesneleri için [DTO-Pattern](../dto/)
+- Depo testi için [Test ediliyor](../../best-practices/testing/)
 
 ---
 

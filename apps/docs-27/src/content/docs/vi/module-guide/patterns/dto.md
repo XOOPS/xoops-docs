@@ -198,10 +198,10 @@ class ApiController
 ## Tài liệu liên quan
 
 Xem thêm:
-- [Lớp dịch vụ](../Patterns/Service-Layer.md) để tích hợp dịch vụ
-- [Repository-Pattern](../Patterns/Repository-Pattern.md) để truy cập dữ liệu
-- [MVC-Pattern](../Patterns/MVC-Pattern.md) để sử dụng bộ điều khiển
-- [Thử nghiệm](../Best-Practices/Testing.md) để thử nghiệm DTO
+- [Lớp dịch vụ](../service-layer/) để tích hợp dịch vụ
+- [Repository-Pattern](../repository/) để truy cập dữ liệu
+- [MVC-Pattern](../mvc/) để sử dụng bộ điều khiển
+- [Thử nghiệm](../../best-practices/testing/) để thử nghiệm DTO
 
 ---
 

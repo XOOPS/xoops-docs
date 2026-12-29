@@ -4,7 +4,7 @@ title: “移动站点”
 
 在本地系统或开发服务器上构建新的XOOPS站点原型是一种非常有用的技术。首先在生产站点的副本上测试 XOOPS 升级也是非常谨慎的做法，以防出现问题。为了实现这些目标，您需要能够将您的 XOOPS 网站从一个网站移动到另一个网站。以下是成功移动 XOOPS 网站所需了解的信息。
 
-第一步是建立新的站点环境。第 [Advance Preparations](../installation/preparations/) 节中涵盖的相同项目也适用于此处。
+第一步是建立新的站点环境。第 [Advance Preparations](../preparations/) 节中涵盖的相同项目也适用于此处。
 
 经审查，这些步骤是：
 
@@ -38,7 +38,7 @@ XOOPS 2.7.0 通过 `XOOPS_lib/` 内的 Composer 管理其 PHP 依赖项。 `XOOP
 
 ## 设置新环境
 
-第 [Advance Preparations](../installation/preparations/) 节中涵盖的相同项目也适用于此处。我们在这里假设您拥有要移动的网站所需的任何托管服务。
+第 [Advance Preparations](../preparations/) 节中涵盖的相同项目也适用于此处。我们在这里假设您拥有要移动的网站所需的任何托管服务。
 
 ### 关键信息（主文件.php 和安全.php）
 
@@ -104,7 +104,7 @@ XOOPS 2.7.0 通过 `XOOPS_lib/` 内的 Composer 管理其 PHP 依赖项。 `XOOP
 
 ### 将文件复制到新站点
 
-将现在修改的文件复制到新站点。这些技术与[Installation](../installation/installation/)期间使用的技术相同，即使用FTP。
+将现在修改的文件复制到新站点。这些技术与[Installation](../wizard/)期间使用的技术相同，即使用FTP。
 
 ## 复制现有站点数据库
 
@@ -122,11 +122,11 @@ XOOPS 2.7.0 通过 `XOOPS_lib/` 内的 Composer 管理其 PHP 依赖项。 `XOOP
 
 ### 将数据库恢复到新服务器
 
-在新主机上，使用新数据库，使用 [tools](../tools/tools.md) 恢复数据库，例如 _phpMyAdmin_ 中的 _Import_ 选项卡（或 _bigdump_ 如果需要）。
+在新主机上，使用新数据库，使用 [tools](../../getting-started/tools/) 恢复数据库，例如 _phpMyAdmin_ 中的 _Import_ 选项卡（或 _bigdump_ 如果需要）。
 
 ### 更新数据库中的 URL 和路径
 
-在数据库中更新指向您站点上资源的所有 http 链接。这可能需要付出巨大的努力，而 [tool](../tools/tools.md) 可以让这一切变得更容易。Interconnect/it 有一个名为“搜索”-Replace-DB 的产品可以帮助解决此问题。它内置了对 WordPress 和 Drupal 环境的感知。按原样，此工具可能非常有用，但当它感知您的XOOPS时，效果会更好。您可以在 [https://github.com/geekwright/srdb](https://github.com/geekwright/srdb) 找到 XOOPS 感知版本
+在数据库中更新指向您站点上资源的所有 http 链接。这可能需要付出巨大的努力，而 [tool](../../getting-started/tools/) 可以让这一切变得更容易。Interconnect/it 有一个名为“搜索”-Replace-DB 的产品可以帮助解决此问题。它内置了对 WordPress 和 Drupal 环境的感知。按原样，此工具可能非常有用，但当它感知您的XOOPS时，效果会更好。您可以在 [https://github.com/geekwright/srdb](https://github.com/geekwright/srdb) 找到 XOOPS 感知版本
 
 按照 README.md 文件中的说明下载此实用程序并将其临时安装在您的站点上。早些时候，我们更改了 XOOPS_URL 定义。当您运行此工具时，您想要用新定义替换原始的 XOOPS_URL 定义，即将 [http://localhost/XOOPS](http://localhost/XOOPS) 替换为 [https://example.com](https://example.com)
 

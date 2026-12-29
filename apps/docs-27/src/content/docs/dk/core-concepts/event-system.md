@@ -5,7 +5,7 @@ title: "XOOPS Event System"
 <span class="version-badge version-25x">2.5.x: Preloads</span> <span class="version-badge version-40x">4.0.x: PSR-14</span>
 
 :::note[Ikke sikker på hvilket hændelsessystem du skal bruge?]
-Se [Valg af et hændelsessystem](Choosing-Event-System.md) for et beslutningstræ med kodeeksempler for begge tilgange.
+Se [Valg af et hændelsessystem](./) for et beslutningstræ med kodeeksempler for begge tilgange.
 :::
 
 :::note[To hændelsessystemer i XOOPS]
@@ -260,7 +260,7 @@ final class ContentModerationListener
 
 ## Relateret dokumentation
 
-- [Module-udvikling](../03-Module-Development/Module-Development.md) - Moduludvikling
-- [Event-System-Guide](../07-XOOPS-4.0/Implementation-Guides/Event-System-Guide.md) - PSR-14 guide
-- [Hooks-Events](Hooks-Events.md) - Legacy hooks
-- [Events-and-Hooks](../10-Vision2026-Module/Developer-Guide/Events-and-Hooks.md) - Eksempler på begivenheder
+- [Module-udvikling](../../module-guide/introduction/) - Moduludvikling
+- [Event-System-Guide](/xoops-docs/4.x/implementation/event-system/) - PSR-14 guide
+- [Hooks-Events](../hooks-events/) - Legacy hooks
+- [Events-and-Hooks](../../modules/publisher/developer-guide/hooks-events/) - Eksempler på begivenheder

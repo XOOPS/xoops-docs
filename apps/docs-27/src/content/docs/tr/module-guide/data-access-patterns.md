@@ -221,10 +221,10 @@ flowchart LR
 
 ## İlgili Belgeler
 
-- [Depo Deseni Kılavuzu](Patterns/Repository-Pattern.md)
-- [Hizmet Katmanı Desen Kılavuzu](Patterns/Service-Layer-Pattern.md)
-- [CQRS Desen Kılavuzu](../07-XOOPS-4.0/Implementation-Guides/CQRS-Pattern-Guide.md) *(gelişmiş)*
-- [Karma Mod Sözleşmesi](../07-XOOPS-4.0/Specifications/Hybrid-Mode-Contract.md)
+- [Depo Deseni Kılavuzu](../patterns/repository/)
+- [Hizmet Katmanı Desen Kılavuzu](../patterns/service-layer/)
+- [CQRS Desen Kılavuzu](/xoops-docs/4.x/implementation/cqrs/) *(gelişmiş)*
+- [Karma Mod Sözleşmesi](/xoops-docs/4.x/reference/hybrid-mode/)
 
 ---
 

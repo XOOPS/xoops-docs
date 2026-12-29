@@ -4,7 +4,7 @@ title: "XOOPS ระบบเหตุการณ์"
 <span class="version-badge version-25x">2.5.x: โหลดล่วงหน้า</span> <span class="version-badge version-40x">4.0.x: PSR-14</span>
 
 :::note[ไม่แน่ใจว่าจะใช้ระบบกิจกรรมใด?]
-ดู [การเลือกระบบเหตุการณ์](Choosing-Event-System.md) สำหรับแผนผังการตัดสินใจพร้อมตัวอย่างโค้ดสำหรับทั้งสองวิธี
+ดู [การเลือกระบบเหตุการณ์](./) สำหรับแผนผังการตัดสินใจพร้อมตัวอย่างโค้ดสำหรับทั้งสองวิธี
 ::::::
 
 :::note[สองระบบเหตุการณ์ใน XOOPS]
@@ -245,7 +245,7 @@ final class ContentModerationListener
 
 ## เอกสารที่เกี่ยวข้อง
 
-- [โมดูล-การพัฒนา](../03-Module-Development/Module-Development.md) - การพัฒนาโมดูล
-- [Event-System-Guide](../07-XOOPS-4.0/Implementation-Guides/Event-System-Guide.md) - PSR-14 คู่มือ
-- [ตะขอ-กิจกรรม](Hooks-Events.md) - ตะขอแบบเดิม
-- [กิจกรรมและตะขอ](../10-Vision2026-Module/Developer-Guide/Events-and-Hooks.md) - ตัวอย่างกิจกรรม
+- [โมดูล-การพัฒนา](../../module-guide/introduction/) - การพัฒนาโมดูล
+- [Event-System-Guide](/xoops-docs/4.x/implementation/event-system/) - PSR-14 คู่มือ
+- [ตะขอ-กิจกรรม](../hooks-events/) - ตะขอแบบเดิม
+- [กิจกรรมและตะขอ](../../modules/publisher/developer-guide/hooks-events/) - ตัวอย่างกิจกรรม

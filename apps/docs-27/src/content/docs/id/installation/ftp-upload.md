@@ -57,4 +57,4 @@ Melalui dialog CHMOD (atau SSH) klien FTP, buatlah direktori yang tercantum dala
 
 ## 5. Luncurkan penginstal
 
-Arahkan browser Anda ke URL publik situs tersebut. Jika semua file sudah ada, Wizard Instalasi XOOPS akan dimulai dan Anda dapat mengikuti panduan selanjutnya mulai dari [Bab 2](chapter-2-introduction.md) dan seterusnya.
+Arahkan browser Anda ke URL publik situs tersebut. Jika semua file sudah ada, Wizard Instalasi XOOPS akan dimulai dan Anda dapat mengikuti panduan selanjutnya mulai dari [Bab 2](../) dan seterusnya.

@@ -19,4 +19,4 @@ text
 chgrp www-data mainfile.php
 chmod g+w mainfile.php
 ```
-### Persekitaran SELinuxKonteks keselamatan SELinux boleh menjadi punca masalah. Jika ini mungkin berkenaan, sila rujuk [Topik Khas](../specialtopics.md) untuk mendapatkan maklumat lanjut.
+### Persekitaran SELinuxKonteks keselamatan SELinux boleh menjadi punca masalah. Jika ini mungkin berkenaan, sila rujuk [Topik Khas](../../special-topics/) untuk mendapatkan maklumat lanjut.

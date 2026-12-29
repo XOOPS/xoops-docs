@@ -6,7 +6,7 @@ description: "Abstrakcja logiki biznesowej i wstrzykiwanie zależności"
 <span class="version-badge version-25x">2.5.x ✅</span> <span class="version-badge version-40x">4.0.x ✅</span>
 
 :::uwaga[Nie jesteś pewny, czy to właściwy wzorzec?]
-See [Choosing a Data Access Pattern](../Choosing-Data-Access-Pattern.md) for a decision tree comparing handlers, repositories, services, and CQRS.
+See [Choosing a Data Access Pattern](../../data-access-patterns/) for a decision tree comparing handlers, repositories, services, and CQRS.
 :::
 
 :::wskazówka[Działa dzisiaj i jutro]
@@ -188,10 +188,10 @@ class UserController
 ## Powiązana dokumentacja
 
 Zobacz też:
-- [MVC-Pattern](../Patterns/MVC-Pattern.md) dla integracji kontrolera
-- [Repository-Pattern](../Patterns/Repository-Pattern.md) dla dostępu do danych
-- [DTO-Pattern](DTO-Pattern.md) dla obiektów transferu danych
-- [Testing](../Best-Practices/Testing.md) dla testowania usługi
+- [MVC-Pattern](../mvc/) dla integracji kontrolera
+- [Repository-Pattern](../repository/) dla dostępu do danych
+- [DTO-Pattern](../dto/) dla obiektów transferu danych
+- [Testing](../../best-practices/testing/) dla testowania usługi
 
 ---
 

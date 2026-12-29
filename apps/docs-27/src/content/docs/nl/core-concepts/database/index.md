@@ -9,7 +9,7 @@ description: "Uitgebreide handleiding voor XOOPS database-abstractie, XoopsObjec
 > Inzicht in XOOPS-databaseabstractie, objectpersistentie en het bouwen van query's.
 
 :::tip[Maak uw gegevenstoegang toekomstbestendig]
-Het handler/criteria-patroon werkt in beide versies. Ter voorbereiding op XOOPS 4.0 kunt u overwegen om handlers in [Repository-klassen](../../03-Module-Development/Patterns/Repository-Pattern.md) in te pakken voor een betere testbaarheid. Zie [Een patroon voor gegevenstoegang kiezen](../../03-Module-Development/Choosing-Data-Access-Pattern.md).
+Het handler/criteria-patroon werkt in beide versies. Ter voorbereiding op XOOPS 4.0 kunt u overwegen om handlers in [Repository-klassen](../../module-guide/patterns/repository/) in te pakken voor een betere testbaarheid. Zie [Een patroon voor gegevenstoegang kiezen](../../module-guide/data-access-patterns/).
 :::
 
 ---
@@ -563,10 +563,10 @@ CREATE TABLE `{PREFIX}_mymodule_articles` (
 
 ## 🔗 Gerelateerde documentatie
 
-- [Criteriasysteem diepe duik](../../04-API-Reference/Kernel/Criteria.md)
-- [Ontwerppatronen - Fabriek](../Architecture/Design-Patterns.md)
-- [SQL Injectiepreventie](../Security/SQL-Injection-Prevention.md)
-- [XoopsDatabase API-referentie](../../04-API-Reference/Database/XoopsDatabase.md)
+- [Criteriasysteem diepe duik](../../api-reference/kernel/criteria/)
+- [Ontwerppatronen - Fabriek](../design-patterns/)
+- [SQL Injectiepreventie](../security/sql-injection/)
+- [XoopsDatabase API-referentie](../../api-reference/database/xoops-database/)
 
 ---
 

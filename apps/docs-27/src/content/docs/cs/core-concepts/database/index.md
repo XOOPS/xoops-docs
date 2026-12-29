@@ -10,7 +10,7 @@ description: "Komplexní průvodce abstrakcí databáze XOOPS, XoopsObject, hand
 > Pochopení abstrakce databáze XOOPS, perzistence objektů a vytváření dotazů.
 
 :::tip[Ověření přístupu k datům v budoucnosti]
-Vzor handler/Criteria funguje v obou verzích. Chcete-li se připravit na XOOPS 4.0, zvažte zabalení obslužných rutin do [třídy úložiště](../../03-Module-Development/Patterns/Repository-Pattern.md) pro lepší testovatelnost. Viz [Výběr vzoru přístupu k datům](../../03-Module-Development/Choosing-Data-Access-Pattern.md).
+Vzor handler/Criteria funguje v obou verzích. Chcete-li se připravit na XOOPS 4.0, zvažte zabalení obslužných rutin do [třídy úložiště](../../module-guide/patterns/repository/) pro lepší testovatelnost. Viz [Výběr vzoru přístupu k datům](../../module-guide/data-access-patterns/).
 :::
 
 ---
@@ -564,10 +564,10 @@ CREATE TABLE `{PREFIX}_mymodule_articles` (
 
 ## 🔗 Související dokumentace
 
-- [Hluboký ponor systému kritérií](../../04-API-Reference/Kernel/Criteria.md)
-- [Design Patterns - Factory](../Architecture/Design-Patterns.md)
-- [SQL Prevence vstřikování](../Security/SQL-Injection-Prevention.md)
-- [XOOPSDatabase Reference API](../../04-API-Reference/Database/XOOPSDatabase.md)
+- [Hluboký ponor systému kritérií](../../api-reference/kernel/criteria/)
+- [Design Patterns - Factory](../design-patterns/)
+- [SQL Prevence vstřikování](../security/sql-injection/)
+- [XOOPSDatabase Reference API](../../api-reference/database/xoops-database/)
 
 ---
 

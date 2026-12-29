@@ -82,7 +82,7 @@ $helper = Helper::getHelper('mymodule');
 
 ### Veilige afhandeling van verzoeken
 
-De [Request class](../05-XMF-Framework/Basics/XMF-Request.md) biedt typeveilige toegang tot HTTP-verzoekgegevens met ingebouwde opschoning:
+De [Request class](request/) biedt typeveilige toegang tot HTTP-verzoekgegevens met ingebouwde opschoning:
 
 ```mermaid
 flowchart LR
@@ -128,7 +128,7 @@ $email = Request::getEmail('email', '');
 
 ### Modulehelpersysteem
 
-De [Module Helper](../05-XMF-Framework/Basics/XMF-Module-Helper.md) biedt gemakkelijke toegang tot modulegerelateerde functionaliteit:
+De [Module Helper](module-helper/) biedt gemakkelijke toegang tot modulegerelateerde functionaliteit:
 
 ```php
 $helper = \Xmf\Module\Helper::getHelper('mymodule');
@@ -145,7 +145,7 @@ $handler = $helper->getHandler('items');
 
 ### Toestemmingsbeheer
 
-De [Permission-Helper](../05-XMF-Framework/Recipes/Permission-Helper.md) vereenvoudigt de verwerking van XOOPS-machtigingen:
+De [Permission-Helper](recipes/permission-helper/) vereenvoudigt de verwerking van XOOPS-machtigingen:
 
 ```php
 $permHelper = new \Xmf\Module\Helper\Permission();
@@ -160,20 +160,20 @@ if ($permHelper->checkPermission('view', $itemId)) {
 
 ### Basisprincipes
 
-- [Aan de slag met-XMF](../05-XMF-Framework/Basics/Getting-Started-with-XMF.md) - Installatie en basisgebruik
-- [XMF-Request](../05-XMF-Framework/Basics/XMF-Request.md) - Verzoekafhandeling en invoervalidatie
-- [XMF-Module-Helper](../05-XMF-Framework/Basics/XMF-Module-Helper.md) - Gebruik van modulehelperklasse
+- [Aan de slag met-XMF](getting-started/) - Installatie en basisgebruik
+- [XMF-Request](request/) - Verzoekafhandeling en invoervalidatie
+- [XMF-Module-Helper](module-helper/) - Gebruik van modulehelperklasse
 
 ### Recepten
 
-- [Permissie-Helper](../05-XMF-Framework/Recipes/Permission-Helper.md) - Werken met machtigingen
-- [Module-Admin-Pages](../05-XMF-Framework/Recipes/Module-Admin-Pages.md) - Gestandaardiseerde beheerdersinterfaces maken
+- [Permissie-Helper](recipes/permission-helper/) - Werken met machtigingen
+- [Module-Admin-Pages](recipes/admin-pages/) - Gestandaardiseerde beheerdersinterfaces maken
 
 ### Referentie
 
-- [JWT](../05-XMF-Framework/Reference/JWT.md) - JSON Web Token-implementatie
-- [Database](../05-XMF-Framework/Reference/Database.md) - Databasehulpprogramma's en schemabeheer
-- [Metagen](Reference/Metagen.md) - Metagegevens en SEO-hulpprogramma's
+- [JWT](reference/jwt/) - JSON Web Token-implementatie
+- [Database](reference/database/) - Databasehulpprogramma's en schemabeheer
+- [Metagen](reference/metagen/) - Metagegevens en SEO-hulpprogramma's
 
 ## Vereisten
 

@@ -6,7 +6,7 @@ description: "XOOPSモジュールのモデル・ビュー・コントローラ�
 <span class="version-badge version-xmf">XMF Required</span> <span class="version-badge version-40x">4.0.x Native</span>
 
 :::note[正しいパターンか不確かですか?]
-[データアクセスパターンの選択](../Choosing-Data-Access-Pattern.md) を参照して、MVCを使用する時機についてのガイダンスを取得してください。
+[データアクセスパターンの選択](../../data-access-patterns/) を参照して、MVCを使用する時機についてのガイダンスを取得してください。
 :::
 
 :::caution[明確化: XOOPSアーキテクチャ]
@@ -16,7 +16,7 @@ description: "XOOPSモジュールのモデル・ビュー・コントローラ�
 
 **XOOPS 4.0** は PSR-15ミドルウェアと適切なルーティングを備えたMVCをネイティブにサポートします。
 
-関連トピック: [現在のXOOPSアーキテクチャ](../../02-Core-Concepts/Architecture/XOOPS-Architecture.md)
+関連トピック: [現在のXOOPSアーキテクチャ](../../../core-concepts/architecture/)
 :::
 
 モデル・ビュー・コントローラー（MVC）パターンはXOOPSモジュール内での関心の分離のための基本的なアーキテクチャパターンです。このパターンはアプリケーションを3つの相互接続コンポーネントに分割します。
@@ -105,10 +105,10 @@ class UserController
 ## 関連ドキュメント
 
 関連トピック:
-- [Repository-Pattern](../Patterns/Repository-Pattern.md) - 高度なデータアクセス
-- [Service-Layer](../Patterns/Service-Layer.md) - ビジネスロジック抽象化
-- [Code-Organization](../Best-Practices/Code-Organization.md) - プロジェクト構造
-- [Testing](../Best-Practices/Testing.md) - MVCテスト戦略
+- [Repository-Pattern](../repository/) - 高度なデータアクセス
+- [Service-Layer](../service-layer/) - ビジネスロジック抽象化
+- [Code-Organization](../../best-practices/code-organization/) - プロジェクト構造
+- [Testing](../../best-practices/testing/) - MVCテスト戦略
 
 ---
 

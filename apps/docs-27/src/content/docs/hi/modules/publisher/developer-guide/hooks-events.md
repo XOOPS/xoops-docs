@@ -816,8 +816,8 @@ function log_publisher_events($data) {
 ## संसाधन
 
 - [प्रकाशक GitHub](@000036@@)
-- [XOOPS इवेंट सिस्टम](../../03-Module-Development/Module-Development.md)
-- [प्लगइन विकास](../../03-Module-Development/Module-Development.md)
+- [XOOPS इवेंट सिस्टम](../../../../module-guide/introduction/)
+- [प्लगइन विकास](../../../../module-guide/introduction/)
 
 ---
 

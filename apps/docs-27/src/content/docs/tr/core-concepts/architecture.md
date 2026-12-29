@@ -7,7 +7,7 @@ Bu sayfada XOOPS'nin hem mevcut (2.5.x) hem de gelecekteki (4.0.x) sürümleri i
 
 **Versiyona özel ayrıntılar için:**
 - **XOOPS 2.5.x Bugün:** `mainfile.php`, globaller (`$xoopsDB`, `$xoopsUser`), ön yüklemeler ve işleyici modelini kullanır
-- **XOOPS 4.0 Hedef:** PSR-15 ara katman yazılımı, DI kapsayıcısı, yönlendirici - bkz. [Yol Haritası](../../07-XOOPS-4.0/XOOPS-4.0-Roadmap.md)
+- **XOOPS 4.0 Hedef:** PSR-15 ara katman yazılımı, DI kapsayıcısı, yönlendirici - bkz. [Yol Haritası](/xoops-docs/4.x/roadmap/)
 :::
 
 Bu belge, XOOPS sistem mimarisine kapsamlı bir genel bakış sunarak, esnek ve genişletilebilir bir içerik yönetim sistemi oluşturmak için çeşitli bileşenlerin birlikte nasıl çalıştığını açıklar.
@@ -148,7 +148,7 @@ sequenceDiagram
 | `$xoopsConfig` | `array` | Yapılandırma yükü | Sistem konfigürasyonu |
 
 :::note[XOOPS 4.0 Karşılaştırması]
-XOOPS 4.0'da, Sayfa Denetleyici modeli, **PSR-15 Ara Yazılım Ardışık Düzeni** ve yönlendirici tabanlı dağıtımla değiştirildi. Globaller bağımlılık enjeksiyonu ile değiştirilir. Geçiş sırasındaki uyumluluk garantileri için [Karma Mod Sözleşmesi](../../07-XOOPS-4.0/Specifications/Hybrid-Mode-Contract.md)'ne bakın.
+XOOPS 4.0'da, Sayfa Denetleyici modeli, **PSR-15 Ara Yazılım Ardışık Düzeni** ve yönlendirici tabanlı dağıtımla değiştirildi. Globaller bağımlılık enjeksiyonu ile değiştirilir. Geçiş sırasındaki uyumluluk garantileri için [Karma Mod Sözleşmesi](/xoops-docs/4.x/reference/hybrid-mode/)'ne bakın.
 :::
 
 ### 1. Önyükleme Aşaması
@@ -474,10 +474,10 @@ $content = $myts->displayTarea($rawContent, 1, 1, 1);
 
 ## İlgili Belgeler
 
-- [Tasarım-Desenleri](Design-Patterns.md) - XOOPS'de kullanılan tasarım desenleri
-- [database Katmanı](../Database/Database-Layer.md) - database soyutlama ayrıntıları
-- [Smarty Temel Bilgiler](../Templates/Smarty-Basics.md) - template sistem dokümantasyonu
-- [En İyi Güvenlik Uygulamaları](../Security/Security-Best-Practices.md) - Güvenlik yönergeleri
+- [Tasarım-Desenleri](../design-patterns/) - XOOPS'de kullanılan tasarım desenleri
+- [database Katmanı](../database/) - database soyutlama ayrıntıları
+- [Smarty Temel Bilgiler](../templates/smarty-basics/) - template sistem dokümantasyonu
+- [En İyi Güvenlik Uygulamaları](../security/best-practices/) - Güvenlik yönergeleri
 
 ---
 

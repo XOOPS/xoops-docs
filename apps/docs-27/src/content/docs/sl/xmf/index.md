@@ -76,7 +76,7 @@ $helper = Helper::getHelper('mymodule');
 ```
 ### Varna obdelava zahtev
 
-[Razred zahteve](../05-XMF-Framework/Basics/XMF-Request.md) omogoča tipsko varen dostop do podatkov zahteve HTTP z vgrajeno sanacijo:
+[Razred zahteve](request/) omogoča tipsko varen dostop do podatkov zahteve HTTP z vgrajeno sanacijo:
 ```mermaid
 flowchart LR
     subgraph Input["Raw Input"]
@@ -135,7 +135,7 @@ $handler = $helper->getHandler('items');
 ```
 ### Upravljanje dovoljenj
 
-[Permission-Helper](../05-XMF-Framework/Recipes/Permission-Helper.md) poenostavi XOOPS obravnavanje dovoljenj:
+[Permission-Helper](recipes/permission-helper/) poenostavi XOOPS obravnavanje dovoljenj:
 ```php
 $permHelper = new \Xmf\Module\Helper\Permission();
 
@@ -148,20 +148,20 @@ if ($permHelper->checkPermission('view', $itemId)) {
 
 ### Osnove
 
-- [Začetek-s-XMF](../05-XMF-Framework/Basics/Getting-Started-with-XMF.md) - Namestitev in osnovna uporaba
-- [XMF-Zahteva](../05-XMF-Framework/Basics/XMF-Request.md) - Obravnava zahtev in validacija vnosa
-- [XMF-Module-Helper](../05-XMF-Framework/Basics/XMF-Module-Helper.md) - Uporaba pomožnega razreda modula
+- [Začetek-s-XMF](getting-started/) - Namestitev in osnovna uporaba
+- [XMF-Zahteva](request/) - Obravnava zahtev in validacija vnosa
+- [XMF-Module-Helper](module-helper/) - Uporaba pomožnega razreda modula
 
 ### Recepti
 
-- [Permission-Helper](../05-XMF-Framework/Recipes/Permission-Helper.md) - Delo z dovoljenji
-- [Module-Admin-Pages](../05-XMF-Framework/Recipes/Module-Admin-Pages.md) - Ustvarjanje standardiziranih skrbniških vmesnikov
+- [Permission-Helper](recipes/permission-helper/) - Delo z dovoljenji
+- [Module-Admin-Pages](recipes/admin-pages/) - Ustvarjanje standardiziranih skrbniških vmesnikov
 
 ### Referenca
 
-- [JWT](../05-XMF-Framework/Reference/JWT.md) - JSON implementacija spletnega žetona
-- [Baza podatkov](../05-XMF-Framework/Reference/Database.md) - Pripomočki za baze podatkov in upravljanje shem
-- [Metagen](Reference/Metagen.md) - Metapodatki in SEO pripomočki
+- [JWT](reference/jwt/) - JSON implementacija spletnega žetona
+- [Baza podatkov](reference/database/) - Pripomočki za baze podatkov in upravljanje shem
+- [Metagen](reference/metagen/) - Metapodatki in SEO pripomočki
 
 ## Zahteve
 

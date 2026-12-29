@@ -190,10 +190,10 @@ class ApiController
 ## İlgili Belgeler
 
 Ayrıca bakınız:
-- Hizmet entegrasyonu için [Hizmet Katmanı](../Patterns/Service-Layer.md)
-- Veri erişimi için [Depo Deseni](../Patterns/Repository-Pattern.md)
-- [MVC-Pattern](../Patterns/MVC-Pattern.md) denetleyici kullanımı için
-- DTO testi için [Test ediliyor](../Best-Practices/Testing.md)
+- Hizmet entegrasyonu için [Hizmet Katmanı](../service-layer/)
+- Veri erişimi için [Depo Deseni](../repository/)
+- [MVC-Pattern](../mvc/) denetleyici kullanımı için
+- DTO testi için [Test ediliyor](../../best-practices/testing/)
 
 ---
 

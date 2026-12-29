@@ -745,8 +745,8 @@ function log_publisher_events($data) {
 ## แหล่งข้อมูล
 
 - [ผู้เผยแพร่ GitHub](https://github.com/XoopsModules25x/publisher)
-- [XOOPS ระบบกิจกรรม](../../03-Module-Development/Module-Development.md)
-- [การพัฒนาปลั๊กอิน](../../03-Module-Development/Module-Development.md)
+- [XOOPS ระบบกิจกรรม](../../../../module-guide/introduction/)
+- [การพัฒนาปลั๊กอิน](../../../../module-guide/introduction/)
 
 ---
 

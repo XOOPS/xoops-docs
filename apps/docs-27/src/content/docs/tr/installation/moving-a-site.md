@@ -3,7 +3,7 @@ title: "Bir Siteyi Taşıma"
 ---
 Yerel bir sistemde veya geliştirme sunucusunda yeni bir XOOPS sitesinin prototipini oluşturmak çok yararlı bir teknik olabilir. Ayrıca bir şeyler ters giderse diye, ilk önce üretim sitenizin bir kopyasında XOOPS yükseltmesini test etmek çok akıllıca olabilir. Bunları gerçekleştirmek için XOOPS sitenizi bir siteden diğerine taşıyabilmeniz gerekir. İşte XOOPS sitenizi başarıyla taşımak için bilmeniz gerekenler.
 
-İlk adım yeni site ortamınızı oluşturmaktır. [Ön Hazırlıklar](../installation/preparations/) bölümünde anlatılanların aynıları burada da geçerlidir.
+İlk adım yeni site ortamınızı oluşturmaktır. [Ön Hazırlıklar](../preparations/) bölümünde anlatılanların aynıları burada da geçerlidir.
 
 İncelemede bu adımlar şunlardır:
 
@@ -37,7 +37,7 @@ XOOPS 2.7.0, PHP bağımlılıklarını `xoops_lib/` içindeki Composer aracıl�
 
 ## Yeni Ortamı Kurun
 
-[Ön Hazırlıklar](../installation/preparations/) bölümünde anlatılanların aynıları burada da geçerlidir. Burada, taşıdığınız site için ihtiyaç duyacağınız barındırmanın mevcut olduğunu varsayacağız.
+[Ön Hazırlıklar](../preparations/) bölümünde anlatılanların aynıları burada da geçerlidir. Burada, taşıdığınız site için ihtiyaç duyacağınız barındırmanın mevcut olduğunu varsayacağız.
 
 ### Anahtar Bilgiler (mainfile.php ve secure.php)
 
@@ -103,7 +103,7 @@ Eski alan adına yapılan bağlantılar genellikle hizmet tarafındaki kaydın b
 
 ### Dosyaları Yeni Siteye Kopyalayın
 
-Şimdi değiştirdiğiniz dosyalarınızı yeni sitenize kopyalayın. Teknikler, [Kurulum](../installation/installation/) sırasında, yani FTP kullanılarak kullanılanlarla aynıdır.
+Şimdi değiştirdiğiniz dosyalarınızı yeni sitenize kopyalayın. Teknikler, [Kurulum](../wizard/) sırasında, yani FTP kullanılarak kullanılanlarla aynıdır.
 
 ## Mevcut Site Veritabanını Kopyalayın
 
@@ -119,11 +119,11 @@ database yedeğini indirmek için _Go_ düğmesini kullanın.
 
 ### Veritabanını Yeni Sunucuya Geri Yükleme
 
-Yeni ana makinenizde, yeni veritabanınızı kullanarak, _phpMyAdmin_'deki (veya gerekirse _bigdump_) _Import_ sekmesi gibi [tools](../tools/tools.md) kullanarak veritabanını geri yükleyin.
+Yeni ana makinenizde, yeni veritabanınızı kullanarak, _phpMyAdmin_'deki (veya gerekirse _bigdump_) _Import_ sekmesi gibi [tools](../../getting-started/tools/) kullanarak veritabanını geri yükleyin.
 
 ### URLs Güncellemesi ve Veritabanındaki Yollar
 
-Veritabanınızdaki sitenizdeki kaynaklara yönelik tüm http bağlantılarını güncelleyin. Bu çok büyük bir çaba gerektirebilir ve bunu kolaylaştıracak bir [araç](../tools/tools.md) vardır.
+Veritabanınızdaki sitenizdeki kaynaklara yönelik tüm http bağlantılarını güncelleyin. Bu çok büyük bir çaba gerektirebilir ve bunu kolaylaştıracak bir [araç](../../getting-started/tools/) vardır.
 
 Interconnect/it'nin bu konuda yardımcı olabilecek Search-Replace-DB adında bir ürünü var. Yerleşik Wordpress ve Drupal ortamlarının farkındalığıyla birlikte gelir. Bu araç bu haliyle çok yararlı olabilir, ancak XOOPS'nuzun farkında olduğunda daha da iyidir. XOOPS uyumlu sürümünü şu adreste bulabilirsiniz: [https://github.com/geekwright/srdb](https://github.com/geekwright/srdb)
 

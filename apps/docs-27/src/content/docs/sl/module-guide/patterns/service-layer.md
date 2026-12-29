@@ -5,7 +5,7 @@ description: "Abstrakcija poslovne logike in vstavljanje odvisnosti"
 <span class="version-badge version-25x">2.5.x ✅</span> <span class="version-badge version-40x">4.0.x ✅</span>
 
 :::opomba[Niste prepričani, ali je to pravi vzorec?]
-Glejte [Izbira vzorca dostopa do podatkov](../Choosing-Data-Access-Pattern.md) za drevo odločitev, ki primerja obdelovalce, repozitorije, storitve in CQRS.
+Glejte [Izbira vzorca dostopa do podatkov](../../data-access-patterns/) za drevo odločitev, ki primerja obdelovalce, repozitorije, storitve in CQRS.
 :::
 
 :::nasvet[Deluje danes in jutri]
@@ -179,10 +179,10 @@ class UserController
 ## Povezana dokumentacija
 
 Glej tudi:
-- [MVC-Vzorec](../Patterns/MVC-Pattern.md) za integracijo krmilnika
-- [Repository-Pattern](../Patterns/Repository-Pattern.md) za dostop do podatkov
-- [DTO-Vzorec](DTO-Pattern.md) za objekte prenosa podatkov
-- [Testiranje](../Best-Practices/Testing.md) za testiranje storitev
+- [MVC-Vzorec](../mvc/) za integracijo krmilnika
+- [Repository-Pattern](../repository/) za dostop do podatkov
+- [DTO-Vzorec](../dto/) za objekte prenosa podatkov
+- [Testiranje](../../best-practices/testing/) za testiranje storitev
 
 ---
 

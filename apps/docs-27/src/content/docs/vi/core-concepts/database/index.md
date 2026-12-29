@@ -9,7 +9,7 @@ description: "Hướng dẫn toàn diện về trừu tượng hóa cơ sở d�
 > Tìm hiểu về tính trừu tượng hóa cơ sở dữ liệu XOOPS, tính bền vững của đối tượng và xây dựng truy vấn.
 
 :::tip[Đảm bảo quyền truy cập dữ liệu của bạn trong tương lai]
-Mẫu xử lý/Tiêu chí hoạt động ở cả hai phiên bản. Để chuẩn bị cho XOOPS 4.0, hãy xem xét gói các trình xử lý trong [Kho lưu trữ classes](../../03-Module-Development/Patterns/Repository-Pattern.md) để có khả năng kiểm tra tốt hơn. Xem [Chọn mẫu truy cập dữ liệu](../../03-Module-Development/Choosing-Data-Access-Pattern.md).
+Mẫu xử lý/Tiêu chí hoạt động ở cả hai phiên bản. Để chuẩn bị cho XOOPS 4.0, hãy xem xét gói các trình xử lý trong [Kho lưu trữ classes](../../module-guide/patterns/repository/) để có khả năng kiểm tra tốt hơn. Xem [Chọn mẫu truy cập dữ liệu](../../module-guide/data-access-patterns/).
 :::
 
 ---
@@ -561,10 +561,10 @@ CREATE TABLE `{PREFIX}_mymodule_articles` (
 
 ## 🔗 Tài liệu liên quan
 
-- [Hệ thống tiêu chí chuyên sâu](../../04-API-Reference/Kernel/Criteria.md)
-- [Mẫu thiết kế - Nhà máy](../Architecture/Design-Patterns.md)
-- [Ngăn chặn tiêm SQL](../Security/SQL-Injection-Prevention.md)
-- [Tham khảo XoopsDatabase API](../../04-API-Reference/Database/XoopsDatabase.md)
+- [Hệ thống tiêu chí chuyên sâu](../../api-reference/kernel/criteria/)
+- [Mẫu thiết kế - Nhà máy](../design-patterns/)
+- [Ngăn chặn tiêm SQL](../security/sql-injection/)
+- [Tham khảo XoopsDatabase API](../../api-reference/database/xoops-database/)
 
 ---
 

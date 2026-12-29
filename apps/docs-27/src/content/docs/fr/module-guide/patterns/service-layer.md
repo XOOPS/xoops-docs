@@ -6,7 +6,7 @@ description: "Abstraction de la logique métier et injection de dépendances"
 <span class="version-badge version-25x">2.5.x ✅</span> <span class="version-badge version-40x">4.0.x ✅</span>
 
 :::note[Pas sûr si c'est le bon modèle?]
-Consultez [Choisir un modèle d'accès aux données](../Choosing-Data-Access-Pattern.md) pour un arbre de décision comparant les gestionnaires, les dépôts, les services et CQRS.
+Consultez [Choisir un modèle d'accès aux données](../../data-access-patterns/) pour un arbre de décision comparant les gestionnaires, les dépôts, les services et CQRS.
 :::
 
 :::tip[Fonctionne aujourd'hui et demain]
@@ -188,10 +188,10 @@ class UserController
 ## Documentation connexe
 
 Voir aussi :
-- [MVC-Pattern](../Patterns/MVC-Pattern.md) pour l'intégration du contrôleur
-- [Repository-Pattern](../Patterns/Repository-Pattern.md) pour l'accès aux données
-- [DTO-Pattern](DTO-Pattern.md) pour les objets de transfert de données
-- [Testing](../Best-Practices/Testing.md) pour le test de service
+- [MVC-Pattern](../mvc/) pour l'intégration du contrôleur
+- [Repository-Pattern](../repository/) pour l'accès aux données
+- [DTO-Pattern](../dto/) pour les objets de transfert de données
+- [Testing](../../best-practices/testing/) pour le test de service
 
 ---
 

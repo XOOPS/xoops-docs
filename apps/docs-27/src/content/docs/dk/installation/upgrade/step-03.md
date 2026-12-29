@@ -4,7 +4,7 @@ title: "Fejlfinding"
 
 ## Smarty 4 skabelonfejl
 
-Den mest almindelige klasse af problemer ved opgradering fra XOOPS 2.5.x til 2.7.0 er inkompatibilitet med Smarty 4-skabeloner. Hvis du sprang over eller ikke gennemførte [Preflight Check](preflight.md), kan du se skabelonfejl på frontend eller i administrationsområdet efter opgraderingen.
+Den mest almindelige klasse af problemer ved opgradering fra XOOPS 2.5.x til 2.7.0 er inkompatibilitet med Smarty 4-skabeloner. Hvis du sprang over eller ikke gennemførte [Preflight Check](../preflight/), kan du se skabelonfejl på frontend eller i administrationsområdet efter opgraderingen.
 
 Sådan gendannes:
 
@@ -13,7 +13,7 @@ Sådan gendannes:
 3. **Skift midlertidigt til et afsendt tema.** Fra administrationsområdet skal du vælge `xbootstrap5` eller `default` som det aktive tema. Dette vil bekræfte, om problemet er begrænset til et brugerdefineret tema eller er hele webstedet.
 4. **Valider eventuelle brugerdefinerede temaer og modulskabeloner** før du tænder for produktionstrafik igen. Vær særlig opmærksom på skabeloner, der bruger `{php}`-blokke, forældede modifikatorer eller ikke-standard afgrænsersyntaks - disse er de mest almindelige Smarty 4-brud.
 
-Se også Smarty 4-sektionen i [Special Topics](../../installation/specialtopics.md).
+Se også Smarty 4-sektionen i [Special Topics](../../special-topics/).
 
 ## Tilladelsesproblemer
 

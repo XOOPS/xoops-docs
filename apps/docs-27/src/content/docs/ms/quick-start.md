@@ -36,6 +36,6 @@ Selepas persediaan, lawati:
 
 ## Langkah Seterusnya
 
-- [Panduan Pemasangan Penuh](./installation/) — konfigurasi pelayan, kebenaran, penyelesaian masalah
-- [Panduan Modul](./module-guide/introduction/) — bina modul pertama anda
-- [Panduan Tema](./theme-guide/introduction/) — cipta atau sesuaikan tema
+- [Panduan Pemasangan Penuh](../installation/) — konfigurasi pelayan, kebenaran, penyelesaian masalah
+- [Panduan Modul](../module-guide/introduction/) — bina modul pertama anda
+- [Panduan Tema](../theme-guide/introduction/) — cipta atau sesuaikan tema

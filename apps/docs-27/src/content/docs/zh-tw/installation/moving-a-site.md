@@ -4,7 +4,7 @@ title: "遷移網站"
 
 在本地系統或開發伺服器上原型開發新的 XOOPS 網站可能非常有用。在測試對生產網站副本進行 XOOPS 升級之前也可能非常謹慎，以防萬一出現問題。要完成這些任務，您需要能夠將 XOOPS 網站從一個網站移動到另一個網站。以下是成功遷移 XOOPS 網站所需了解的內容。
 
-第一步是建立您的新網站環境。[高級準備](../installation/preparations/)部分涵蓋的相同項目也適用於此。
+第一步是建立您的新網站環境。[高級準備](../preparations/)部分涵蓋的相同項目也適用於此。
 
 總之，這些步驟是：
 
@@ -38,7 +38,7 @@ XOOPS 2.7.0 透過 `xoops_lib/` 中的 Composer 管理其 PHP 依賴項。`xoops
 
 ## 設置新環境
 
-[高級準備](../installation/preparations/)部分涵蓋的相同項目也適用於此。我們將假設您已經為要遷移的網站獲得了您需要的任何託管。
+[高級準備](../preparations/)部分涵蓋的相同項目也適用於此。我們將假設您已經為要遷移的網站獲得了您需要的任何託管。
 
 ### 關鍵信息（mainfile.php 和 secure.php）
 
@@ -106,7 +106,7 @@ XOOPS 2.7.0 透過 `xoops_lib/` 中的 Composer 管理其 PHP 依賴項。`xoops
 
 ### 將文件複製到新網站
 
-將您現在修改的文件複製到您的新網站。這些技術與 [安裝](../installation/installation/)期間使用的技術相同，即使用 FTP。
+將您現在修改的文件複製到您的新網站。這些技術與 [安裝](../wizard/)期間使用的技術相同，即使用 FTP。
 
 ## 複製現有網站資料庫
 
@@ -124,11 +124,11 @@ XOOPS 2.7.0 透過 `xoops_lib/` 中的 Composer 管理其 PHP 依賴項。`xoops
 
 ### 將資料庫還原到新伺服器
 
-在您的新主機上，使用您的新資料庫，使用[工具](../tools/tools.md)（例如 _phpMyAdmin_ 中的 _Import_ 選項卡（或如果需要 _bigdump_））還原資料庫。
+在您的新主機上，使用您的新資料庫，使用[工具](../../getting-started/tools/)（例如 _phpMyAdmin_ 中的 _Import_ 選項卡（或如果需要 _bigdump_））還原資料庫。
 
 ### 更新資料庫中的 URL 和路徑
 
-更新資料庫中對網站上資源的任何 HTTP 連結。這可能是一項巨大的工作，並且有一個[工具](../tools/tools.md)可以更輕鬆地進行此操作。
+更新資料庫中對網站上資源的任何 HTTP 連結。這可能是一項巨大的工作，並且有一個[工具](../../getting-started/tools/)可以更輕鬆地進行此操作。
 
 Interconnect/it 有一個名為 Search-Replace-DB 的產品可以幫助解決此問題。它內置了對 Wordpress 和 Drupal 環境的認識。按原樣，此工具可能非常有幫助，但當它了解您的 XOOPS 時，它會更好。您可以在 [https://github.com/geekwright/srdb](https://github.com/geekwright/srdb) 找到 XOOPS 感知版本
 

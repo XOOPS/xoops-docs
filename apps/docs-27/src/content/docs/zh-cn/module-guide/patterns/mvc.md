@@ -6,7 +6,7 @@ description: “-View-Controller模区块中的模型XOOPS架构实现”
 <span class="version-badge version-xmf">XMF 必需</span> <span class="version-badge version-40x">4.0.x Native</span>
 
 :::note[不确定这是否是正确的模式？]
-有关何时使用 MVC 与更简单的模式的指导，请参阅[Choosing a Data Access Pattern](../Choosing-Data-Access-Pattern.md)。
+有关何时使用 MVC 与更简单的模式的指导，请参阅[Choosing a Data Access Pattern](../../data-access-patterns/)。
 :::
 
 :::警告[澄清：XOOPS架构]
@@ -16,7 +16,7 @@ description: “-View-Controller模区块中的模型XOOPS架构实现”
 
 **XOOPS 4.0** 将原生支持 MVC、PSR-15 中间件和正确的路由。
 
-另请参阅：[Current XOOPS Architecture](../../02-Core-Concepts/Architecture/XOOPS-Architecture.md)
+另请参阅：[Current XOOPS Architecture](../../../core-concepts/architecture/)
 :::
 
 模型-View-Controller (MVC) 模式是用于分离XOOPS 模区块中关注点的基本架构模式。该模式将应用程序划分为三个互连的组件。
@@ -105,10 +105,10 @@ class UserController
 ## 相关文档
 
 另请参阅：
-- [Repository-Pattern](../Patterns/Repository-Pattern.md)用于高级数据访问
-- [Service-Layer](../Patterns/Service-Layer.md)用于业务逻辑抽象
-- [Code-Organization](../Best-Practices/Code-Organization.md)用于项目结构
-- [Testing](../Best-Practices/Testing.md) 适用于 MVC 测试策略
+- [Repository-Pattern](../repository/)用于高级数据访问
+- [Service-Layer](../service-layer/)用于业务逻辑抽象
+- [Code-Organization](../../best-practices/code-organization/)用于项目结构
+- [Testing](../../best-practices/testing/) 适用于 MVC 测试策略
 
 ---
 

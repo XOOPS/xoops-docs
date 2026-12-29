@@ -5,7 +5,7 @@ description: "การใช้เลเยอร์นามธรรมใน
 <span class="version-badge version-25x">2.5.x ✅</span> <span class="version-badge version-40x">4.0.x ✅</span>
 
 :::note[ไม่แน่ใจว่านี่เป็นรูปแบบที่ถูกต้องหรือไม่]
-ดู [การเลือกรูปแบบการเข้าถึงข้อมูล](../Choosing-Data-Access-Pattern.md) สำหรับแผนผังการตัดสินใจที่เปรียบเทียบตัวจัดการ พื้นที่เก็บข้อมูล บริการ และ CQRS
+ดู [การเลือกรูปแบบการเข้าถึงข้อมูล](../../data-access-patterns/) สำหรับแผนผังการตัดสินใจที่เปรียบเทียบตัวจัดการ พื้นที่เก็บข้อมูล บริการ และ CQRS
 ::::::
 
 :::tip[ทำงานวันนี้และพรุ่งนี้]
@@ -116,10 +116,10 @@ class UserService
 ## เอกสารที่เกี่ยวข้อง
 
 ดูเพิ่มเติมที่:
-- [MVC-Pattern](../Patterns/MVC-Pattern.md) สำหรับการบูรณาการคอนโทรลเลอร์
-- [Service-Layer](../Patterns/Service-Layer.md) สำหรับการใช้บริการ
-- [DTO-Pattern](DTO-Pattern.md) สำหรับออบเจ็กต์การถ่ายโอนข้อมูล
-- [การทดสอบ](../Best-Practices/Testing.md) สำหรับการทดสอบพื้นที่เก็บข้อมูล
+- [MVC-Pattern](../mvc/) สำหรับการบูรณาการคอนโทรลเลอร์
+- [Service-Layer](../service-layer/) สำหรับการใช้บริการ
+- [DTO-Pattern](../dto/) สำหรับออบเจ็กต์การถ่ายโอนข้อมูล
+- [การทดสอบ](../../best-practices/testing/) สำหรับการทดสอบพื้นที่เก็บข้อมูล
 
 ---
 

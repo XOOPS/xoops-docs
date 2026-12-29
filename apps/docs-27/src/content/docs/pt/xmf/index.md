@@ -83,7 +83,7 @@ $helper = Helper::getHelper('mymodule');
 
 ### Manipulação Segura de Requisições
 
-A classe [Request](../05-XMF-Framework/Basics/XMF-Request.md) fornece acesso type-safe a dados de requisição HTTP com sanitização integrada:
+A classe [Request](request/) fornece acesso type-safe a dados de requisição HTTP com sanitização integrada:
 
 ```mermaid
 flowchart LR
@@ -129,7 +129,7 @@ $email = Request::getEmail('email', '');
 
 ### Sistema de Helper de Módulo
 
-O [Module Helper](../05-XMF-Framework/Basics/XMF-Module-Helper.md) fornece acesso conveniente à funcionalidade relacionada a módulo:
+O [Module Helper](module-helper/) fornece acesso conveniente à funcionalidade relacionada a módulo:
 
 ```php
 $helper = \Xmf\Module\Helper::getHelper('mymodule');
@@ -146,7 +146,7 @@ $handler = $helper->getHandler('items');
 
 ### Gerenciamento de Permissões
 
-O [Permission-Helper](../05-XMF-Framework/Recipes/Permission-Helper.md) simplifica o gerenciamento de permissões XOOPS:
+O [Permission-Helper](recipes/permission-helper/) simplifica o gerenciamento de permissões XOOPS:
 
 ```php
 $permHelper = new \Xmf\Module\Helper\Permission();
@@ -161,20 +161,20 @@ if ($permHelper->checkPermission('view', $itemId)) {
 
 ### Basics
 
-- [Getting-Started-with-XMF](../05-XMF-Framework/Basics/Getting-Started-with-XMF.md) - Instalação e uso básico
-- [XMF-Request](../05-XMF-Framework/Basics/XMF-Request.md) - Manipulação de requisições e validação de entrada
-- [XMF-Module-Helper](../05-XMF-Framework/Basics/XMF-Module-Helper.md) - Uso da classe module helper
+- [Getting-Started-with-XMF](getting-started/) - Instalação e uso básico
+- [XMF-Request](request/) - Manipulação de requisições e validação de entrada
+- [XMF-Module-Helper](module-helper/) - Uso da classe module helper
 
 ### Recipes
 
-- [Permission-Helper](../05-XMF-Framework/Recipes/Permission-Helper.md) - Trabalhando com permissões
-- [Module-Admin-Pages](../05-XMF-Framework/Recipes/Module-Admin-Pages.md) - Criando interfaces administrativas padronizadas
+- [Permission-Helper](recipes/permission-helper/) - Trabalhando com permissões
+- [Module-Admin-Pages](recipes/admin-pages/) - Criando interfaces administrativas padronizadas
 
 ### Reference
 
-- [JWT](../05-XMF-Framework/Reference/JWT.md) - Implementação de JSON Web Token
-- [Database](../05-XMF-Framework/Reference/Database.md) - Utilitários de banco de dados e gerenciamento de schema
-- [Metagen](Reference/Metagen.md) - Utilitários de metadados e SEO
+- [JWT](reference/jwt/) - Implementação de JSON Web Token
+- [Database](reference/database/) - Utilitários de banco de dados e gerenciamento de schema
+- [Metagen](reference/metagen/) - Utilitários de metadados e SEO
 
 ## Requisitos
 

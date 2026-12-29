@@ -82,7 +82,7 @@ De zorg is van toepassing wanneer u:
 Voordat u live verkeer naar een geüpgradede site overschakelt, voert u de preflightscanner uit die in de
 `/upgrade/`-map. Het scant `/themes/` en `/modules/` op zoek naar Smarty 4-incompatibiliteiten
 en kan veel ervan automatisch repareren. Zie de
-Pagina [Preflightcontrole](../upgrading/upgrade/preflight.md) voor meer informatie.
+Pagina [Preflightcontrole](../upgrade/preflight/) voor meer informatie.
 
 Als u sjabloonfouten tegenkomt na een installatie of upgrade:
 

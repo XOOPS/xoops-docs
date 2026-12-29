@@ -9,7 +9,7 @@ Een ander verschil is dat de mappen _xoops_data_ en _xoops_lib_ meestal op hun p
 
 De meeste ontwikkelaars werken op een _localhost_-systeem, dat de broncode, een webserverstack en alle tools bevat die nodig zijn om met de code en de database te werken.
 
-Meer informatie vindt u in het hoofdstuk [Tools of the Trade](../tools/tools.md).
+Meer informatie vindt u in het hoofdstuk [Tools of the Trade](../../getting-started/tools/).
 
 ## Git en virtuele hosts
 

@@ -6,7 +6,7 @@ description: “数据访问抽象层实现”
 <span class="version-badge version-25x">2.5.x ✅</span> <span class="version-badge version-40x">4.0.x ✅</span>
 
 :::note[不确定这是否是正确的模式？]
-有关比较处理程序、存储库、服务和 CQRS 的决策树，请参阅[Choosing a Data Access Pattern](../Choosing-Data-Access-Pattern.md)。
+有关比较处理程序、存储库、服务和 CQRS 的决策树，请参阅[Choosing a Data Access Pattern](../../data-access-patterns/)。
 :::
 
 :::提示[今天和明天都有效]
@@ -121,10 +121,10 @@ class UserService
 ## 相关文档
 
 另请参阅：
-- [MVC-Pattern](../Patterns/MVC-Pattern.md)用于控制器集成
-- [Service-Layer](../Patterns/Service-Layer.md)用于服务实施
-- [DTO-Pattern](DTO-Pattern.md) 用于数据传输对象
-- [Testing](../Best-Practices/Testing.md)用于存储库测试
+- [MVC-Pattern](../mvc/)用于控制器集成
+- [Service-Layer](../service-layer/)用于服务实施
+- [DTO-Pattern](../dto/) 用于数据传输对象
+- [Testing](../../best-practices/testing/)用于存储库测试
 
 ---
 

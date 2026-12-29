@@ -9,8 +9,8 @@ Návrhové vzory jsou opakovaně použitelná řešení běžných problémů s 
 
 :::poznámka[Rychlý výběr vzoru]
 Nejste si jisti, který vzor použít? Viz:
-- [Volba vzoru přístupu k datům](../../03-Module-Development/Choosing-Data-Access-Pattern.md) – obslužné nástroje vs úložiště vs služba vs CQRS
-- [Volba systému událostí](../Choosing-Event-System.md) – předběžné načtení vs. události PSR-14
+- [Volba vzoru přístupu k datům](../../module-guide/data-access-patterns/) – obslužné nástroje vs úložiště vs služba vs CQRS
+- [Volba systému událostí](../event-system/) – předběžné načtení vs. události PSR-14
 :::
 
 ## Přehled
@@ -894,9 +894,9 @@ class ArticleServiceTest extends \PHPUnit\Framework\TestCase
 
 ## Související dokumentace
 
-- [XOOPS-Architecture](XOOPS-Architecture.md) - Celková architektura systému
-- [Databázová vrstva](../Database/Database-Layer.md) - Vzorce perzistence dat
-- [Bezpečnostní doporučené postupy](../Security/Security-Best-Practices.md) - Bezpečná implementace vzoru
+- [XOOPS-Architecture](../architecture/) - Celková architektura systému
+- [Databázová vrstva](../database/) - Vzorce perzistence dat
+- [Bezpečnostní doporučené postupy](../security/best-practices/) - Bezpečná implementace vzoru
 
 ---
 

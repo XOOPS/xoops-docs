@@ -6,7 +6,7 @@ description: "Абстракция бизнес-логики и внедрени
 <span class="version-badge version-25x">2.5.x ✅</span> <span class="version-badge version-40x">4.0.x ✅</span>
 
 :::note[Не уверены, правильно ли выбран паттерн?]
-See [Choosing a Data Access Pattern](../Choosing-Data-Access-Pattern.md) for a decision tree comparing handlers, repositories, services, and CQRS.
+See [Choosing a Data Access Pattern](../../data-access-patterns/) for a decision tree comparing handlers, repositories, services, and CQRS.
 :::
 
 :::tip[Работает сегодня и завтра]
@@ -188,10 +188,10 @@ class UserController
 ## Related Documentation
 
 See also:
-- [MVC-Pattern](../Patterns/MVC-Pattern.md) for controller integration
-- [Repository-Pattern](../Patterns/Repository-Pattern.md) for data access
-- [DTO-Pattern](DTO-Pattern.md) for data transfer objects
-- [Testing](../Best-Practices/Testing.md) for service testing
+- [MVC-Pattern](../mvc/) for controller integration
+- [Repository-Pattern](../repository/) for data access
+- [DTO-Pattern](../dto/) for data transfer objects
+- [Testing](../../best-practices/testing/) for service testing
 
 ---
 

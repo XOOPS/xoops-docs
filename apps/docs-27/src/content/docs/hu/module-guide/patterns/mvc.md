@@ -5,7 +5,7 @@ description: "Modell-View-Controller architektúra megvalósítása XOOPS modulo
 <span class="version-badge version-xmf">XMF szükséges</span> <span class="version-badge version-40x">4.0.x natív</span>
 
 :::megjegyzés[Nem biztos benne, hogy ez a megfelelő minta?]
-Tekintse meg az [Adat-hozzáférési minta kiválasztása](../Choosing-Data-Access-Pattern.md) című részt, hogy útmutatást kapjon a MVC használatáról az egyszerűbb mintákhoz képest.
+Tekintse meg az [Adat-hozzáférési minta kiválasztása](../../data-access-patterns/) című részt, hogy útmutatást kapjon a MVC használatáról az egyszerűbb mintákhoz képest.
 :::
 
 :::vigyázat [Tisztázat: XOOPS Architecture]
@@ -15,7 +15,7 @@ Tekintse meg az [Adat-hozzáférési minta kiválasztása](../Choosing-Data-Acce
 
 **XOOPS 4.0** natívan támogatja a MVC PSR-15 köztes szoftverrel és a megfelelő útválasztással.
 
-Lásd még: [Jelenlegi XOOPS architektúra](../../02-Core-Concepts/Architecture/XOOPS-Architecture.md)
+Lásd még: [Jelenlegi XOOPS architektúra](../../../core-concepts/architecture/)
 :::
 
 A Model-View-Controller (MVC) minta egy alapvető építészeti minta a XOOPS modulok problémáinak szétválasztására. Ez a minta három, egymással összefüggő összetevőre osztja az alkalmazást.
@@ -104,10 +104,10 @@ class UserController
 ## Kapcsolódó dokumentáció
 
 Lásd még:
-- [Repository-Pattern](../Patterns/Repository-Pattern.md) a speciális adathozzáféréshez
-- [Szolgáltatási réteg](../Patterns/Service-Layer.md) az üzleti logikai absztrakcióhoz
-- [Code-Organization](../Best-Practices/Code-Organization.md) a projekt szerkezetéhez
-- [Tesztelés](../Best-Practices/Testing.md) a MVC tesztelési stratégiákhoz
+- [Repository-Pattern](../repository/) a speciális adathozzáféréshez
+- [Szolgáltatási réteg](../service-layer/) az üzleti logikai absztrakcióhoz
+- [Code-Organization](../../best-practices/code-organization/) a projekt szerkezetéhez
+- [Tesztelés](../../best-practices/testing/) a MVC tesztelési stratégiákhoz
 
 ---
 

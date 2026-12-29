@@ -9,7 +9,7 @@ description: "XOOPS डेटाबेस एब्स्ट्रैक्श�
 > XOOPS डेटाबेस एब्स्ट्रैक्शन, ऑब्जेक्ट दृढ़ता और क्वेरी बिल्डिंग को समझना।
 
 :::टिप[अपने डेटा एक्सेस को भविष्य में सुरक्षित रखें]
-हैंडलर/Criteria पैटर्न दोनों संस्करणों में काम करता है। XOOPS 4.0 की तैयारी के लिए, बेहतर परीक्षण क्षमता के लिए हैंडलर को [रिपॉजिटरी क्लासेस](../../03-Module-Development/Patterns/Repository-Pattern.md) में लपेटने पर विचार करें। [डेटा एक्सेस पैटर्न चुनना](../../03-Module-Development/Choosing-Data-Access-Pattern.md) देखें।
+हैंडलर/Criteria पैटर्न दोनों संस्करणों में काम करता है। XOOPS 4.0 की तैयारी के लिए, बेहतर परीक्षण क्षमता के लिए हैंडलर को [रिपॉजिटरी क्लासेस](../../module-guide/patterns/repository/) में लपेटने पर विचार करें। [डेटा एक्सेस पैटर्न चुनना](../../module-guide/data-access-patterns/) देखें।
 :::
 
 ---
@@ -564,9 +564,9 @@ CREATE TABLE `{PREFIX}_mymodule_articles` (
 ## 🔗संबंधित दस्तावेज
 
 - [Criteria सिस्टम डीप डाइव](@000024@@)
-- [डिज़ाइन पैटर्न - फ़ैक्टरी](../Architecture/Design-Patterns.md)
-- [SQL इंजेक्शन रोकथाम](../Security/SQL-Injection-Prevention.md)
-- [XoopsDatabase API संदर्भ](../../04-API-Reference/Database/XoopsDatabase.md)
+- [डिज़ाइन पैटर्न - फ़ैक्टरी](../design-patterns/)
+- [SQL इंजेक्शन रोकथाम](../security/sql-injection/)
+- [XoopsDatabase API संदर्भ](../../api-reference/database/xoops-database/)
 
 ---
 

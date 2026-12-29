@@ -744,8 +744,8 @@ function log_publisher_events($data) {
 ## Ресурси
 
 - [Видавець GitHub](https://github.com/XoopsModules25x/publisher)
-- [XOOPS Система подій](../../03-Module-Development/Module-Development.md)
-- [Розробка плагіна](../../03-Module-Development/Module-Development.md)
+- [XOOPS Система подій](../../../../module-guide/introduction/)
+- [Розробка плагіна](../../../../module-guide/introduction/)
 
 ---
 

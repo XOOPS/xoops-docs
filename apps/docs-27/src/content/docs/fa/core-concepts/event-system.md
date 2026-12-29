@@ -4,7 +4,7 @@ title: "سیستم رویداد XOOPS"
 <span class="version-badge version-25x">2.5.x: پیش‌بارگیری‌ها</span> <span class="version-badge version-40x">4.0.x: PSR-14</span>
 
 :::note[مطمئن نیستید از کدام سیستم رویداد استفاده کنید؟]
-[انتخاب یک سیستم رویداد](Choosing-Event-System.md) را برای درخت تصمیم با مثال‌های کد برای هر دو رویکرد ببینید.
+[انتخاب یک سیستم رویداد](./) را برای درخت تصمیم با مثال‌های کد برای هر دو رویکرد ببینید.
 :::
 
 :::note [دو سیستم رویداد در XOOPS]
@@ -259,7 +259,7 @@ final class ContentModerationListener
 
 ## مستندات مرتبط
 
-- [توسعه ماژول](../03-Module-Development/Module-Development.md) - توسعه ماژول
-- [Event-System-Guide](../07-XOOPS-4.0/Implementation-Guides/Event-System-Guide.md) - راهنمای PSR-14
-- [Hoks-Events](Hooks-Events.md) - قلاب های قدیمی
-- [رویدادها و قلاب‌ها](../10-Vision2026-Module/Developer-Guide/Events-and-Hooks.md) - نمونه‌های رویداد
+- [توسعه ماژول](../../module-guide/introduction/) - توسعه ماژول
+- [Event-System-Guide](/xoops-docs/4.x/implementation/event-system/) - راهنمای PSR-14
+- [Hoks-Events](../hooks-events/) - قلاب های قدیمی
+- [رویدادها و قلاب‌ها](../../modules/publisher/developer-guide/hooks-events/) - نمونه‌های رویداد

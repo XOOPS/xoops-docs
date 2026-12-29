@@ -5,7 +5,7 @@ description: "Implementatie van de abstractielaag voor gegevenstoegang"
 <span class="version-badge versie-25x">2.5.x ✅</span> <span class="version-badge versie-40x">4.0.x ✅</span>
 
 :::note[Weet je niet zeker of dit het juiste patroon is?]
-Zie [Een patroon voor gegevenstoegang kiezen](../Choosing-Data-Access-Pattern.md) voor een beslissingsboom waarin handlers, opslagplaatsen, services en CQRS worden vergeleken.
+Zie [Een patroon voor gegevenstoegang kiezen](../../data-access-patterns/) voor een beslissingsboom waarin handlers, opslagplaatsen, services en CQRS worden vergeleken.
 :::
 
 :::tip[Werkt vandaag en morgen]
@@ -120,10 +120,10 @@ class UserService
 ## Gerelateerde documentatie
 
 Zie ook:
-- [MVC-patroon](../Patterns/MVC-Pattern.md) voor controllerintegratie
-- [Servicelaag](../Patterns/Service-Layer.md) voor service-implementatie
-- [DTO-Patroon](DTO-Pattern.md) voor gegevensoverdrachtobjecten
-- [Testen](../Best-Practices/Testing.md) voor het testen van opslagplaatsen
+- [MVC-patroon](../mvc/) voor controllerintegratie
+- [Servicelaag](../service-layer/) voor service-implementatie
+- [DTO-Patroon](../dto/) voor gegevensoverdrachtobjecten
+- [Testen](../../best-practices/testing/) voor het testen van opslagplaatsen
 
 ---
 

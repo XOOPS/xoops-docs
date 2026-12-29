@@ -82,7 +82,7 @@ Zabrinutost se primjenjuje kada ste:
 Prije prebacivanja prometa uživo na nadograđeno mjesto, pokrenite skener prije leta koji se isporučuje u
 Imenik `/upgrade/`. Skenira `/themes/` i `/modules/` tražeći nekompatibilnosti Smarty 4
 i može automatski popraviti mnoge od njih. Vidite
-[Provjera prije leta](../upgrading/upgrade/preflight.md) za detalje.Ako naiđete na pogreške predloška nakon instalacije ili nadogradnje:
+[Provjera prije leta](../upgrade/preflight/) za detalje.Ako naiđete na pogreške predloška nakon instalacije ili nadogradnje:
 
 1. Ponovno pokrenite `/upgrade/preflight.php` i riješite sve prijavljene probleme.
 2. Očistite kompilirani predložak cache uklanjanjem svega osim `index.html` iz

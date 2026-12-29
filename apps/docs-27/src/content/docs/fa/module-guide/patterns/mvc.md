@@ -5,7 +5,7 @@ description: "پیاده سازی معماری Model-View-Controller در ماژ
 <span class="version-badge version-xmf">XMF مورد نیاز</span> <span class="version-badge version-40x">4.0.x بومی</span>
 
 :::note[مطمئن نیستم این الگوی درستی است؟]
-برای راهنمایی در مورد زمان استفاده از MVC در مقابل الگوهای ساده تر، [انتخاب الگوی دسترسی به داده](../Choosing-Data-Access-Pattern.md) را ببینید.
+برای راهنمایی در مورد زمان استفاده از MVC در مقابل الگوهای ساده تر، [انتخاب الگوی دسترسی به داده](../../data-access-patterns/) را ببینید.
 :::
 
 :::احتیاط[توضیح: معماری XOOPS]
@@ -15,7 +15,7 @@ description: "پیاده سازی معماری Model-View-Controller در ماژ
 
 **XOOPS 4.0** به صورت بومی از MVC با میان افزار PSR-15 و مسیریابی مناسب پشتیبانی می کند.
 
-همچنین ببینید: [معماری کنونی XOOPS](../../02-Core-Concepts/Architecture/XOOPS-Architecture.md)
+همچنین ببینید: [معماری کنونی XOOPS](../../../core-concepts/architecture/)
 :::
 
 الگوی Model-View-Controller (MVC) یک الگوی معماری اساسی برای جداسازی نگرانی ها در ماژول های XOOPS است. این الگو یک برنامه کاربردی را به سه جزء به هم پیوسته تقسیم می کند.
@@ -104,10 +104,10 @@ class UserController
 ## مستندات مرتبط
 
 همچنین ببینید:
-- [Repository-Pattern](../Patterns/Repository-Pattern.md) برای دسترسی پیشرفته به داده ها
-- [Service-Layer](../Patterns/Service-Layer.md) برای انتزاع منطق تجاری
-- [Code-Organization](../Best-Practices/Code-Organization.md) برای ساختار پروژه
-- [تست](../Best-Practices/Testing.md) برای استراتژی های تست MVC
+- [Repository-Pattern](../repository/) برای دسترسی پیشرفته به داده ها
+- [Service-Layer](../service-layer/) برای انتزاع منطق تجاری
+- [Code-Organization](../../best-practices/code-organization/) برای ساختار پروژه
+- [تست](../../best-practices/testing/) برای استراتژی های تست MVC
 
 ---
 

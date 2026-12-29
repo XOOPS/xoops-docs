@@ -29,7 +29,7 @@ Biti tečan u sigurnosnom kopiranju i _vraćanju_ svoje baze podataka važna je 
 
 ## Kopiraj nove datoteke na stranicu
 
-Kopiranje novih datoteka na vaše web mjesto gotovo je identično koraku [Pripreme](../../installation/preparations/) tijekom instalacije. Trebali biste kopirati direktorije _xoops_data_ i _xoops_lib_ gdje god su bili premješteni tijekom instalacije. Zatim kopirajte ostatak sadržaja distribucijskog direktorija _htdocs_ (uz nekoliko iznimaka opisanih u sljedećem odjeljku) preko postojećih datoteka i direktorija u vašem web korijenu.
+Kopiranje novih datoteka na vaše web mjesto gotovo je identično koraku [Pripreme](../../preparations/) tijekom instalacije. Trebali biste kopirati direktorije _xoops_data_ i _xoops_lib_ gdje god su bili premješteni tijekom instalacije. Zatim kopirajte ostatak sadržaja distribucijskog direktorija _htdocs_ (uz nekoliko iznimaka opisanih u sljedećem odjeljku) preko postojećih datoteka i direktorija u vašem web korijenu.
 
 U XOOPS 2.7.0, kopiranje nove distribucije povrh postojeće stranice **neće prebrisati postojeće konfiguracijske datoteke** kao što su `mainfile.php` ili `xoops_data/data/secure.php`. Ovo je dobrodošla promjena u odnosu na ranije verzije, ali ipak biste trebali napraviti punu sigurnosnu kopiju prije početka.
 
@@ -46,7 +46,7 @@ Prije pokretanja glavnog tijeka rada `/upgrade/`, morate pokrenuti skener prije 
 5. Ponovo pokrenite skeniranje dok ne bude čisto
 6. Tek tada nastavite na glavnu nadogradnju
 
-Pogledajte stranicu [Provjera prije leta](preflight.md) za potpuni vodič.
+Pogledajte stranicu [Provjera prije leta](../preflight/) za potpuni vodič.
 
 ### Stvari koje možda ne želite kopiratiNe biste trebali ponovno kopirati _install_ direktorij u radni XOOPS sustav. Ostavljanje instalacijske mape u vašoj instalaciji XOOPS izlaže vaš sustav potencijalnim sigurnosnim problemima. Instalater ga nasumično preimenuje, ali trebali biste ga izbrisati i pobrinite se da ga ne kopirate u neki drugi.
 

@@ -82,7 +82,7 @@ $helper = Helper::getHelper('mymodule');
 
 ### Biztonságos kéréskezelés
 
-A [Request class](../05-XMF-Framework/Basics/XMF-Request.md) típusbiztos hozzáférést biztosít a HTTP kérésadatokhoz, beépített fertőtlenítéssel:
+A [Request class](request/) típusbiztos hozzáférést biztosít a HTTP kérésadatokhoz, beépített fertőtlenítéssel:
 
 ```mermaid
 flowchart LR
@@ -128,7 +128,7 @@ $email = Request::getEmail('email', '');
 
 ### modul segítő rendszer
 
-A [modul Helper](../05-XMF-Framework/Basics/XMF-module-Helper.md) kényelmes hozzáférést biztosít a modullal kapcsolatos funkciókhoz:
+A [modul Helper](module-helper/) kényelmes hozzáférést biztosít a modullal kapcsolatos funkciókhoz:
 
 ```php
 $helper = \Xmf\Module\Helper::getHelper('mymodule');
@@ -145,7 +145,7 @@ $handler = $helper->getHandler('items');
 
 ### Engedélykezelés
 
-Az [Permission-Helper](../05-XMF-Framework/Recipes/Permission-Helper.md) leegyszerűsíti a XOOPS engedélykezelést:
+Az [Permission-Helper](recipes/permission-helper/) leegyszerűsíti a XOOPS engedélykezelést:
 
 ```php
 $permHelper = new \Xmf\Module\Helper\Permission();
@@ -160,20 +160,20 @@ if ($permHelper->checkPermission('view', $itemId)) {
 
 ### Alapok
 
-- [Getting-Start-with-XMF](../05-XMF-Framework/Basics/Getting-Started-with-XMF.md) - Telepítés és alapvető használat
-- [XMF-Request](../05-XMF-Framework/Basics/XMF-Request.md) - Kezelési és beviteli ellenőrzés kérése
-- [XMF-modul-Helper](../05-XMF-Framework/Basics/XMF-module-Helper.md) - modulsegéd osztályhasználat
+- [Getting-Start-with-XMF](getting-started/) - Telepítés és alapvető használat
+- [XMF-Request](request/) - Kezelési és beviteli ellenőrzés kérése
+- [XMF-modul-Helper](module-helper/) - modulsegéd osztályhasználat
 
 ### Receptek
 
-- [Permission-Helper](../05-XMF-Framework/Recipes/Permission-Helper.md) - Engedélyekkel végzett munka
-- [module-Admin-Pages](../05-XMF-Framework/Recipes/module-Admin-Pages.md) - Szabványos adminisztrátori felületek létrehozása
+- [Permission-Helper](recipes/permission-helper/) - Engedélyekkel végzett munka
+- [module-Admin-Pages](recipes/admin-pages/) - Szabványos adminisztrátori felületek létrehozása
 
 ### Referencia
 
-- [JWT](../05-XMF-Framework/Reference/JWT.md) - JSON Web Token implementáció
-- [Adatbázis](../05-XMF-Framework/Reference/Database.md) - Adatbázis-segédprogramok és sémakezelés
-- [Metagen](Reference/Metagen.md) - Metaadatok és SEO segédprogramok
+- [JWT](reference/jwt/) - JSON Web Token implementáció
+- [Adatbázis](reference/database/) - Adatbázis-segédprogramok és sémakezelés
+- [Metagen](reference/metagen/) - Metaadatok és SEO segédprogramok
 
 ## Követelmények
 

@@ -83,7 +83,7 @@ $helper = Helper::getHelper('mymodule');
 
 ### Sikker håndtering af anmodninger
 
-[Request class](../05-XMF-Framework/Basics/XMF-Request.md) giver typesikker adgang til HTTP anmodningsdata med indbygget desinficering:
+[Request class](request/) giver typesikker adgang til HTTP anmodningsdata med indbygget desinficering:
 
 ```mermaid
 flowchart LR
@@ -129,7 +129,7 @@ $email = Request::getEmail('email', '');
 
 ### Modulhjælpersystem
 
-[Module Helper](../05-XMF-Framework/Basics/XMF-Module-Helper.md) giver nem adgang til modulrelateret funktionalitet:
+[Module Helper](module-helper/) giver nem adgang til modulrelateret funktionalitet:
 
 ```php
 $helper = \Xmf\Module\Helper::getHelper('mymodule');
@@ -146,7 +146,7 @@ $handler = $helper->getHandler('items');
 
 ### Tilladelsesstyring
 
-[Permission-Helper](../05-XMF-Framework/Recipes/Permission-Helper.md) forenkler håndtering af XOOPS tilladelser:
+[Permission-Helper](recipes/permission-helper/) forenkler håndtering af XOOPS tilladelser:
 
 ```php
 $permHelper = new \Xmf\Module\Helper\Permission();
@@ -161,20 +161,20 @@ if ($permHelper->checkPermission('view', $itemId)) {
 
 ### Grundlæggende
 
-- [Kom godt i gang-med-XMF](../05-XMF-Framework/Basics/Getting-Started-with-XMF.md) - Installation og grundlæggende brug
-- [XMF-Request](../05-XMF-Framework/Basics/XMF-Request.md) - Forespørgselshåndtering og inputvalidering
-- [XMF-Module-Helper](../05-XMF-Framework/Basics/XMF-Module-Helper.md) - Brug af modulhjælperklasse
+- [Kom godt i gang-med-XMF](getting-started/) - Installation og grundlæggende brug
+- [XMF-Request](request/) - Forespørgselshåndtering og inputvalidering
+- [XMF-Module-Helper](module-helper/) - Brug af modulhjælperklasse
 
 ### Opskrifter
 
-- [Permission-Helper](../05-XMF-Framework/Recipes/Permission-Helper.md) - Arbejde med tilladelser
-- [Module-Admin-Pages](../05-XMF-Framework/Recipes/Module-Admin-Pages.md) - Oprettelse af standardiserede admin-grænseflader
+- [Permission-Helper](recipes/permission-helper/) - Arbejde med tilladelser
+- [Module-Admin-Pages](recipes/admin-pages/) - Oprettelse af standardiserede admin-grænseflader
 
 ### Reference
 
-- [JWT](../05-XMF-Framework/Reference/JWT.md) - Implementering af JSON Web Token
-- [Database](../05-XMF-Framework/Reference/Database.md) - Databaseværktøjer og skemastyring
-- [Metagen](Reference/Metagen.md) - Metadata og SEO-værktøjer
+- [JWT](reference/jwt/) - Implementering af JSON Web Token
+- [Database](reference/database/) - Databaseværktøjer og skemastyring
+- [Metagen](reference/metagen/) - Metadata og SEO-værktøjer
 
 ## Krav
 

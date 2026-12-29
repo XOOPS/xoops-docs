@@ -10,7 +10,7 @@ description: "Guida completa all'astrazione del database XOOPS, XoopsObject, han
 > Comprensione dell'astrazione del database XOOPS, della persistenza degli oggetti e della costruzione delle query.
 
 :::tip[Assicura il tuo accesso ai dati per il futuro]
-Il pattern handler/Criteria funziona in entrambe le versioni. Per prepararti a XOOPS 4.0, considera di wrappare i handler in [classi Repository](../../03-Module-Development/Patterns/Repository-Pattern.md) per una migliore testabilità. Vedi [Scelta di un pattern di accesso ai dati](../../03-Module-Development/Choosing-Data-Access-Pattern.md).
+Il pattern handler/Criteria funziona in entrambe le versioni. Per prepararti a XOOPS 4.0, considera di wrappare i handler in [classi Repository](../../module-guide/patterns/repository/) per una migliore testabilità. Vedi [Scelta di un pattern di accesso ai dati](../../module-guide/data-access-patterns/).
 :::
 
 ---
@@ -564,10 +564,10 @@ CREATE TABLE `{PREFIX}_mymodule_articles` (
 
 ## 🔗 Documentazione correlata
 
-- [Approfondimento del sistema Criteria](../../04-API-Reference/Kernel/Criteria.md)
-- [Design Patterns - Factory](../Architecture/Design-Patterns.md)
-- [Prevenzione dell'iniezione SQL](../Security/SQL-Injection-Prevention.md)
-- [Riferimento API di XoopsDatabase](../../04-API-Reference/Database/XoopsDatabase.md)
+- [Approfondimento del sistema Criteria](../../api-reference/kernel/criteria/)
+- [Design Patterns - Factory](../design-patterns/)
+- [Prevenzione dell'iniezione SQL](../security/sql-injection/)
+- [Riferimento API di XoopsDatabase](../../api-reference/database/xoops-database/)
 
 ---
 

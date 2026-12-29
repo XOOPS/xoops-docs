@@ -816,8 +816,8 @@ function log_publisher_events($data) {
 ## منابع
 
 - [Publisher GitHub](https://github.com/XoopsModules25x/publisher)
-- [سیستم رویدادهای XOOPS](../../03-Module-Development/Module-Development.md)
-- [توسعه پلاگین](../../03-Module-Development/Module-Development.md)
+- [سیستم رویدادهای XOOPS](../../../../module-guide/introduction/)
+- [توسعه پلاگین](../../../../module-guide/introduction/)
 
 ---
 

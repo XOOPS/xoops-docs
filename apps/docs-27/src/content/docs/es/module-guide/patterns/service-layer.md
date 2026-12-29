@@ -6,7 +6,7 @@ description: "Abstracción de lógica empresarial e inyección de dependencias"
 <span class="version-badge version-25x">2.5.x ✅</span> <span class="version-badge version-40x">4.0.x ✅</span>
 
 :::note[¿No está seguro de si este es el patrón correcto?]
-Vea [Elegir un patrón de acceso a datos](../Choosing-Data-Access-Pattern.md) para un árbol de decisión que compare controladores, repositorios, servicios y CQRS.
+Vea [Elegir un patrón de acceso a datos](../../data-access-patterns/) para un árbol de decisión que compare controladores, repositorios, servicios y CQRS.
 :::
 
 :::tip[Funciona hoy y mañana]
@@ -188,10 +188,10 @@ class UserController
 ## Related Documentation
 
 See also:
-- [MVC-Pattern](../Patterns/MVC-Pattern.md) for controller integration
-- [Repository-Pattern](../Patterns/Repository-Pattern.md) for data access
-- [DTO-Pattern](DTO-Pattern.md) for data transfer objects
-- [Testing](../Best-Practices/Testing.md) for service testing
+- [MVC-Pattern](../mvc/) for controller integration
+- [Repository-Pattern](../repository/) for data access
+- [DTO-Pattern](../dto/) for data transfer objects
+- [Testing](../../best-practices/testing/) for service testing
 
 ---
 

@@ -67,7 +67,7 @@ XOOPS 2.7.0はテンプレート エンジンをSmarty 3からSmarty 4にアッ�
 - カスタムテーマがある既存のXOOPS 2.5.xサイトをアップグレードしているか、
 - カスタムテーマまたは古いサードパーティ モジュール をXOOPS 2.7.0にインストール しています。
 
-アップグレードされたサイトへのライブトラフィック を切り替える前に、`/upgrade/` ディレクトリで出荷されるpreflight scannerを実行してください。これは `/themes/` および `/modules/` をスキャンしてSmarty 4互換性を探し、多くの問題を自動的に修復できます。詳細については、 [Preflight Check](../upgrading/upgrade/preflight.md) ページを参照してください。
+アップグレードされたサイトへのライブトラフィック を切り替える前に、`/upgrade/` ディレクトリで出荷されるpreflight scannerを実行してください。これは `/themes/` および `/modules/` をスキャンしてSmarty 4互換性を探し、多くの問題を自動的に修復できます。詳細については、 [Preflight Check](../upgrade/preflight/) ページを参照してください。
 
 install またはupgrade後にテンプレート エラーが発生する場合：
 

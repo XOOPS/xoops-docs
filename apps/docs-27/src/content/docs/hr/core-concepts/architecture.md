@@ -7,7 +7,7 @@ Ova stranica opisuje **konceptualnu arhitekturu** XOOPS koja se odnosi na trenut
 
 **Za detalje specifične za verziju:**
 - **XOOPS 2.5.x danas:** koristi `mainfile.php`, globalne vrijednosti (`$xoopsDB`, `$xoopsUser`), predučitavanja i obrazac rukovatelja
-- **XOOPS 4.0 Target:** PSR-15 middleware, DI spremnik, usmjerivač - pogledajte [Roadmap](../../07-XOOPS-4.0/XOOPS-4.0-Roadmap.md)
+- **XOOPS 4.0 Target:** PSR-15 middleware, DI spremnik, usmjerivač - pogledajte [Roadmap](/xoops-docs/4.x/roadmap/)
 :::
 
 Ovaj dokument pruža sveobuhvatan pregled arhitekture sustava XOOPS, objašnjavajući kako različite komponente rade zajedno kako bi stvorile fleksibilan i proširiv sustav upravljanja sadržajem.
@@ -150,7 +150,7 @@ sequenceDiagram
 | `$xoopsTpl` | `XoopsTpl` | Pokretanje predloška | Smarty mehanizam predloška |
 | `$xoopsModule` | `XoopsModule` | Opterećenje modula | Trenutni kontekst modula |
 | `$xoopsConfig` | `array` | Učitavanje konfiguracije | Konfiguracija sustava |:::napomena[XOOPS 4.0 Usporedba]
-U XOOPS 4.0, obrazac kontrolera stranice zamijenjen je **PSR-15 cjevovodom srednjeg softvera** i slanjem temeljenim na usmjerivaču. Globali su zamijenjeni ubrizgavanjem ovisnosti. Pogledajte [Ugovor o hibridnom načinu rada](../../07-XOOPS-4.0/Specifications/Hybrid-Mode-Contract.md) za jamstva kompatibilnosti tijekom migracije.
+U XOOPS 4.0, obrazac kontrolera stranice zamijenjen je **PSR-15 cjevovodom srednjeg softvera** i slanjem temeljenim na usmjerivaču. Globali su zamijenjeni ubrizgavanjem ovisnosti. Pogledajte [Ugovor o hibridnom načinu rada](/xoops-docs/4.x/reference/hybrid-mode/) za jamstva kompatibilnosti tijekom migracije.
 :::
 
 ### 1. Bootstrap faza
@@ -501,10 +501,10 @@ $content = $myts->displayTarea($rawContent, 1, 1, 1);
 
 ## Povezana dokumentacija
 
-- [Design-Patterns](Design-Patterns.md) - Dizajn uzorci korišteni u XOOPS
-- [Sloj baze podataka](../Database/Database-Layer.md) - Detalji apstrakcije baze podataka
-- [Smarty Osnove](../Templates/Smarty-Basics.md) - predložak dokumentacije sustava
-- [Najbolje sigurnosne prakse](../Security/Security-Best-Practices.md) - Sigurnosne smjernice
+- [Design-Patterns](../design-patterns/) - Dizajn uzorci korišteni u XOOPS
+- [Sloj baze podataka](../database/) - Detalji apstrakcije baze podataka
+- [Smarty Osnove](../templates/smarty-basics/) - predložak dokumentacije sustava
+- [Najbolje sigurnosne prakse](../security/best-practices/) - Sigurnosne smjernice
 
 ---
 

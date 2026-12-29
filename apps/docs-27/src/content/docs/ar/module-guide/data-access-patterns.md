@@ -236,10 +236,10 @@ flowchart LR
 
 ## الوثائق ذات الصلة
 
-- [دليل نمط المستودع](Patterns/Repository-Pattern.md)
-- [دليل نمط طبقة الخدمة](Patterns/Service-Layer-Pattern.md)
-- [دليل نمط CQRS](../07-XOOPS-4.0/Implementation-Guides/CQRS-Pattern-Guide.md) *(متقدم)*
-- [عقد الوضع الهجين](../07-XOOPS-4.0/Specifications/Hybrid-Mode-Contract.md)
+- [دليل نمط المستودع](../patterns/repository/)
+- [دليل نمط طبقة الخدمة](../patterns/service-layer/)
+- [دليل نمط CQRS](/xoops-docs/4.x/implementation/cqrs/) *(متقدم)*
+- [عقد الوضع الهجين](/xoops-docs/4.x/reference/hybrid-mode/)
 
 ---
 

@@ -8,8 +8,8 @@ description: "מדריך מקיף לדפוסי עיצוב המשמשים בפי�
 
 :::הערה[בחירת תבנית מהירה]
 לא בטוח באיזה דפוס להשתמש? ראה:
-- [בחירת דפוס גישה לנתונים](../../03-Module-Development/Choosing-Data-Access-Pattern.md) — מטפלים לעומת מאגר לעומת שירות לעומת CQRS
-- [בחירת מערכת אירועים](../Choosing-Event-System.md) — טעינות מוקדמות לעומת PSR-14 אירועים
+- [בחירת דפוס גישה לנתונים](../../module-guide/data-access-patterns/) — מטפלים לעומת מאגר לעומת שירות לעומת CQRS
+- [בחירת מערכת אירועים](../event-system/) — טעינות מוקדמות לעומת PSR-14 אירועים
 :::
 
 ## סקירה כללית
@@ -865,9 +865,9 @@ class ArticleServiceTest extends \PHPUnit\Framework\TestCase
 ```
 ## תיעוד קשור
 
-- [XOOPS-אדריכלות](XOOPS-Architecture.md) - ארכיטקטורת מערכת כוללת
-- [שכבת מסד נתונים](../Database/Database-Layer.md) - דפוסי התמדה של נתונים
-- [שיטות אבטחה מומלצות](../Security/Security-Best-Practices.md) - יישום דפוס מאובטח
+- [XOOPS-אדריכלות](../architecture/) - ארכיטקטורת מערכת כוללת
+- [שכבת מסד נתונים](../database/) - דפוסי התמדה של נתונים
+- [שיטות אבטחה מומלצות](../security/best-practices/) - יישום דפוס מאובטח
 
 ---
 

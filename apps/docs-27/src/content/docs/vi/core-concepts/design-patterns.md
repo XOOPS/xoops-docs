@@ -8,8 +8,8 @@ Các mẫu thiết kế là các giải pháp có thể tái sử dụng cho cá
 
 :::note[Chọn mẫu nhanh]
 Bạn không chắc nên sử dụng mẫu nào? Xem:
-- [Chọn mẫu truy cập dữ liệu](../../03-Module-Development/Choosing-Data-Access-Pattern.md) — trình xử lý so với kho lưu trữ so với dịch vụ so với CQRS
-- [Chọn hệ thống sự kiện](../Choosing-Event-System.md) — tải trước so với sự kiện PSR-14
+- [Chọn mẫu truy cập dữ liệu](../../module-guide/data-access-patterns/) — trình xử lý so với kho lưu trữ so với dịch vụ so với CQRS
+- [Chọn hệ thống sự kiện](../event-system/) — tải trước so với sự kiện PSR-14
 :::
 
 ## Tổng quan
@@ -893,9 +893,9 @@ class ArticleServiceTest extends \PHPUnit\Framework\TestCase
 
 ## Tài liệu liên quan
 
-- [XOOPS-Architecture](XOOPS-Architecture.md) - Kiến trúc hệ thống tổng thể
-- [Lớp cơ sở dữ liệu](../Database/Database-Layer.md) - Mẫu lưu giữ dữ liệu
-- [Các phương pháp thực hành bảo mật tốt nhất](../Security/Security-Best-Practices.md) - Triển khai mẫu bảo mật
+- [XOOPS-Architecture](../architecture/) - Kiến trúc hệ thống tổng thể
+- [Lớp cơ sở dữ liệu](../database/) - Mẫu lưu giữ dữ liệu
+- [Các phương pháp thực hành bảo mật tốt nhất](../security/best-practices/) - Triển khai mẫu bảo mật
 
 ---
 

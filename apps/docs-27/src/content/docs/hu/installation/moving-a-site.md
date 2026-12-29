@@ -3,7 +3,7 @@ title: "Webhely áthelyezése"
 ---
 Nagyon hasznos technika lehet egy új XOOPS webhely prototípusa helyi rendszeren vagy fejlesztői szerveren. Az is nagyon körültekintő lehet, ha először teszteli a XOOPS frissítést a gyártóhely egy példányán, arra az esetre, ha valami baj lenne. Ezek megvalósításához képesnek kell lennie arra, hogy a XOOPS webhelyet egyik webhelyről a másikra helyezze át. A következőket kell tudnia a XOOPS webhely sikeres áthelyezéséhez.
 
-Az első lépés az új webhelykörnyezet létrehozása. Az [Előzetes előkészületek](../installation/preparations/) szakaszban szereplő tételek itt is érvényesek.
+Az első lépés az új webhelykörnyezet létrehozása. Az [Előzetes előkészületek](../preparations/) szakaszban szereplő tételek itt is érvényesek.
 
 Az áttekintésben ezek a lépések a következők:
 
@@ -37,7 +37,7 @@ A XOOPS 2.7.0 a PHP függőségeit a Composeren keresztül kezeli, a `xoops_lib/
 
 ## Állítsa be az új környezetet
 
-Az [Előzetes előkészületek](../installation/preparations/) szakaszban szereplő tételek itt is érvényesek. Itt azt feltételezzük, hogy rendelkezik bármilyen tárhelytel, amelyre szüksége lesz az áthelyezett webhelyhez.
+Az [Előzetes előkészületek](../preparations/) szakaszban szereplő tételek itt is érvényesek. Itt azt feltételezzük, hogy rendelkezik bármilyen tárhelytel, amelyre szüksége lesz az áthelyezett webhelyhez.
 
 ### Kulcsinformációk (mainfile.php és secure.php)
 
@@ -103,7 +103,7 @@ Az ilyen típusú társítások megváltoztatása nem könnyen automatizálható
 
 ### Másolja a fájlokat az új webhelyre
 
-Másolja át a módosított fájlokat az új webhelyre. A technikák megegyeznek a [Telepítés](../installation/installation/) során alkalmazottakkal, azaz a FTP használatával.
+Másolja át a módosított fájlokat az új webhelyre. A technikák megegyeznek a [Telepítés](../wizard/) során alkalmazottakkal, azaz a FTP használatával.
 
 ## Másolja a meglévő webhelyadatbázist
 
@@ -121,11 +121,11 @@ Ha az adatbázisban olyan táblák vannak, amelyek nem a XOOPS-ból vagy annak m
 
 ### Állítsa vissza az adatbázist az új kiszolgálóra
 
-Az új gazdagépen az új adatbázis használatával állítsa vissza az adatbázist az [eszközök](../tools/tools.md) segítségével, például a _phpMyAdmin_ _Import_ lapjával (vagy szükség esetén a _bigdump_ segítségével).
+Az új gazdagépen az új adatbázis használatával állítsa vissza az adatbázist az [eszközök](../../getting-started/tools/) segítségével, például a _phpMyAdmin_ _Import_ lapjával (vagy szükség esetén a _bigdump_ segítségével).
 
 ### Frissítse az URL-eket és útvonalakat az adatbázisban
 
-Frissítse a webhelyén található erőforrásokra mutató http hivatkozásokat az adatbázisában. Ez hatalmas erőfeszítést igényel, és van egy [eszköz](../tools/tools.md), amely ezt megkönnyíti.A Interconnect/it-nak van egy Search-Replace-DB nevű terméke, amely segíthet ebben. Beépített Wordpress- és Drupal-környezetekkel jár. Ez az eszköz nagyon hasznos lehet, de még jobb, ha ismeri az Ön XOOPS-ját. A XOOPS-tudatos verzió itt található: [https://github.com/geekwright/srdb](https://github.com/geekwright/srdb)
+Frissítse a webhelyén található erőforrásokra mutató http hivatkozásokat az adatbázisában. Ez hatalmas erőfeszítést igényel, és van egy [eszköz](../../getting-started/tools/), amely ezt megkönnyíti.A Interconnect/it-nak van egy Search-Replace-DB nevű terméke, amely segíthet ebben. Beépített Wordpress- és Drupal-környezetekkel jár. Ez az eszköz nagyon hasznos lehet, de még jobb, ha ismeri az Ön XOOPS-ját. A XOOPS-tudatos verzió itt található: [https://github.com/geekwright/srdb](https://github.com/geekwright/srdb)
 
 Kövesse a README.md fájl utasításait a segédprogram letöltéséhez és ideiglenes telepítéséhez webhelyére. Korábban megváltoztattuk a XOOPS_URL definíciót. Az eszköz futtatásakor le szeretné cserélni az eredeti XOOPS_URL definíciót az új definícióra, azaz a [http://localhost/xoops](http://localhost/xoops) helyett a [https://example.com](QZQ)7PH0P0
 

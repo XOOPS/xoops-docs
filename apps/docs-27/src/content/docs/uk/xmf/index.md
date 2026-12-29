@@ -76,7 +76,7 @@ $helper = Helper::getHelper('mymodule');
 ```
 ### Безпечна обробка запитів
 
-[Клас запиту](../05-XMF-Framework/Basics/XMF-Request.md) забезпечує типобезпечний доступ до даних запиту HTTP із вбудованою обробкою:
+[Клас запиту](request/) забезпечує типобезпечний доступ до даних запиту HTTP із вбудованою обробкою:
 ```mermaid
 flowchart LR
     subgraph Input["Raw Input"]
@@ -135,7 +135,7 @@ $handler = $helper->getHandler('items');
 ```
 ### Керування дозволами
 
-[Permission-Helper](../05-XMF-Framework/Recipes/Permission-Helper.md) спрощує XOOPS обробку дозволів:
+[Permission-Helper](recipes/permission-helper/) спрощує XOOPS обробку дозволів:
 ```php
 $permHelper = new \Xmf\Module\Helper\Permission();
 
@@ -148,20 +148,20 @@ if ($permHelper->checkPermission('view', $itemId)) {
 
 ### Основи
 
-- [Початок роботи з-XMF](../05-XMF-Framework/Basics/Getting-Started-with-XMF.md) - Встановлення та базове використання
-- [XMF-Запит](../05-XMF-Framework/Basics/XMF-Request.md) - Обробка запитів і перевірка введених даних
-- [XMF-Module-Helper](../05-XMF-Framework/Basics/XMF-Module-Helper.md) - Використання допоміжного класу модуля
+- [Початок роботи з-XMF](getting-started/) - Встановлення та базове використання
+- [XMF-Запит](request/) - Обробка запитів і перевірка введених даних
+- [XMF-Module-Helper](module-helper/) - Використання допоміжного класу модуля
 
 ### Рецепти
 
-- [Permission-Helper](../05-XMF-Framework/Recipes/Permission-Helper.md) - Робота з дозволами
-- [Module-Admin-Pages](../05-XMF-Framework/Recipes/Module-Admin-Pages.md) - Створення стандартизованих інтерфейсів адміністратора
+- [Permission-Helper](recipes/permission-helper/) - Робота з дозволами
+- [Module-Admin-Pages](recipes/admin-pages/) - Створення стандартизованих інтерфейсів адміністратора
 
 ### Довідка
 
-- [JWT](../05-XMF-Framework/Reference/JWT.md) - Реалізація веб-токена JSON
-- [База даних](../05-XMF-Framework/Reference/Database.md) - Утиліти бази даних і керування схемою
-- [Metagen](Reference/Metagen.md) - Метадані та SEO утиліти
+- [JWT](reference/jwt/) - Реалізація веб-токена JSON
+- [База даних](reference/database/) - Утиліти бази даних і керування схемою
+- [Metagen](reference/metagen/) - Метадані та SEO утиліти
 
 ## Вимоги
 

@@ -54,8 +54,8 @@ chmod -R 755 /var/www/xoops/
 
 ## Похожие FAQ
 
-- [Modules FAQ](modules.md)
-- [Performance FAQ](performance.md)
+- [Modules FAQ](../modules/)
+- [Performance FAQ](../performance/)
 
 ---
 

@@ -9,7 +9,7 @@ description: "Átfogó útmutató a XOOPS adatbázis-absztrakcióhoz, a XOOPSObj
 > Ismerje meg a XOOPS adatbázis-absztrakciót, az objektumok megmaradását és a lekérdezésépítést.
 
 :::tipp[Jövőbiztos adathozzáférés]
-A handler/Criteria minta mindkét változatban működik. A XOOPS 4.0-ra való felkészüléshez fontolja meg a kezelők [Repository classes](../../03-module-Development/Patterns/Repository-Pattern.md) becsomagolását a jobb tesztelhetőség érdekében. Lásd: [Adat-hozzáférési minta kiválasztása](../../03-module-Development/Choosing-Data-Access-Pattern.md).
+A handler/Criteria minta mindkét változatban működik. A XOOPS 4.0-ra való felkészüléshez fontolja meg a kezelők [Repository classes](../../module-guide/patterns/repository/) becsomagolását a jobb tesztelhetőség érdekében. Lásd: [Adat-hozzáférési minta kiválasztása](../../module-guide/data-access-patterns/).
 :::
 
 ---
@@ -563,10 +563,10 @@ CREATE TABLE `{PREFIX}_mymodule_articles` (
 
 ## 🔗 Kapcsolódó dokumentáció
 
-- [Criteria System Deep Dive](../../04-API-Reference/Kernel/Criteria.md)
-- [Dizájnminták – Gyári](../Architecture/Design-Patterns.md)
-- [SQL befecskendezés megelőzés](../Security/SQL-Injection-Prevention.md)
-- [XOOPSDatabase API referencia](../../04-API-Reference/Database/XOOPSDatabase.md)
+- [Criteria System Deep Dive](../../api-reference/kernel/criteria/)
+- [Dizájnminták – Gyári](../design-patterns/)
+- [SQL befecskendezés megelőzés](../security/sql-injection/)
+- [XOOPSDatabase API referencia](../../api-reference/database/xoops-database/)
 
 ---
 

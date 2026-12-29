@@ -5,7 +5,7 @@ description: "Pelaksanaan seni bina Model-View-Controller dalam XOOPS modul"
 <span class="version-badge version-XMF">XMF Diperlukan</span> <span class="version-badge version-40x">4.0.x Native</span>
 
 :::nota[Tidak pasti sama ada ini corak yang betul?]
-Lihat [Memilih Corak Akses Data](../Choosing-Data-Access-Pattern.md) untuk mendapatkan panduan tentang masa untuk menggunakan MVC vs corak yang lebih ringkas.
+Lihat [Memilih Corak Akses Data](../../data-access-patterns/) untuk mendapatkan panduan tentang masa untuk menggunakan MVC vs corak yang lebih ringkas.
 :::
 
 :::awas[Penjelasan: XOOPS Seni Bina]
@@ -15,7 +15,7 @@ Lihat [Memilih Corak Akses Data](../Choosing-Data-Access-Pattern.md) untuk menda
 
 **XOOPS 4.0** akan menyokong MVC secara asli dengan PSR-15 perisian tengah dan penghalaan yang betul.
 
-Lihat juga: [Seni Bina XOOPS Semasa](../../02-Core-Concepts/Architecture/XOOPS-Architecture.md)
+Lihat juga: [Seni Bina XOOPS Semasa](../../../core-concepts/architecture/)
 :::
 
 Corak Model-View-Controller (MVC) ialah corak seni bina asas untuk memisahkan kebimbangan dalam modul XOOPS. Corak ini membahagikan aplikasi kepada tiga komponen yang saling berkaitan.
@@ -99,10 +99,10 @@ class UserController
 ## Dokumentasi Berkaitan
 
 Lihat juga:
-- [Repositori-Corak](../Patterns/Repository-Pattern.md) untuk capaian data lanjutan
-- [Lapisan Perkhidmatan](../Patterns/Service-Layer.md) untuk abstraksi logik perniagaan
-- [Kod-Organisasi](../Best-Practices/Code-Organization.md) untuk struktur projek
-- [Ujian](../Best-Practices/Testing.md) untuk MVC strategi pengujian
+- [Repositori-Corak](../repository/) untuk capaian data lanjutan
+- [Lapisan Perkhidmatan](../service-layer/) untuk abstraksi logik perniagaan
+- [Kod-Organisasi](../../best-practices/code-organization/) untuk struktur projek
+- [Ujian](../../best-practices/testing/) untuk MVC strategi pengujian
 
 ---
 
