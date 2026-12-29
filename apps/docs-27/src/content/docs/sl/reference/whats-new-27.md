@@ -7,7 +7,7 @@ XOOPS 2.7.0 je pomembna posodobitev iz serije 2.5.x. Pred namestitvijo ali nadgr
 
 XOOPS 2.7.0 zahteva **PHP 8.2 ali novejšo**. PHP 7.x in starejši niso več podprti. PHP 8.4 ali višje je zelo priporočljivo.
 
-**Ukrep:** Preden začnete, potrdite ponudbe svojega gostitelja PHP 8.2+. Glejte [Zahteve](installation/requirements.md).
+**Ukrep:** Preden začnete, potrdite ponudbe svojega gostitelja PHP 8.2+. Glejte [Zahteve](../../installation/requirements/).
 
 ## MySQL 5.7 je nov minimum
 
@@ -25,7 +25,7 @@ To je največja sprememba za obstoječa spletna mesta. XOOPS 2.7.0 uporablja **S
 
 XOOPS 2.7.0 uporablja **Composer** za upravljanje svojih PHP odvisnosti. Ti živijo v `xoops_lib/vendor/`. Knjižnice tretjih oseb, ki so bile prej združene v jedro ali v module – PHPMailer, HTMLPurifier, Smarty in druge – so zdaj na voljo prek Composerja.
 
-**Ukrep:** Večini upravljavcev spletnih mest ni treba storiti ničesar — ​​izdaja arhivskih datotek se pošlje z že poseljenim `vendor/`. Če premikate ali nadgrajujete spletno mesto, kopirajte celotno drevo `xoops_lib/`, vključno z `vendor/`. Razvijalci klonirajo git repository should run `composer install` inside `htdocs/xoops_lib/`. See [Notes for Developers](notes-for-developers/developers.md).
+**Ukrep:** Večini upravljavcev spletnih mest ni treba storiti ničesar — ​​izdaja arhivskih datotek se pošlje z že poseljenim `vendor/`. Če premikate ali nadgrajujete spletno mesto, kopirajte celotno drevo `xoops_lib/`, vključno z `vendor/`. Razvijalci klonirajo git repository should run `composer install` inside `htdocs/xoops_lib/`. See [Notes for Developers](../../contributing/notes-for-developers/).
 
 ## Nove utrjene nastavitve sejnih piškotkov
 
@@ -52,7 +52,7 @@ Poleg obstoječe teme prehoda je vključena nova skrbniška tema **Modern**.
 
 Nov modul **DebugBar**, ki temelji na Symfony VarDumper, je dobavljen kot eden od izbirnih modulov, ki jih je mogoče namestiti. Uporaben je za razvoj in uprizarjanje, vendar običajno ni nameščen na javnih mestih za produkcijo.
 
-Glejte [Izberite temo](installation/installation/step-12.md) in [Namestitev modulov](installation/installation/step-13.md).
+Glejte [Izberite temo](../../installation/wizard/step-12/) in [Namestitev modulov](../../installation/wizard/step-13/).
 
 ## Kopiranje v novo izdajo ne prepiše več konfiguracijePrej je bilo pri kopiranju nove distribucije XOOPS na vrh obstoječega mesta potrebna previdnost, da se prepreči prepisovanje `mainfile.php` in drugih konfiguracijskih datotek. V 2.7.0 postopek kopiranja pusti obstoječe konfiguracijske datoteke nedotaknjene, zaradi česar so nadgradnje opazno varnejše.
 
@@ -74,5 +74,5 @@ Za zagotovilo, ti deli XOOPS delujejo na enak način v 2.7.0 kot v 2.5.x:
 
 ## Kam naprej
 
-* Začeti na novo? Nadaljujte na [Zahteve](installation/requirements.md).
+* Začeti na novo? Nadaljujte na [Zahteve](../../installation/requirements/).
 * Nadgradnja z 2.5.x? Začnite z [Nadgradnja](../../installation/upgrade/), nato zaženite [Preverjanje pred tiskom](../../installation/upgrade/preflight/).

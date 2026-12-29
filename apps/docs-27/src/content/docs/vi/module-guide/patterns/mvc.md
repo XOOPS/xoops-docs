@@ -5,7 +5,7 @@ description: "Triển khai kiến ​​trúc Model-View-Controller trong XOOPS 
 <span class="version-badge version-xmf">Bắt buộc phải có XMF</span> <span class="version-badge version-40x">4.0.x Bản địa</span>
 
 :::note[Không chắc đây có phải là mẫu phù hợp không?]
-Xem [Chọn mẫu truy cập dữ liệu](../Choosing-Data-Access-Pattern.md) để biết hướng dẫn về thời điểm sử dụng MVC so với các mẫu đơn giản hơn.
+Xem [Chọn mẫu truy cập dữ liệu](../../data-access-patterns/) để biết hướng dẫn về thời điểm sử dụng MVC so với các mẫu đơn giản hơn.
 :::
 
 :::thận trọng[Làm rõ: Kiến trúc XOOPS]
@@ -15,7 +15,7 @@ Xem [Chọn mẫu truy cập dữ liệu](../Choosing-Data-Access-Pattern.md) đ
 
 **XOOPS 4.0** sẽ hỗ trợ nguyên bản MVC với phần mềm trung gian PSR-15 và định tuyến thích hợp.
 
-Xem thêm: [Kiến trúc XOOPS hiện tại](../../02-Core-Concepts/Architecture/XOOPS-Architecture.md)
+Xem thêm: [Kiến trúc XOOPS hiện tại](../../../core-concepts/architecture/)
 :::
 
 Mẫu Model-View-Controller (MVC) là mẫu kiến trúc cơ bản để phân tách các mối quan tâm trong XOOPS modules. Mẫu này chia ứng dụng thành ba thành phần được kết nối với nhau.
@@ -104,10 +104,10 @@ class UserController
 ## Tài liệu liên quan
 
 Xem thêm:
-- [Repository-Pattern](../Patterns/Repository-Pattern.md) để truy cập dữ liệu nâng cao
-- [Lớp dịch vụ](../Patterns/Service-Layer.md) để trừu tượng hóa logic nghiệp vụ
-- [Code-Organization](../Best-Practices/Code-Organization.md) cho cấu trúc dự án
-- [Thử nghiệm](../Best-Practices/Testing.md) cho các chiến lược thử nghiệm MVC
+- [Repository-Pattern](../repository/) để truy cập dữ liệu nâng cao
+- [Lớp dịch vụ](../service-layer/) để trừu tượng hóa logic nghiệp vụ
+- [Code-Organization](../../best-practices/code-organization/) cho cấu trúc dự án
+- [Thử nghiệm](../../best-practices/testing/) cho các chiến lược thử nghiệm MVC
 
 ---
 

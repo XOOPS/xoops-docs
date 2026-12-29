@@ -199,10 +199,10 @@ class ApiController
 ## 関連ドキュメント
 
 関連トピック:
-- [Service-Layer](../Patterns/Service-Layer.md) - サービス統合
-- [Repository-Pattern](../Patterns/Repository-Pattern.md) - データアクセス
-- [MVC-Pattern](../Patterns/MVC-Pattern.md) - コントローラー使用
-- [Testing](../Best-Practices/Testing.md) - DTOテスト
+- [Service-Layer](../service-layer/) - サービス統合
+- [Repository-Pattern](../repository/) - データアクセス
+- [MVC-Pattern](../mvc/) - コントローラー使用
+- [Testing](../../best-practices/testing/) - DTOテスト
 
 ---
 

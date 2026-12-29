@@ -55,4 +55,4 @@ Através do diálogo CHMOD do cliente FTP (ou SSH), torne os diretórios listado
 
 ## 5. Inicie o instalador
 
-Aponte seu navegador para a URL pública do site. Se todos os arquivos estiverem no lugar, o Assistente de Instalação do XOOPS inicia e você pode seguir o resto deste guia a partir do [Capítulo 2](chapter-2-introduction.md) em diante.
+Aponte seu navegador para a URL pública do site. Se todos os arquivos estiverem no lugar, o Assistente de Instalação do XOOPS inicia e você pode seguir o resto deste guia a partir do [Capítulo 2](../) em diante.

@@ -4,7 +4,7 @@ title: "Przenoszenie witryny"
 
 Może to być bardzo przydatna technika do prototypowania nowej witryny XOOPS na lokalnym systemie lub serwerze programistycznym. Może to również być bardzo rozsądne testowanie aktualizacji XOOPS na kopii produkcyjnej witryny, na wypadek gdyby coś poszło nie tak. Aby to osiągnąć, musisz mieć możliwość przeniesienia witryny XOOPS z jednej witryny na drugą. Oto to, co powinieneś wiedzieć, aby pomyślnie przenieść witrynę XOOPS.
 
-Pierwszym krokiem jest ustanowienie nowego środowiska witryny. Te same elementy, które są omówione w sekcji [Zaawansowane przygotowania](../installation/preparations/) mają tu również zastosowanie.
+Pierwszym krokiem jest ustanowienie nowego środowiska witryny. Te same elementy, które są omówione w sekcji [Zaawansowane przygotowania](../preparations/) mają tu również zastosowanie.
 
 W przeglądzie, te kroki to:
 
@@ -38,7 +38,7 @@ XOOPS 2.7.0 zarządza zależnościami PHP za pomocą Composer, wewnątrz `xoops_
 
 ## Konfiguracja nowego środowiska
 
-Te same elementy, które są omówione w sekcji [Zaawansowane przygotowania](../installation/preparations/) mają tu również zastosowanie. Załóżmy tutaj, że masz taki hosting, jaki będziesz potrzebować dla przenoszonej witryny.
+Te same elementy, które są omówione w sekcji [Zaawansowane przygotowania](../preparations/) mają tu również zastosowanie. Załóżmy tutaj, że masz taki hosting, jaki będziesz potrzebować dla przenoszonej witryny.
 
 ### Informacje kluczowe (mainfile.php i secure.php)
 
@@ -106,7 +106,7 @@ Zmiana tego rodzaju skojarzeń nie może być łatwo zautomatyzowana, ponieważ 
 
 ### Kopiowanie plików na nową witrynę
 
-Skopiuj teraz zmodyfikowane pliki na nową witrynę. Techniki są takie same jak były używane podczas [Instalacji](../installation/installation/), tzn. przy użyciu FTP.
+Skopiuj teraz zmodyfikowane pliki na nową witrynę. Techniki są takie same jak były używane podczas [Instalacji](../wizard/), tzn. przy użyciu FTP.
 
 ## Kopiowanie istniejącej bazy danych witryny
 
@@ -124,11 +124,11 @@ Jeśli masz tabele w bazie danych, które nie pochodzą z XOOPS lub jego moduł�
 
 ### Przywracanie bazy danych na nowym serwerze
 
-Na nowym hoście, używając nowej bazy danych, przywróć bazę danych korzystając z [narzędzi](../tools/tools.md) takich jak karta _Import_ w _phpMyAdmin_ (lub _bigdump_ jeśli będzie to potrzebne.)
+Na nowym hoście, używając nowej bazy danych, przywróć bazę danych korzystając z [narzędzi](../../getting-started/tools/) takich jak karta _Import_ w _phpMyAdmin_ (lub _bigdump_ jeśli będzie to potrzebne.)
 
 ### Aktualizacja adresów URL i ścieżek w bazie danych
 
-Zaktualizuj wszelkie linki http do zasobów na witrynie w bazie danych. To może być ogromny wysiłek i istnieje [narzędzie](../tools/tools.md) aby ułatwić to.
+Zaktualizuj wszelkie linki http do zasobów na witrynie w bazie danych. To może być ogromny wysiłek i istnieje [narzędzie](../../getting-started/tools/) aby ułatwić to.
 
 Interconnect/it ma produkt o nazwie Search-Replace-DB, który może w tym pomóc. Wysyła się z wbudowaną świadomością środowisk Wordpress i Drupal. Jak jest, to narzędzie może być bardzo pomocne, ale jest jeszcze lepsze, gdy jest świadome twojego XOOPS. Możesz znaleźć wersję świadomą XOOPS na [https://github.com/geekwright/srdb](https://github.com/geekwright/srdb)
 

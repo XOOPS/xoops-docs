@@ -10,7 +10,7 @@ description: "Всестороннее руководство по абстра�
 > Понимание абстракции базы данных XOOPS, персистентности объектов и построения запросов.
 
 :::tip[Защитите своё будущее с данными]
-Паттерн handler/Criteria работает в обеих версиях. Для подготовки к XOOPS 4.0 рассмотрите возможность обёртки обработчиков в [классы Repository](../../03-Module-Development/Patterns/Repository-Pattern.md) для лучшей тестируемости. См. [Выбор паттерна доступа к данным](../../03-Module-Development/Choosing-Data-Access-Pattern.md).
+Паттерн handler/Criteria работает в обеих версиях. Для подготовки к XOOPS 4.0 рассмотрите возможность обёртки обработчиков в [классы Repository](../../module-guide/patterns/repository/) для лучшей тестируемости. См. [Выбор паттерна доступа к данным](../../module-guide/data-access-patterns/).
 :::
 
 ---
@@ -564,10 +564,10 @@ CREATE TABLE `{PREFIX}_mymodule_articles` (
 
 ## Связанная документация
 
-- [Детальное изучение системы Criteria](../../04-API-Reference/Kernel/Criteria.md)
-- [Паттерны проектирования - Factory](../Architecture/Design-Patterns.md)
-- [Предотвращение SQL Injection](../Security/SQL-Injection-Prevention.md)
-- [Справочник API XoopsDatabase](../../04-API-Reference/Database/XoopsDatabase.md)
+- [Детальное изучение системы Criteria](../../api-reference/kernel/criteria/)
+- [Паттерны проектирования - Factory](../design-patterns/)
+- [Предотвращение SQL Injection](../security/sql-injection/)
+- [Справочник API XoopsDatabase](../../api-reference/database/xoops-database/)
 
 ---
 

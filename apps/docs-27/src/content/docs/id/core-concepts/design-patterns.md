@@ -9,8 +9,8 @@ Pola desain adalah solusi yang dapat digunakan kembali untuk masalah umum desain
 
 :::catatan[Pemilihan Pola Cepat]
 Tidak yakin pola mana yang akan digunakan? Lihat:
-- [Memilih Pola Akses Data](../../03-Module-Development/Choosing-Data-Access-Pattern.md) — handler vs repositori vs layanan vs CQRS
-- [Memilih Sistem Acara](../Choosing-Event-System.md) — acara pramuat vs PSR-14
+- [Memilih Pola Akses Data](../../module-guide/data-access-patterns/) — handler vs repositori vs layanan vs CQRS
+- [Memilih Sistem Acara](../event-system/) — acara pramuat vs PSR-14
 :::
 
 ## Ikhtisar
@@ -894,9 +894,9 @@ class ArticleServiceTest extends \PHPUnit\Framework\TestCase
 
 ## Dokumentasi Terkait
 
-- [XOOPS-Arsitektur](XOOPS-Architecture.md) - Arsitektur sistem secara keseluruhan
-- [Lapisan Basis Data](../Database/Database-Layer.md) - Pola persistensi data
-- [Praktik Terbaik Keamanan](../Security/Security-Best-Practices.md) - Penerapan pola yang aman
+- [XOOPS-Arsitektur](../architecture/) - Arsitektur sistem secara keseluruhan
+- [Lapisan Basis Data](../database/) - Pola persistensi data
+- [Praktik Terbaik Keamanan](../security/best-practices/) - Penerapan pola yang aman
 
 ---
 

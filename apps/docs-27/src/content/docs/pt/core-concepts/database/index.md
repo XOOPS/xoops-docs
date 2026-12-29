@@ -10,7 +10,7 @@ description: "Guia abrangente da abstração de banco de dados XOOPS, XoopsObjec
 > Entendendo a abstração de banco de dados XOOPS, persistência de objetos e construção de consultas.
 
 :::tip[Torne Seu Acesso a Dados à Prova do Futuro]
-O padrão handler/Critérios funciona em ambas as versões. Para se preparar para XOOPS 4.0, considere envolver manipuladores em classes [Repository](../../03-Module-Development/Patterns/Repository-Pattern.md) para melhor testabilidade. Veja [Escolhendo um Padrão de Acesso a Dados](../../03-Module-Development/Choosing-Data-Access-Pattern.md).
+O padrão handler/Critérios funciona em ambas as versões. Para se preparar para XOOPS 4.0, considere envolver manipuladores em classes [Repository](../../module-guide/patterns/repository/) para melhor testabilidade. Veja [Escolhendo um Padrão de Acesso a Dados](../../module-guide/data-access-patterns/).
 :::
 
 ---
@@ -564,10 +564,10 @@ CREATE TABLE `{PREFIX}_mymodule_articles` (
 
 ## 🔗 Documentação Relacionada
 
-- [Análise Profunda do Sistema de Critérios](../../04-API-Reference/Kernel/Criteria.md)
-- [Padrões de Design - Factory](../Architecture/Design-Patterns.md)
-- [Prevenção de Injeção de SQL](../Security/SQL-Injection-Prevention.md)
-- [Referência API XoopsDatabase](../../04-API-Reference/Database/XoopsDatabase.md)
+- [Análise Profunda do Sistema de Critérios](../../api-reference/kernel/criteria/)
+- [Padrões de Design - Factory](../design-patterns/)
+- [Prevenção de Injeção de SQL](../security/sql-injection/)
+- [Referência API XoopsDatabase](../../api-reference/database/xoops-database/)
 
 ---
 

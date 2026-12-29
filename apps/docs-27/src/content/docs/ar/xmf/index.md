@@ -85,7 +85,7 @@ $helper = Helper::getHelper('mymodule');
 
 ### معالجة طلب آمنة
 
-توفر [فئة Request](../05-XMF-Framework/Basics/XMF-Request.md) وصول آمن من حيث النوع لبيانات طلب HTTP مع المعالجة المدمجة:
+توفر [فئة Request](request/) وصول آمن من حيث النوع لبيانات طلب HTTP مع المعالجة المدمجة:
 
 ```mermaid
 flowchart LR
@@ -131,7 +131,7 @@ $email = Request::getEmail('email', '');
 
 ### نظام مساعد الوحدة
 
-يوفر [مساعد الوحدة](../05-XMF-Framework/Basics/XMF-Module-Helper.md) وصول مناسب إلى الوظائف المتعلقة بالوحدة:
+يوفر [مساعد الوحدة](module-helper/) وصول مناسب إلى الوظائف المتعلقة بالوحدة:
 
 ```php
 $helper = \Xmf\Module\Helper::getHelper('mymodule');
@@ -148,7 +148,7 @@ $handler = $helper->getHandler('items');
 
 ### إدارة الأذونات
 
-يبسط [Permission-Helper](../05-XMF-Framework/Recipes/Permission-Helper.md) معالجة الأذونات في XOOPS:
+يبسط [Permission-Helper](recipes/permission-helper/) معالجة الأذونات في XOOPS:
 
 ```php
 $permHelper = new \Xmf\Module\Helper\Permission();
@@ -163,20 +163,20 @@ if ($permHelper->checkPermission('view', $itemId)) {
 
 ### أساسيات
 
-- [Getting-Started-with-XMF](../05-XMF-Framework/Basics/Getting-Started-with-XMF.md) - التثبيت والاستخدام الأساسي
-- [XMF-Request](../05-XMF-Framework/Basics/XMF-Request.md) - معالجة الطلب والتحقق من صحة المدخلات
-- [XMF-Module-Helper](../05-XMF-Framework/Basics/XMF-Module-Helper.md) - استخدام فئة مساعد الوحدة
+- [Getting-Started-with-XMF](getting-started/) - التثبيت والاستخدام الأساسي
+- [XMF-Request](request/) - معالجة الطلب والتحقق من صحة المدخلات
+- [XMF-Module-Helper](module-helper/) - استخدام فئة مساعد الوحدة
 
 ### الوصفات
 
-- [Permission-Helper](../05-XMF-Framework/Recipes/Permission-Helper.md) - العمل مع الأذونات
-- [Module-Admin-Pages](../05-XMF-Framework/Recipes/Module-Admin-Pages.md) - إنشاء واجهات إدارة موحدة
+- [Permission-Helper](recipes/permission-helper/) - العمل مع الأذونات
+- [Module-Admin-Pages](recipes/admin-pages/) - إنشاء واجهات إدارة موحدة
 
 ### مرجع
 
-- [JWT](../05-XMF-Framework/Reference/JWT.md) - تنفيذ رمز الويب JSON
-- [Database](../05-XMF-Framework/Reference/Database.md) - أدوات قاعدة البيانات وإدارة الحمل
-- [Metagen](Reference/Metagen.md) - أدوات البيانات الوصفية و SEO
+- [JWT](reference/jwt/) - تنفيذ رمز الويب JSON
+- [Database](reference/database/) - أدوات قاعدة البيانات وإدارة الحمل
+- [Metagen](reference/metagen/) - أدوات البيانات الوصفية و SEO
 
 ## المتطلبات
 

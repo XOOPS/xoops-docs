@@ -8,8 +8,8 @@ Tasarım desenleri, yaygın yazılım tasarım sorunlarına yeniden kullanılabi
 
 :::note[Hızlı Desen Seçimi]
 Hangi modeli kullanacağınızdan emin değil misiniz? Bakınız:
-- [Veri Erişim Modeli Seçme](../../03-Module-Development/Choosing-Data-Access-Pattern.md) — işleyiciler vs depo vs hizmet vs CQRS
-- [Bir Etkinlik Sistemi Seçme](../Choosing-Event-System.md) — ön yüklemeler ve PSR-14 etkinlikleri
+- [Veri Erişim Modeli Seçme](../../module-guide/data-access-patterns/) — işleyiciler vs depo vs hizmet vs CQRS
+- [Bir Etkinlik Sistemi Seçme](../event-system/) — ön yüklemeler ve PSR-14 etkinlikleri
 :::
 
 ## Genel Bakış
@@ -865,9 +865,9 @@ class ArticleServiceTest extends \PHPUnit\Framework\TestCase
 ```
 ## İlgili Belgeler
 
-- [XOOPS-Mimarlık](XOOPS-Architecture.md) - Genel sistem mimarisi
-- [database Katmanı](../Database/Database-Layer.md) - Veri kalıcılık modelleri
-- [En İyi Güvenlik Uygulamaları](../Security/Security-Best-Practices.md) - Güvenli model uygulaması
+- [XOOPS-Mimarlık](../architecture/) - Genel sistem mimarisi
+- [database Katmanı](../database/) - Veri kalıcılık modelleri
+- [En İyi Güvenlik Uygulamaları](../security/best-practices/) - Güvenli model uygulaması
 
 ---
 

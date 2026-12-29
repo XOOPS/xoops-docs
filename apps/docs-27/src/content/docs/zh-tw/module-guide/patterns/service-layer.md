@@ -6,7 +6,7 @@ description: "業務邏輯抽象和依賴注入"
 <span class="version-badge version-25x">2.5.x ✅</span> <span class="version-badge version-40x">4.0.x ✅</span>
 
 :::note[不確定這是否是正確的模式？]
-請查看[選擇數據訪問模式](../Choosing-Data-Access-Pattern.md)以獲取比較處理程序、存儲庫、服務和 CQRS 的決策樹。
+請查看[選擇數據訪問模式](../../data-access-patterns/)以獲取比較處理程序、存儲庫、服務和 CQRS 的決策樹。
 :::
 
 :::tip[今天和明天都能運行]
@@ -188,10 +188,10 @@ class UserController
 ## 相關文檔
 
 另見：
-- [MVC-Pattern](../Patterns/MVC-Pattern.md) 用於控制器集成
-- [Repository-Pattern](../Patterns/Repository-Pattern.md) 用於數據訪問
-- [DTO-Pattern](DTO-Pattern.md) 用於數據傳輸對象
-- [Testing](../Best-Practices/Testing.md) 用於服務測試
+- [MVC-Pattern](../mvc/) 用於控制器集成
+- [Repository-Pattern](../repository/) 用於數據訪問
+- [DTO-Pattern](../dto/) 用於數據傳輸對象
+- [Testing](../../best-practices/testing/) 用於服務測試
 
 ---
 

@@ -9,7 +9,7 @@ description: "Sveobuhvatni vodič za XOOPS apstrakciju baze podataka, XoopsObjec
 > Razumijevanje XOOPS apstrakcije baze podataka, postojanosti objekta i izgradnje upita.
 
 :::savjet[Vaš pristup podacima osiguran za budućnost]
-Uzorak rukovatelj/kriteriji radi u obje verzije. Da biste se pripremili za XOOPS 4.0, razmislite o rukovateljima omotavanjem u [Repozitorij classes](../../03-Module-Development/Patterns/Repository-Pattern.md) za bolju mogućnost testiranja. Pogledajte [Odabir uzorka pristupa podacima](../../03-Module-Development/Choosing-Data-Access-Pattern.md).
+Uzorak rukovatelj/kriteriji radi u obje verzije. Da biste se pripremili za XOOPS 4.0, razmislite o rukovateljima omotavanjem u [Repozitorij classes](../../module-guide/patterns/repository/) za bolju mogućnost testiranja. Pogledajte [Odabir uzorka pristupa podacima](../../module-guide/data-access-patterns/).
 :::
 
 ---
@@ -561,10 +561,10 @@ CREATE TABLE `{PREFIX}_mymodule_articles` (
 
 ## 🔗 Povezana dokumentacija
 
-- [Deep Dive Criteria System](../../04-API-Reference/Kernel/Criteria.md)
-- [Uzorci dizajna - Tvornica](../Architecture/Design-Patterns.md)
-- [SQL Prevencija ubrizgavanja](../Security/SQL-Injection-Prevention.md)
-- [XoopsDatabase API Referenca](../../04-API-Reference/Database/XoopsDatabase.md)
+- [Deep Dive Criteria System](../../api-reference/kernel/criteria/)
+- [Uzorci dizajna - Tvornica](../design-patterns/)
+- [SQL Prevencija ubrizgavanja](../security/sql-injection/)
+- [XoopsDatabase API Referenca](../../api-reference/database/xoops-database/)
 
 ---
 

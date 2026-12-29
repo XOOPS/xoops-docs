@@ -4,7 +4,7 @@ title: "XOOPS Sistem dogodkov"
 <span class="version-badge version-25x">2.5.x: Prednalaganja</span> <span class="version-badge version-40x">4.0.x: PSR-14</span>
 
 :::note[Ne veste, kateri sistem dogodkov uporabiti?]
-Glejte [Izbira sistema dogodkov](Choosing-Event-System.md) za drevo odločitev s primeri kode za oba pristopa.
+Glejte [Izbira sistema dogodkov](./) za drevo odločitev s primeri kode za oba pristopa.
 :::
 
 :::opomba[Dva sistema dogodkov v XOOPS]
@@ -243,7 +243,7 @@ final class ContentModerationListener
 
 ## Povezana dokumentacija
 
-- [Razvoj modula](../03-Module-Development/Module-Development.md) - Razvoj modula
-- [Event-System-Guide](../07-XOOPS-4.0/Implementation-Guides/Event-System-Guide.md) - PSR-14 vodnik
-- [Hooks-Dogodki](Hooks-Events.md) - Starejše kljuke
-- [Events-and-Hooks](../10-Vision2026-Module/Developer-Guide/Events-and-Hooks.md) - Primeri dogodkov
+- [Razvoj modula](../../module-guide/introduction/) - Razvoj modula
+- [Event-System-Guide](/xoops-docs/4.x/implementation/event-system/) - PSR-14 vodnik
+- [Hooks-Dogodki](../hooks-events/) - Starejše kljuke
+- [Events-and-Hooks](../../modules/publisher/developer-guide/hooks-events/) - Primeri dogodkov

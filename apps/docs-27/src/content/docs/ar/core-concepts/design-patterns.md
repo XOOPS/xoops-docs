@@ -11,8 +11,8 @@ lang: ar
 
 :::note[اختيار النمط بسرعة]
 غير متأكد أي نمط ستستخدم؟ انظر إلى:
-- [اختيار نمط الوصول إلى البيانات](../../03-Module-Development/Choosing-Data-Access-Pattern.md) — معالجات مقابل مستودع مقابل خدمة مقابل CQRS
-- [اختيار نظام الأحداث](../Choosing-Event-System.md) — تحميل مسبق مقابل أحداث PSR-14
+- [اختيار نمط الوصول إلى البيانات](../../module-guide/data-access-patterns/) — معالجات مقابل مستودع مقابل خدمة مقابل CQRS
+- [اختيار نظام الأحداث](../event-system/) — تحميل مسبق مقابل أحداث PSR-14
 :::
 
 ## نظرة عامة
@@ -898,9 +898,9 @@ class ArticleServiceTest extends \PHPUnit\Framework\TestCase
 
 ## الوثائق ذات الصلة
 
-- [معمارية XOOPS](XOOPS-Architecture.md) - المعمارية الشاملة للنظام
-- [طبقة قاعدة البيانات](../Database/Database-Layer.md) - أنماط استمرار البيانات
-- [أفضل ممارسات الأمان](../Security/Security-Best-Practices.md) - تنفيذ الأنماط الآمن
+- [معمارية XOOPS](../architecture/) - المعمارية الشاملة للنظام
+- [طبقة قاعدة البيانات](../database/) - أنماط استمرار البيانات
+- [أفضل ممارسات الأمان](../security/best-practices/) - تنفيذ الأنماط الآمن
 
 ---
 

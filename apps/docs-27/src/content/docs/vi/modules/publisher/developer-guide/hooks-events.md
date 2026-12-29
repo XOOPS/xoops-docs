@@ -816,7 +816,7 @@ function log_publisher_events($data) {
 ## Tài nguyên
 
 - [Nhà xuất bản GitHub](https://github.com/XoopsModules25x/publisher)
-- [Hệ thống sự kiện XOOPS](../../03-Module-Development/Module-Development.md)
-- [Phát triển plugin](../../03-Module-Development/Module-Development.md)
+- [Hệ thống sự kiện XOOPS](../../../../module-guide/introduction/)
+- [Phát triển plugin](../../../../module-guide/introduction/)
 
 ---#publisher #hooks #events #plugins #extensions #customization #xoops

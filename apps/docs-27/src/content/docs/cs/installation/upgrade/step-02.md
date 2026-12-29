@@ -2,7 +2,7 @@
 title: "Spuštěný upgrade"
 ---
 
-Před spuštěním hlavního upgradu se ujistěte, že jste dokončili [Preflight Check](preflight.md). Uživatelské rozhraní upgradu vyžaduje, aby byla kontrola před výstupem spuštěna alespoň jednou, a pokud tak neučiníte, nasměruje vás tam.
+Před spuštěním hlavního upgradu se ujistěte, že jste dokončili [Preflight Check](../preflight/). Uživatelské rozhraní upgradu vyžaduje, aby byla kontrola před výstupem spuštěna alespoň jednou, a pokud tak neučiníte, nasměruje vás tam.
 
 Spusťte upgrade nasměrováním prohlížeče do adresáře _upgrade_ vašeho webu:
 

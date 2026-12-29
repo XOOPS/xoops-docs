@@ -30,7 +30,7 @@ Being fluent in backing up, and _restoring_ your database is an important webmas
 
 ## Copy New Files to the Site
 
-Copying the new files to your site is virtually identical to the [Preparations](../../installation/preparations/) step during installation. You should copy the _xoops_data_ and _xoops_lib_ directories to wherever these were relocated during the install. Then, copy the rest of the contents of the distribution's _htdocs_ directory (with a few exceptions covered in the next section) over the existing files and directories in your web root.
+Copying the new files to your site is virtually identical to the [Preparations](../../preparations/) step during installation. You should copy the _xoops_data_ and _xoops_lib_ directories to wherever these were relocated during the install. Then, copy the rest of the contents of the distribution's _htdocs_ directory (with a few exceptions covered in the next section) over the existing files and directories in your web root.
 
 In XOOPS 2.7.0, copying a new distribution on top of an existing site **will not overwrite existing configuration files** such as `mainfile.php` or `xoops_data/data/secure.php`. This is a welcome change from earlier versions, but you should still make a full backup before starting.
 
@@ -47,7 +47,7 @@ Before launching the main `/upgrade/` workflow, you must run the preflight scann
 5. Re-run the scan until it is clean
 6. Only then continue to the main upgrade
 
-See the [Preflight Check](preflight.md) page for a full walkthrough.
+See the [Preflight Check](../preflight/) page for a full walkthrough.
 
 ### Things You Might Not Want To Copy Over
 

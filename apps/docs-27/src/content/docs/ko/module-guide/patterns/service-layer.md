@@ -6,7 +6,7 @@ description: "비즈니스 로직 추상화 및 종속성 주입"
 <span class="version-badge version-25x">2.5.x ✅</span> <span class="version-badge version-40x">4.0.x ✅</span>
 
 :::참고[이 패턴이 맞는지 확실하지 않나요?]
-핸들러, 리포지토리, 서비스 및 CQRS를 비교하는 의사결정 트리는 [데이터 액세스 패턴 선택](../Choosing-Data-Access-Pattern.md)을 참조하세요.
+핸들러, 리포지토리, 서비스 및 CQRS를 비교하는 의사결정 트리는 [데이터 액세스 패턴 선택](../../data-access-patterns/)을 참조하세요.
 :::
 
 :::tip[오늘과 내일 모두 작동]
@@ -188,10 +188,10 @@ class UserController
 ## 관련 문서
 
 참조:
-- 컨트롤러 통합을 위한 [MVC-Pattern](../Patterns/MVC-Pattern.md)
-- 데이터 접근을 위한 [Repository-Pattern](../Patterns/Repository-Pattern.md)
-- 데이터 전송 객체의 [DTO-Pattern](DTO-Pattern.md)
-- 서비스 테스트를 위한 [테스트](../Best-Practices/Testing.md)
+- 컨트롤러 통합을 위한 [MVC-Pattern](../mvc/)
+- 데이터 접근을 위한 [Repository-Pattern](../repository/)
+- 데이터 전송 객체의 [DTO-Pattern](../dto/)
+- 서비스 테스트를 위한 [테스트](../../best-practices/testing/)
 
 ---
 

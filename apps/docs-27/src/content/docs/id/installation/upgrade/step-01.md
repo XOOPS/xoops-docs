@@ -30,7 +30,7 @@ Menjadi fasih dalam membuat cadangan, dan _memulihkan_ database Anda adalah kete
 
 ## Salin File Baru ke Situs
 
-Menyalin file baru ke situs Anda hampir sama dengan langkah [Persiapan](../../installation/preparations/) selama instalasi. Anda harus menyalin direktori _xoops_data_ dan _xoops_lib_ ke mana pun direktori tersebut dipindahkan selama instalasi. Kemudian, salin sisa isi direktori _htdocs_ distribusi (dengan beberapa pengecualian yang dibahas di bagian selanjutnya) ke file dan direktori yang ada di root web Anda.
+Menyalin file baru ke situs Anda hampir sama dengan langkah [Persiapan](../../preparations/) selama instalasi. Anda harus menyalin direktori _xoops_data_ dan _xoops_lib_ ke mana pun direktori tersebut dipindahkan selama instalasi. Kemudian, salin sisa isi direktori _htdocs_ distribusi (dengan beberapa pengecualian yang dibahas di bagian selanjutnya) ke file dan direktori yang ada di root web Anda.
 
 Di XOOPS 2.7.0, menyalin distribusi baru di atas situs yang sudah ada **tidak akan menimpa file konfigurasi yang sudah ada** seperti `mainfile.php` atau `xoops_data/data/secure.php`. Ini adalah perubahan yang disambut baik dari versi sebelumnya, namun Anda tetap harus membuat cadangan penuh sebelum memulai.
 
@@ -47,7 +47,7 @@ Sebelum meluncurkan alur kerja utama `/upgrade/`, Anda harus menjalankan peminda
 5. Jalankan kembali scan hingga bersih
 6. Baru kemudian lanjutkan ke upgrade utama
 
-Lihat halaman [Pemeriksaan Preflight](preflight.md) untuk panduan lengkapnya.
+Lihat halaman [Pemeriksaan Preflight](../preflight/) untuk panduan lengkapnya.
 
 ### Hal-Hal yang Mungkin Tidak Ingin Anda Salin
 

@@ -10,7 +10,7 @@ description: "Kompleksowy przewodnik do abstrakcji bazy danych XOOPS, XoopsObjec
 > Zrozumienie abstrakcji bazy danych XOOPS, trwałości obiektów i budowania zapytań.
 
 :::tip[Przygotuj się na przyszłość swoich danych]
-Wzorzec handler/Criteria działa w obu wersjach. Aby przygotować się na XOOPS 4.0, rozważ zawinięcie obsługi w [klasy Repository](../../03-Module-Development/Patterns/Repository-Pattern.md) w celu lepszej testowalności. Zobacz [Wybieranie wzorca dostępu do danych](../../03-Module-Development/Choosing-Data-Access-Pattern.md).
+Wzorzec handler/Criteria działa w obu wersjach. Aby przygotować się na XOOPS 4.0, rozważ zawinięcie obsługi w [klasy Repository](../../module-guide/patterns/repository/) w celu lepszej testowalności. Zobacz [Wybieranie wzorca dostępu do danych](../../module-guide/data-access-patterns/).
 :::
 
 ---
@@ -564,10 +564,10 @@ CREATE TABLE `{PREFIX}_mymodule_articles` (
 
 ## Powiązana dokumentacja
 
-- [Criteria System Deep Dive](../../04-API-Reference/Kernel/Criteria.md)
-- [Design Patterns - Factory](../Architecture/Design-Patterns.md)
-- [SQL Injection Prevention](../Security/SQL-Injection-Prevention.md)
-- [XoopsDatabase API Reference](../../04-API-Reference/Database/XoopsDatabase.md)
+- [Criteria System Deep Dive](../../api-reference/kernel/criteria/)
+- [Design Patterns - Factory](../design-patterns/)
+- [SQL Injection Prevention](../security/sql-injection/)
+- [XoopsDatabase API Reference](../../api-reference/database/xoops-database/)
 
 ---
 

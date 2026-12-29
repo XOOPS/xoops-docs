@@ -39,6 +39,6 @@ Po nastavení navštivte:
 
 ## Další kroky
 
-- [Úplný průvodce instalací](./installation/) – konfigurace serveru, oprávnění, odstraňování problémů
-- [Průvodce modulem](./module-guide/introduction/) – sestavte svůj první modul
-- [Průvodce motivem](./theme-guide/introduction/) – vytvořte nebo přizpůsobte motiv
+- [Úplný průvodce instalací](../installation/) – konfigurace serveru, oprávnění, odstraňování problémů
+- [Průvodce modulem](../module-guide/introduction/) – sestavte svůj první modul
+- [Průvodce motivem](../theme-guide/introduction/) – vytvořte nebo přizpůsobte motiv

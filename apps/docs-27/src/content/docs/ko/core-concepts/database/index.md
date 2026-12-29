@@ -10,7 +10,7 @@ description: "XOOPS 데이터베이스 추상화, XoopsObject, 처리기 및 Cri
 > XOOPS 데이터베이스 추상화, 개체 지속성 및 쿼리 작성을 이해합니다.
 
 :::tip[미래에 대비한 데이터 액세스]
-handler/Criteria 패턴은 두 버전 모두에서 작동합니다. XOOPS 4.0을 준비하려면 더 나은 테스트 가능성을 위해 [리포지토리 클래스](../../03-Module-Development/Patterns/Repository-Pattern.md)에 핸들러를 래핑하는 것을 고려하세요. [데이터 액세스 패턴 선택](../../03-Module-Development/Choosing-Data-Access-Pattern.md)을 참조하세요.
+handler/Criteria 패턴은 두 버전 모두에서 작동합니다. XOOPS 4.0을 준비하려면 더 나은 테스트 가능성을 위해 [리포지토리 클래스](../../module-guide/patterns/repository/)에 핸들러를 래핑하는 것을 고려하세요. [데이터 액세스 패턴 선택](../../module-guide/data-access-patterns/)을 참조하세요.
 :::
 
 ---
@@ -564,10 +564,10 @@ CREATE TABLE `{PREFIX}_mymodule_articles` (
 
 ## 🔗 관련 문서
 
-- [Criteria 시스템 심층 분석](../../04-API-Reference/Kernel/Criteria.md)
-- [디자인 패턴 - 공장](../Architecture/Design-Patterns.md)
-- [SQL 주입 방지](../Security/SQL-Injection-Prevention.md)
-- [XoopsDatabase API 참조](../../04-API-Reference/Database/XoopsDatabase.md)
+- [Criteria 시스템 심층 분석](../../api-reference/kernel/criteria/)
+- [디자인 패턴 - 공장](../design-patterns/)
+- [SQL 주입 방지](../security/sql-injection/)
+- [XoopsDatabase API 참조](../../api-reference/database/xoops-database/)
 
 ---
 

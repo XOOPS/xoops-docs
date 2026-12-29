@@ -9,8 +9,8 @@ description: "MVC, Singleton, Factory, Observer 등을 포함하여 XOOPS 개발
 
 :::note[빠른 패턴 선택]
 어떤 패턴을 사용해야 할지 모르시나요? 참조:
-- [데이터 액세스 패턴 선택](../../03-Module-Development/Choosing-Data-Access-Pattern.md) — 핸들러 vs 리포지토리 vs 서비스 vs CQRS
-- [이벤트 시스템 선택](../Choosing-Event-System.md) — 사전 로드 대 PSR-14 이벤트
+- [데이터 액세스 패턴 선택](../../module-guide/data-access-patterns/) — 핸들러 vs 리포지토리 vs 서비스 vs CQRS
+- [이벤트 시스템 선택](../event-system/) — 사전 로드 대 PSR-14 이벤트
 :::
 
 ## 개요
@@ -896,9 +896,9 @@ class ArticleServiceTest extends \PHPUnit\Framework\TestCase
 
 ## 관련 문서
 
-- [XOOPS-Architecture](XOOPS-Architecture.md) - 전체 시스템 아키텍처
-- [데이터베이스 계층](../Database/Database-Layer.md) - 데이터 지속성 패턴
-- [보안 모범 사례](../Security/Security-Best-Practices.md) - 보안 패턴 구현
+- [XOOPS-Architecture](../architecture/) - 전체 시스템 아키텍처
+- [데이터베이스 계층](../database/) - 데이터 지속성 패턴
+- [보안 모범 사례](../security/best-practices/) - 보안 패턴 구현
 
 ---
 

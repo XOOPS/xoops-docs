@@ -198,10 +198,10 @@ class ApiController
 ## مستندات مرتبط
 
 همچنین ببینید:
-- [Service-Layer](../Patterns/Service-Layer.md) برای یکپارچه سازی خدمات
-- [Repository-Pattern](../Patterns/Repository-Pattern.md) برای دسترسی به داده ها
-- [MVC-Pattern](../Patterns/MVC-Pattern.md) برای استفاده از کنترلر
-- [تست](../Best-Practices/Testing.md) برای آزمایش DTO
+- [Service-Layer](../service-layer/) برای یکپارچه سازی خدمات
+- [Repository-Pattern](../repository/) برای دسترسی به داده ها
+- [MVC-Pattern](../mvc/) برای استفاده از کنترلر
+- [تست](../../best-practices/testing/) برای آزمایش DTO
 
 ---
 

@@ -8,7 +8,7 @@ XOOPS 2.7.0 è un aggiornamento significativo dalla serie 2.5.x. Prima di instal
 
 XOOPS 2.7.0 richiede **PHP 8.2 o versioni successive**. PHP 7.x e versioni precedenti non sono più supportati. PHP 8.4 o superiore è fortemente consigliato.
 
-**Azione:** Conferma che il tuo host offre PHP 8.2+ prima di iniziare. Vedi [Requisiti](installation/requirements.md).
+**Azione:** Conferma che il tuo host offre PHP 8.2+ prima di iniziare. Vedi [Requisiti](../../installation/requirements/).
 
 ## MySQL 5.7 è il nuovo minimo
 
@@ -28,7 +28,7 @@ Per aiutarti a identificare e riparare questi problemi, XOOPS 2.7.0 dispone di u
 
 XOOPS 2.7.0 utilizza **Composer** per gestire le sue dipendenze PHP. Questi si trovano in `xoops_lib/vendor/`. Le librerie di terze parti che erano precedentemente bundle nel core o nei moduli — PHPMailer, HTMLPurifier, Smarty e altri — sono ora forniti tramite Composer.
 
-**Azione:** La maggior parte degli operatori di siti non ha bisogno di fare nulla — i tarball di rilascio sono spediti con `vendor/` già popolato. Se stai spostando o aggiornando un sito, copia l'intero albero `xoops_lib/`, incluso `vendor/`. Gli sviluppatori che clonano il repository git dovrebbero eseguire `composer install` all'interno di `htdocs/xoops_lib/`. Vedi [Note per sviluppatori](notes-for-developers/developers.md).
+**Azione:** La maggior parte degli operatori di siti non ha bisogno di fare nulla — i tarball di rilascio sono spediti con `vendor/` già popolato. Se stai spostando o aggiornando un sito, copia l'intero albero `xoops_lib/`, incluso `vendor/`. Gli sviluppatori che clonano il repository git dovrebbero eseguire `composer install` all'interno di `htdocs/xoops_lib/`. Vedi [Note per sviluppatori](../../contributing/notes-for-developers/).
 
 ## Preferenze di cookie di sessione induriti nuove
 
@@ -57,7 +57,7 @@ Un nuovo tema di amministrazione **Modern** è incluso insieme al tema Transitio
 
 Un nuovo modulo **DebugBar** basato su Symfony VarDumper viene spedito come uno dei moduli installabili facoltativi. È utile per lo sviluppo e la messa in scena, ma in genere non viene installato su siti di produzione pubblici.
 
-Vedi [Seleziona tema](installation/installation/step-12.md) e [Installazione moduli](installation/installation/step-13.md).
+Vedi [Seleziona tema](../../installation/wizard/step-12/) e [Installazione moduli](../../installation/wizard/step-13/).
 
 ## La copia di una nuova versione non sovrascriye più la configurazione
 
@@ -81,6 +81,6 @@ Per rassicurazione, queste parti di XOOPS funzionano nello stesso modo in 2.7.0 
 
 ## Dove andare dopo
 
-* Iniziando da zero? Continua a [Requisiti](installation/requirements.md).
+* Iniziando da zero? Continua a [Requisiti](../../installation/requirements/).
 * Aggiornamento da 2.5.x? Inizia con [Aggiornamento](../../installation/upgrade/), quindi esegui il [Controllo di preflight](../../installation/upgrade/preflight/).
 

@@ -4,7 +4,7 @@ title: "Troubleshooting"
 
 ## Smarty 4 Template-Fehler
 
-Die häufigste Problemklasse beim Upgrade von XOOPS 2.5.x auf 2.7.0 ist die Inkompatibilität von Smarty 4-Templates. Wenn Sie den [Preflight-Check](preflight.md) übersprungen oder nicht abgeschlossen haben, sehen Sie möglicherweise Template-Fehler auf der Vorderseite oder im Admin-Bereich nach dem Upgrade.
+Die häufigste Problemklasse beim Upgrade von XOOPS 2.5.x auf 2.7.0 ist die Inkompatibilität von Smarty 4-Templates. Wenn Sie den [Preflight-Check](../preflight/) übersprungen oder nicht abgeschlossen haben, sehen Sie möglicherweise Template-Fehler auf der Vorderseite oder im Admin-Bereich nach dem Upgrade.
 
 Zur Behebung:
 
@@ -13,7 +13,7 @@ Zur Behebung:
 3. **Wechseln Sie vorübergehend zu einem mitgelieferten Design.** Wählen Sie im Admin-Bereich `xbootstrap5` oder `default` als aktives Design. Dies bestätigt, ob das Problem auf ein benutzerdefiniertes Design beschränkt ist oder site-weit ist.
 4. **Überprüfen Sie alle benutzerdefinierten Designs und Modulvorlagen**, bevor Sie den Produktionsdatenverkehr wieder einschalten. Achten Sie besonders auf Templates, die `{php}`-Blöcke, veraltete Modifizierer oder nicht-Standard-Trennzeichensyntax verwenden - diese sind die häufigsten Smarty 4-Brüche.
 
-Siehe auch den Smarty 4-Abschnitt in [Spezielle Themen](../../installation/specialtopics.md).
+Siehe auch den Smarty 4-Abschnitt in [Spezielle Themen](../../special-topics/).
 
 ## Berechtigungsprobleme
 

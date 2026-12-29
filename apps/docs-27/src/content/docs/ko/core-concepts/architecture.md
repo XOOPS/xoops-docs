@@ -8,7 +8,7 @@ description: "핵심 구성 요소, 요청 수명 주기 및 확장 지점을 �
 
 **버전별 세부정보:**
 - **XOOPS 2.5.x 현재:** `mainfile.php`, 전역(`$xoopsDB`, `$xoopsUser`), 사전 로드 및 핸들러 패턴을 사용합니다.
-- **XOOPS 4.0 대상:** PSR-15 미들웨어, DI 컨테이너, 라우터 - [로드맵](../../07-XOOPS-4.0/XOOPS-4.0-Roadmap.md) 참조
+- **XOOPS 4.0 대상:** PSR-15 미들웨어, DI 컨테이너, 라우터 - [로드맵](/xoops-docs/4.x/roadmap/) 참조
 :::
 
 이 문서는 XOOPS 시스템 아키텍처에 대한 포괄적인 개요를 제공하고 다양한 구성 요소가 함께 작동하여 유연하고 확장 가능한 콘텐츠 관리 시스템을 만드는 방법을 설명합니다.
@@ -153,7 +153,7 @@ sequenceDiagram
 | `$xoopsConfig` | `array` | 구성 로드 | 시스템 구성 |
 
 :::참고[XOOPS 4.0 비교]
-XOOPS 4.0에서는 페이지 컨트롤러 패턴이 **PSR-15 미들웨어 파이프라인** 및 라우터 기반 디스패칭으로 대체되었습니다. 전역은 종속성 주입으로 대체됩니다. 마이그레이션 중 호환성 보장은 [하이브리드 모드 계약](../../07-XOOPS-4.0/Specifications/Hybrid-Mode-Contract.md)을 참조하세요.
+XOOPS 4.0에서는 페이지 컨트롤러 패턴이 **PSR-15 미들웨어 파이프라인** 및 라우터 기반 디스패칭으로 대체되었습니다. 전역은 종속성 주입으로 대체됩니다. 마이그레이션 중 호환성 보장은 [하이브리드 모드 계약](/xoops-docs/4.x/reference/hybrid-mode/)을 참조하세요.
 :::
 
 ### 1. 부트스트랩 단계
@@ -505,10 +505,10 @@ $content = $myts->displayTarea($rawContent, 1, 1, 1);
 
 ## 관련 문서
 
-- [Design-Patterns](Design-Patterns.md) - XOOPS에서 사용되는 디자인 패턴
-- [데이터베이스 계층](../Database/Database-Layer.md) - 데이터베이스 추상화 세부정보
-- [Smarty 기본](../Templates/Smarty-Basics.md) - 템플릿 시스템 문서
-- [보안 모범 사례](../Security/Security-Best-Practices.md) - 보안 지침
+- [Design-Patterns](../design-patterns/) - XOOPS에서 사용되는 디자인 패턴
+- [데이터베이스 계층](../database/) - 데이터베이스 추상화 세부정보
+- [Smarty 기본](../templates/smarty-basics/) - 템플릿 시스템 문서
+- [보안 모범 사례](../security/best-practices/) - 보안 지침
 
 ---
 

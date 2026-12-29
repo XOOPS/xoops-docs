@@ -901,7 +901,7 @@ block_latest.tpl   → publisher_block_latest.tpl Rename, check
 
 - [Tài liệu Smarty](https://www.smarty.net/documentation)
 - [Nhà xuất bản GitHub](https://github.com/XoopsModules25x/publisher)
-- [Hướng dẫn về mẫu XOOPS](../../02-Core-Concepts/Templates/Smarty-Basics.md)
+- [Hướng dẫn về mẫu XOOPS](../../../../core-concepts/templates/smarty-basics/)
 
 ---
 

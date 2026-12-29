@@ -63,4 +63,4 @@ chmod g+w mainfile.php
 
 ### SELinux-omgevingen
 
-SELinux beveiligingscontexten kunnen een bron van problemen zijn. Als dit van toepassing zou kunnen zijn, raadpleeg dan [Speciale onderwerpen](../specialtopics.md) voor meer informatie.
+SELinux beveiligingscontexten kunnen een bron van problemen zijn. Als dit van toepassing zou kunnen zijn, raadpleeg dan [Speciale onderwerpen](../../special-topics/) voor meer informatie.

@@ -2,7 +2,7 @@
 title: "Sistem Acara XOOPS"
 ---
 <span class="version-badge version-25x">2.5.x: Pramuat</span> <span class="version-badge version-40x">4.0.x: PSR-14</span>:::nota[Tidak pasti sistem acara mana yang hendak digunakan?]
-Lihat [Memilih Sistem Acara](Choosing-Event-System.md) untuk pepohon keputusan dengan contoh kod untuk kedua-dua pendekatan.
+Lihat [Memilih Sistem Acara](./) untuk pepohon keputusan dengan contoh kod untuk kedua-dua pendekatan.
 ::::::note[Dua Sistem Acara dalam XOOPS]
 | Sistem | Versi | Kes Penggunaan |
 |--------|---------|----------|
@@ -215,7 +215,7 @@ final class ContentModerationListener
 2. **Acara Khusus** - Buat acara khusus, bukan acara generik
 3. **Async When Possible** - Gunakan baris gilir untuk operasi perlahan
 4. **Tiada Kesan Sampingan dalam Dispatch** - Penghantaran hendaklah cepat
-5. **Acara Dokumen** - Senaraikan acara yang tersedia untuk pengguna modul## Dokumentasi Berkaitan- [Pembangunan Modul](../03-Module-Development/Module-Development.md) - Pembangunan modul
-- [Panduan-Sistem-Acara](../07-XOOPS-4.0/Implementation-Guides/Event-System-Guide.md) - Panduan PSR-14
-- [Hooks-Events](Hooks-Events.md) - Cangkuk warisan
-- [Events-and-Hooks](../10-Vision2026-Module/Developer-Guide/Events-and-Hooks.md) - Contoh acara
+5. **Acara Dokumen** - Senaraikan acara yang tersedia untuk pengguna modul## Dokumentasi Berkaitan- [Pembangunan Modul](../../module-guide/introduction/) - Pembangunan modul
+- [Panduan-Sistem-Acara](/xoops-docs/4.x/implementation/event-system/) - Panduan PSR-14
+- [Hooks-Events](../hooks-events/) - Cangkuk warisan
+- [Events-and-Hooks](../../modules/publisher/developer-guide/hooks-events/) - Contoh acara

@@ -13,25 +13,25 @@ description: "Указатель руководств по устранению 
 
 ### Основные проблемы
 
-- [Соединение с базой данных](database-connection.md) - Проблемы подключения к MySQL
-- [Установка модуля](module-installation.md) - Ошибки при установке модулей
-- [Permission Denied](permission-denied.md) - Проблемы с разрешениями на файлы
-- [Template Errors](template-errors.md) - Ошибки шаблонов и отображения
-- [White Screen of Death](white-screen.md) - Белый экран без ошибок
+- [Соединение с базой данных](database-connection/) - Проблемы подключения к MySQL
+- [Установка модуля](module-installation/) - Ошибки при установке модулей
+- [Permission Denied](permission-denied/) - Проблемы с разрешениями на файлы
+- [Template Errors](template-errors/) - Ошибки шаблонов и отображения
+- [White Screen of Death](white-screen/) - Белый экран без ошибок
 
 ### Отладка
 
-- [Режим отладки](debugging/debug-mode.md) - Включение и использование режима отладки
-- [Отладка базы данных](debugging/database.md) - Запросы и ошибки SQL
-- [Ray отладчик](debugging/ray.md) - Использование Ray для отладки
-- [Smarty отладка](debugging/smarty.md) - Отладка шаблонов Smarty
+- [Режим отладки](debugging/debug-mode/) - Включение и использование режима отладки
+- [Отладка базы данных](../xmf/reference/database/) - Запросы и ошибки SQL
+- [Ray отладчик](debugging/ray/) - Использование Ray для отладки
+- [Smarty отладка](debugging/smarty/) - Отладка шаблонов Smarty
 
 ### Часто задаваемые вопросы (FAQ)
 
-- [Установка FAQ](faq/installation.md) - Вопросы по установке
-- [Модули FAQ](faq/modules.md) - Вопросы по модулям
-- [Производительность FAQ](faq/performance.md) - Оптимизация и производительность
-- [Темы FAQ](faq/themes.md) - Вопросы по темам
+- [Установка FAQ](faq/installation/) - Вопросы по установке
+- [Модули FAQ](faq/modules/) - Вопросы по модулям
+- [Производительность FAQ](faq/performance/) - Оптимизация и производительность
+- [Темы FAQ](faq/themes/) - Вопросы по темам
 
 ---
 
@@ -40,30 +40,30 @@ description: "Указатель руководств по устранению 
 ### По симптомам
 
 **Белый экран без ошибок**
-→ [White Screen of Death](white-screen.md)
+→ [White Screen of Death](white-screen/)
 
 **Ошибка подключения к базе**
-→ [Database Connection](database-connection.md)
+→ [Database Connection](database-connection/)
 
 **Модуль не устанавливается**
-→ [Module Installation](module-installation.md)
+→ [Module Installation](module-installation/)
 
 **Permission Denied ошибки**
-→ [Permission Denied](permission-denied.md)
+→ [Permission Denied](permission-denied/)
 
 **Неправильное отображение**
-→ [Template Errors](template-errors.md)
+→ [Template Errors](template-errors/)
 
 **Медленная работа сайта**
-→ [Performance FAQ](faq/performance.md)
+→ [Performance FAQ](faq/performance/)
 
 ---
 
 ## Похожие руководства
 
-- [Installation Guide](../modules/publisher/user-guide/installation.md)
-- [Configuration Guide](../modules/publisher/user-guide/configuration.md)
-- [Permissions Guide](../modules/publisher/user-guide/permissions.md)
+- [Installation Guide](../modules/publisher/user-guide/installation/)
+- [Configuration Guide](../modules/publisher/user-guide/configuration/)
+- [Permissions Guide](../modules/publisher/user-guide/permissions/)
 
 ---
 

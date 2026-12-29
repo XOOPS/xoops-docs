@@ -6,7 +6,7 @@ description: "הפשטה בלוגיקה עסקית והזרקת תלות"
 <span class="version-badge version-25x">2.5.x ✅</span> <span class="version-badge version-40x">4.0.x ✅</span>
 
 :::הערה[לא בטוח אם זה התבנית הנכונה?]
-ראה [בחירת דפוס גישה לנתונים](../Choosing-Data-Access-Pattern.md) לעץ החלטות המשווה בין מטפלים, מאגרים, שירותים ו-CQRS.
+ראה [בחירת דפוס גישה לנתונים](../../data-access-patterns/) לעץ החלטות המשווה בין מטפלים, מאגרים, שירותים ו-CQRS.
 :::
 
 :::טיפ[עובד היום ומחר]
@@ -188,10 +188,10 @@ class UserController
 ## תיעוד קשור
 
 ראה גם:
-- [MVC-Pattern](../Patterns/MVC-Pattern.md) לשילוב בקר
-- [Repository-Pattern](../Patterns/Repository-Pattern.md) לגישה לנתונים
-- [DTO-Pattern](DTO-Pattern.md) עבור אובייקטי העברת נתונים
-- [בדיקה](../Best-Practices/Testing.md) לבדיקת שירות
+- [MVC-Pattern](../mvc/) לשילוב בקר
+- [Repository-Pattern](../repository/) לגישה לנתונים
+- [DTO-Pattern](../dto/) עבור אובייקטי העברת נתונים
+- [בדיקה](../../best-practices/testing/) לבדיקת שירות
 
 ---
 

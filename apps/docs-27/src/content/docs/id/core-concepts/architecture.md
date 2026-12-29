@@ -8,7 +8,7 @@ Halaman ini menjelaskan **arsitektur konseptual** XOOPS yang berlaku untuk versi
 
 **Untuk detail khusus versi:**
 - **XOOPS 2.5.x Hari ini:** Menggunakan `mainfile.php`, global (`$xoopsDB`, `$xoopsUser`), preloads, dan pola handler
-- **XOOPS 4.0 Target:** Middleware PSR-15, kontainer DI, router - lihat [Peta Jalan](../../07-XOOPS-4.0/XOOPS-4.0-Roadmap.md)
+- **XOOPS 4.0 Target:** Middleware PSR-15, kontainer DI, router - lihat [Peta Jalan](/xoops-docs/4.x/roadmap/)
 :::
 
 Dokumen ini memberikan gambaran komprehensif tentang arsitektur sistem XOOPS, menjelaskan bagaimana berbagai komponen bekerja sama untuk menciptakan sistem manajemen konten yang fleksibel dan dapat diperluas.
@@ -153,7 +153,7 @@ sequenceDiagram
 | `$xoopsConfig` | `array` | Konfigurasi memuat | Konfigurasi sistem |
 
 :::catatan[Perbandingan XOOPS 4.0]
-Di XOOPS 4.0, pola Pengontrol Halaman diganti dengan **PSR-15 Middleware Pipeline** dan pengiriman berbasis router. Globals diganti dengan injeksi ketergantungan. Lihat [Kontrak Mode Hibrid](../../07-XOOPS-4.0/Specifications/Hybrid-Mode-Contract.md) untuk jaminan kompatibilitas selama migrasi.
+Di XOOPS 4.0, pola Pengontrol Halaman diganti dengan **PSR-15 Middleware Pipeline** dan pengiriman berbasis router. Globals diganti dengan injeksi ketergantungan. Lihat [Kontrak Mode Hibrid](/xoops-docs/4.x/reference/hybrid-mode/) untuk jaminan kompatibilitas selama migrasi.
 :::
 
 ### 1. Fase Bootstrap
@@ -507,10 +507,10 @@ $content = $myts->displayTarea($rawContent, 1, 1, 1);
 
 ## Dokumentasi Terkait
 
-- [Pola Desain](Design-Patterns.md) - Pola desain yang digunakan di XOOPS
-- [Lapisan Basis Data](../Database/Database-Layer.md) - Detail abstraksi basis data
-- [Smarty Basics](../Templates/Smarty-Basics.md) - Dokumentasi sistem template
-- [Praktik Terbaik Keamanan](../Security/Security-Best-Practices.md) - Pedoman keamanan
+- [Pola Desain](../design-patterns/) - Pola desain yang digunakan di XOOPS
+- [Lapisan Basis Data](../database/) - Detail abstraksi basis data
+- [Smarty Basics](../templates/smarty-basics/) - Dokumentasi sistem template
+- [Praktik Terbaik Keamanan](../security/best-practices/) - Pedoman keamanan
 
 ---
 

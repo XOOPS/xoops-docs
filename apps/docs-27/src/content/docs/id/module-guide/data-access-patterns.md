@@ -234,10 +234,10 @@ flowchart LR
 
 ## Dokumentasi Terkait
 
-- [Panduan Pola Repositori](Patterns/Repository-Pattern.md)
-- [Panduan Pola Lapisan Layanan](Patterns/Service-Layer-Pattern.md)
-- [Panduan Pola CQRS](../07-XOOPS-4.0/Implementation-Guides/CQRS-Pattern-Guide.md) *(lanjutan)*
-- [Kontrak Mode Hibrid](../07-XOOPS-4.0/Specifications/Hybrid-Mode-Contract.md)
+- [Panduan Pola Repositori](../patterns/repository/)
+- [Panduan Pola Lapisan Layanan](../patterns/service-layer/)
+- [Panduan Pola CQRS](/xoops-docs/4.x/implementation/cqrs/) *(lanjutan)*
+- [Kontrak Mode Hibrid](/xoops-docs/4.x/reference/hybrid-mode/)
 
 ---
 

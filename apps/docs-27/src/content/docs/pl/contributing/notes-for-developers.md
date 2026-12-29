@@ -10,7 +10,7 @@ Kolejną różnicą jest to, że katalogi _xoops_data_ i _xoops_lib_ mogą zwykl
 
 Większość programistów pracuje na systemie _localhost_, który zawiera kod źródłowy, stos serwera WWW i wszelkie narzędzia potrzebne do pracy z kodem i bazą danych.
 
-Więcej informacji można znaleźć w rozdziale [Narzędzia zawodu](../tools/tools.md).
+Więcej informacji można znaleźć w rozdziale [Narzędzia zawodu](../../getting-started/tools/).
 
 ## Git i wirtualne hosty
 

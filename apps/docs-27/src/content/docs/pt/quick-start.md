@@ -39,6 +39,6 @@ Após a configuração, visite:
 
 ## Próximos Passos
 
-- [Guia de Instalação Completo](./installation/) — config de servidor, permissões, solução de problemas
-- [Guia de Módulo](./module-guide/introduction/) — construir seu primeiro módulo
-- [Guia de Tema](./theme-guide/introduction/) — criar ou customizar um tema
+- [Guia de Instalação Completo](../installation/) — config de servidor, permissões, solução de problemas
+- [Guia de Módulo](../module-guide/introduction/) — construir seu primeiro módulo
+- [Guia de Tema](../theme-guide/introduction/) — criar ou customizar um tema

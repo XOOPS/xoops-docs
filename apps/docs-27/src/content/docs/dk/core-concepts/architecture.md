@@ -8,7 +8,7 @@ Denne side beskriver den **konceptuelle arkitektur** af XOOPS, der gælder for b
 
 **For versionsspecifikke detaljer:**
 - **XOOPS 2.5.x Today:** Bruger `mainfile.php`, globals (`$xoopsDB`, `$xoopsUser`), forudindlæsninger og handlermønster
-- **XOOPS 4.0 Mål:** PSR-15 middleware, DI-beholder, router - se [Roadmap](../../07-XOOPS-4.0/XOOPS-4.0-Roadmap.md)
+- **XOOPS 4.0 Mål:** PSR-15 middleware, DI-beholder, router - se [Roadmap](/xoops-docs/4.x/roadmap/)
 :::
 
 Dette dokument giver et omfattende overblik over XOOPS systemarkitekturen og forklarer, hvordan de forskellige komponenter arbejder sammen for at skabe et fleksibelt og udvidbart indholdsstyringssystem.
@@ -153,7 +153,7 @@ sequenceDiagram
 | `$xoopsConfig` | `array` | Konfig indlæs | Systemkonfiguration |
 
 :::note[XOOPS 4.0 sammenligning]
-I XOOPS 4.0 er Page Controller-mønsteret erstattet med en **PSR-15 Middleware Pipeline** og routerbaseret afsendelse. Globaler erstattes med afhængighedsindsprøjtning. Se [Hybrid Mode Contract](../../07-XOOPS-4.0/Specifications/Hybrid-Mode-Contract.md) for kompatibilitetsgarantier under migrering.
+I XOOPS 4.0 er Page Controller-mønsteret erstattet med en **PSR-15 Middleware Pipeline** og routerbaseret afsendelse. Globaler erstattes med afhængighedsindsprøjtning. Se [Hybrid Mode Contract](/xoops-docs/4.x/reference/hybrid-mode/) for kompatibilitetsgarantier under migrering.
 :::
 
 ### 1. Bootstrap Phase
@@ -508,10 +508,10 @@ $content = $myts->displayTarea($rawContent, 1, 1, 1);
 
 ## Relateret dokumentation
 
-- [Design-mønstre](Design-Patterns.md) - Designmønstre brugt i XOOPS
-- [Database Layer](../Database/Database-Layer.md) - Databaseabstraktionsdetaljer
-- [Smarty Basics](../Templates/Smarty-Basics.md) - Skabelonsystemdokumentation
-- [Best Practices for sikkerhed](../Security/Security-Best-Practices.md) - Sikkerhedsretningslinjer
+- [Design-mønstre](../design-patterns/) - Designmønstre brugt i XOOPS
+- [Database Layer](../database/) - Databaseabstraktionsdetaljer
+- [Smarty Basics](../templates/smarty-basics/) - Skabelonsystemdokumentation
+- [Best Practices for sikkerhed](../security/best-practices/) - Sikkerhedsretningslinjer
 
 ---
 

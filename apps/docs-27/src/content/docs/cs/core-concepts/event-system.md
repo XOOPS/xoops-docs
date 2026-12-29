@@ -5,7 +5,7 @@ title: "Systém událostí XOOPS"
 <span class="version-badge version-25x">2.5.x: Předběžné načtení</span> <span class="version-badge version-40x">4.0.x: PSR-14</span>
 
 :::note[Nejste si jisti, který systém událostí použít?]
-Rozhodovací strom s příklady kódu pro oba přístupy naleznete v části [Výběr systému událostí](Choosing-Event-System.md).
+Rozhodovací strom s příklady kódu pro oba přístupy naleznete v části [Výběr systému událostí](./).
 :::
 
 :::note[Dva systémy událostí v XOOPS]
@@ -260,7 +260,7 @@ final class ContentModerationListener
 
 ## Související dokumentace
 
-- [Vývoj modulu](../03-Module-Development/Module-Development.md) - Vývoj modulu
-- [Průvodce systémem událostí](../07-XOOPS-4.0/Implementation-Guides/Event-System-Guide.md) - Průvodce PSR-14
-- [Hooks-Events](Hooks-Events.md) - Starší háky
-- [Events-and-Hooks](../10-Vision2026-Module/Developer-Guide/Events-and-Hooks.md) - Příklady událostí
+- [Vývoj modulu](../../module-guide/introduction/) - Vývoj modulu
+- [Průvodce systémem událostí](/xoops-docs/4.x/implementation/event-system/) - Průvodce PSR-14
+- [Hooks-Events](../hooks-events/) - Starší háky
+- [Events-and-Hooks](../../modules/publisher/developer-guide/hooks-events/) - Příklady událostí

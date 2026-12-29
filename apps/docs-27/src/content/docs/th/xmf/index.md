@@ -79,7 +79,7 @@ $helper = Helper::getHelper('mymodule');
 ```
 ### การจัดการคำขอที่ปลอดภัย
 
-[คลาสคำขอ](../05-XMF-Framework/Basics/XMF-Request.md) ให้การเข้าถึงข้อมูลคำขอ HTTP แบบปลอดภัย ด้วยการฆ่าเชื้อในตัว:
+[คลาสคำขอ](request/) ให้การเข้าถึงข้อมูลคำขอ HTTP แบบปลอดภัย ด้วยการฆ่าเชื้อในตัว:
 ```
 mermaid
 flowchart LR
@@ -124,7 +124,7 @@ $email = Request::getEmail('email', '');
 ```
 ### ระบบตัวช่วยโมดูล
 
-[ตัวช่วยโมดูล](../05-XMF-Framework/Basics/XMF-Module-Helper.md) ช่วยให้เข้าถึงฟังก์ชันที่เกี่ยวข้องกับโมดูลได้อย่างสะดวก:
+[ตัวช่วยโมดูล](module-helper/) ช่วยให้เข้าถึงฟังก์ชันที่เกี่ยวข้องกับโมดูลได้อย่างสะดวก:
 ```php
 $helper = \Xmf\Module\Helper::getHelper('mymodule');
 
@@ -139,7 +139,7 @@ $handler = $helper->getHandler('items');
 ```
 ### การจัดการสิทธิ์
 
-[Permission-Helper](../05-XMF-Framework/Recipes/Permission-Helper.md) ช่วยให้การจัดการสิทธิ์ XOOPS ง่ายขึ้น:
+[Permission-Helper](recipes/permission-helper/) ช่วยให้การจัดการสิทธิ์ XOOPS ง่ายขึ้น:
 ```php
 $permHelper = new \Xmf\Module\Helper\Permission();
 
@@ -152,20 +152,20 @@ if ($permHelper->checkPermission('view', $itemId)) {
 
 ### พื้นฐาน
 
-- [เริ่มต้นใช้งาน-XMF](../05-XMF-Framework/Basics/Getting-Started-with-XMF.md) - การติดตั้งและการใช้งานพื้นฐาน
-- [XMF-คำขอ](../05-XMF-Framework/Basics/XMF-Request.md) - การจัดการคำขอและการตรวจสอบอินพุต
-- [XMF-Module-Helper](../05-XMF-Framework/Basics/XMF-Module-Helper.md) - การใช้คลาสตัวช่วยโมดูล
+- [เริ่มต้นใช้งาน-XMF](getting-started/) - การติดตั้งและการใช้งานพื้นฐาน
+- [XMF-คำขอ](request/) - การจัดการคำขอและการตรวจสอบอินพุต
+- [XMF-Module-Helper](module-helper/) - การใช้คลาสตัวช่วยโมดูล
 
 ### สูตรอาหาร
 
-- [ผู้ช่วยอนุญาต](../05-XMF-Framework/Recipes/Permission-Helper.md) - การทำงานด้วยการอนุญาต
-- [โมดูล-ผู้ดูแลระบบ-หน้า](../05-XMF-Framework/Recipes/Module-Admin-Pages.md) - การสร้างอินเทอร์เฟซผู้ดูแลระบบมาตรฐาน
+- [ผู้ช่วยอนุญาต](recipes/permission-helper/) - การทำงานด้วยการอนุญาต
+- [โมดูล-ผู้ดูแลระบบ-หน้า](recipes/admin-pages/) - การสร้างอินเทอร์เฟซผู้ดูแลระบบมาตรฐาน
 
 ### อ้างอิง
 
-- [JWT](../05-XMF-Framework/Reference/JWT.md) - JSON การใช้งานโทเค็นเว็บ
-- [ฐานข้อมูล](../05-XMF-Framework/Reference/Database.md) - ยูทิลิตี้ฐานข้อมูลและการจัดการสคีมา
-- [Metagen](Reference/Metagen.md) - ข้อมูลเมตาและยูทิลิตี้ SEO
+- [JWT](reference/jwt/) - JSON การใช้งานโทเค็นเว็บ
+- [ฐานข้อมูล](reference/database/) - ยูทิลิตี้ฐานข้อมูลและการจัดการสคีมา
+- [Metagen](reference/metagen/) - ข้อมูลเมตาและยูทิลิตี้ SEO
 
 ## ข้อกำหนด
 

@@ -872,7 +872,7 @@ if (!$itemHandler->insert($item)) {
 ## Sumber Daya
 
 - [Penerbit GitHub](https://github.com/XoopsModules25x/publisher)
-- [XOOPS API](../../04-API-Reference/API-Reference.md)
+- [XOOPS API](../../../../api-reference/)
 - [Dokumentasi PHP](https://www.php.net/docs.php)
 
 ---

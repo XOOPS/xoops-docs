@@ -72,8 +72,8 @@ max_execution_time = 300
 
 ## Похожие руководства
 
-- [Режим отладки](debugging/debug-mode.md)
-- [Database Connection](database-connection.md)
+- [Режим отладки](../debugging/debug-mode/)
+- [Database Connection](../database-connection/)
 
 ---
 

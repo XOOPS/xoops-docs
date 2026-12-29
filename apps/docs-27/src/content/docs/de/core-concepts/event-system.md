@@ -5,7 +5,7 @@ title: "XOOPS Event System"
 <span class="version-badge version-25x">2.5.x: Preloads</span> <span class="version-badge version-40x">4.0.x: PSR-14</span>
 
 :::note[Unsicher, welches Event System verwenden?]
-Siehe [Wählen eines Event Systems](Choosing-Event-System.md) für einen Entscheidungsbaum mit Code-Beispielen für beide Ansätze.
+Siehe [Wählen eines Event Systems](./) für einen Entscheidungsbaum mit Code-Beispielen für beide Ansätze.
 :::
 
 :::note[Zwei Event Systeme in XOOPS]
@@ -260,7 +260,7 @@ final class ContentModerationListener
 
 ## Verwandte Dokumentation
 
-- [Module-Development](../03-Module-Development/Module-Development.md) - Modul-Entwicklung
-- [Event-System-Guide](../07-XOOPS-4.0/Implementation-Guides/Event-System-Guide.md) - PSR-14 Leitfaden
-- [Hooks-Events](Hooks-Events.md) - Legacy Hooks
-- [Events-and-Hooks](../10-Vision2026-Module/Developer-Guide/Events-and-Hooks.md) - Event Beispiele
+- [Module-Development](../../module-guide/introduction/) - Modul-Entwicklung
+- [Event-System-Guide](/xoops-docs/4.x/implementation/event-system/) - PSR-14 Leitfaden
+- [Hooks-Events](../hooks-events/) - Legacy Hooks
+- [Events-and-Hooks](../../modules/publisher/developer-guide/hooks-events/) - Event Beispiele

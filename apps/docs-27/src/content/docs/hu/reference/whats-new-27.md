@@ -7,7 +7,7 @@ A XOOPS 2.7.0 egy jelentős frissítés a 2.5.x sorozatból. Telepítés vagy fr
 
 A XOOPS 2.7.0 verzióhoz **PHP 8.2 vagy újabb** szükséges. A PHP 7.x és korábbi verziói már nem támogatottak. PHP 8.4 vagy újabb erősen ajánlott.
 
-**Művelet:** Mielőtt elkezdené, győződjön meg arról, hogy a gazdagép PHP 8.2+ verziót kínál. Lásd: [Követelmények](installation/requirements.md).
+**Művelet:** Mielőtt elkezdené, győződjön meg arról, hogy a gazdagép PHP 8.2+ verziót kínál. Lásd: [Követelmények](../../installation/requirements/).
 
 ## MySQL 5.7 az új minimum
 
@@ -27,7 +27,7 @@ A problémák azonosítása és kijavítása érdekében a XOOPS 2.7.0 egy **pre
 
 A XOOPS 2.7.0 a **Composer** segítségével kezeli PHP függőségeit. Ezek `xoops_lib/vendor/`-ban élnek. A korábban a magba vagy modulokba – PHPMailer, HTMLPurifier, Smarty és mások – csomagolt, harmadik féltől származó könyvtárakat most a Composer biztosítja.
 
-**Teendő:** A legtöbb webhely üzemeltetőjének semmit sem kell tennie – a kibocsátott tarballokat a `vendor/` már feltöltött állapotában szállítják. Ha áthelyez vagy frissít egy webhelyet, másolja a teljes `xoops_lib/`-fát, beleértve a `vendor/`-t is. A git-tárat klónozó fejlesztőknek a `composer install`-t a `htdocs/xoops_lib/`-n belül kell futtatniuk. Lásd: [Megjegyzések fejlesztőknek](notes-for-developers/developers.md).
+**Teendő:** A legtöbb webhely üzemeltetőjének semmit sem kell tennie – a kibocsátott tarballokat a `vendor/` már feltöltött állapotában szállítják. Ha áthelyez vagy frissít egy webhelyet, másolja a teljes `xoops_lib/`-fát, beleértve a `vendor/`-t is. A git-tárat klónozó fejlesztőknek a `composer install`-t a `htdocs/xoops_lib/`-n belül kell futtatniuk. Lásd: [Megjegyzések fejlesztőknek](../../contributing/notes-for-developers/).
 
 ## Új keményített munkamenet-cookie-beállítások
 
@@ -56,7 +56,7 @@ Egy új **Modern** adminisztrátori téma is bekerült a meglévő Átmeneti té
 
 A Symfony VarDumper alapú új **DebugBar** modul az opcionálisan telepíthető modulok egyikeként érkezik. Hasznos a fejlesztéshez és a színpadra állításhoz, de általában nem telepítik nyilvános gyártási helyszínekre.
 
-Lásd: [Téma kiválasztása](installation/installation/step-12.md) és [modulok telepítése](installation/installation/step-13.md).
+Lásd: [Téma kiválasztása](../../installation/wizard/step-12/) és [modulok telepítése](../../installation/wizard/step-13/).
 
 ## Az új kiadásban történő másolás már nem írja felül a konfigurációtKorábban egy új XOOPS disztribúció meglévő webhelyre másolása körültekintést igényelt a `mainfile.php` és más konfigurációs fájlok felülírásának elkerülése érdekében. A 2.7.0-s verzióban a másolási folyamat érintetlenül hagyja a meglévő konfigurációs fájlokat, ami észrevehetően biztonságosabbá teszi a frissítéseket.
 
@@ -78,5 +78,5 @@ A biztonság kedvéért a XOOPS ezen részei ugyanúgy működnek a 2.7.0-ban, m
 
 ## Merre tovább
 
-* Újra indul? Tovább a következőhöz: [Követelmények](installation/requirements.md).
+* Újra indul? Tovább a következőhöz: [Követelmények](../../installation/requirements/).
 * Frissítés a 2.5.x verzióról? Kezdje a [Frissítéssel](../../installation/upgrade/), majd futtassa a [Futtatás előtti ellenőrzést](../../installation/upgrade/preflight/).

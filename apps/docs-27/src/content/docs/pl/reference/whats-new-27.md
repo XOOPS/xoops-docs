@@ -8,7 +8,7 @@ XOOPS 2.7.0 to istotna aktualizacja z serii 2.5.x. Przed instalacją lub aktuali
 
 XOOPS 2.7.0 wymaga **PHP 8.2 lub nowszego**. PHP 7.x i wcześniejsze nie są już obsługiwane. Zdecydowanie zaleca się PHP 8.4 lub wyżej.
 
-**Działanie:** Potwierdź, że Twój host oferuje PHP 8.2+ zanim zaczniesz. Patrz [Wymagania](installation/requirements.md).
+**Działanie:** Potwierdź, że Twój host oferuje PHP 8.2+ zanim zaczniesz. Patrz [Wymagania](../../installation/requirements/).
 
 ## MySQL 5.7 to nowe minimum
 
@@ -28,7 +28,7 @@ Aby pomóc w identyfikacji i naprawie tych problemów, XOOPS 2.7.0 zawiera **ska
 
 XOOPS 2.7.0 używa **Composer** do zarządzania zależnościami PHP. Znajdują się one w `xoops_lib/vendor/`. Biblioteki stron trzecich, które wcześniej były pakowane w rdzeniu lub w modułach - PHPMailer, HTMLPurifier, Smarty i inne - są teraz dostarczane za pośrednictwem Composer.
 
-**Działanie:** Większość operatorów witryn nie musi nic robić - archiwa wydań zawierają `vendor/` już wypełniony. Jeśli przenosisz lub aktualizujesz witrynę, skopiuj całe drzewo `xoops_lib/`, w tym `vendor/`. Deweloperzy klonujący repozytorium git powinni uruchomić `composer install` wewnątrz `htdocs/xoops_lib/`. Patrz [Notatki dla deweloperów](notes-for-developers/developers.md).
+**Działanie:** Większość operatorów witryn nie musi nic robić - archiwa wydań zawierają `vendor/` już wypełniony. Jeśli przenosisz lub aktualizujesz witrynę, skopiuj całe drzewo `xoops_lib/`, w tym `vendor/`. Deweloperzy klonujący repozytorium git powinni uruchomić `composer install` wewnątrz `htdocs/xoops_lib/`. Patrz [Notatki dla deweloperów](../../contributing/notes-for-developers/).
 
 ## Nowe wzmocnione preferencje pliku cookie sesji
 
@@ -57,7 +57,7 @@ Nowy motyw administracyjny **Modern** jest dołączony obok istniejącego motywu
 
 Nowy moduł **DebugBar** oparty na Symfony VarDumper jest wysyłany jako jeden z opcjonalnych modułów instalacyjnych. Jest przydatny do programowania i stagingu, ale zwykle nie jest instalowany na publicznych witrynach produkcyjnych.
 
-Patrz [Wybierz motyw](installation/installation/step-12.md) i [Instalacja modułów](installation/installation/step-13.md).
+Patrz [Wybierz motyw](../../installation/wizard/step-12/) i [Instalacja modułów](../../installation/wizard/step-13/).
 
 ## Kopiowanie nowego wydania nie powoduje już przpisania konfiguracji
 
@@ -81,5 +81,5 @@ Na uspokojenie, te części XOOPS pracują w taki sam sposób w 2.7.0, jak w 2.5
 
 ## Gdzie iść dalej
 
-* Zaczynasz od nowa? Przejdź do [Wymagania](installation/requirements.md).
+* Zaczynasz od nowa? Przejdź do [Wymagania](../../installation/requirements/).
 * Aktualizujesz z 2.5.x? Zacznij od [Aktualizacji](../../installation/upgrade/), a następnie uruchom [Sprawdzenie preflight](../../installation/upgrade/preflight/).

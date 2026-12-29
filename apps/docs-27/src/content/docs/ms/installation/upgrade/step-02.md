@@ -1,7 +1,7 @@
 ---
 title: "Menjalankan Peningkatan"
 ---
-Sebelum menjalankan penaik taraf utama, pastikan anda telah menyelesaikan [Pemeriksaan Pralampu](preflight.md). UI peningkatan memerlukan prapenerbangan dijalankan sekurang-kurangnya sekali dan akan mengarahkan anda ke sana jika anda belum melakukannya.Lancarkan peningkatan dengan menghalakan penyemak imbas anda ke direktori _upgrade_ tapak anda:
+Sebelum menjalankan penaik taraf utama, pastikan anda telah menyelesaikan [Pemeriksaan Pralampu](../preflight/). UI peningkatan memerlukan prapenerbangan dijalankan sekurang-kurangnya sekali dan akan mengarahkan anda ke sana jika anda belum melakukannya.Lancarkan peningkatan dengan menghalakan penyemak imbas anda ke direktori _upgrade_ tapak anda:
 ```
 text
 http://example.com/upgrade/

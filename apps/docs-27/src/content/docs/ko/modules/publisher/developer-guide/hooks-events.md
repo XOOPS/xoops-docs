@@ -817,8 +817,8 @@ function log_publisher_events($data) {
 ## 리소스
 
 - [출판사 GitHub](https://github.com/XoopsModules25x/publisher)
-- [XOOPS 이벤트 시스템](../../03-Module-Development/Module-Development.md)
-- [플러그인 개발](../../03-Module-Development/Module-Development.md)
+- [XOOPS 이벤트 시스템](../../../../module-guide/introduction/)
+- [플러그인 개발](../../../../module-guide/introduction/)
 
 ---
 

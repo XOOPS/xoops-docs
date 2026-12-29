@@ -3,7 +3,7 @@ title: "Problemen oplossen"
 ---
 ## Smarty 4-sjabloonfouten
 
-De meest voorkomende problemen bij het upgraden van XOOPS 2.5.x naar 2.7.0 is incompatibiliteit met Smarty 4-sjablonen. Als u de [Preflightcontrole](preflight.md) hebt overgeslagen of niet hebt voltooid, ziet u na de upgrade mogelijk sjabloonfouten aan de voorkant of in het beheerdersgedeelte.
+De meest voorkomende problemen bij het upgraden van XOOPS 2.5.x naar 2.7.0 is incompatibiliteit met Smarty 4-sjablonen. Als u de [Preflightcontrole](../preflight/) hebt overgeslagen of niet hebt voltooid, ziet u na de upgrade mogelijk sjabloonfouten aan de voorkant of in het beheerdersgedeelte.
 
 Om te herstellen:
 
@@ -12,7 +12,7 @@ Om te herstellen:
 3. **Schakel tijdelijk over naar een verzonden thema.** Selecteer in het beheerdersgedeelte `xbootstrap5` of `default` als het actieve thema. Dit zal bevestigen of het probleem beperkt is tot een aangepast thema of dat het de hele site betreft.
 4. **Valideer eventuele aangepaste thema's en modulesjablonen** voordat u het productieverkeer weer inschakelt. Besteed bijzondere aandacht aan sjablonen die `{php}`-blokken, verouderde modifiers of niet-standaard scheidingstekensyntaxis gebruiken: dit zijn de meest voorkomende Smarty 4-breuken.
 
-Zie ook de Smarty 4-sectie in [Speciale onderwerpen](../../installation/specialtopics.md).
+Zie ook de Smarty 4-sectie in [Speciale onderwerpen](../../special-topics/).
 
 ## Toestemmingsproblemen
 

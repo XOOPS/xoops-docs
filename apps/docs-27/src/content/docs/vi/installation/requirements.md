@@ -95,8 +95,8 @@ Bạn có thể cần một số công cụ bổ sung để thiết lập và t�
 * Trình soạn thảo văn bản
 * Phần mềm lưu trữ hoạt động với các tệp phát hành XOOPS (_.zip_ hoặc _.tar.gz_).
 
-Xem phần [Công cụ giao dịch](../tools/tools.md) để biết một số đề xuất về các công cụ phù hợp và ngăn xếp máy chủ web nếu cần.
+Xem phần [Công cụ giao dịch](../../getting-started/tools/) để biết một số đề xuất về các công cụ phù hợp và ngăn xếp máy chủ web nếu cần.
 
 ## Chủ đề đặc biệt
 
-Một số kết hợp phần mềm hệ thống cụ thể có thể yêu cầu một số cấu hình bổ sung để hoạt động với XOOPS. Nếu bạn đang sử dụng môi trường SELinux hoặc nâng cấp trang web cũ hơn với themes tùy chỉnh, vui lòng tham khảo [Chủ đề đặc biệt](specialtopics.md) để biết thêm thông tin.
+Một số kết hợp phần mềm hệ thống cụ thể có thể yêu cầu một số cấu hình bổ sung để hoạt động với XOOPS. Nếu bạn đang sử dụng môi trường SELinux hoặc nâng cấp trang web cũ hơn với themes tùy chỉnh, vui lòng tham khảo [Chủ đề đặc biệt](../special-topics/) để biết thêm thông tin.

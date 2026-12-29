@@ -7,7 +7,7 @@ lang: ar
 <span class="version-badge version-25x">2.5.x: Preloads</span> <span class="version-badge version-40x">4.0.x: PSR-14</span>
 
 :::note[غير متأكد من نظام الأحداث المراد استخدامه؟]
-انظر [اختيار نظام الأحداث](Choosing-Event-System.md) لشجرة القرار مع أمثلة على الأكواد لكلا النهجين.
+انظر [اختيار نظام الأحداث](./) لشجرة القرار مع أمثلة على الأكواد لكلا النهجين.
 :::
 
 :::note[نظامان للأحداث في XOOPS]
@@ -262,7 +262,7 @@ final class ContentModerationListener
 
 ## الوثائق ذات الصلة
 
-- [Module-Development](../03-Module-Development/Module-Development.md) - تطوير المودول
-- [Event-System-Guide](../07-XOOPS-4.0/Implementation-Guides/Event-System-Guide.md) - دليل PSR-14
-- [Hooks-Events](Hooks-Events.md) - الخطافات القديمة
-- [Events-and-Hooks](../10-Vision2026-Module/Developer-Guide/Events-and-Hooks.md) - أمثلة الأحداث
+- [Module-Development](../../module-guide/introduction/) - تطوير المودول
+- [Event-System-Guide](/xoops-docs/4.x/implementation/event-system/) - دليل PSR-14
+- [Hooks-Events](../hooks-events/) - الخطافات القديمة
+- [Events-and-Hooks](../../modules/publisher/developer-guide/hooks-events/) - أمثلة الأحداث

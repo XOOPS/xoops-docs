@@ -4,7 +4,7 @@ title: "XOOPS इवेंट सिस्टम"
 <span class="version-badge version-25x">2.5.x: Preloads</span> <span class="version-badge version-40x">4.0.x: PSR-14</span>
 
 :::ध्यान दें[निश्चित नहीं है कि किस ईवेंट सिस्टम का उपयोग किया जाए?]
-दोनों दृष्टिकोणों के लिए कोड उदाहरणों के साथ निर्णय वृक्ष के लिए [एक इवेंट सिस्टम चुनना](Choosing-Event-System.md) देखें।
+दोनों दृष्टिकोणों के लिए कोड उदाहरणों के साथ निर्णय वृक्ष के लिए [एक इवेंट सिस्टम चुनना](./) देखें।
 :::
 
 :::नोट[XOOPS में दो इवेंट सिस्टम]
@@ -259,7 +259,7 @@ final class ContentModerationListener
 
 ## संबंधित दस्तावेज़ीकरण
 
-- [मॉड्यूल-विकास](../03-Module-Development/Module-Development.md) - मॉड्यूल विकास
-- [इवेंट-सिस्टम-गाइड](../07-XOOPS-4.0/Implementation-Guides/Event-System-Guide.md) - पीएसआर-14 गाइड
-- [हुक्स-इवेंट्स](Hooks-Events.md) - लिगेसी हुक्स
-- [इवेंट-एंड-हुक](../10-Vision2026-Module/Developer-Guide/Events-and-Hooks.md) - इवेंट उदाहरण
+- [मॉड्यूल-विकास](../../module-guide/introduction/) - मॉड्यूल विकास
+- [इवेंट-सिस्टम-गाइड](/xoops-docs/4.x/implementation/event-system/) - पीएसआर-14 गाइड
+- [हुक्स-इवेंट्स](../hooks-events/) - लिगेसी हुक्स
+- [इवेंट-एंड-हुक](../../modules/publisher/developer-guide/hooks-events/) - इवेंट उदाहरण

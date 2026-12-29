@@ -234,10 +234,10 @@ flowchart LR
 
 ## תיעוד קשור
 
-- [מדריך לתבנית מאגר](Patterns/Repository-Pattern.md)
-- [מדריך לתבנית שכבת שירות](Patterns/Service-Layer-Pattern.md)
-- [מדריך לתבניות CQRS](../07-XOOPS-4.0/Implementation-Guides/CQRS-Pattern-Guide.md) *(מתקדם)*
-- [חוזה מצב היברידי](../07-XOOPS-4.0/Specifications/Hybrid-Mode-Contract.md)
+- [מדריך לתבנית מאגר](../patterns/repository/)
+- [מדריך לתבנית שכבת שירות](../patterns/service-layer/)
+- [מדריך לתבניות CQRS](/xoops-docs/4.x/implementation/cqrs/) *(מתקדם)*
+- [חוזה מצב היברידי](/xoops-docs/4.x/reference/hybrid-mode/)
 
 ---
 

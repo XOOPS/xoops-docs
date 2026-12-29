@@ -902,7 +902,7 @@ block_latest.tpl   → publisher_block_latest.tpl Renomear, verificar
 
 - [Documentação do Smarty](https://www.smarty.net/documentation)
 - [GitHub do Publisher](https://github.com/XoopsModules25x/publisher)
-- [Guia de Template XOOPS](../../02-Core-Concepts/Templates/Smarty-Basics.md)
+- [Guia de Template XOOPS](../../../../core-concepts/templates/smarty-basics/)
 
 ---
 

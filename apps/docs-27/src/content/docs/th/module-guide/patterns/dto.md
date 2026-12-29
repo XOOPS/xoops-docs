@@ -190,10 +190,10 @@ class ApiController
 ## เอกสารที่เกี่ยวข้อง
 
 ดูเพิ่มเติมที่:
-- [ชั้นบริการ](../Patterns/Service-Layer.md) สำหรับการบูรณาการบริการ
-- [รูปแบบพื้นที่เก็บข้อมูล](../Patterns/Repository-Pattern.md) สำหรับการเข้าถึงข้อมูล
-- [MVC-Pattern](../Patterns/MVC-Pattern.md) สำหรับการใช้งานคอนโทรลเลอร์
-- [การทดสอบ](../Best-Practices/Testing.md) สำหรับการทดสอบ DTO
+- [ชั้นบริการ](../service-layer/) สำหรับการบูรณาการบริการ
+- [รูปแบบพื้นที่เก็บข้อมูล](../repository/) สำหรับการเข้าถึงข้อมูล
+- [MVC-Pattern](../mvc/) สำหรับการใช้งานคอนโทรลเลอร์
+- [การทดสอบ](../../best-practices/testing/) สำหรับการทดสอบ DTO
 
 ---
 

@@ -4,7 +4,7 @@ title: "Flytning af et websted"
 
 Det kan være en meget nyttig teknik at prototype et nyt XOOPS site på et lokalt system eller en udviklingsserver. Det kan også være meget klogt at teste en XOOPS-opgradering på en kopi af dit produktionssted først, bare hvis noget går galt. For at opnå disse, skal du være i stand til at flytte dit XOOPS-websted fra et websted til et andet. Her er hvad du behøver at vide for at kunne flytte dit XOOPS-websted.
 
-Det første skridt er at etablere dit nye webstedsmiljø. De samme punkter, som er dækket i afsnittet [Avancerede forberedelser](../installation/preparations/), gælder også her.
+Det første skridt er at etablere dit nye webstedsmiljø. De samme punkter, som er dækket i afsnittet [Avancerede forberedelser](../preparations/), gælder også her.
 
 I gennemgangen er disse trin:
 
@@ -38,7 +38,7 @@ XOOPS 2.7.0 administrerer sine PHP-afhængigheder gennem Composer, inde i `xoops
 
 ## Opsæt det nye miljø
 
-De samme punkter, som er dækket i afsnittet [Avancerede forberedelser](../installation/preparations/), gælder også her. Vi vil her antage, at du har den hosting, du har brug for til det websted, du flytter.
+De samme punkter, som er dækket i afsnittet [Avancerede forberedelser](../preparations/), gælder også her. Vi vil her antage, at du har den hosting, du har brug for til det websted, du flytter.
 
 ### Nøgleoplysninger (mainfile.php og secure.php)
 
@@ -104,7 +104,7 @@ Der kan være andre filer, der kan have brug for opmærksomhed, når dit websted
 
 ### Kopier filerne til det nye websted
 
-Kopier dine nu ændrede filer til dit nye websted. Teknikkerne er de samme, som blev brugt under [Installation](../installation/installation/), dvs. ved at bruge FTP.
+Kopier dine nu ændrede filer til dit nye websted. Teknikkerne er de samme, som blev brugt under [Installation](../wizard/), dvs. ved at bruge FTP.
 
 ## Kopier den eksisterende webstedsdatabase
 
@@ -122,11 +122,11 @@ Hvis du har tabeller i din database, som ikke er fra XOOPS eller dets moduler, o
 
 ### Gendan databasen til den nye server
 
-På din nye vært, ved hjælp af din nye database, gendan databasen ved hjælp af [værktøjer](../tools/tools.md), såsom fanen _Import_ i _phpMyAdmin_ (eller _bigdump_ hvis det er nødvendigt).
+På din nye vært, ved hjælp af din nye database, gendan databasen ved hjælp af [værktøjer](../../getting-started/tools/), såsom fanen _Import_ i _phpMyAdmin_ (eller _bigdump_ hvis det er nødvendigt).
 
 ### Opdater URL'er og stier i databasen
 
-Opdater eventuelle http-links til ressourcer på dit websted i din database. Dette kan være en kæmpe indsats, og der er et [værktøj](../tools/tools.md) til at gøre dette lettere.
+Opdater eventuelle http-links til ressourcer på dit websted i din database. Dette kan være en kæmpe indsats, og der er et [værktøj](../../getting-started/tools/) til at gøre dette lettere.
 
 Interconnect/it har et produkt kaldet Search-Replace-DB som kan hjælpe med dette. Det kommer med bevidsthed om Wordpress- og Drupal-miljøer indbygget. Som det er, kan dette værktøj være meget nyttigt, men det er endnu bedre, når det er opmærksom på din XOOPS. Du kan finde en XOOPS aware version på [https://github.com/geekwright/srdb](https://github.com/geekwright/srdb)Følg instruktionerne i filen README.md for at downloade og midlertidigt installere dette værktøj på dit websted. Tidligere ændrede vi XOOPS_URL-definitionen. Når du kører dette værktøj, vil du erstatte den originale XOOPS_URL definition med den nye definition, dvs. erstatte [http://localhost/xoops](http://localhost/xoops) med [https://example.com](https://example.com)
 

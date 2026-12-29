@@ -5,7 +5,7 @@ description: "Pelaksanaan lapisan abstraksi capaian data"
 <span class="version-badge version-25x">2.5.x ✅</span> <span class="version-badge version-40x">4.0.x ✅</span>
 
 :::nota[Tidak pasti sama ada ini corak yang betul?]
-Lihat [Memilih Corak Akses Data](../Choosing-Data-Access-Pattern.md) untuk mendapatkan pepohon keputusan yang membandingkan pengendali, repositori, perkhidmatan dan CQRS.
+Lihat [Memilih Corak Akses Data](../../data-access-patterns/) untuk mendapatkan pepohon keputusan yang membandingkan pengendali, repositori, perkhidmatan dan CQRS.
 :::
 
 :::tip[Bekerja Hari Ini & Esok]
@@ -114,10 +114,10 @@ class UserService
 ## Dokumentasi Berkaitan
 
 Lihat juga:
-- [MVC-Corak](../Patterns/MVC-Pattern.md) untuk penyepaduan pengawal
-- [Lapisan Perkhidmatan](../Patterns/Service-Layer.md) untuk pelaksanaan perkhidmatan
-- [DTO-Corak](DTO-Pattern.md) untuk objek pemindahan data
-- [Ujian](../Best-Practices/Testing.md) untuk ujian repositori
+- [MVC-Corak](../mvc/) untuk penyepaduan pengawal
+- [Lapisan Perkhidmatan](../service-layer/) untuk pelaksanaan perkhidmatan
+- [DTO-Corak](../dto/) untuk objek pemindahan data
+- [Ujian](../../best-practices/testing/) untuk ujian repositori
 
 ---
 

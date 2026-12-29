@@ -10,7 +10,7 @@ description: "Omfattende guide til XOOPS databaseabstraktion, XoopsObject, handl
 > Forståelse af XOOPS-databaseabstraktion, objektpersistens og forespørgselsopbygning.
 
 :::tip[Fremtidssikre din dataadgang]
-Håndterings-/kriteriemønsteret fungerer i begge versioner. For at forberede sig til XOOPS 4.0, overveje at indpakke handlere i [Repository classes](../../03-Module-Development/Patterns/Repository-Pattern.md) for bedre testbarhed. Se [Valg af et dataadgangsmønster](../../03-Module-Development/Choosing-Data-Access-Pattern.md).
+Håndterings-/kriteriemønsteret fungerer i begge versioner. For at forberede sig til XOOPS 4.0, overveje at indpakke handlere i [Repository classes](../../module-guide/patterns/repository/) for bedre testbarhed. Se [Valg af et dataadgangsmønster](../../module-guide/data-access-patterns/).
 :::
 
 ---
@@ -564,10 +564,10 @@ CREATE TABLE `{PREFIX}_mymodule_articles` (
 
 ## 🔗 Relateret dokumentation
 
-- [Criteria System Deep Dive](../../04-API-Reference/Kernel/Criteria.md)
-- [Designmønstre - Fabrik](../Architecture/Design-Patterns.md)
-- [SQL Injection Prevention](../Security/SQL-Injection-Prevention.md)
-- [XoopsDatabase API reference](../../04-API-Reference/Database/XoopsDatabase.md)
+- [Criteria System Deep Dive](../../api-reference/kernel/criteria/)
+- [Designmønstre - Fabrik](../design-patterns/)
+- [SQL Injection Prevention](../security/sql-injection/)
+- [XoopsDatabase API reference](../../api-reference/database/xoops-database/)
 
 ---
 

@@ -4,7 +4,7 @@ title: "Solución de Problemas"
 
 ## Errores de Plantilla Smarty 4
 
-La clase más común de problemas al actualizar de XOOPS 2.5.x a 2.7.0 es la incompatibilidad de plantilla Smarty 4. Si omitiste o no completaste la [Comprobación Previa](preflight.md), podrías ver errores de plantilla en el frontend o en el área de admin después de la actualización.
+La clase más común de problemas al actualizar de XOOPS 2.5.x a 2.7.0 es la incompatibilidad de plantilla Smarty 4. Si omitiste o no completaste la [Comprobación Previa](../preflight/), podrías ver errores de plantilla en el frontend o en el área de admin después de la actualización.
 
 Para recuperarte:
 
@@ -13,7 +13,7 @@ Para recuperarte:
 3. **Cambia a un tema enviado temporalmente.** Desde el área de admin, selecciona `xbootstrap5` o `default` como tema activo. Esto confirmará si el problema está limitado a un tema personalizado o es a nivel de sitio.
 4. **Valida cualquier tema personalizado y plantillas de módulo** antes de cambiar el tráfico de producción de vuelta. Presta atención particular a las plantillas que usan bloques `{php}`, modificadores deprecados, o sintaxis de delimitador no estándar — estos son los breakages más comunes de Smarty 4.
 
-Consulta también la sección Smarty 4 en [Temas Especiales](../../installation/specialtopics.md).
+Consulta también la sección Smarty 4 en [Temas Especiales](../../special-topics/).
 
 ## Problemas de Permiso
 

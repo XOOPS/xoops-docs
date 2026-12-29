@@ -3,7 +3,7 @@ title: "Sorun giderme"
 ---
 ## Smarty 4 template Hatası
 
-XOOPS 2.5.x'ten 2.7.0'a yükseltme yaparken en yaygın sorun sınıfı Smarty 4 template uyumsuzluğudur. [Ön Kontrol Kontrolünü](preflight.md) atladıysanız veya tamamlamadıysanız, yükseltme sonrasında ön uçta veya yönetici alanında template hataları görebilirsiniz.
+XOOPS 2.5.x'ten 2.7.0'a yükseltme yaparken en yaygın sorun sınıfı Smarty 4 template uyumsuzluğudur. [Ön Kontrol Kontrolünü](../preflight/) atladıysanız veya tamamlamadıysanız, yükseltme sonrasında ön uçta veya yönetici alanında template hataları görebilirsiniz.
 
 Kurtarmak için:
 
@@ -12,7 +12,7 @@ Kurtarmak için:
 3. **Geçici olarak gönderilen bir temaya geçin.** Yönetici alanından aktif theme olarak `xbootstrap5` veya `default`'yi seçin. Bu, sorunun özel bir temayla mı sınırlı olduğunu yoksa site genelinde mi olduğunu doğrulayacaktır.
 4. **Üretim trafiğini tekrar açmadan önce tüm özel temaları ve module şablonlarını doğrulayın**. `{php}` blokları, kullanımdan kaldırılmış değiştiriciler veya standart dışı sınırlayıcı sözdizimi kullanan şablonlara özellikle dikkat edin; bunlar en yaygın Smarty 4 kırılmalarıdır.
 
-Ayrıca [Özel Konular](../../installation/specialtopics.md) bölümündeki Smarty 4 bölümüne bakın.
+Ayrıca [Özel Konular](../../special-topics/) bölümündeki Smarty 4 bölümüne bakın.
 
 ## İzin Sorunları
 

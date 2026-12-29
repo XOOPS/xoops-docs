@@ -234,10 +234,10 @@ flowchart LR
 
 ## 関連ドキュメント
 
-- [リポジトリパターンガイド](Patterns/Repository-Pattern.md)
-- [サービスレイヤーパターンガイド](Patterns/Service-Layer-Pattern.md)
-- [CQRS パターンガイド](../07-XOOPS-4.0/Implementation-Guides/CQRS-Pattern-Guide.md) *(高度)*
-- [ハイブリッドモードコントラクト](../07-XOOPS-4.0/Specifications/Hybrid-Mode-Contract.md)
+- [リポジトリパターンガイド](../patterns/repository/)
+- [サービスレイヤーパターンガイド](../patterns/service-layer/)
+- [CQRS パターンガイド](/xoops-docs/4.x/implementation/cqrs/) *(高度)*
+- [ハイブリッドモードコントラクト](/xoops-docs/4.x/reference/hybrid-mode/)
 
 ---
 

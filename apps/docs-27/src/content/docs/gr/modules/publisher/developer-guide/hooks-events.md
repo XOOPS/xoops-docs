@@ -817,8 +817,8 @@ function log_publisher_events($data) {
 ## Πόροι
 
 - [Publisher GitHub](https://github.com/XoopsModules25x/publisher)
-- [XOOPS Σύστημα συμβάντων](../../03-Module-Development/Module-Development.md)
-- [Ανάπτυξη προσθηκών](../../03-Module-Development/Module-Development.md)
+- [XOOPS Σύστημα συμβάντων](../../../../module-guide/introduction/)
+- [Ανάπτυξη προσθηκών](../../../../module-guide/introduction/)
 
 ---
 

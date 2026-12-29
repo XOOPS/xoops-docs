@@ -82,7 +82,7 @@ $helper = Helper::getHelper('mymodule');
 
 ### Xử lý yêu cầu an toàn
 
-[Request class](../05-XMF-Framework/Basics/XMF-Request.md) cung cấp quyền truy cập an toàn theo loại vào dữ liệu yêu cầu HTTP với khả năng dọn dẹp tích hợp:
+[Request class](request/) cung cấp quyền truy cập an toàn theo loại vào dữ liệu yêu cầu HTTP với khả năng dọn dẹp tích hợp:
 
 ```mermaid
 flowchart LR
@@ -128,7 +128,7 @@ $email = Request::getEmail('email', '');
 
 ### Hệ thống trợ giúp mô-đun
 
-[Trình trợ giúp mô-đun](../05-XMF-Framework/Basics/XMF-Module-Helper.md) cung cấp quyền truy cập thuận tiện vào chức năng liên quan đến mô-đun:
+[Trình trợ giúp mô-đun](module-helper/) cung cấp quyền truy cập thuận tiện vào chức năng liên quan đến mô-đun:
 
 ```php
 $helper = \Xmf\Module\Helper::getHelper('mymodule');
@@ -145,7 +145,7 @@ $handler = $helper->getHandler('items');
 
 ### Quản lý quyền
 
-[Permission-Helper](../05-XMF-Framework/Recipes/Permission-Helper.md) đơn giản hóa việc xử lý quyền XOOPS:
+[Permission-Helper](recipes/permission-helper/) đơn giản hóa việc xử lý quyền XOOPS:
 
 ```php
 $permHelper = new \Xmf\Module\Helper\Permission();
@@ -160,20 +160,20 @@ if ($permHelper->checkPermission('view', $itemId)) {
 
 ### Cơ bản
 
-- [Bắt đầu với-XMF](../05-XMF-Framework/Basics/Getting-Started-with-XMF.md) - Cài đặt và sử dụng cơ bản
-- [XMF-Request](../05-XMF-Framework/Basics/XMF-Request.md) - Xử lý yêu cầu và xác thực đầu vào
-- [XMF-Module-Helper](../05-XMF-Framework/Basics/XMF-Module-Helper.md) - Cách sử dụng trình trợ giúp mô-đun class
+- [Bắt đầu với-XMF](getting-started/) - Cài đặt và sử dụng cơ bản
+- [XMF-Request](request/) - Xử lý yêu cầu và xác thực đầu vào
+- [XMF-Module-Helper](module-helper/) - Cách sử dụng trình trợ giúp mô-đun class
 
 ### Công thức nấu ăn
 
-- [Permission-Helper](../05-XMF-Framework/Recipes/Permission-Helper.md) - Làm việc với các quyền
-- [Module-Admin-Pages](../05-XMF-Framework/Recipes/Module-Admin-Pages.md) - Tạo giao diện admin được tiêu chuẩn hóa
+- [Permission-Helper](recipes/permission-helper/) - Làm việc với các quyền
+- [Module-Admin-Pages](recipes/admin-pages/) - Tạo giao diện admin được tiêu chuẩn hóa
 
 ### Tham khảo
 
-- [JWT](../05-XMF-Framework/Reference/JWT.md) - Triển khai mã thông báo web JSON
-- [Database](../05-XMF-Framework/Reference/Database.md) - Tiện ích cơ sở dữ liệu và quản lý lược đồ
-- [Metagen](Reference/Metagen.md) - Tiện ích siêu dữ liệu và SEO
+- [JWT](reference/jwt/) - Triển khai mã thông báo web JSON
+- [Database](reference/database/) - Tiện ích cơ sở dữ liệu và quản lý lược đồ
+- [Metagen](reference/metagen/) - Tiện ích siêu dữ liệu và SEO
 
 ## Yêu cầu
 

@@ -82,7 +82,7 @@ $helper = Helper::getHelper('mymodule');
 
 ### Sigurno rukovanje zahtjevima
 
-[Zahtjev class](../05-XMF-Framework/Basics/XMF-Request.md) pruža siguran pristup podacima HTTP zahtjeva s ugrađenom sanacijom:
+[Zahtjev class](request/) pruža siguran pristup podacima HTTP zahtjeva s ugrađenom sanacijom:
 
 ```mermaid
 flowchart LR
@@ -128,7 +128,7 @@ $email = Request::getEmail('email', '');
 
 ### Pomoćni sustav modula
 
-[Module Helper](../05-XMF-Framework/Basics/XMF-Module-Helper.md) pruža praktičan pristup funkcijama vezanim uz module:
+[Module Helper](module-helper/) pruža praktičan pristup funkcijama vezanim uz module:
 
 ```php
 $helper = \Xmf\Module\Helper::getHelper('mymodule');
@@ -145,7 +145,7 @@ $handler = $helper->getHandler('items');
 
 ### Upravljanje dozvolama
 
-[Permission-Helper](../05-XMF-Framework/Recipes/Permission-Helper.md) pojednostavljuje rukovanje dozvolama XOOPS:
+[Permission-Helper](recipes/permission-helper/) pojednostavljuje rukovanje dozvolama XOOPS:
 
 ```php
 $permHelper = new \Xmf\Module\Helper\Permission();
@@ -160,20 +160,20 @@ if ($permHelper->checkPermission('view', $itemId)) {
 
 ### Osnove
 
-- [Getting-Started-with-XMF](../05-XMF-Framework/Basics/Getting-Started-with-XMF.md) - Instalacija i osnovna upotreba
-- [XMF-Zahtjev](../05-XMF-Framework/Basics/XMF-Request.md) - Rukovanje zahtjevima i provjera valjanosti unosa
-- [XMF-Module-Helper](../05-XMF-Framework/Basics/XMF-Module-Helper.md) - Module helper class upotreba
+- [Getting-Started-with-XMF](getting-started/) - Instalacija i osnovna upotreba
+- [XMF-Zahtjev](request/) - Rukovanje zahtjevima i provjera valjanosti unosa
+- [XMF-Module-Helper](module-helper/) - Module helper class upotreba
 
 ### Recepti
 
-- [Permission-Helper](../05-XMF-Framework/Recipes/Permission-Helper.md) - Rad s dozvolama
-- [Module-Admin-Pages](../05-XMF-Framework/Recipes/Module-Admin-Pages.md) - Stvaranje standardiziranih admin sučelja
+- [Permission-Helper](recipes/permission-helper/) - Rad s dozvolama
+- [Module-Admin-Pages](recipes/admin-pages/) - Stvaranje standardiziranih admin sučelja
 
 ### Referenca
 
-- [JWT](../05-XMF-Framework/Reference/JWT.md) - Implementacija JSON web tokena
-- [baza podataka](../05-XMF-Framework/Reference/Database.md) - Uslužni programi baze podataka i upravljanje shemom
-- [Metagen](Reference/Metagen.md) - Pomoćni programi za metapodatke i SEO
+- [JWT](reference/jwt/) - Implementacija JSON web tokena
+- [baza podataka](reference/database/) - Uslužni programi baze podataka i upravljanje shemom
+- [Metagen](reference/metagen/) - Pomoćni programi za metapodatke i SEO
 
 ## Zahtjevi
 

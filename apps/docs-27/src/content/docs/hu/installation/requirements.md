@@ -95,8 +95,8 @@ A XOOPS telepítés beállításához és testreszabásához további eszközök
 * Szövegszerkesztő
 * Archív szoftver a XOOPS kiadású (_.zip_ vagy _.tar.gz_) fájlokkal való együttműködéshez.
 
-Tekintse meg a [Tools of the Trade](../tools/tools.md) részt, ahol javaslatokat találhat a megfelelő eszközökre és szükség esetén webszerver-veremekre.
+Tekintse meg a [Tools of the Trade](../../getting-started/tools/) részt, ahol javaslatokat találhat a megfelelő eszközökre és szükség esetén webszerver-veremekre.
 
 ## Különleges témák
 
-Egyes speciális rendszerszoftver-kombinációk további konfigurációkat igényelhetnek a XOOPS használatához. Ha SELinux környezetet használ, vagy egy régebbi webhelyet frissít egyéni témákkal, további információkért tekintse meg a [Speciális témák](specialtopics.md) részt.
+Egyes speciális rendszerszoftver-kombinációk további konfigurációkat igényelhetnek a XOOPS használatához. Ha SELinux környezetet használ, vagy egy régebbi webhelyet frissít egyéni témákkal, további információkért tekintse meg a [Speciális témák](../special-topics/) részt.

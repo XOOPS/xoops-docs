@@ -231,10 +231,10 @@ flowchart LR
 
 ---
 
-## مستندات مرتبط- [راهنمای الگوی مخزن](Patterns/Repository-Pattern.md)
-- [راهنمای الگوی لایه سرویس](Patterns/Service-Layer-Pattern.md)
-- [راهنمای الگوی CQRS](../07-XOOPS-4.0/Implementation-Guides/CQRS-Pattern-Guide.md) *(پیشرفته)*
-- [قرارداد حالت هیبریدی](../07-XOOPS-4.0/Specifications/Hybrid-Mode-Contract.md)
+## مستندات مرتبط- [راهنمای الگوی مخزن](../patterns/repository/)
+- [راهنمای الگوی لایه سرویس](../patterns/service-layer/)
+- [راهنمای الگوی CQRS](/xoops-docs/4.x/implementation/cqrs/) *(پیشرفته)*
+- [قرارداد حالت هیبریدی](/xoops-docs/4.x/reference/hybrid-mode/)
 
 ---
 

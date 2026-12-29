@@ -3,7 +3,7 @@ title: "Hibaelhárítás"
 ---
 ## Smarty 4 sablonhibák
 
-A XOOPS 2.5.x-ről 2.7.0-ra való frissítéskor a leggyakoribb problémák a Smarty 4 sablonok inkompatibilitása. Ha kihagyta vagy nem fejezte be az [Preflight Check](preflight.md) műveletet, akkor a frissítés után sablonhibák jelenhetnek meg a kezelőfelületen vagy az adminisztrációs területen.
+A XOOPS 2.5.x-ről 2.7.0-ra való frissítéskor a leggyakoribb problémák a Smarty 4 sablonok inkompatibilitása. Ha kihagyta vagy nem fejezte be az [Preflight Check](../preflight/) műveletet, akkor a frissítés után sablonhibák jelenhetnek meg a kezelőfelületen vagy az adminisztrációs területen.
 
 A helyreállításhoz:
 
@@ -12,7 +12,7 @@ A helyreállításhoz:
 3. **Átmenetileg váltson egy szállított témára.** Az adminisztrációs területen válassza ki a `xbootstrap5` vagy `default` aktív témát. Ez megerősíti, hogy a probléma egyéni témára korlátozódik-e, vagy az egész webhelyet érinti.
 4. **Érvényesítse az egyéni témákat és modulsablonokat**, mielőtt újra bekapcsolná az éles forgalmat. Fordítson különös figyelmet azokra a sablonokra, amelyek `{php}` blokkokat, elavult módosítókat vagy nem szabványos határoló szintaxist használnak – ezek a Smarty 4 leggyakoribb törései.
 
-Lásd még a Smarty 4 részt a [Speciális témák](../../installation/specialtopics.md) részben.
+Lásd még a Smarty 4 részt a [Speciális témák](../../special-topics/) részben.
 
 ## Engedélyproblémák
 

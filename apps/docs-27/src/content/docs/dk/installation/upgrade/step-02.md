@@ -2,7 +2,7 @@
 title: "Kører opgradering"
 ---
 
-Før du kører hovedopgraderingen, skal du sikre dig, at du har gennemført [Preflight Check](preflight.md). Opgraderingsbrugergrænsefladen kræver, at preflight køres mindst én gang og vil dirigere dig dertil, hvis du ikke har gjort det.
+Før du kører hovedopgraderingen, skal du sikre dig, at du har gennemført [Preflight Check](../preflight/). Opgraderingsbrugergrænsefladen kræver, at preflight køres mindst én gang og vil dirigere dig dertil, hvis du ikke har gjort det.
 
 Start opgraderingen ved at pege din browser til mappen _upgrade_ på dit websted:
 

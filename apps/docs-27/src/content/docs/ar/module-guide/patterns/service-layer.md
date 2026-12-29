@@ -8,7 +8,7 @@ lang: ar
 <span class="version-badge version-25x">2.5.x ✅</span> <span class="version-badge version-40x">4.0.x ✅</span>
 
 :::note[غير متأكد إذا كان هذا هو النمط الصحيح؟]
-انظر [اختيار نمط الوصول للبيانات](../Choosing-Data-Access-Pattern.md) للحصول على شجرة القرار لمقارنة المعالجات والمستودعات والخدمات و CQRS.
+انظر [اختيار نمط الوصول للبيانات](../../data-access-patterns/) للحصول على شجرة القرار لمقارنة المعالجات والمستودعات والخدمات و CQRS.
 :::
 
 :::tip[يعمل اليوم وغداً]
@@ -190,10 +190,10 @@ class UserController
 ## الوثائق ذات الصلة
 
 انظر أيضاً:
-- [MVC-Pattern](../Patterns/MVC-Pattern.md) للتكامل مع المتحكم
-- [Repository-Pattern](../Patterns/Repository-Pattern.md) للوصول للبيانات
-- [DTO-Pattern](DTO-Pattern.md) لكائنات نقل البيانات
-- [Testing](../Best-Practices/Testing.md) لاختبار الخدمة
+- [MVC-Pattern](../mvc/) للتكامل مع المتحكم
+- [Repository-Pattern](../repository/) للوصول للبيانات
+- [DTO-Pattern](../dto/) لكائنات نقل البيانات
+- [Testing](../../best-practices/testing/) لاختبار الخدمة
 
 ---
 

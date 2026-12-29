@@ -64,5 +64,5 @@ chmod g+w mainfile.php
 
 ### SELinux 環境
 
-SELinux 安全內容可能是問題的來源。如果這可能適用，請參閱[特殊主題](../specialtopics.md)以取得更多資訊。
+SELinux 安全內容可能是問題的來源。如果這可能適用，請參閱[特殊主題](../../special-topics/)以取得更多資訊。
 

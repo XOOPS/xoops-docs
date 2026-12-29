@@ -67,7 +67,7 @@ Problem dotyczy sytuacji, gdy:
 - uaktualnisz istniejącą witrynę XOOPS 2.5.x, która ma niestandardowe motywy, lub
 - zainstalujesz niestandardowe motywy lub starsze moduły stron trzecich w XOOPS 2.7.0.
 
-Przed przełączeniem ruchu na żywo na uaktualnioną witrynę, uruchom skaner preflight, który jest dostarczany w katalogu `/upgrade/`. Skanuje `/themes/` i `/modules/` w poszukiwaniu niezgodności Smarty 4 i może automatycznie naprawić wiele z nich. Zapoznaj się ze stroną [Sprawdzenie preflightu](../upgrading/upgrade/preflight.md) dla szczegółów.
+Przed przełączeniem ruchu na żywo na uaktualnioną witrynę, uruchom skaner preflight, który jest dostarczany w katalogu `/upgrade/`. Skanuje `/themes/` i `/modules/` w poszukiwaniu niezgodności Smarty 4 i może automatycznie naprawić wiele z nich. Zapoznaj się ze stroną [Sprawdzenie preflightu](../upgrade/preflight/) dla szczegółów.
 
 Jeśli napotkasz błędy szablonów po instalacji lub aktualizacji:
 

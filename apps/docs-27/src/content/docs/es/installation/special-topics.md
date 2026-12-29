@@ -67,7 +67,7 @@ La preocupación aplica cuando:
 - estás actualizando un sitio XOOPS 2.5.x existente que tiene temas personalizados, o
 - estás instalando temas personalizados o módulos de terceros más antiguos en XOOPS 2.7.0.
 
-Antes de cambiar el tráfico en vivo a un sitio actualizado, ejecuta el escáner de control previo que viene en el directorio `/upgrade/`. Escanea `/themes/` y `/modules/` buscando incompatibilidades con Smarty 4 y puede reparar automáticamente muchas de ellas. Consulta la página [Comprobación Previa](../upgrading/upgrade/preflight.md) para más detalles.
+Antes de cambiar el tráfico en vivo a un sitio actualizado, ejecuta el escáner de control previo que viene en el directorio `/upgrade/`. Escanea `/themes/` y `/modules/` buscando incompatibilidades con Smarty 4 y puede reparar automáticamente muchas de ellas. Consulta la página [Comprobación Previa](../upgrade/preflight/) para más detalles.
 
 Si encuentras errores de plantilla después de una instalación o actualización:
 

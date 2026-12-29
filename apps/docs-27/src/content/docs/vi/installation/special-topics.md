@@ -82,7 +82,7 @@ Mối quan tâm áp dụng khi bạn:
 Trước khi chuyển lưu lượng truy cập trực tiếp sang trang web đã nâng cấp, hãy chạy trình quét trước chuyến bay đi kèm trong
 Thư mục `/upgrade/`. Nó quét `/themes/` và `/modules/` để tìm kiếm sự không tương thích của Smarty 4
 và có thể tự động sửa chữa nhiều trong số chúng. Xem
-Trang [Kiểm tra trước chuyến bay](../upgrading/upgrade/preflight.md) để biết chi tiết.Nếu bạn gặp lỗi mẫu sau khi cài đặt hoặc nâng cấp:
+Trang [Kiểm tra trước chuyến bay](../upgrade/preflight/) để biết chi tiết.Nếu bạn gặp lỗi mẫu sau khi cài đặt hoặc nâng cấp:
 
 1. Chạy lại `/upgrade/preflight.php` và giải quyết mọi vấn đề được báo cáo.
 2. Xóa bộ đệm mẫu đã biên dịch bằng cách xóa mọi thứ ngoại trừ `index.html` khỏi

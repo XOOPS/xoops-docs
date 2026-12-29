@@ -819,8 +819,8 @@ function log_publisher_events($data) {
 ## الموارد
 
 - [مستودع Publisher على GitHub](https://github.com/XoopsModules25x/publisher)
-- [نظام أحداث XOOPS](../../03-Module-Development/Module-Development.md)
-- [تطوير المكونات الإضافية](../../03-Module-Development/Module-Development.md)
+- [نظام أحداث XOOPS](../../../../module-guide/introduction/)
+- [تطوير المكونات الإضافية](../../../../module-guide/introduction/)
 
 ---
 

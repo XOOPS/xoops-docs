@@ -9,7 +9,7 @@ description: "คู่มือที่ครอบคลุมเกี่ย
 > ทำความเข้าใจ XOOPS บทคัดย่อของฐานข้อมูล การคงอยู่ของวัตถุ และการสร้างคิวรี
 
 :::tip[พิสูจน์การเข้าถึงข้อมูลของคุณในอนาคต]
-รูปแบบตัวจัดการ/เกณฑ์ทำงานได้ทั้งสองเวอร์ชัน หากต้องการเตรียมพร้อมสำหรับ XOOPS 4.0 ให้พิจารณาการรวมตัวจัดการใน [คลาสพื้นที่เก็บข้อมูล](../../03-Module-Development/Patterns/Repository-Pattern.md) เพื่อให้สามารถทดสอบได้ดีขึ้น ดู [การเลือกรูปแบบการเข้าถึงข้อมูล](../../03-Module-Development/Choosing-Data-Access-Pattern.md)
+รูปแบบตัวจัดการ/เกณฑ์ทำงานได้ทั้งสองเวอร์ชัน หากต้องการเตรียมพร้อมสำหรับ XOOPS 4.0 ให้พิจารณาการรวมตัวจัดการใน [คลาสพื้นที่เก็บข้อมูล](../../module-guide/patterns/repository/) เพื่อให้สามารถทดสอบได้ดีขึ้น ดู [การเลือกรูปแบบการเข้าถึงข้อมูล](../../module-guide/data-access-patterns/)
 ::::::
 
 ---
@@ -526,10 +526,10 @@ CREATE TABLE `{PREFIX}_mymodule_articles` (
 
 ## 🔗 เอกสารที่เกี่ยวข้อง
 
-- [เจาะลึกระบบเกณฑ์](../../04-API-Reference/Kernel/Criteria.md)
-- [รูปแบบการออกแบบ - โรงงาน](../Architecture/Design-Patterns.md)
-- [SQL การป้องกันการฉีด](../Security/SQL-Injection-Prevention.md)
-- [XoopsDatabase API อ้างอิง](../../04-API-Reference/Database/XoopsDatabase.md)
+- [เจาะลึกระบบเกณฑ์](../../api-reference/kernel/criteria/)
+- [รูปแบบการออกแบบ - โรงงาน](../design-patterns/)
+- [SQL การป้องกันการฉีด](../security/sql-injection/)
+- [XoopsDatabase API อ้างอิง](../../api-reference/database/xoops-database/)
 
 ---
 

@@ -5,7 +5,7 @@ description: "İş mantığı soyutlaması ve bağımlılık ekleme"
 <span class="version-badge version-25x">2.5.x ✅</span> <span class="version-badge version-40x">4.0.x ✅</span>
 
 :::note[Bunun doğru model olup olmadığından emin değil misiniz?]
-İşleyicileri, depoları, hizmetleri ve CQRS'yi karşılaştıran bir karar ağacı için bkz. [Bir Veri Erişim Modeli Seçme](../Choosing-Data-Access-Pattern.md).
+İşleyicileri, depoları, hizmetleri ve CQRS'yi karşılaştıran bir karar ağacı için bkz. [Bir Veri Erişim Modeli Seçme](../../data-access-patterns/).
 :::
 
 :::ipucu[Bugün ve Yarın Çalışıyor]
@@ -181,10 +181,10 @@ class UserController
 ## İlgili Belgeler
 
 Ayrıca bakınız:
-- Denetleyici entegrasyonu için [MVC-Pattern](../Patterns/MVC-Pattern.md)
-- Veri erişimi için [Depo Deseni](../Patterns/Repository-Pattern.md)
-- Veri aktarım nesneleri için [DTO-Pattern](DTO-Pattern.md)
-- Servis testi için [Test Ediliyor](../Best-Practices/Testing.md)
+- Denetleyici entegrasyonu için [MVC-Pattern](../mvc/)
+- Veri erişimi için [Depo Deseni](../repository/)
+- Veri aktarım nesneleri için [DTO-Pattern](../dto/)
+- Servis testi için [Test Ediliyor](../../best-practices/testing/)
 
 ---
 

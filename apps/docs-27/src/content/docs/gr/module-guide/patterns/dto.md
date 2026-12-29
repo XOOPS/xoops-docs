@@ -199,10 +199,10 @@ class ApiController
 ## Σχετική τεκμηρίωση
 
 Δείτε επίσης:
-- [Service-Layer](../Patterns/Service-Layer.md) για ενσωμάτωση υπηρεσιών
-- [Repository-Pattern](../Patterns/Repository-Pattern.md) για πρόσβαση σε δεδομένα
-- [MVC-Pattern](../Patterns/MVC-Pattern.md) για χρήση ελεγκτή
-- [Δοκιμή](../Best-Practices/Testing.md) για δοκιμές DTO
+- [Service-Layer](../service-layer/) για ενσωμάτωση υπηρεσιών
+- [Repository-Pattern](../repository/) για πρόσβαση σε δεδομένα
+- [MVC-Pattern](../mvc/) για χρήση ελεγκτή
+- [Δοκιμή](../../best-practices/testing/) για δοκιμές DTO
 
 ---
 

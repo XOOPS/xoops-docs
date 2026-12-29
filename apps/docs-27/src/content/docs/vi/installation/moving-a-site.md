@@ -3,7 +3,7 @@ title: "Di chuyển một trang web"
 ---
 Đây có thể là một kỹ thuật rất hữu ích để tạo nguyên mẫu một trang XOOPS mới trên hệ thống cục bộ hoặc máy chủ phát triển. Bạn cũng nên thử nghiệm bản nâng cấp XOOPS trên bản sao trang web sản xuất của mình trước tiên, đề phòng trường hợp có sự cố xảy ra. Để thực hiện những điều này, bạn cần có khả năng di chuyển trang XOOPS của mình từ trang này sang trang khác. Dưới đây là những điều bạn cần biết để di chuyển thành công trang XOOPS của bạn.
 
-Bước đầu tiên là thiết lập môi trường trang web mới của bạn. Các mục tương tự có trong phần [Chuẩn bị trước](../installation/preparations/) cũng được áp dụng ở đây.
+Bước đầu tiên là thiết lập môi trường trang web mới của bạn. Các mục tương tự có trong phần [Chuẩn bị trước](../preparations/) cũng được áp dụng ở đây.
 
 Khi xem xét, các bước đó là:
 
@@ -35,7 +35,7 @@ Tạo một bản sao đầy đủ các tệp của trang web hiện tại của
 
 XOOPS 2.7.0 quản lý các phần phụ thuộc PHP thông qua Composer, bên trong `xoops_lib/`. Thư mục `xoops_lib/vendor/` chứa các thư viện của bên thứ ba mà XOOPS cần trong thời gian chạy (Smarty 4, PHPMailer, HTMLPurifier, v.v.). Khi di chuyển một trang web, bạn phải sao chép toàn bộ cây `xoops_lib/` — bao gồm `vendor/` — sang máy chủ mới. Không cố gắng tạo lại `vendor/` trên máy chủ đích trừ khi bạn là nhà phát triển đã tùy chỉnh `composer.json` và có sẵn Trình soạn thảo trên máy chủ đích.
 
-## Thiết lập môi trường mớiCác mục tương tự có trong phần [Chuẩn bị trước](../installation/preparations/) cũng được áp dụng ở đây. Ở đây chúng tôi sẽ giả định rằng bạn có bất kỳ dịch vụ lưu trữ nào bạn cần cho trang web bạn đang di chuyển.
+## Thiết lập môi trường mớiCác mục tương tự có trong phần [Chuẩn bị trước](../preparations/) cũng được áp dụng ở đây. Ở đây chúng tôi sẽ giả định rằng bạn có bất kỳ dịch vụ lưu trữ nào bạn cần cho trang web bạn đang di chuyển.
 
 ### Thông tin chính (mainfile.php và safe.php)
 
@@ -101,7 +101,7 @@ Có thể có các tệp khác cần được chú ý khi trang web của bạn 
 
 ### Sao chép tệp vào trang web mới
 
-Sao chép các tập tin đã được sửa đổi vào trang web mới của bạn. Các kỹ thuật này giống như đã được sử dụng trong [Cài đặt](../installation/installation/), tức là sử dụng FTP.
+Sao chép các tập tin đã được sửa đổi vào trang web mới của bạn. Các kỹ thuật này giống như đã được sử dụng trong [Cài đặt](../wizard/), tức là sử dụng FTP.
 
 ## Sao chép cơ sở dữ liệu trang web hiện có
 
@@ -119,11 +119,11 @@ Nếu bạn có các bảng trong cơ sở dữ liệu không phải từ XOOPS 
 
 ### Khôi phục cơ sở dữ liệu về máy chủ mới
 
-Trên máy chủ mới của bạn, sử dụng cơ sở dữ liệu mới, khôi phục cơ sở dữ liệu bằng [công cụ](../tools/tools.md), chẳng hạn như tab _Import_ trong _phpMyAdmin_ (hoặc _bigdump_ nếu cần.)
+Trên máy chủ mới của bạn, sử dụng cơ sở dữ liệu mới, khôi phục cơ sở dữ liệu bằng [công cụ](../../getting-started/tools/), chẳng hạn như tab _Import_ trong _phpMyAdmin_ (hoặc _bigdump_ nếu cần.)
 
 ### Cập nhật URL và đường dẫn trong cơ sở dữ liệu
 
-Cập nhật mọi liên kết http tới tài nguyên trên trang web của bạn trong cơ sở dữ liệu. Đây có thể là một nỗ lực rất lớn và có một [công cụ](../tools/tools.md) để thực hiện việc này dễ dàng hơn.
+Cập nhật mọi liên kết http tới tài nguyên trên trang web của bạn trong cơ sở dữ liệu. Đây có thể là một nỗ lực rất lớn và có một [công cụ](../../getting-started/tools/) để thực hiện việc này dễ dàng hơn.
 
 Kết nối/nó có một sản phẩm tên là Search-Replace-DB có thể trợ giúp việc này. Nó đi kèm với nhận thức về môi trường Wordpress và Drupal được tích hợp sẵn. Như vậy, công cụ này có thể rất hữu ích, nhưng thậm chí còn tốt hơn khi nó nhận biết được XOOPS của bạn. Bạn có thể tìm thấy phiên bản nhận biết XOOPS tại [https://github.com/geekwright/srdb](https://github.com/geekwright/srdb)
 

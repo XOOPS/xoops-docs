@@ -56,4 +56,4 @@ Thông qua hộp thoại CHMOD (hoặc SSH) của máy khách FTP, làm cho máy
 
 ## 5. Khởi chạy trình cài đặt
 
-Trỏ trình duyệt của bạn vào URL công khai của trang web. Nếu tất cả các tệp đã sẵn sàng, Trình hướng dẫn cài đặt XOOPS sẽ khởi động và bạn có thể làm theo phần còn lại của hướng dẫn này từ [Chương 2](chapter-2-introduction.md) trở đi.
+Trỏ trình duyệt của bạn vào URL công khai của trang web. Nếu tất cả các tệp đã sẵn sàng, Trình hướng dẫn cài đặt XOOPS sẽ khởi động và bạn có thể làm theo phần còn lại của hướng dẫn này từ [Chương 2](../) trở đi.

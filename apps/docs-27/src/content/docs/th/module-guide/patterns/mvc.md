@@ -5,7 +5,7 @@ description: "การใช้งานสถาปัตยกรรม Model
 <span class="version-badge version-xmf">XMF จำเป็น</span> <span class="version-badge version-40x">4.0.x Native</span>
 
 :::note[ไม่แน่ใจว่านี่เป็นรูปแบบที่ถูกต้องหรือไม่]
-ดู [การเลือกรูปแบบการเข้าถึงข้อมูล](../Choosing-Data-Access-Pattern.md) เพื่อดูคำแนะนำว่าเมื่อใดควรใช้ MVC เทียบกับรูปแบบที่ง่ายกว่า
+ดู [การเลือกรูปแบบการเข้าถึงข้อมูล](../../data-access-patterns/) เพื่อดูคำแนะนำว่าเมื่อใดควรใช้ MVC เทียบกับรูปแบบที่ง่ายกว่า
 ::::::
 
 :::caution[คำชี้แจง: XOOPS Architecture]
@@ -15,7 +15,7 @@ description: "การใช้งานสถาปัตยกรรม Model
 
 **XOOPS 4.0** จะรองรับ MVC โดยกำเนิดด้วย PSR-15 มิดเดิลแวร์และการกำหนดเส้นทางที่เหมาะสม
 
-ดูเพิ่มเติม: [สถาปัตยกรรม XOOPS ปัจจุบัน](../../02-Core-Concepts/Architecture/XOOPS-Architecture.md)
+ดูเพิ่มเติม: [สถาปัตยกรรม XOOPS ปัจจุบัน](../../../core-concepts/architecture/)
 ::::::
 
 รูปแบบ Model-View-Controller (MVC) เป็นรูปแบบสถาปัตยกรรมพื้นฐานสำหรับการแยกข้อกังวลในโมดูล XOOPS รูปแบบนี้แบ่งแอปพลิเคชันออกเป็นสามองค์ประกอบที่เชื่อมต่อถึงกัน
@@ -101,10 +101,10 @@ class UserController
 ## เอกสารที่เกี่ยวข้อง
 
 ดูเพิ่มเติมที่:
-- [รูปแบบพื้นที่เก็บข้อมูล](../Patterns/Repository-Pattern.md) สำหรับการเข้าถึงข้อมูลขั้นสูง
-- [Service-Layer](../Patterns/Service-Layer.md) สำหรับตรรกะทางธุรกิจที่เป็นนามธรรม
-- [รหัส-องค์กร](../Best-Practices/Code-Organization.md) สำหรับโครงสร้างโครงการ
-- [การทดสอบ](../Best-Practices/Testing.md) สำหรับ MVC กลยุทธ์การทดสอบ
+- [รูปแบบพื้นที่เก็บข้อมูล](../repository/) สำหรับการเข้าถึงข้อมูลขั้นสูง
+- [Service-Layer](../service-layer/) สำหรับตรรกะทางธุรกิจที่เป็นนามธรรม
+- [รหัส-องค์กร](../../best-practices/code-organization/) สำหรับโครงสร้างโครงการ
+- [การทดสอบ](../../best-practices/testing/) สำหรับ MVC กลยุทธ์การทดสอบ
 
 ---
 

@@ -233,10 +233,10 @@ flowchart LR
 
 ## Kapcsolódó dokumentáció
 
-- [Repository Pattern Guide](Patterns/Repository-Pattern.md)
-- [Service Layer Pattern Guide](Patterns/Service-Layer-Pattern.md)
-- [CQRS Mintaútmutató](../07-XOOPS-4.0/Implementation-Guides/CQRS-Pattern-Guide.md) *(speciális)*
-- [Hibrid üzemmódú szerződés](../07-XOOPS-4.0/Specifications/Hybrid-Mode-Contract.md)
+- [Repository Pattern Guide](../patterns/repository/)
+- [Service Layer Pattern Guide](../patterns/service-layer/)
+- [CQRS Mintaútmutató](/xoops-docs/4.x/implementation/cqrs/) *(speciális)*
+- [Hibrid üzemmódú szerződés](/xoops-docs/4.x/reference/hybrid-mode/)
 
 ---
 

@@ -8,7 +8,7 @@ XOOPS 2.7.0 - это значительное обновление серии 2.
 
 XOOPS 2.7.0 требует **PHP 8.2 или новее**. PHP 7.x и более ранние версии больше не поддерживаются. PHP 8.4 или выше настоятельно рекомендуется.
 
-**Действие:** Подтвердите, что ваш хост предлагает PHP 8.2+ перед началом. См. [Requirements](installation/requirements.md).
+**Действие:** Подтвердите, что ваш хост предлагает PHP 8.2+ перед началом. См. [Requirements](../../installation/requirements/).
 
 ## MySQL 5.7 - это новый минимум
 
@@ -28,7 +28,7 @@ XOOPS 2.7.0 требует **PHP 8.2 или новее**. PHP 7.x и более 
 
 XOOPS 2.7.0 использует **Composer** для управления своими PHP зависимостями. Они живут в `xoops_lib/vendor/`. Библиотеки третьих сторон, которые ранее были объединены в ядро или модули — PHPMailer, HTMLPurifier, Smarty и другие — теперь поставляются через Composer.
 
-**Действие:** Большинство операторов сайта не должны ничего делать — релизные архивы поставляются с уже заполненным `vendor/`. Если вы перемещаете или обновляете сайт, скопируйте всё дерево `xoops_lib/`, включая `vendor/`. Разработчики, клонирующие git репозиторий, должны запустить `composer install` внутри `htdocs/xoops_lib/`. См. [Notes for Developers](notes-for-developers/developers.md).
+**Действие:** Большинство операторов сайта не должны ничего делать — релизные архивы поставляются с уже заполненным `vendor/`. Если вы перемещаете или обновляете сайт, скопируйте всё дерево `xoops_lib/`, включая `vendor/`. Разработчики, клонирующие git репозиторий, должны запустить `composer install` внутри `htdocs/xoops_lib/`. См. [Notes for Developers](../../contributing/notes-for-developers/).
 
 ## Новые усиленные предпочтения cookies сеанса
 
@@ -57,7 +57,7 @@ XOOPS 2.7.0 поставляется с обновленными фронтэн�
 
 Новый модуль **DebugBar** на основе Symfony VarDumper поставляется как один из опциональных устанавливаемых модулей. Это полезно для разработки и staging, но обычно не устанавливается на публичные production сайты.
 
-See [Select Theme](installation/installation/step-12.md) и [Modules Installation](installation/installation/step-13.md).
+See [Select Theme](../../installation/wizard/step-12/) и [Modules Installation](../../installation/wizard/step-13/).
 
 ## Копирование нового релиза больше не перезаписывает конфигурацию
 
@@ -81,5 +81,5 @@ See [Select Theme](installation/installation/step-12.md) и [Modules Installatio
 
 ## Где идти дальше
 
-* Начинаете с нуля? Продолжайте к [Requirements](installation/requirements.md).
+* Начинаете с нуля? Продолжайте к [Requirements](../../installation/requirements/).
 * Обновляетесь с 2.5.x? Начните с [Upgrading](../../installation/upgrade/), затем запустите [Preflight Check](../../installation/upgrade/preflight/).

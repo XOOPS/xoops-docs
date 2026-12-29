@@ -221,10 +221,10 @@ flowchart LR
 
 ## Пов'язана документація
 
-- [Посібник із шаблонів сховища](Patterns/Repository-Pattern.md)
+- [Посібник із шаблонів сховища](../patterns/repository/)
 - [Посібник із шаблонів рівня обслуговування] (Patterns/Service-Layer-Pattern.md)
-- [CQRS Pattern Guide](../07-XOOPS-4.0/Implementation-Guides/CQRS-Pattern-Guide.md) *(розширений)*
-- [Контракт гібридного режиму](../07-XOOPS-4.0/Specifications/Hybrid-Mode-Contract.md)
+- [CQRS Pattern Guide](/xoops-docs/4.x/implementation/cqrs/) *(розширений)*
+- [Контракт гібридного режиму](/xoops-docs/4.x/reference/hybrid-mode/)
 
 ---
 

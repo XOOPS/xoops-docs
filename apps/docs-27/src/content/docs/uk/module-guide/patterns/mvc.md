@@ -5,7 +5,7 @@ description: "Реалізація архітектури Model-View-Controller 
 <span class="version-badge version-xmf">Потрібен XMF</span> <span class="version-badge version-40x">4.0.x Native</span>
 
 :::note[Не впевнені, що це правильний шаблон?]
-Див. [Вибір шаблону доступу до даних](../Choosing-Data-Access-Pattern.md), щоб дізнатися, коли використовувати MVC чи простіші шаблони.
+Див. [Вибір шаблону доступу до даних](../../data-access-patterns/), щоб дізнатися, коли використовувати MVC чи простіші шаблони.
 :::
 
 :::обережно[Уточнення: архітектура XOOPS]
@@ -15,7 +15,7 @@ description: "Реалізація архітектури Model-View-Controller 
 
 **XOOPS 4.0** спочатку підтримуватиме MVC із проміжним програмним забезпеченням PSR-15 і правильною маршрутизацією.
 
-Дивіться також: [Поточна архітектура XOOPS](../../02-Core-Concepts/Architecture/XOOPS-Architecture.md)
+Дивіться також: [Поточна архітектура XOOPS](../../../core-concepts/architecture/)
 :::
 
 Патерн Model-View-Controller (MVC) є фундаментальним архітектурним шаблоном для розділення проблем у модулях XOOPS. Цей шаблон розділяє програму на три взаємопов’язані компоненти.
@@ -101,10 +101,10 @@ class UserController
 ## Пов'язана документація
 
 Дивіться також:
-- [Шаблон сховища](../Patterns/Repository-Pattern.md) для розширеного доступу до даних
-- [Service-Layer](../Patterns/Service-Layer.md) для абстракції бізнес-логіки
-- [Code-Organization](../Best-Practices/Code-Organization.md) для структури проекту
-- [Тестування](../Best-Practices/Testing.md) для стратегій тестування MVC
+- [Шаблон сховища](../repository/) для розширеного доступу до даних
+- [Service-Layer](../service-layer/) для абстракції бізнес-логіки
+- [Code-Organization](../../best-practices/code-organization/) для структури проекту
+- [Тестування](../../best-practices/testing/) для стратегій тестування MVC
 
 ---
 

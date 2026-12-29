@@ -4,7 +4,7 @@ title: "Memindahkan Situs"
 
 Ini bisa menjadi teknik yang sangat berguna untuk membuat prototipe situs XOOPS baru di sistem lokal atau server pengembangan. Sebaiknya uji pemutakhiran XOOPS pada salinan situs produksi Anda terlebih dahulu, untuk berjaga-jaga jika terjadi kesalahan. Untuk mencapai hal ini, Anda harus dapat memindahkan situs XOOPS Anda dari satu situs ke situs lainnya. Inilah yang perlu Anda ketahui agar berhasil memindahkan situs XOOPS Anda.
 
-Langkah pertama adalah membangun lingkungan situs baru Anda. Item yang sama yang tercakup dalam bagian [Persiapan Lanjutan](../installation/preparations/) juga berlaku di sini.
+Langkah pertama adalah membangun lingkungan situs baru Anda. Item yang sama yang tercakup dalam bagian [Persiapan Lanjutan](../preparations/) juga berlaku di sini.
 
 Secara ulasan, langkah-langkah tersebut adalah:
 
@@ -38,7 +38,7 @@ XOOPS 2.7.0 mengelola dependensi PHP melalui Komposer, di dalam `xoops_lib/`. Di
 
 ## Siapkan Lingkungan Baru
 
-Item yang sama yang dibahas di bagian [Persiapan Lanjutan](../installation/preparations/) juga berlaku di sini. Kami akan berasumsi di sini bahwa Anda memiliki hosting apa pun yang Anda perlukan untuk situs yang Anda pindahkan.
+Item yang sama yang dibahas di bagian [Persiapan Lanjutan](../preparations/) juga berlaku di sini. Kami akan berasumsi di sini bahwa Anda memiliki hosting apa pun yang Anda perlukan untuk situs yang Anda pindahkan.
 
 ### Informasi Penting (mainfile.php dan secure.php)
 
@@ -104,7 +104,7 @@ Mengubah jenis asosiasi ini tidak dapat diotomatisasi dengan mudah, karena konek
 
 ### Salin File ke Situs Baru
 
-Salin file Anda yang sekarang dimodifikasi ke situs baru Anda. Tekniknya sama seperti yang digunakan pada [Instalasi](../installation/installation/), yaitu menggunakan FTP.
+Salin file Anda yang sekarang dimodifikasi ke situs baru Anda. Tekniknya sama seperti yang digunakan pada [Instalasi](../wizard/), yaitu menggunakan FTP.
 
 ## Copy Database Situs yang Ada
 
@@ -122,11 +122,11 @@ Jika Anda memiliki tabel di database Anda yang bukan dari XOOPS atau modulnya, d
 
 ### Mengembalikan Database ke Server Baru
 
-Di host baru Anda, dengan menggunakan database baru, pulihkan database menggunakan [alat](../tools/tools.md) seperti tab _Import_ di _phpMyAdmin_ (atau _bigdump_ jika diperlukan.)
+Di host baru Anda, dengan menggunakan database baru, pulihkan database menggunakan [alat](../../getting-started/tools/) seperti tab _Import_ di _phpMyAdmin_ (atau _bigdump_ jika diperlukan.)
 
 ### Perbarui URL dan Jalur di Database
 
-Perbarui tautan http apa pun ke sumber daya di situs Anda di database Anda. Ini bisa menjadi upaya yang sangat besar, dan ada [alat](../tools/tools.md) untuk mempermudahnya.
+Perbarui tautan http apa pun ke sumber daya di situs Anda di database Anda. Ini bisa menjadi upaya yang sangat besar, dan ada [alat](../../getting-started/tools/) untuk mempermudahnya.
 
 Interconnect/it memiliki produk bernama Search-Replace-DB yang dapat membantu dalam hal ini. Alat ini hadir dengan kesadaran akan lingkungan bawaan Wordpress dan Drupal. Alat ini bisa sangat membantu, namun akan lebih baik lagi bila alat ini mengetahui XOOPS Anda. Anda dapat menemukan versi sadar XOOPS di [https://github.com/geekwright/srdb](https://github.com/geekwright/srdb)Ikuti instruksi dalam file README.md untuk mengunduh dan menginstal sementara utilitas ini di situs Anda. Sebelumnya, kami mengubah definisi XOOPS_URL. Saat Anda menjalankan alat ini, Anda ingin mengganti definisi XOOPS_URL asli dengan definisi baru, yaitu mengganti [http://localhost/xoops](http://localhost/xoops) dengan [https://example.com](https://example.com)
 

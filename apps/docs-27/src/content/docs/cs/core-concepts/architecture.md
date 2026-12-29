@@ -8,7 +8,7 @@ Tato stránka popisuje **koncepční architekturu** XOOPS, která platí pro akt
 
 **Podrobnosti o konkrétní verzi:**
 - **XOOPS 2.5.x Dnes:** Používá `mainfile.php`, globals (`$xoopsDB`, `$xoopsUser`), předběžné načtení a vzor manipulátoru
-- **XOOPS 4.0 Cíl:** PSR-15 middleware, DI kontejner, router – viz [Celový plán](../../07-XOOPS-4.0/XOOPS-4.0-Roadmap.md)
+- **XOOPS 4.0 Cíl:** PSR-15 middleware, DI kontejner, router – viz [Celový plán](/xoops-docs/4.x/roadmap/)
 :::
 
 Tento dokument poskytuje komplexní přehled architektury systému XOOPS a vysvětluje, jak různé komponenty spolupracují na vytvoření flexibilního a rozšiřitelného systému správy obsahu.
@@ -153,7 +153,7 @@ sequenceDiagram
 | `$xoopsConfig` | `array` | Načtení konfigurace | Konfigurace systému |
 
 :::note[XOOPS 4.0 srovnání]
-V XOOPS 4.0 je vzor řadiče stránky nahrazen **PSR-15 Middleware Pipeline** a dispečinkem založeným na směrovači. Globální hodnoty jsou nahrazeny injekcí závislosti. Záruky kompatibility během migrace naleznete v [Smlouva o hybridním režimu](../../07-XOOPS-4.0/Specifications/Hybrid-Mode-Contract.md).
+V XOOPS 4.0 je vzor řadiče stránky nahrazen **PSR-15 Middleware Pipeline** a dispečinkem založeným na směrovači. Globální hodnoty jsou nahrazeny injekcí závislosti. Záruky kompatibility během migrace naleznete v [Smlouva o hybridním režimu](/xoops-docs/4.x/reference/hybrid-mode/).
 :::
 
 ### 1. Fáze bootstrapu
@@ -507,10 +507,10 @@ $content = $myts->displayTarea($rawContent, 1, 1, 1);
 
 ## Související dokumentace
 
-- [Design-Patterns](Design-Patterns.md) - Návrhové vzory použité v XOOPS
-- [Databázová vrstva](../Database/Database-Layer.md) - Podrobnosti abstrakce databáze
-- [Základy Smarty](../Templates/Smarty-Basics.md) - Šablona dokumentace systému
-- [Bezpečnostní doporučené postupy](../Security/Security-Best-Practices.md) - Bezpečnostní pokyny
+- [Design-Patterns](../design-patterns/) - Návrhové vzory použité v XOOPS
+- [Databázová vrstva](../database/) - Podrobnosti abstrakce databáze
+- [Základy Smarty](../templates/smarty-basics/) - Šablona dokumentace systému
+- [Bezpečnostní doporučené postupy](../security/best-practices/) - Bezpečnostní pokyny
 
 ---
 

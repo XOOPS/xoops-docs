@@ -39,6 +39,6 @@ Dopo l'installazione, visita:
 
 ## Prossimi Passi
 
-- [Guida Installazione Completa](./installation/) — configurazione del server, permessi, risoluzione problemi
-- [Guida Moduli](./module-guide/introduction/) — crea il tuo primo modulo
-- [Guida Temi](./theme-guide/introduction/) — crea o personalizza un tema
+- [Guida Installazione Completa](../installation/) — configurazione del server, permessi, risoluzione problemi
+- [Guida Moduli](../module-guide/introduction/) — crea il tuo primo modulo
+- [Guida Temi](../theme-guide/introduction/) — crea o personalizza un tema

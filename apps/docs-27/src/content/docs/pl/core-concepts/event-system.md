@@ -5,7 +5,7 @@ title: "System zdarzeń XOOPS"
 <span class="version-badge version-25x">2.5.x: Preloads</span> <span class="version-badge version-40x">4.0.x: PSR-14</span>
 
 :::note[Nie masz pewności, który system zdarzeń użyć?]
-Zobacz [Choosing an Event System](Choosing-Event-System.md) dla drzewa decyzyjnego z przykładami kodu dla obu podejść.
+Zobacz [Choosing an Event System](./) dla drzewa decyzyjnego z przykładami kodu dla obu podejść.
 :::
 
 :::note[Dwa systemy zdarzeń w XOOPS]
@@ -260,7 +260,7 @@ final class ContentModerationListener
 
 ## Powiązana dokumentacja
 
-- [Module-Development](../03-Module-Development/Module-Development.md) - Tworzenie modułu
-- [Event-System-Guide](../07-XOOPS-4.0/Implementation-Guides/Event-System-Guide.md) - Przewodnik PSR-14
-- [Hooks-Events](Hooks-Events.md) - Legacy haki
-- [Events-and-Hooks](../10-Vision2026-Module/Developer-Guide/Events-and-Hooks.md) - Przykłady zdarzeń
+- [Module-Development](../../module-guide/introduction/) - Tworzenie modułu
+- [Event-System-Guide](/xoops-docs/4.x/implementation/event-system/) - Przewodnik PSR-14
+- [Hooks-Events](../hooks-events/) - Legacy haki
+- [Events-and-Hooks](../../modules/publisher/developer-guide/hooks-events/) - Przykłady zdarzeń

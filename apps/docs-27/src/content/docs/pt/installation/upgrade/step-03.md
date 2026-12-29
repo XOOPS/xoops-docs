@@ -4,7 +4,7 @@ title: "Solução de Problemas"
 
 ## Erros de Template Smarty 4
 
-A classe mais comum de problemas ao atualizar do XOOPS 2.5.x para 2.7.0 é incompatibilidade de template Smarty 4. Se você pular ou não completar a [Verificação de Pré-voo](preflight.md), você pode ver erros de template no frontend ou na área de administração após a atualização.
+A classe mais comum de problemas ao atualizar do XOOPS 2.5.x para 2.7.0 é incompatibilidade de template Smarty 4. Se você pular ou não completar a [Verificação de Pré-voo](../preflight/), você pode ver erros de template no frontend ou na área de administração após a atualização.
 
 Para se recuperar:
 
@@ -13,7 +13,7 @@ Para se recuperar:
 3. **Mude para um tema enviado temporariamente.** Na área de administração, selecione `xbootstrap5` ou `default` como tema ativo. Isto confirmará se o problema está limitado a um tema personalizado ou é em todo o site.
 4. **Valide qualquer tema personalizado e templates de módulo** antes de mudar o tráfego de produção de volta. Preste atenção particular aos templates que usam blocos `{php}`, modificadores descontinuados ou sintaxe de delimitador não padrão — estes são os breaks Smarty 4 mais comuns.
 
-Veja também a seção Smarty 4 em [Tópicos Especiais](../../installation/specialtopics.md).
+Veja também a seção Smarty 4 em [Tópicos Especiais](../../special-topics/).
 
 ## Problemas de Permissão
 

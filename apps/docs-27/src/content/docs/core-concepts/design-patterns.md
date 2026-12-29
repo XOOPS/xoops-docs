@@ -9,8 +9,8 @@ Design patterns are reusable solutions to common software design problems. XOOPS
 
 :::note[Quick Pattern Selection]
 Not sure which pattern to use? See:
-- [Choosing a Data Access Pattern](../../03-Module-Development/Choosing-Data-Access-Pattern.md) — handlers vs repository vs service vs CQRS
-- [Choosing an Event System](../Choosing-Event-System.md) — preloads vs PSR-14 events
+- [Choosing a Data Access Pattern](../../module-guide/data-access-patterns/) — handlers vs repository vs service vs CQRS
+- [Choosing an Event System](../event-system/) — preloads vs PSR-14 events
 :::
 
 ## Overview
@@ -896,9 +896,9 @@ class ArticleServiceTest extends \PHPUnit\Framework\TestCase
 
 ## Related Documentation
 
-- [XOOPS-Architecture](XOOPS-Architecture.md) - Overall system architecture
-- [Database Layer](../Database/Database-Layer.md) - Data persistence patterns
-- [Security Best Practices](../Security/Security-Best-Practices.md) - Secure pattern implementation
+- [XOOPS-Architecture](../architecture/) - Overall system architecture
+- [Database Layer](../database/) - Data persistence patterns
+- [Security Best Practices](../security/best-practices/) - Secure pattern implementation
 
 ---
 

@@ -234,10 +234,10 @@ flowchart LR
 
 ## Související dokumentace
 
-- [Průvodce vzorem úložiště](Patterns/Repository-Pattern.md)
-- [Průvodce vzorem servisní vrstvy](Patterns/Service-Layer-Pattern.md)
-- [CQRS Vzorový průvodce](../07-XOOPS-4.0/Implementation-Guides/CQRS-Pattern-Guide.md) *(pokročilé)*
-- [Smlouva o hybridním režimu](../07-XOOPS-4.0/Specifications/Hybrid-Mode-Contract.md)
+- [Průvodce vzorem úložiště](../patterns/repository/)
+- [Průvodce vzorem servisní vrstvy](../patterns/service-layer/)
+- [CQRS Vzorový průvodce](/xoops-docs/4.x/implementation/cqrs/) *(pokročilé)*
+- [Smlouva o hybridním režimu](/xoops-docs/4.x/reference/hybrid-mode/)
 
 ---
 

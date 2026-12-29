@@ -5,7 +5,7 @@ description: "Gambaran keseluruhan menyeluruh seni bina sistem XOOPS, termasuk k
 :::nota[Mengenai Dokumen Ini]
 Halaman ini menerangkan **seni bina konseptual** XOOPS yang digunakan pada kedua-dua versi semasa (2.5.x) dan akan datang (4.0.x). Beberapa rajah menunjukkan visi reka bentuk berlapis.**Untuk butiran khusus versi:**
 - **XOOPS 2.5.x Hari ini:** Menggunakan `mainfile.php`, global (`$xoopsDB`, `$xoopsUser`), pramuat dan corak pengendali
-- **XOOPS 4.0 Sasaran:** PSR-15 middleware, bekas DI, penghala - lihat [Peta Jalan](../../07-XOOPS-4.0/XOOPS-4.0-Roadmap.md)
+- **XOOPS 4.0 Sasaran:** PSR-15 middleware, bekas DI, penghala - lihat [Peta Jalan](/xoops-docs/4.x/roadmap/)
 :::Dokumen ini memberikan gambaran menyeluruh tentang seni bina sistem XOOPS, menerangkan cara pelbagai komponen berfungsi bersama untuk mencipta sistem pengurusan kandungan yang fleksibel dan boleh dikembangkan.## Gambaran KeseluruhanXOOPS mengikut seni bina modular yang memisahkan kebimbangan kepada lapisan yang berbeza. Sistem ini dibina berdasarkan beberapa prinsip teras:- **Modulariti**: Kefungsian disusun menjadi modul bebas yang boleh dipasang
 - **Kebolehlanjutan**: Sistem boleh dilanjutkan tanpa mengubah suai kod teras
 - **Abstraksi**: Pangkalan data dan lapisan pembentangan disarikan daripada logik perniagaan
@@ -106,7 +106,7 @@ sequenceDiagram
 | `$xoopsTpl` | `XoopsTpl` | Templat init | Enjin templat pintar |
 | `$xoopsModule` | `XoopsModule` | Muatan modul | Konteks modul semasa |
 | `$xoopsConfig` | `array` | Muatan konfigurasi | Konfigurasi sistem |:::nota[XOOPS 4.0 Perbandingan]
-Dalam XOOPS 4.0, corak Pengawal Halaman digantikan dengan **PSR-15 Middleware Pipeline** dan penghantaran berasaskan penghala. Global digantikan dengan suntikan pergantungan. Lihat [Kontrak Mod Hibrid](../../07-XOOPS-4.0/Specifications/Hybrid-Mode-Contract.md) untuk jaminan keserasian semasa penghijrahan.
+Dalam XOOPS 4.0, corak Pengawal Halaman digantikan dengan **PSR-15 Middleware Pipeline** dan penghantaran berasaskan penghala. Global digantikan dengan suntikan pergantungan. Lihat [Kontrak Mod Hibrid](/xoops-docs/4.x/reference/hybrid-mode/) untuk jaminan keserasian semasa penghijrahan.
 :::### 1. Fasa Bootstrap
 ```
 php
@@ -390,9 +390,9 @@ json
 4. **Optimumkan templat** dengan mengelakkan logik kompleks### Keselamatan1. **Sahkan semua input** menggunakan `XMF\Request`
 2. **Escape output** dalam templat
 3. **Gunakan pernyataan yang disediakan** untuk pertanyaan pangkalan data
-4. **Semak kebenaran** sebelum operasi sensitif## Dokumentasi Berkaitan- [Corak Reka Bentuk](Design-Patterns.md) - Corak reka bentuk yang digunakan dalam XOOPS
-- [Lapisan Pangkalan Data](../Database/Database-Layer.md) - Butiran abstraksi pangkalan data
-- [Asas Pintar](../Templates/Smarty-Basics.md) - Dokumentasi sistem templat
-- [Amalan Terbaik Keselamatan](../Security/Security-Best-Practices.md) - Garis panduan keselamatan---
+4. **Semak kebenaran** sebelum operasi sensitif## Dokumentasi Berkaitan- [Corak Reka Bentuk](../design-patterns/) - Corak reka bentuk yang digunakan dalam XOOPS
+- [Lapisan Pangkalan Data](../database/) - Butiran abstraksi pangkalan data
+- [Asas Pintar](../templates/smarty-basics/) - Dokumentasi sistem templat
+- [Amalan Terbaik Keselamatan](../security/best-practices/) - Garis panduan keselamatan---
 
 #XOOPS #architecture #core #design #system-design

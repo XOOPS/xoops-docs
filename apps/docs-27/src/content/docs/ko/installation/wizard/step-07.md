@@ -64,4 +64,4 @@ chmod g+w mainfile.php
 
 ### SELinux 환경
 
-SELinux 보안 컨텍스트가 문제의 원인이 될 수 있습니다. 이에 해당된다면 [특별주제](../specialtopics.md)에서 자세한 내용을 확인하시기 바랍니다.
+SELinux 보안 컨텍스트가 문제의 원인이 될 수 있습니다. 이에 해당된다면 [특별주제](../../special-topics/)에서 자세한 내용을 확인하시기 바랍니다.

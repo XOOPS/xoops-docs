@@ -12,7 +12,7 @@ lang: ar
 > فهم تجريد قاعدة بيانات XOOPS واستمرارية الكائنات وبناء الاستعلامات.
 
 :::tip[جعل وصول البيانات الخاص بك مقاوماً للمستقبل]
-يعمل نمط المعالج/Criteria في كلا الإصدارين. للتحضير لـ XOOPS 4.0، يجب عليك التفكير في لف المعالجات في [فئات Repository](../../03-Module-Development/Patterns/Repository-Pattern.md) لتحسين القابلية للاختبار. انظر [اختيار نمط الوصول إلى البيانات](../../03-Module-Development/Choosing-Data-Access-Pattern.md).
+يعمل نمط المعالج/Criteria في كلا الإصدارين. للتحضير لـ XOOPS 4.0، يجب عليك التفكير في لف المعالجات في [فئات Repository](../../module-guide/patterns/repository/) لتحسين القابلية للاختبار. انظر [اختيار نمط الوصول إلى البيانات](../../module-guide/data-access-patterns/).
 :::
 
 ---
@@ -566,10 +566,10 @@ CREATE TABLE `{PREFIX}_mymodule_articles` (
 
 ## 🔗 الوثائق ذات الصلة
 
-- [Criteria System Deep Dive](../../04-API-Reference/Kernel/Criteria.md)
-- [Design Patterns - Factory](../Architecture/Design-Patterns.md)
-- [SQL Injection Prevention](../Security/SQL-Injection-Prevention.md)
-- [XoopsDatabase API Reference](../../04-API-Reference/Database/XoopsDatabase.md)
+- [Criteria System Deep Dive](../../api-reference/kernel/criteria/)
+- [Design Patterns - Factory](../design-patterns/)
+- [SQL Injection Prevention](../security/sql-injection/)
+- [XoopsDatabase API Reference](../../api-reference/database/xoops-database/)
 
 ---
 

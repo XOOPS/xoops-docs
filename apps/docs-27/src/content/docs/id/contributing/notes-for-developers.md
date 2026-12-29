@@ -10,7 +10,7 @@ Perbedaan lainnya adalah direktori _xoops_data_ dan _xoops_lib_ biasanya dapat t
 
 Sebagian besar pengembang bekerja pada sistem _localhost_, yang memiliki kode sumber, tumpukan server web, dan alat apa pun yang diperlukan untuk bekerja dengan kode dan database.
 
-Anda dapat menemukan informasi lebih lanjut di bab [Alat Perdagangan](../tools/tools.md).
+Anda dapat menemukan informasi lebih lanjut di bab [Alat Perdagangan](../../getting-started/tools/).
 
 ## Git dan Host Virtual
 

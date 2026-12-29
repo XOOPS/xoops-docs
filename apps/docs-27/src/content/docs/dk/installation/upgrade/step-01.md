@@ -30,7 +30,7 @@ At være flydende i at sikkerhedskopiere og _gendanne_ din database er en vigtig
 
 ## Kopier nye filer til webstedet
 
-Kopiering af de nye filer til dit websted er stort set identisk med trinnet [Forberedelser](../../installation/preparations/) under installationen. Du bør kopiere mapperne _xoops_data_ og _xoops_lib_ til de steder, hvor disse blev flyttet under installationen. Kopier derefter resten af ​​indholdet af distributionens _htdocs_-mappe (med nogle få undtagelser dækket i næste afsnit) over de eksisterende filer og mapper i din webrod.
+Kopiering af de nye filer til dit websted er stort set identisk med trinnet [Forberedelser](../../preparations/) under installationen. Du bør kopiere mapperne _xoops_data_ og _xoops_lib_ til de steder, hvor disse blev flyttet under installationen. Kopier derefter resten af ​​indholdet af distributionens _htdocs_-mappe (med nogle få undtagelser dækket i næste afsnit) over de eksisterende filer og mapper i din webrod.
 
 I XOOPS 2.7.0 vil kopiering af en ny distribution oven på et eksisterende websted **ikke overskrive eksisterende konfigurationsfiler** såsom `mainfile.php` eller `xoops_data/data/secure.php`. Dette er en velkommen ændring fra tidligere versioner, men du bør stadig lave en fuld sikkerhedskopi, før du starter.
 
@@ -47,7 +47,7 @@ Før du starter den primære `/upgrade/`-arbejdsgang, skal du køre preflight-sc
 5. Kør scanningen igen, indtil den er ren
 6. Fortsæt først derefter til hovedopgraderingen
 
-Se siden [Preflight Check](preflight.md) for en komplet gennemgang.
+Se siden [Preflight Check](../preflight/) for en komplet gennemgang.
 
 ### Ting, du måske ikke vil kopiere over
 

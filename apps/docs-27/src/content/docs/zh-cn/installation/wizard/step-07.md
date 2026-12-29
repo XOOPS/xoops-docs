@@ -64,4 +64,4 @@ chmod g+w mainfile.php
 
 ### SELinux 环境
 
-SELinux 安全上下文可能是问题的根源。如果这可能适用，请参阅[Special Topics](../specialtopics.md)了解更多信息。
+SELinux 安全上下文可能是问题的根源。如果这可能适用，请参阅[Special Topics](../../special-topics/)了解更多信息。

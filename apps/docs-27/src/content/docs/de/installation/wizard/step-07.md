@@ -64,4 +64,4 @@ chmod g+w mainfile.php
 
 ### SELinux-Umgebungen
 
-SELinux-Sicherheitskontexte können eine Quelle für Probleme sein. Falls dies relevant ist, lesen Sie bitte [Spezielle Themen](../specialtopics.md) für weitere Informationen.
+SELinux-Sicherheitskontexte können eine Quelle für Probleme sein. Falls dies relevant ist, lesen Sie bitte [Spezielle Themen](../../special-topics/) für weitere Informationen.

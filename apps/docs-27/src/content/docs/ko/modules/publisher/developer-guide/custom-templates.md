@@ -902,7 +902,7 @@ block_latest.tpl   → publisher_block_latest.tpl Rename, check
 
 - [Smarty 문서](https://www.smarty.net/documentation)
 - [출판사 GitHub](https://github.com/XoopsModules25x/publisher)
-- [XOOPS 템플릿 가이드](../../02-Core-Concepts/Templates/Smarty-Basics.md)
+- [XOOPS 템플릿 가이드](../../../../core-concepts/templates/smarty-basics/)
 
 ---
 

@@ -6,7 +6,7 @@ description: "Implementierung der Datenzugriffabstraktionsschicht"
 <span class="version-badge version-25x">2.5.x ✅</span> <span class="version-badge version-40x">4.0.x ✅</span>
 
 :::note[Nicht sicher, ob dies das richtige Muster ist?]
-Siehe [Auswahl eines Datenzugriffsmusters](../Choosing-Data-Access-Pattern.md) für einen Entscheidungsbaum zum Vergleich von Handlern, Repositories, Services und CQRS.
+Siehe [Auswahl eines Datenzugriffsmusters](../../data-access-patterns/) für einen Entscheidungsbaum zum Vergleich von Handlern, Repositories, Services und CQRS.
 :::
 
 :::tip[Funktioniert heute und morgen]
@@ -121,10 +121,10 @@ class UserService
 ## Verwandte Dokumentation
 
 Siehe auch:
-- [MVC-Pattern](../Patterns/MVC-Pattern.md) für Controller-Integration
-- [Service-Layer](../Patterns/Service-Layer.md) für Service-Implementierung
-- [DTO-Pattern](DTO-Pattern.md) für Datentransferobjekte
-- [Testing](../Best-Practices/Testing.md) für Repository-Tests
+- [MVC-Pattern](../mvc/) für Controller-Integration
+- [Service-Layer](../service-layer/) für Service-Implementierung
+- [DTO-Pattern](../dto/) für Datentransferobjekte
+- [Testing](../../best-practices/testing/) für Repository-Tests
 
 ---
 

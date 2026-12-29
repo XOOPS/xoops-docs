@@ -4,7 +4,7 @@ title: “故障排除”
 
 ## Smarty 4 模板错误
 
-从 XOOPS 2.5.x 升级到 2.7.0 时最常见的问题是 Smarty 4 模板不兼容。如果您跳过或未完成[Preflight Check](preflight.md)，升级后您可能会在前端或管理区域中看到模板错误。
+从 XOOPS 2.5.x 升级到 2.7.0 时最常见的问题是 Smarty 4 模板不兼容。如果您跳过或未完成[Preflight Check](../preflight/)，升级后您可能会在前端或管理区域中看到模板错误。
 
 恢复：
 
@@ -13,7 +13,7 @@ title: “故障排除”
 3. **暂时切换到已发布的主题。** 从管理区域中，选择 `xbootstrap5` 或 `default` 作为活动主题。这将确认问题是否仅限于自定义主题或站点-wide。
 4. **在重新打开生产流量之前验证任何自定义主题和模区块模板**。请特别注意使用 `{php}` 区块、已弃用的修饰符或非-standard 分隔符语法的模板 - 这些是最常见的 Smarty 4 损坏。
 
-另请参见 [Special Topics](../../installation/specialtopics.md) 中的 Smarty 4 部分。
+另请参见 [Special Topics](../../special-topics/) 中的 Smarty 4 部分。
 
 ## 权限问题
 

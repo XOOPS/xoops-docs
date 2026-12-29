@@ -198,10 +198,10 @@ class ApiController
 ## Gerelateerde documentatie
 
 Zie ook:
-- [Servicelaag](../Patterns/Service-Layer.md) voor service-integratie
-- [Repository-Pattern](../Patterns/Repository-Pattern.md) voor gegevenstoegang
-- [MVC-patroon](../Patterns/MVC-Pattern.md) voor controllergebruik
-- [Testen](../Best-Practices/Testing.md) voor DTO-testen
+- [Servicelaag](../service-layer/) voor service-integratie
+- [Repository-Pattern](../repository/) voor gegevenstoegang
+- [MVC-patroon](../mvc/) voor controllergebruik
+- [Testen](../../best-practices/testing/) voor DTO-testen
 
 ---
 

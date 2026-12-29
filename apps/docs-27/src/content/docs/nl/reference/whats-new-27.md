@@ -7,7 +7,7 @@ XOOPS 2.7.0 is een belangrijke update van de 2.5.x-serie. Bekijk de wijzigingen 
 
 XOOPS 2.7.0 vereist **PHP 8.2 of nieuwer**. PHP 7.x en eerder worden niet langer ondersteund. PHP 8.4 of hoger wordt sterk aanbevolen.
 
-**Actie:** Controleer of uw host PHP 8.2+ aanbiedt voordat u begint. Zie [Vereisten](installation/requirements.md).
+**Actie:** Controleer of uw host PHP 8.2+ aanbiedt voordat u begint. Zie [Vereisten](../../installation/requirements/).
 
 ## MySQL 5.7 is het nieuwe minimum
 
@@ -27,7 +27,7 @@ Om u te helpen deze problemen te identificeren en te repareren, levert XOOPS 2.7
 
 XOOPS 2.7.0 gebruikt **Composer** om de PHP-afhankelijkheden te beheren. Deze wonen in `xoops_lib/vendor/`. Bibliotheken van derden die voorheen in de kern of in modules waren gebundeld – PHPMailer, HTMLPurifier, Smarty en andere – worden nu geleverd via Composer.
 
-**Actie:** De meeste site-exploitanten hoeven niets te doen — tarballs worden verzonden terwijl `vendor/` al is ingevuld. Als u een site verplaatst of upgradet, kopieert u de volledige `xoops_lib/`-structuur, inclusief `vendor/`. Ontwikkelaars die de git-repository klonen, moeten `composer install` in `htdocs/xoops_lib/` uitvoeren. Zie [Opmerkingen voor ontwikkelaars](notes-for-developers/developers.md).
+**Actie:** De meeste site-exploitanten hoeven niets te doen — tarballs worden verzonden terwijl `vendor/` al is ingevuld. Als u een site verplaatst of upgradet, kopieert u de volledige `xoops_lib/`-structuur, inclusief `vendor/`. Ontwikkelaars die de git-repository klonen, moeten `composer install` in `htdocs/xoops_lib/` uitvoeren. Zie [Opmerkingen voor ontwikkelaars](../../contributing/notes-for-developers/).
 
 ## Nieuwe, strengere sessiecookievoorkeuren
 
@@ -56,7 +56,7 @@ Naast het bestaande Transition-thema is een nieuw **Modern** beheerdersthema opg
 
 Een nieuwe **DebugBar**-module gebaseerd op Symfony VarDumper wordt geleverd als een van de optionele installeerbare modules. Het is nuttig voor ontwikkeling en enscenering, maar wordt doorgaans niet geïnstalleerd op openbare productielocaties.
 
-Zie [Thema selecteren](installation/installation/step-12.md) en [Modules installeren](installation/installation/step-13.md).
+Zie [Thema selecteren](../../installation/wizard/step-12/) en [Modules installeren](../../installation/wizard/step-13/).
 
 ## Bij het kopiëren naar een nieuwe release wordt de configuratie niet langer overschrevenVoorheen vereiste het kopiëren van een nieuwe XOOPS-distributie bovenop een bestaande site voorzichtigheid om te voorkomen dat `mainfile.php` en andere configuratiebestanden werden overschreven. In 2.7.0 laat het kopieerproces bestaande configuratiebestanden intact, wat upgrades merkbaar veiliger maakt.
 
@@ -78,5 +78,5 @@ Ter geruststelling: deze onderdelen van XOOPS werken in 2.7.0 op dezelfde manier
 
 ## Waar nu heen
 
-* Vers beginnen? Ga verder naar [Vereisten](installation/requirements.md).
+* Vers beginnen? Ga verder naar [Vereisten](../../installation/requirements/).
 * Upgraden vanaf 2.5.x? Begin met [Upgraden](../../installation/upgrade/) en voer vervolgens de [Preflightcontrole](../../installation/upgrade/preflight/) uit.

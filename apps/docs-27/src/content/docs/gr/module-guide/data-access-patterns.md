@@ -234,10 +234,10 @@ flowchart LR
 
 ## Σχετική τεκμηρίωση
 
-- [Οδηγός μοτίβων αποθετηρίου](Patterns/Repository-Pattern.md)
-- [Service Layer Pattern Guide](Patterns/Service-Layer-Pattern.md)
-- [CQRS Οδηγός μοτίβων](../07-XOOPS-4.0/Implementation-Guides/CQRS-Pattern-Guide.md) *(για προχωρημένους)*
-- [Σύμβαση υβριδικής λειτουργίας](../07-XOOPS-4.0/Specifications/Hybrid-Mode-Contract.md)
+- [Οδηγός μοτίβων αποθετηρίου](../patterns/repository/)
+- [Service Layer Pattern Guide](../patterns/service-layer/)
+- [CQRS Οδηγός μοτίβων](/xoops-docs/4.x/implementation/cqrs/) *(για προχωρημένους)*
+- [Σύμβαση υβριδικής λειτουργίας](/xoops-docs/4.x/reference/hybrid-mode/)
 
 ---
 

@@ -198,10 +198,10 @@ class ApiController
 ## Kapcsolódó dokumentáció
 
 Lásd még:
-- [Service-Layer](../Patterns/Service-Layer.md) a szolgáltatásintegrációhoz
-- [Repository-Pattern](../Patterns/Repository-Pattern.md) az adathozzáféréshez
-- [MVC-Pattern](../Patterns/MVC-Pattern.md) a vezérlő használatához
-- [Tesztelés](../Best-Practices/Testing.md) a DTO teszteléshez
+- [Service-Layer](../service-layer/) a szolgáltatásintegrációhoz
+- [Repository-Pattern](../repository/) az adathozzáféréshez
+- [MVC-Pattern](../mvc/) a vezérlő használatához
+- [Tesztelés](../../best-practices/testing/) a DTO teszteléshez
 
 ---
 

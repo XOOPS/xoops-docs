@@ -95,8 +95,8 @@ Mogelijk hebt u aanvullende hulpmiddelen nodig om uw XOOPS-installatie in te ste
 
 * FTP Clientsoftware
 * Teksteditor
-* Archiefsoftware om te werken met XOOPS-releasebestanden (_.zip_ of _.tar.gz_).Zie de sectie [Tools of the Trade](../tools/tools.md) voor enkele suggesties voor geschikte tools en webserverstacks, indien nodig.
+* Archiefsoftware om te werken met XOOPS-releasebestanden (_.zip_ of _.tar.gz_).Zie de sectie [Tools of the Trade](../../getting-started/tools/) voor enkele suggesties voor geschikte tools en webserverstacks, indien nodig.
 
 ## Speciale onderwerpen
 
-Voor sommige specifieke systeemsoftwarecombinaties zijn mogelijk aanvullende configuraties nodig om met XOOPS te kunnen werken. Als u een SELinux-omgeving gebruikt, of een oudere site upgradet met aangepaste thema's, raadpleeg dan [Speciale onderwerpen](specialtopics.md) voor meer informatie.
+Voor sommige specifieke systeemsoftwarecombinaties zijn mogelijk aanvullende configuraties nodig om met XOOPS te kunnen werken. Als u een SELinux-omgeving gebruikt, of een oudere site upgradet met aangepaste thema's, raadpleeg dan [Speciale onderwerpen](../special-topics/) voor meer informatie.

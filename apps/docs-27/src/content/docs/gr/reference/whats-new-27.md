@@ -6,7 +6,7 @@ XOOPSΤο 2.7.0 είναι μια σημαντική ενημέρωση από �
 
 ## PHP 8.2 is the new minimum
 
-XOOPSΤο 2.7.0 απαιτεί **PHP 8.2 or newer**. PHP 7.x and earlier are no longer supported. PHP 8.4 or higher is strongly recommended.**Ενέργεια:** Επιβεβαιώστε τις προσφορές κεντρικού υπολογιστή σαςPHP 8.2+ before you start. See [Requirements](installation/requirements.md).
+XOOPSΤο 2.7.0 απαιτεί **PHP 8.2 or newer**. PHP 7.x and earlier are no longer supported. PHP 8.4 or higher is strongly recommended.**Ενέργεια:** Επιβεβαιώστε τις προσφορές κεντρικού υπολογιστή σαςPHP 8.2+ before you start. See [Requirements](../../installation/requirements/).
 
 ## MySQL 5.7 is the new minimumΤο νέο ελάχιστο είναι **MySQL 5.7** (or a compatible MariaDB). MySQL 8.4 or higher is strongly recommended. MySQL 9.0 is also supported.Οι παλιές προειδοποιήσεις γιαPHP/MySQL 8 compatibility problems no longer apply, because the affected PHP versions are no longer supported by XOOPS.## Το Smarty 4 αντικαθιστά το Smarty 3
 
@@ -16,7 +16,7 @@ XOOPSΤο 2.7.0 απαιτεί **PHP 8.2 or newer**. PHP 7.x and earlier are no 
 
 **Ενέργεια:** Εάν κάνετε αναβάθμιση από το 2.5.x και έχετε προσαρμοσμένα θέματα ή παλαιότερες ενότητες, εκτελέστε το [Έλεγχος πριν από την πτήση](../../installation/upgrade/preflight/) _πριν_ τρέξει τον κύριο αναβαθμιστή.
 
-## Εξαρτήσεις που διαχειρίζονται ο συνθέτηςXOOPSΤο 2.7.0 χρησιμοποιεί το **Composer** για τη διαχείριση τουPHP dependencies. These live in `xoops_lib/vendor/`. Third-party libraries that were previously bundled into the core or into modules — PHPMailer, HTMLPurifier, Smarty, and others — are now supplied through Composer.**Ενέργεια:** Οι περισσότεροι χειριστές τοποθεσιών δεν χρειάζεται να κάνουν τίποτα — απελευθερώστε τα tarball με αποστολή ` vendor/` ήδη κατοικημένη. Εάν μετακινείτε ή αναβαθμίζετε έναν ιστότοπο, αντιγράψτε ολόκληρο ` xoops_lib/` δέντρο, συμπεριλαμβανομένων ` vendor/`. Προγραμματιστές που κλωνοποιούν τοgit repository should run ` composer install ` inside ` htdocs/xoops_lib/`. See [Notes for Developers](notes-for-developers/developers.md).## Νέες σκληρυμένες προτιμήσεις cookie περιόδου λειτουργίας
+## Εξαρτήσεις που διαχειρίζονται ο συνθέτηςXOOPSΤο 2.7.0 χρησιμοποιεί το **Composer** για τη διαχείριση τουPHP dependencies. These live in `xoops_lib/vendor/`. Third-party libraries that were previously bundled into the core or into modules — PHPMailer, HTMLPurifier, Smarty, and others — are now supplied through Composer.**Ενέργεια:** Οι περισσότεροι χειριστές τοποθεσιών δεν χρειάζεται να κάνουν τίποτα — απελευθερώστε τα tarball με αποστολή ` vendor/` ήδη κατοικημένη. Εάν μετακινείτε ή αναβαθμίζετε έναν ιστότοπο, αντιγράψτε ολόκληρο ` xoops_lib/` δέντρο, συμπεριλαμβανομένων ` vendor/`. Προγραμματιστές που κλωνοποιούν τοgit repository should run ` composer install ` inside ` htdocs/xoops_lib/`. See [Notes for Developers](../../contributing/notes-for-developers/).## Νέες σκληρυμένες προτιμήσεις cookie περιόδου λειτουργίας
 
 Κατά την αναβάθμιση προστίθενται δύο νέες προτιμήσεις:
 
@@ -37,7 +37,7 @@ XOOPSΤο 2.7.0 απαιτεί **PHP 8.2 or newer**. PHP 7.x and earlier are no 
 
 Μια νέα ενότητα **DebugBar** που βασίζεται στο Symfony VarDumper αποστέλλεται ως μία από τις προαιρετικές μονάδες με δυνατότητα εγκατάστασης. Είναι χρήσιμο για ανάπτυξη και σκηνοθεσία, αλλά συνήθως δεν εγκαθίσταται σε δημόσιους χώρους παραγωγής.
 
-Δείτε [Επιλογή θέματος](installation/installation/step-12.md) και [Εγκατάσταση μονάδων](installation/installation/step-13.md).
+Δείτε [Επιλογή θέματος](../../installation/wizard/step-12/) και [Εγκατάσταση μονάδων](../../installation/wizard/step-13/).
 
 ## Η αντιγραφή σε μια νέα έκδοση δεν αντικαθιστά πλέον τη διαμόρφωση
 
@@ -61,5 +61,5 @@ XOOPSΤο 2.7.0 απαιτεί **PHP 8.2 or newer**. PHP 7.x and earlier are no 
 
 ## Πού να πάτε μετά
 
-* Ξεκινάτε φρέσκα; Συνέχεια στις [Απαιτήσεις](installation/requirements.md).
+* Ξεκινάτε φρέσκα; Συνέχεια στις [Απαιτήσεις](../../installation/requirements/).
 * Αναβάθμιση από 2.5.x; Ξεκινήστε με [Αναβάθμιση](../../installation/upgrade/), στη συνέχεια εκτελέστε το [Έλεγχος πριν από την πτήση](../../installation/upgrade/preflight/).

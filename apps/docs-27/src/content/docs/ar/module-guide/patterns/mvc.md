@@ -8,7 +8,7 @@ lang: ar
 <span class="version-badge version-xmf">XMF مطلوب</span> <span class="version-badge version-40x">4.0.x أصلي</span>
 
 :::note[غير متأكد إذا كان هذا هو النمط الصحيح؟]
-انظر [اختيار نمط الوصول للبيانات](../Choosing-Data-Access-Pattern.md) للحصول على إرشادات حول متى يتم استخدام MVC مقابل الأنماط الأبسط.
+انظر [اختيار نمط الوصول للبيانات](../../data-access-patterns/) للحصول على إرشادات حول متى يتم استخدام MVC مقابل الأنماط الأبسط.
 :::
 
 :::caution[توضيح: معمارية XOOPS]
@@ -18,7 +18,7 @@ lang: ar
 
 **XOOPS 4.0** سيدعم MVC بشكل أصلي مع PSR-15 middleware والتوجيه الصحيح.
 
-انظر أيضاً: [معمارية XOOPS الحالية](../../02-Core-Concepts/Architecture/XOOPS-Architecture.md)
+انظر أيضاً: [معمارية XOOPS الحالية](../../../core-concepts/architecture/)
 :::
 
 نمط Model-View-Controller (MVC) هو نمط معماري أساسي لفصل الاهتمامات في وحدات XOOPS. يقسم هذا النمط التطبيق إلى ثلاث مكونات مترابطة.
@@ -107,10 +107,10 @@ class UserController
 ## الوثائق ذات الصلة
 
 انظر أيضاً:
-- [Repository-Pattern](../Patterns/Repository-Pattern.md) للوصول المتقدم للبيانات
-- [Service-Layer](../Patterns/Service-Layer.md) لتجريد منطق الأعمال
-- [Code-Organization](../Best-Practices/Code-Organization.md) لهيكل المشروع
-- [Testing](../Best-Practices/Testing.md) لاستراتيجيات اختبار MVC
+- [Repository-Pattern](../repository/) للوصول المتقدم للبيانات
+- [Service-Layer](../service-layer/) لتجريد منطق الأعمال
+- [Code-Organization](../../best-practices/code-organization/) لهيكل المشروع
+- [Testing](../../best-practices/testing/) لاستراتيجيات اختبار MVC
 
 ---
 

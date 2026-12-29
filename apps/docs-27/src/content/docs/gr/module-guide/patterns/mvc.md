@@ -6,7 +6,7 @@ description: "Εφαρμογή αρχιτεκτονικής Model-View-Controlle
 <span class="version-badge version-XMF">XMF Απαιτείται</span> <span class="version-badge version-40x">4.0.x Εγγενής</span>
 
 :::note[Δεν είμαι σίγουρος αν αυτό είναι το σωστό μοτίβο;]
-Ανατρέξτε στην ενότητα [Επιλογή μοτίβου πρόσβασης δεδομένων](../Choosing-Data-Access-Pattern.md) για καθοδήγηση σχετικά με το πότε να χρησιμοποιείτε MVC έναντι απλούστερων μοτίβων.
+Ανατρέξτε στην ενότητα [Επιλογή μοτίβου πρόσβασης δεδομένων](../../data-access-patterns/) για καθοδήγηση σχετικά με το πότε να χρησιμοποιείτε MVC έναντι απλούστερων μοτίβων.
 :::
 
 :::προσοχή[Διευκρίνιση: XOOPS Αρχιτεκτονική]
@@ -16,7 +16,7 @@ description: "Εφαρμογή αρχιτεκτονικής Model-View-Controlle
 
 **XOOPS 4.0** θα υποστηρίζει εγγενώς το MVC με ενδιάμεσο λογισμικό PSR-15 και σωστή δρομολόγηση.
 
-Δείτε επίσης: [Τρέχουσα XOOPS Αρχιτεκτονική](../../02-Core-Concepts/Architecture/XOOPS-Architecture.md)
+Δείτε επίσης: [Τρέχουσα XOOPS Αρχιτεκτονική](../../../core-concepts/architecture/)
 :::
 
 Το μοτίβο Model-View-Controller (MVC) είναι ένα θεμελιώδες αρχιτεκτονικό μοτίβο για τον διαχωρισμό των προβληματισμών στις ενότητες XOOPS. Αυτό το μοτίβο χωρίζει μια εφαρμογή σε τρία διασυνδεδεμένα στοιχεία.
@@ -105,10 +105,10 @@ class UserController
 ## Σχετική τεκμηρίωση
 
 Δείτε επίσης:
-- [Repository-Pattern](../Patterns/Repository-Pattern.md) για προηγμένη πρόσβαση σε δεδομένα
-- [Service-Layer](../Patterns/Service-Layer.md) για αφαίρεση επιχειρησιακής λογικής
-- [Code-Organization](../Best-Practices/Code-Organization.md) για τη δομή του έργου
-- [Testing](../Best-Practices/Testing.md) για MVC στρατηγικές δοκιμών
+- [Repository-Pattern](../repository/) για προηγμένη πρόσβαση σε δεδομένα
+- [Service-Layer](../service-layer/) για αφαίρεση επιχειρησιακής λογικής
+- [Code-Organization](../../best-practices/code-organization/) για τη δομή του έργου
+- [Testing](../../best-practices/testing/) για MVC στρατηγικές δοκιμών
 
 ---
 

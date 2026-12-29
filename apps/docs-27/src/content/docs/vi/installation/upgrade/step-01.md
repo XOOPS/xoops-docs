@@ -29,7 +29,7 @@ Thông thạo việc sao lưu và _khôi phục_ cơ sở dữ liệu của bạ
 
 ## Sao chép tệp mới vào trang web
 
-Việc sao chép các tệp mới vào trang web của bạn hầu như giống với bước [Chuẩn bị](../../installation/preparations/) trong khi cài đặt. Bạn nên sao chép thư mục _xoops_data_ và _xoops_lib_ vào bất kỳ nơi nào chúng được di chuyển trong quá trình cài đặt. Sau đó, sao chép phần nội dung còn lại của thư mục _htdocs_ của bản phân phối (với một số ngoại lệ được đề cập trong phần tiếp theo) qua các tệp và thư mục hiện có trong web root của bạn.
+Việc sao chép các tệp mới vào trang web của bạn hầu như giống với bước [Chuẩn bị](../../preparations/) trong khi cài đặt. Bạn nên sao chép thư mục _xoops_data_ và _xoops_lib_ vào bất kỳ nơi nào chúng được di chuyển trong quá trình cài đặt. Sau đó, sao chép phần nội dung còn lại của thư mục _htdocs_ của bản phân phối (với một số ngoại lệ được đề cập trong phần tiếp theo) qua các tệp và thư mục hiện có trong web root của bạn.
 
 Trong XOOPS 2.7.0, sao chép bản phân phối mới lên trên trang hiện có **sẽ không ghi đè các tệp cấu hình hiện có** chẳng hạn như `mainfile.php` hoặc `xoops_data/data/secure.php`. Đây là một thay đổi đáng hoan nghênh so với các phiên bản trước, nhưng bạn vẫn nên tạo bản sao lưu đầy đủ trước khi bắt đầu.
 
@@ -46,7 +46,7 @@ Trước khi khởi chạy quy trình công việc `/upgrade/` chính, bạn ph�
 5. Chạy lại quá trình quét cho đến khi sạch
 6. Chỉ sau đó mới tiếp tục nâng cấp chính
 
-Xem trang [Kiểm tra trước chuyến bay](preflight.md) để biết hướng dẫn đầy đủ.
+Xem trang [Kiểm tra trước chuyến bay](../preflight/) để biết hướng dẫn đầy đủ.
 
 ### Những điều bạn có thể không muốn sao chépBạn không nên sao chép lại thư mục _install_ vào hệ thống XOOPS đang hoạt động. Việc để lại thư mục cài đặt trong bản cài đặt XOOPS sẽ khiến hệ thống của bạn gặp phải các vấn đề bảo mật tiềm ẩn. Trình cài đặt đổi tên ngẫu nhiên nó, nhưng bạn nên xóa nó và đảm bảo không sao chép sang cái khác.
 

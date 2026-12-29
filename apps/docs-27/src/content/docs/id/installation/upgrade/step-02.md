@@ -2,7 +2,7 @@
 title: "Menjalankan Peningkatan"
 ---
 
-Sebelum menjalankan pemutakhiran utama, pastikan Anda telah menyelesaikan [Pemeriksaan Preflight](preflight.md). UI pemutakhiran memerlukan pra-penerbangan untuk dijalankan setidaknya sekali dan akan mengarahkan Anda ke sana jika belum.
+Sebelum menjalankan pemutakhiran utama, pastikan Anda telah menyelesaikan [Pemeriksaan Preflight](../preflight/). UI pemutakhiran memerlukan pra-penerbangan untuk dijalankan setidaknya sekali dan akan mengarahkan Anda ke sana jika belum.
 
 Luncurkan pemutakhiran dengan mengarahkan browser Anda ke direktori _upgrade_ situs Anda:
 

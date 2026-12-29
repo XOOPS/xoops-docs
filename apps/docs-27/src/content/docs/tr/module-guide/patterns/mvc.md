@@ -5,7 +5,7 @@ description: "XOOPS modüllerinde Model-View-Controller mimarisi uygulaması"
 <span class="version-badge version-xmf">XMF Gerekli</span> <span class="version-badge version-40x">4.0.x Yerel</span>
 
 :::note[Bunun doğru model olup olmadığından emin değil misiniz?]
-MVC ve daha basit modellerin ne zaman kullanılacağı konusunda rehberlik için [Bir Veri Erişim Modeli Seçme](../Choosing-Data-Access-Pattern.md) konusuna bakın.
+MVC ve daha basit modellerin ne zaman kullanılacağı konusunda rehberlik için [Bir Veri Erişim Modeli Seçme](../../data-access-patterns/) konusuna bakın.
 :::
 
 :::dikkat[Açıklama: XOOPS Mimari]
@@ -15,7 +15,7 @@ MVC ve daha basit modellerin ne zaman kullanılacağı konusunda rehberlik için
 
 **XOOPS 4.0**, PSR-15 ara yazılımı ve uygun yönlendirmeyle MVC'yi yerel olarak destekleyecektir.
 
-Ayrıca bakınız: [Güncel XOOPS Mimari](../../02-Core-Concepts/Architecture/XOOPS-Architecture.md)
+Ayrıca bakınız: [Güncel XOOPS Mimari](../../../core-concepts/architecture/)
 :::
 
 Model-View-Controller (MVC) modeli, XOOPS modüllerindeki endişeleri ayırmak için temel bir mimari modeldir. Bu model, bir uygulamayı birbirine bağlı üç bileşene böler.
@@ -101,10 +101,10 @@ class UserController
 ## İlgili Belgeler
 
 Ayrıca bakınız:
-- Gelişmiş veri erişimi için [Depo Deseni](../Patterns/Repository-Pattern.md)
-- İş mantığı soyutlaması için [Servis Katmanı](../Patterns/Service-Layer.md)
-- Proje yapısı için [Kod-Organizasyon](../Best-Practices/Code-Organization.md)
-- MVC test stratejileri için [Test ediliyor](../Best-Practices/Testing.md)
+- Gelişmiş veri erişimi için [Depo Deseni](../repository/)
+- İş mantığı soyutlaması için [Servis Katmanı](../service-layer/)
+- Proje yapısı için [Kod-Organizasyon](../../best-practices/code-organization/)
+- MVC test stratejileri için [Test ediliyor](../../best-practices/testing/)
 
 ---
 

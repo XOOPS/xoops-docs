@@ -8,7 +8,7 @@ Ta strona opisuje **koncepcyjną architekturę** XOOPS, która ma zastosowanie z
 
 **Dla szczegółów dotyczących wersji:**
 - **XOOPS 2.5.x Dziś:** Używa `mainfile.php`, zmiennych globalnych (`$xoopsDB`, `$xoopsUser`), wstępnego ładowania i wzorca obsługi
-- **XOOPS 4.0 Cel:** Middleware PSR-15, kontener DI, router - zobacz [Plan развoju](../../07-XOOPS-4.0/XOOPS-4.0-Roadmap.md)
+- **XOOPS 4.0 Cel:** Middleware PSR-15, kontener DI, router - zobacz [Plan развoju](/xoops-docs/4.x/roadmap/)
 :::
 
 Ten dokument zawiera kompleksowy przegląd architektury systemu XOOPS, wyjaśniając, jak poszczególne komponenty współpracują ze sobą, aby stworzyć elastyczny i rozszerzalny system zarządzania zawartością.
@@ -153,7 +153,7 @@ sequenceDiagram
 | `$xoopsConfig` | `array` | Ładowanie konfiguracji | Konfiguracja systemu |
 
 :::note[Porównanie XOOPS 4.0]
-W XOOPS 4.0 wzorzec Page Controller zostaje zastąpiony przez **Potok middleware PSR-15** i dyspozycję opartą na routerze. Zmienne globalne zastępuje wstrzykiwanie zależności. Zobacz [Hybrid Mode Contract](../../07-XOOPS-4.0/Specifications/Hybrid-Mode-Contract.md) dla gwarancji kompatybilności podczas migracji.
+W XOOPS 4.0 wzorzec Page Controller zostaje zastąpiony przez **Potok middleware PSR-15** i dyspozycję opartą na routerze. Zmienne globalne zastępuje wstrzykiwanie zależności. Zobacz [Hybrid Mode Contract](/xoops-docs/4.x/reference/hybrid-mode/) dla gwarancji kompatybilności podczas migracji.
 :::
 
 ### 1. Faza uruchamiania
@@ -505,10 +505,10 @@ $content = $myts->displayTarea($rawContent, 1, 1, 1);
 
 ## Powiązana dokumentacja
 
-- [Design-Patterns](Design-Patterns.md) - Wzorce projektowe używane w XOOPS
-- [Database Layer](../Database/Database-Layer.md) - Szczegóły abstrakcji bazy danych
-- [Smarty Basics](../Templates/Smarty-Basics.md) - Dokumentacja systemu szablonów
-- [Security Best Practices](../Security/Security-Best-Practices.md) - Wytyczne bezpieczeństwa
+- [Design-Patterns](../design-patterns/) - Wzorce projektowe używane w XOOPS
+- [Database Layer](../database/) - Szczegóły abstrakcji bazy danych
+- [Smarty Basics](../templates/smarty-basics/) - Dokumentacja systemu szablonów
+- [Security Best Practices](../security/best-practices/) - Wytyczne bezpieczeństwa
 
 ---
 

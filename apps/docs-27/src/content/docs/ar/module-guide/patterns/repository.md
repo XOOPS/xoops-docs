@@ -8,7 +8,7 @@ lang: ar
 <span class="version-badge version-25x">2.5.x ✅</span> <span class="version-badge version-40x">4.0.x ✅</span>
 
 :::note[غير متأكد إذا كان هذا هو النمط الصحيح؟]
-انظر [اختيار نمط الوصول للبيانات](../Choosing-Data-Access-Pattern.md) لمقارنة المعالجات والمستودعات والخدمات و CQRS.
+انظر [اختيار نمط الوصول للبيانات](../../data-access-patterns/) لمقارنة المعالجات والمستودعات والخدمات و CQRS.
 :::
 
 :::tip[يعمل اليوم وغداً]
@@ -123,10 +123,10 @@ class UserService
 ## الوثائق ذات الصلة
 
 انظر أيضاً:
-- [MVC-Pattern](../Patterns/MVC-Pattern.md) للتكامل مع المتحكم
-- [Service-Layer](../Patterns/Service-Layer.md) لتنفيذ الخدمة
-- [DTO-Pattern](DTO-Pattern.md) لكائنات نقل البيانات
-- [Testing](../Best-Practices/Testing.md) لاختبار المستودع
+- [MVC-Pattern](../mvc/) للتكامل مع المتحكم
+- [Service-Layer](../service-layer/) لتنفيذ الخدمة
+- [DTO-Pattern](../dto/) لكائنات نقل البيانات
+- [Testing](../../best-practices/testing/) لاختبار المستودع
 
 ---
 

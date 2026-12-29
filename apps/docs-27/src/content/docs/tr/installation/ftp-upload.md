@@ -53,4 +53,4 @@ FTP istemcisinin CHMOD iletişim kutusu (veya SSH) aracılığıyla, Bölüm 2'd
 
 ## 5. Yükleyiciyi başlatın
 
-Tarayıcınızı sitenin herkese açık URL sayfasına yönlendirin. Tüm dosyalar yerindeyse, XOOPS Kurulum Sihirbazı başlar ve bu kılavuzun geri kalanını [Bölüm 2](chapter-2-introduction.md)'den itibaren takip edebilirsiniz.
+Tarayıcınızı sitenin herkese açık URL sayfasına yönlendirin. Tüm dosyalar yerindeyse, XOOPS Kurulum Sihirbazı başlar ve bu kılavuzun geri kalanını [Bölüm 2](../)'den itibaren takip edebilirsiniz.

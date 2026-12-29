@@ -5,7 +5,7 @@ title: "XOOPS 事件系統"
 <span class="version-badge version-25x">2.5.x: 預加載</span> <span class="version-badge version-40x">4.0.x: PSR-14</span>
 
 :::note[不確定使用哪個事件系統？]
-請參閱 [選擇事件系統](Choosing-Event-System.md)，以獲得決策樹和兩種方法的程式碼示例。
+請參閱 [選擇事件系統](./)，以獲得決策樹和兩種方法的程式碼示例。
 :::
 
 :::note[XOOPS 中的兩個事件系統]
@@ -260,7 +260,7 @@ final class ContentModerationListener
 
 ## 相關文檔
 
-- [模組開發](../03-Module-Development/Module-Development.md) - 模組開發
-- [事件系統指南](../07-XOOPS-4.0/Implementation-Guides/Event-System-Guide.md) - PSR-14 指南
-- [掛鉤-事件](Hooks-Events.md) - 舊版掛鉤
-- [事件和掛鉤](../10-Vision2026-Module/Developer-Guide/Events-and-Hooks.md) - 事件示例
+- [模組開發](../../module-guide/introduction/) - 模組開發
+- [事件系統指南](/xoops-docs/4.x/implementation/event-system/) - PSR-14 指南
+- [掛鉤-事件](../hooks-events/) - 舊版掛鉤
+- [事件和掛鉤](../../modules/publisher/developer-guide/hooks-events/) - 事件示例

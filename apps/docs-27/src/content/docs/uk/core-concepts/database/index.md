@@ -9,7 +9,7 @@ description: "Вичерпний посібник із абстракції ба
 > Розуміння абстракції бази даних XOOPS, збереження об’єктів і створення запитів.
 
 :::tip[Доступ до даних у майбутньому]
-Шаблон handler/Criteria працює в обох версіях. Щоб підготуватися до XOOPS 4.0, розгляньте обгортку обробників у [класах сховища](../../03-Module-Development/Patterns/Repository-Pattern.md) для кращої тестованості. Див. [Вибір шаблону доступу до даних](../../03-Module-Development/Choosing-Data-Access-Pattern.md).
+Шаблон handler/Criteria працює в обох версіях. Щоб підготуватися до XOOPS 4.0, розгляньте обгортку обробників у [класах сховища](../../module-guide/patterns/repository/) для кращої тестованості. Див. [Вибір шаблону доступу до даних](../../module-guide/data-access-patterns/).
 :::
 
 ---
@@ -525,10 +525,10 @@ CREATE TABLE `{PREFIX}_mymodule_articles` (
 
 ## 🔗 Пов’язана документація
 
-- [Глибоке занурення системи критеріїв](../../04-API-Reference/Kernel/Criteria.md)
-- [Патерни дизайну - Фабрика](../Architecture/Design-Patterns.md)
-- [SQL Запобігання ін'єкціям](../Security/SQL-Injection-Prevention.md)
-- [Довідка XoopsDatabase API](../../04-API-Reference/Database/XoopsDatabase.md)
+- [Глибоке занурення системи критеріїв](../../api-reference/kernel/criteria/)
+- [Патерни дизайну - Фабрика](../design-patterns/)
+- [SQL Запобігання ін'єкціям](../security/sql-injection/)
+- [Довідка XoopsDatabase API](../../api-reference/database/xoops-database/)
 
 ---
 

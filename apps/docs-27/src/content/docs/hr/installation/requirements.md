@@ -95,8 +95,8 @@ Možda će vam trebati dodatni alati za postavljanje i prilagodbu instalacije XO
 * Uređivač teksta
 * Softver za arhiviranje za rad s datotekama izdanja XOOPS (_.zip_ ili _.tar.gz_).
 
-Pogledajte odjeljak [Tools of the Trade](../tools/tools.md) za neke prijedloge za odgovarajuće alate i skupove web poslužitelja ako je potrebno.
+Pogledajte odjeljak [Tools of the Trade](../../getting-started/tools/) za neke prijedloge za odgovarajuće alate i skupove web poslužitelja ako je potrebno.
 
 ## Posebne teme
 
-Neke specifične kombinacije softvera sustava mogu zahtijevati neke dodatne konfiguracije za rad sa XOOPS. Ako koristite SELinux okruženje ili nadograđujete stariju stranicu s prilagođenim themes, pogledajte [Posebne teme](specialtopics.md) za više informacija.
+Neke specifične kombinacije softvera sustava mogu zahtijevati neke dodatne konfiguracije za rad sa XOOPS. Ako koristite SELinux okruženje ili nadograđujete stariju stranicu s prilagođenim themes, pogledajte [Posebne teme](../special-topics/) za više informacija.

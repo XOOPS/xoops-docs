@@ -9,8 +9,8 @@ Design Patterns sind wiederverwendbare Lösungen für häufig auftretende Softwa
 
 :::note[Quick Pattern Selection]
 Unsicher, welches Pattern verwenden? Siehe:
-- [Wählen eines Data-Access-Patterns](../../03-Module-Development/Choosing-Data-Access-Pattern.md) — Handler vs Repository vs Service vs CQRS
-- [Wählen eines Event Systems](../Choosing-Event-System.md) — Preloads vs PSR-14 Events
+- [Wählen eines Data-Access-Patterns](../../module-guide/data-access-patterns/) — Handler vs Repository vs Service vs CQRS
+- [Wählen eines Event Systems](../event-system/) — Preloads vs PSR-14 Events
 :::
 
 ## Übersicht
@@ -896,9 +896,9 @@ class ArticleServiceTest extends \PHPUnit\Framework\TestCase
 
 ## Verwandte Dokumentation
 
-- [XOOPS-Architecture](XOOPS-Architecture.md) - Gesamtsystem-Architektur
-- [Database Layer](../Database/Database-Layer.md) - Datenpersistenz-Patterns
-- [Security Best Practices](../Security/Security-Best-Practices.md) - Sichere Pattern-Implementierung
+- [XOOPS-Architecture](../architecture/) - Gesamtsystem-Architektur
+- [Database Layer](../database/) - Datenpersistenz-Patterns
+- [Security Best Practices](../security/best-practices/) - Sichere Pattern-Implementierung
 
 ---
 

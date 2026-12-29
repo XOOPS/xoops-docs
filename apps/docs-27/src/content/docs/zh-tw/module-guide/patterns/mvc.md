@@ -6,7 +6,7 @@ description: "XOOPS 模塊中的模型-視圖-控制器架構實現"
 <span class="version-badge version-xmf">XMF Required</span> <span class="version-badge version-40x">4.0.x Native</span>
 
 :::note[不確定這是否是正確的模式？]
-請查看[選擇數據訪問模式](../Choosing-Data-Access-Pattern.md)以獲取關於何時使用 MVC 與更簡單模式的指導。
+請查看[選擇數據訪問模式](../../data-access-patterns/)以獲取關於何時使用 MVC 與更簡單模式的指導。
 :::
 
 :::caution[澄清：XOOPS 架構]
@@ -16,7 +16,7 @@ description: "XOOPS 模塊中的模型-視圖-控制器架構實現"
 
 **XOOPS 4.0** 將原生支持帶有 PSR-15 中間件和適當路由的 MVC。
 
-另見：[當前 XOOPS 架構](../../02-Core-Concepts/Architecture/XOOPS-Architecture.md)
+另見：[當前 XOOPS 架構](../../../core-concepts/architecture/)
 :::
 
 模型-視圖-控制器 (MVC) 模式是用於在 XOOPS 模塊中分離關注點的基礎架構模式。此模式將應用程序分為三個相互連接的組件。
@@ -105,10 +105,10 @@ class UserController
 ## 相關文檔
 
 另見：
-- [Repository-Pattern](../Patterns/Repository-Pattern.md) 用於高級數據訪問
-- [Service-Layer](../Patterns/Service-Layer.md) 用於業務邏輯抽象
-- [Code-Organization](../Best-Practices/Code-Organization.md) 用於項目結構
-- [Testing](../Best-Practices/Testing.md) 用於 MVC 測試策略
+- [Repository-Pattern](../repository/) 用於高級數據訪問
+- [Service-Layer](../service-layer/) 用於業務邏輯抽象
+- [Code-Organization](../../best-practices/code-organization/) 用於項目結構
+- [Testing](../../best-practices/testing/) 用於 MVC 測試策略
 
 ---
 

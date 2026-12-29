@@ -843,7 +843,7 @@ block_latest.tpl   → publisher_block_latest.tpl Rename, check
 
 - [Dokumentacija Smarty](https://www.Smarty.net/documentation)
 - [Založnik GitHub](https://github.com/XoopsModules25x/publisher)
-- [XOOPS Vodnik po predlogah](../../02-Core-Concepts/Templates/Smarty-Basics.md)
+- [XOOPS Vodnik po predlogah](../../../../core-concepts/templates/smarty-basics/)
 
 ---
 

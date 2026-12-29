@@ -221,9 +221,9 @@ flowchart LR
 
 ## Povezana dokumentacija
 
-- [Vodnik po vzorcu repozitorija](Patterns/Repository-Pattern.md)
-- [Vodnik po vzorcu storitvenega sloja](Patterns/Service-Layer-Pattern.md)
-- [CQRS Vodnik po vzorcih](../07-XOOPS-4.0/Implementation-Guides/CQRS-Pattern-Guide.md) *(napredno)*
-- [Pogodba hibridnega načina](../07-XOOPS-4.0/Specifications/Hybrid-Mode-Contract.md)---
+- [Vodnik po vzorcu repozitorija](../patterns/repository/)
+- [Vodnik po vzorcu storitvenega sloja](../patterns/service-layer/)
+- [CQRS Vodnik po vzorcih](/xoops-docs/4.x/implementation/cqrs/) *(napredno)*
+- [Pogodba hibridnega načina](/xoops-docs/4.x/reference/hybrid-mode/)---
 
 #vzorci #dostop do podatkov #odločitveno drevo #najboljše prakse #XOOPS

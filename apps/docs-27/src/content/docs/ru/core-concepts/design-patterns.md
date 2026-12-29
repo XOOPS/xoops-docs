@@ -9,8 +9,8 @@ description: "Всестороннее руководство по паттер�
 
 :::note[Быстрый выбор паттерна]
 Не уверены, какой паттерн использовать? Смотрите:
-- [Выбор паттерна доступа к данным](../../03-Module-Development/Choosing-Data-Access-Pattern.md) — обработчики vs репозиторий vs сервис vs CQRS
-- [Выбор системы событий](../Choosing-Event-System.md) — preloads vs PSR-14 события
+- [Выбор паттерна доступа к данным](../../module-guide/data-access-patterns/) — обработчики vs репозиторий vs сервис vs CQRS
+- [Выбор системы событий](../event-system/) — preloads vs PSR-14 события
 :::
 
 ## Обзор
@@ -896,9 +896,9 @@ class ArticleServiceTest extends \PHPUnit\Framework\TestCase
 
 ## Связанная документация
 
-- [Архитектура XOOPS](XOOPS-Architecture.md) - Описание общей архитектуры системы
-- [Слой базы данных](../Database/Database-Layer.md) - Паттерны персистентности данных
-- [Лучшие практики безопасности](../Security/Security-Best-Practices.md) - Безопасная реализация паттернов
+- [Архитектура XOOPS](../architecture/) - Описание общей архитектуры системы
+- [Слой базы данных](../database/) - Паттерны персистентности данных
+- [Лучшие практики безопасности](../security/best-practices/) - Безопасная реализация паттернов
 
 ---
 

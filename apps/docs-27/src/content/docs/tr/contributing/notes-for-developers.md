@@ -9,7 +9,7 @@ Diğer bir fark ise, geliştirme sisteminize açık internet üzerinden (yani, b
 
 Çoğu geliştirici, kaynak koduna, bir web sunucusu yığınına ve kod ve veritabanıyla çalışmak için gereken tüm araçlara sahip olan bir _localhost_ sistemi üzerinde çalışır.
 
-Daha fazla bilgiyi [Ticaret Araçları](../tools/tools.md) bölümünde bulabilirsiniz.
+Daha fazla bilgiyi [Ticaret Araçları](../../getting-started/tools/) bölümünde bulabilirsiniz.
 
 ## Git ve Sanal Konaklar
 

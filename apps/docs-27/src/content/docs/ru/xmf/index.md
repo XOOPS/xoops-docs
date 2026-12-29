@@ -83,7 +83,7 @@ $helper = Helper::getHelper('mymodule');
 
 ### Безопасная обработка запросов
 
-Класс [Request](../05-XMF-Framework/Basics/XMF-Request.md) обеспечивает типобезопасный доступ к данным HTTP запроса с встроенной очисткой:
+Класс [Request](request/) обеспечивает типобезопасный доступ к данным HTTP запроса с встроенной очисткой:
 
 ```mermaid
 flowchart LR
@@ -129,7 +129,7 @@ $email = Request::getEmail('email', '');
 
 ### Система помощника модулей
 
-[Помощник модулей](../05-XMF-Framework/Basics/XMF-Module-Helper.md) обеспечивает удобный доступ к функциональности, связанной с модулями:
+[Помощник модулей](module-helper/) обеспечивает удобный доступ к функциональности, связанной с модулями:
 
 ```php
 $helper = \Xmf\Module\Helper::getHelper('mymodule');
@@ -146,7 +146,7 @@ $handler = $helper->getHandler('items');
 
 ### Управление разрешениями
 
-[Помощник разрешений](../05-XMF-Framework/Recipes/Permission-Helper.md) упрощает обработку разрешений XOOPS:
+[Помощник разрешений](recipes/permission-helper/) упрощает обработку разрешений XOOPS:
 
 ```php
 $permHelper = new \Xmf\Module\Helper\Permission();
@@ -161,20 +161,20 @@ if ($permHelper->checkPermission('view', $itemId)) {
 
 ### Основы
 
-- [Getting-Started-with-XMF](../05-XMF-Framework/Basics/Getting-Started-with-XMF.md) - Установка и базовое использование
-- [XMF-Request](../05-XMF-Framework/Basics/XMF-Request.md) - Обработка запросов и валидация входных данных
-- [XMF-Module-Helper](../05-XMF-Framework/Basics/XMF-Module-Helper.md) - Использование класса помощника модулей
+- [Getting-Started-with-XMF](getting-started/) - Установка и базовое использование
+- [XMF-Request](request/) - Обработка запросов и валидация входных данных
+- [XMF-Module-Helper](module-helper/) - Использование класса помощника модулей
 
 ### Рецепты
 
-- [Permission-Helper](../05-XMF-Framework/Recipes/Permission-Helper.md) - Работа с разрешениями
-- [Module-Admin-Pages](../05-XMF-Framework/Recipes/Module-Admin-Pages.md) - Создание стандартизированных административных интерфейсов
+- [Permission-Helper](recipes/permission-helper/) - Работа с разрешениями
+- [Module-Admin-Pages](recipes/admin-pages/) - Создание стандартизированных административных интерфейсов
 
 ### Справочник
 
-- [JWT](../05-XMF-Framework/Reference/JWT.md) - Реализация JSON Web Token
-- [Database](../05-XMF-Framework/Reference/Database.md) - Утилиты базы данных и управление схемой
-- [Metagen](Reference/Metagen.md) - Утилиты метаданных и SEO
+- [JWT](reference/jwt/) - Реализация JSON Web Token
+- [Database](reference/database/) - Утилиты базы данных и управление схемой
+- [Metagen](reference/metagen/) - Утилиты метаданных и SEO
 
 ## Требования
 

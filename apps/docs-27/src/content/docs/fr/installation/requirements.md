@@ -98,8 +98,8 @@ Vous pourriez avoir besoin de certains outils supplémentaires pour configurer e
 * Éditeur de texte
 * Logiciel d'archive pour travailler avec les fichiers de version XOOPS (_.zip_ ou _.tar.gz_).
 
-Consultez la section [Outils du métier](../tools/tools.md) pour obtenir quelques suggestions d'outils appropriés et de piles de serveurs web si nécessaire.
+Consultez la section [Outils du métier](../../getting-started/tools/) pour obtenir quelques suggestions d'outils appropriés et de piles de serveurs web si nécessaire.
 
 ## Sujets spéciaux
 
-Certaines combinaisons spécifiques de logiciels système pourraient nécessiter des configurations supplémentaires pour fonctionner avec XOOPS. Si vous utilisez un environnement SELinux, ou mettez à niveau un site plus ancien avec des thèmes personnalisés, veuillez consulter [Sujets spéciaux](specialtopics.md) pour plus d'informations.
+Certaines combinaisons spécifiques de logiciels système pourraient nécessiter des configurations supplémentaires pour fonctionner avec XOOPS. Si vous utilisez un environnement SELinux, ou mettez à niveau un site plus ancien avec des thèmes personnalisés, veuillez consulter [Sujets spéciaux](../special-topics/) pour plus d'informations.

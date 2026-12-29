@@ -72,7 +72,7 @@ Bu endişe şu durumlarda geçerlidir:
 Canlı trafiği yükseltilmiş bir siteye geçirmeden önce, birlikte gönderilen ön kontrol tarayıcısını çalıştırın.
 `/upgrade/` dizini. `/themes/` ve `/modules/`'yi tarar ve Smarty 4 uyumsuzluk arar
 ve çoğunu otomatik olarak onarabilir. Bkz.
-Ayrıntılar için [Ön Kontrol Kontrolü](../upgrading/upgrade/preflight.md) sayfasına bakın.
+Ayrıntılar için [Ön Kontrol Kontrolü](../upgrade/preflight/) sayfasına bakın.
 
 Bir yükleme veya yükseltme sonrasında template hataları ile karşılaşırsanız:
 

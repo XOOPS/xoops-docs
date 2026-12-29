@@ -2,7 +2,7 @@
 title: "Ejecutando Actualización"
 ---
 
-Antes de ejecutar el actualizador principal, asegúrate de que has completado la [Comprobación Previa](preflight.md). La UI de actualización requiere que lo previo sea ejecutado al menos una vez y te dirigirá allí si no lo has hecho.
+Antes de ejecutar el actualizador principal, asegúrate de que has completado la [Comprobación Previa](../preflight/). La UI de actualización requiere que lo previo sea ejecutado al menos una vez y te dirigirá allí si no lo has hecho.
 
 Lanza la actualización apuntando tu navegador al directorio _upgrade_ de tu sitio:
 

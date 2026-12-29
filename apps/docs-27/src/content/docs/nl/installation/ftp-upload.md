@@ -56,4 +56,4 @@ Maak via het CHMOD-dialoogvenster van de FTP-client (of SSH) de mappen uit Hoofd
 
 ## 5. Start het installatieprogramma
 
-Ga met uw browser naar de openbare URL van de site. Als alle bestanden aanwezig zijn, wordt de XOOPS Installatiewizard gestart en kunt u de rest van deze handleiding volgen vanaf [Hoofdstuk 2](chapter-2-introduction.md).
+Ga met uw browser naar de openbare URL van de site. Als alle bestanden aanwezig zijn, wordt de XOOPS Installatiewizard gestart en kunt u de rest van deze handleiding volgen vanaf [Hoofdstuk 2](../).

@@ -83,7 +83,7 @@ Kekhawatiran ini berlaku ketika Anda:
 Sebelum mengalihkan lalu lintas langsung ke situs yang ditingkatkan, jalankan pemindai pra-penerbangan yang dikirimkan dalam
 Direktori `/upgrade/`. Ini memindai `/themes/` dan `/modules/` mencari ketidakcocokan Smarty 4
 dan secara otomatis dapat memperbaiki banyak di antaranya. Lihat
-Halaman [Pemeriksaan Pra-penerbangan](../upgrading/upgrade/preflight.md) untuk detailnya.
+Halaman [Pemeriksaan Pra-penerbangan](../upgrade/preflight/) untuk detailnya.
 
 Jika Anda menemukan kesalahan template setelah instalasi atau peningkatan:
 

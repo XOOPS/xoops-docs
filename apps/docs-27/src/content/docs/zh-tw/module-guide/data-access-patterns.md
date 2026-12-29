@@ -234,10 +234,10 @@ flowchart LR
 
 ## 相關文件
 
-- [Repository 模式指南](Patterns/Repository-Pattern.md)
-- [Service Layer 模式指南](Patterns/Service-Layer-Pattern.md)
-- [CQRS 模式指南](../07-XOOPS-4.0/Implementation-Guides/CQRS-Pattern-Guide.md) *(進階)*
-- [混合模式合約](../07-XOOPS-4.0/Specifications/Hybrid-Mode-Contract.md)
+- [Repository 模式指南](../patterns/repository/)
+- [Service Layer 模式指南](../patterns/service-layer/)
+- [CQRS 模式指南](/xoops-docs/4.x/implementation/cqrs/) *(進階)*
+- [混合模式合約](/xoops-docs/4.x/reference/hybrid-mode/)
 
 ---
 

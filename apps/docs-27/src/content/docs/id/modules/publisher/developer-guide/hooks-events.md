@@ -817,8 +817,8 @@ function log_publisher_events($data) {
 ## Sumber Daya
 
 - [Penerbit GitHub](https://github.com/XoopsModules25x/publisher)
-- [Sistem Acara XOOPS](../../03-Module-Development/Module-Development.md)
-- [Pengembangan Plugin](../../03-Module-Development/Module-Development.md)
+- [Sistem Acara XOOPS](../../../../module-guide/introduction/)
+- [Pengembangan Plugin](../../../../module-guide/introduction/)
 
 ---
 

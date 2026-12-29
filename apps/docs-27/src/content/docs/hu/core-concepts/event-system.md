@@ -4,7 +4,7 @@ title: "XOOPS eseményrendszer"
 <span class="version-badge version-25x">2.5.x: Előtöltések</span> <span class="version-badge version-40x">4.0.x: PSR-14</span>
 
 :::note[Nem tudja, melyik eseményrendszert használja?]
-Az [Eseményrendszer kiválasztása](Choosing-Event-System.md) részben talál egy döntési fát, amely mindkét megközelítéshez kódpéldákat tartalmaz.
+Az [Eseményrendszer kiválasztása](./) részben talál egy döntési fát, amely mindkét megközelítéshez kódpéldákat tartalmaz.
 :::
 
 :::megjegyzés[Két eseményrendszer a XOOPS-ban]
@@ -259,7 +259,7 @@ final class ContentModerationListener
 
 ## Kapcsolódó dokumentáció
 
-- [modul-fejlesztés](../03-module-Development/module-Development.md) - modulfejlesztés
-- [Esemény-rendszer-útmutató](../07-XOOPS-4.0/Implementation-Guides/Event-System-Guide.md) - PSR-14 útmutató
-- [Hookok-Events](Hooks-Events.md) - Örökös hookok
-- [Events-and-Hooks](../10-Vision2026-module/Developer-Guide/Events-and-Hooks.md) - Eseménypéldák
+- [modul-fejlesztés](../../module-guide/introduction/) - modulfejlesztés
+- [Esemény-rendszer-útmutató](/xoops-docs/4.x/implementation/event-system/) - PSR-14 útmutató
+- [Hookok-Events](../hooks-events/) - Örökös hookok
+- [Events-and-Hooks](../../modules/publisher/developer-guide/hooks-events/) - Eseménypéldák

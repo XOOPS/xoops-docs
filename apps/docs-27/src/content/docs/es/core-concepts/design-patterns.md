@@ -9,8 +9,8 @@ Los patrones de diseño son soluciones reutilizables a problemas comunes de dise
 
 :::note[Selección rápida de patrones]
 ¿No está seguro de qué patrón usar? Consulte:
-- [Elegir un patrón de acceso a datos](../../03-Module-Development/Choosing-Data-Access-Pattern.md) — controladores vs repositorio vs servicio vs CQRS
-- [Elegir un sistema de eventos](../Choosing-Event-System.md) — precargas vs eventos PSR-14
+- [Elegir un patrón de acceso a datos](../../module-guide/data-access-patterns/) — controladores vs repositorio vs servicio vs CQRS
+- [Elegir un sistema de eventos](../event-system/) — precargas vs eventos PSR-14
 :::
 
 ## Descripción general
@@ -896,9 +896,9 @@ class ArticleServiceTest extends \PHPUnit\Framework\TestCase
 
 ## Related Documentation
 
-- [XOOPS-Architecture](XOOPS-Architecture.md) - Overall system architecture
-- [Database Layer](../Database/Database-Layer.md) - Data persistence patterns
-- [Security Best Practices](../Security/Security-Best-Practices.md) - Secure pattern implementation
+- [XOOPS-Architecture](../architecture/) - Overall system architecture
+- [Database Layer](../database/) - Data persistence patterns
+- [Security Best Practices](../security/best-practices/) - Secure pattern implementation
 
 ---
 

@@ -39,6 +39,6 @@ cd mysite
 
 ## 다음 단계
 
-- [전체 설치 가이드](./installation/) — 서버 구성, 권한, 문제 해결
-- [모듈 가이드](./module-guide/introduction/) — 첫 번째 모듈 구축
-- [테마 가이드](./theme-guide/introduction/) — 테마를 생성하거나 맞춤 설정하세요.
+- [전체 설치 가이드](../installation/) — 서버 구성, 권한, 문제 해결
+- [모듈 가이드](../module-guide/introduction/) — 첫 번째 모듈 구축
+- [테마 가이드](../theme-guide/introduction/) — 테마를 생성하거나 맞춤 설정하세요.

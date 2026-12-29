@@ -29,7 +29,7 @@ A biztonsági mentés és az adatbázis _visszaállítása_ folyékonyan fontos 
 
 ## Másoljon új fájlokat a webhelyre
 
-Az új fájlok webhelyre másolása gyakorlatilag megegyezik az [Előkészületek](../../installation/preparations/) lépéssel a telepítés során. A _xoops_data_ és _xoops_lib_ könyvtárakat oda kell másolni, ahová a telepítés során áthelyezték. Ezután másolja át a disztribúció _htdocs_ könyvtárának többi tartalmát (a következő részben tárgyalt néhány kivétellel) a webgyökér meglévő fájljaira és könyvtáraira.
+Az új fájlok webhelyre másolása gyakorlatilag megegyezik az [Előkészületek](../../preparations/) lépéssel a telepítés során. A _xoops_data_ és _xoops_lib_ könyvtárakat oda kell másolni, ahová a telepítés során áthelyezték. Ezután másolja át a disztribúció _htdocs_ könyvtárának többi tartalmát (a következő részben tárgyalt néhány kivétellel) a webgyökér meglévő fájljaira és könyvtáraira.
 
 A XOOPS 2.7.0 verzióban egy új disztribúció meglévő webhely tetejére másolása **nem írja felül a meglévő konfigurációs fájlokat**, például `mainfile.php` vagy `xoops_data/data/secure.php`. Ez örvendetes változás a korábbi verziókhoz képest, de még mindig teljes biztonsági másolatot kell készítenie az indítás előtt.
 
@@ -46,7 +46,7 @@ A fő `/upgrade/` munkafolyamat elindítása előtt futtassa a `upgrade/` könyv
 5. Futtassa újra a vizsgálatot, amíg meg nem tisztul
 6. Csak ezután folytassa a fő frissítéssel
 
-A teljes áttekintésért tekintse meg az [Preflight Check](preflight.md) oldalt.
+A teljes áttekintésért tekintse meg az [Preflight Check](../preflight/) oldalt.
 
 ### Olyan dolgok, amelyeket esetleg nem szeretne átmásolni
 

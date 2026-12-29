@@ -5,7 +5,7 @@ description: "Реалізація рівня абстракції доступ�
 <span class="version-badge version-25x">2.5.x ✅</span> <span class="version-badge version-40x">4.0.x ✅</span>
 
 :::note[Не впевнені, що це правильний шаблон?]
-Перегляньте [Вибір шаблону доступу до даних](../Choosing-Data-Access-Pattern.md) для дерева рішень, у якому порівнюються обробники, сховища, служби та CQRS.
+Перегляньте [Вибір шаблону доступу до даних](../../data-access-patterns/) для дерева рішень, у якому порівнюються обробники, сховища, служби та CQRS.
 :::
 
 :::tip[Працює сьогодні та завтра]
@@ -116,10 +116,10 @@ class UserService
 ## Пов'язана документація
 
 Дивіться також:
-- [MVC-шаблон](../Patterns/MVC-Pattern.md) для інтеграції контролера
-- [Service-Layer](../Patterns/Service-Layer.md) для впровадження служби
-- [DTO-Pattern](DTO-Pattern.md) для об’єктів передачі даних
-- [Тестування](../Best-Practices/Testing.md) для тестування сховища
+- [MVC-шаблон](../mvc/) для інтеграції контролера
+- [Service-Layer](../service-layer/) для впровадження служби
+- [DTO-Pattern](../dto/) для об’єктів передачі даних
+- [Тестування](../../best-practices/testing/) для тестування сховища
 
 ---
 

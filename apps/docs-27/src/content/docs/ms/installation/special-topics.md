@@ -42,7 +42,7 @@ telah dikemas kini untuk keserasian Smarty 4.Kebimbangan terpakai apabila anda:-
 - memasang tema tersuai atau modul pihak ketiga yang lebih lama ke dalam XOOPS 2.7.0.Sebelum menukar trafik langsung ke tapak yang dinaik taraf, jalankan pengimbas prapenerbangan yang dihantar dalam
 Direktori `/upgrade/`. Ia mengimbas `/themes/` dan `/modules/` mencari ketidakserasian Smarty 4
 dan secara automatik boleh membaiki kebanyakannya. Lihat
-Halaman [Semakan Pra Penerbangan](../upgrading/upgrade/preflight.md) untuk butiran.Jika anda terkena ralat templat selepas pemasangan atau peningkatan:1. Jalankan semula `/upgrade/preflight.php` dan atasi sebarang isu yang dilaporkan.
+Halaman [Semakan Pra Penerbangan](../upgrade/preflight/) untuk butiran.Jika anda terkena ralat templat selepas pemasangan atau peningkatan:1. Jalankan semula `/upgrade/preflight.php` dan atasi sebarang isu yang dilaporkan.
 2. Kosongkan cache templat yang disusun dengan mengalih keluar semua kecuali `index.html` daripada
    `xoops_data/caches/smarty_compile/`.
 3. Tukar sementara kepada tema yang dihantar seperti `xbootstrap5` atau `default` untuk mengesahkan masalah

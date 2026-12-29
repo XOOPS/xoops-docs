@@ -10,7 +10,7 @@ title: “开发人员须知”
 
 大多数开发人员在 _localhost_ 系统上工作，该系统具有源代码、Web 服务器堆栈以及使用代码和数据库所需的任何工具。
 
-您可以在第 [Tools of the Trade](../tools/tools.md) 章中找到更多信息。
+您可以在第 [Tools of the Trade](../../getting-started/tools/) 章中找到更多信息。
 
 ## Git 和虚拟主机
 

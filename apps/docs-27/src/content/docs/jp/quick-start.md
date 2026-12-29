@@ -39,6 +39,6 @@ cd mysite
 
 ## 次のステップ
 
-- [完全インストールガイド](./installation/) — サーバー設定、権限、トラブルシューティング
-- [モジュールガイド](./module-guide/introduction/) — 最初のモジュールを構築
-- [テーマガイド](./theme-guide/introduction/) — テーマを作成またはカスタマイズ
+- [完全インストールガイド](../installation/) — サーバー設定、権限、トラブルシューティング
+- [モジュールガイド](../module-guide/introduction/) — 最初のモジュールを構築
+- [テーマガイド](../theme-guide/introduction/) — テーマを作成またはカスタマイズ

@@ -8,7 +8,7 @@ XOOPS 2.7.0은 2.5.x 시리즈의 중요한 업데이트입니다. 설치 또는
 
 XOOPS 2.7.0에는 **PHP 8.2 이상**이 필요합니다. PHP 7.x 이하 버전은 더 이상 지원되지 않습니다. PHP 8.4 이상이 강력히 권장됩니다.
 
-**조치:** 시작하기 전에 호스트가 PHP 8.2+를 제공하는지 확인하세요. [요구사항](installation/requirements.md)을 참조하세요.
+**조치:** 시작하기 전에 호스트가 PHP 8.2+를 제공하는지 확인하세요. [요구사항](../../installation/requirements/)을 참조하세요.
 
 ## MySQL 5.7이 새로운 최소 사양입니다.
 
@@ -28,7 +28,7 @@ XOOPS 2.7.0에는 **PHP 8.2 이상**이 필요합니다. PHP 7.x 이하 버전�
 
 XOOPS 2.7.0은 **Composer**를 사용하여 PHP 종속성을 관리합니다. `xoops_lib/vendor/`에 거주합니다. 이전에 코어 또는 모듈(PHPMailer, HTMLPurifier, Smarty 등)에 번들로 포함되었던 타사 라이브러리가 이제 Composer를 통해 제공됩니다.
 
-**조치:** 대부분의 사이트 운영자는 아무 것도 할 필요가 없습니다. 릴리스 타르볼은 `vendor/`이 이미 채워진 상태로 배송됩니다. 사이트를 이동하거나 업그레이드하는 경우 `vendor/`을 포함하여 전체 `xoops_lib/` 트리를 복사하세요. git 저장소를 복제하는 개발자는 `htdocs/xoops_lib/` 내에서 `composer install`을 실행해야 합니다. [개발자를 위한 참고사항](notes-for-developers/developers.md)을 참조하세요.
+**조치:** 대부분의 사이트 운영자는 아무 것도 할 필요가 없습니다. 릴리스 타르볼은 `vendor/`이 이미 채워진 상태로 배송됩니다. 사이트를 이동하거나 업그레이드하는 경우 `vendor/`을 포함하여 전체 `xoops_lib/` 트리를 복사하세요. git 저장소를 복제하는 개발자는 `htdocs/xoops_lib/` 내에서 `composer install`을 실행해야 합니다. [개발자를 위한 참고사항](../../contributing/notes-for-developers/)을 참조하세요.
 
 ## 새롭게 강화된 세션 쿠키 기본 설정
 
@@ -57,7 +57,7 @@ XOOPS 2.7.0에는 업데이트된 프런트엔드 테마가 포함되어 있습�
 
 Symfony VarDumper를 기반으로 하는 새로운 **DebugBar** 모듈은 선택적 설치 가능 모듈 중 하나로 제공됩니다. 개발 및 준비에 유용하지만 일반적으로 공용 프로덕션 사이트에는 설치되지 않습니다.
 
-[테마 선택](installation/installation/step-12.md) 및 [모듈 설치](installation/installation/step-13.md)를 참조하세요.
+[테마 선택](../../installation/wizard/step-12/) 및 [모듈 설치](../../installation/wizard/step-13/)를 참조하세요.
 
 ## 새 릴리스에서 복사해도 더 이상 구성을 덮어쓰지 않습니다.
 
@@ -81,5 +81,5 @@ XOOPS 2.7.0의 관리 테마는 이제 개별 시스템 관리 템플릿을 재�
 
 ## 다음은 어디로 갈까?
 
-* 새롭게 시작하시나요? [요구사항](installation/requirements.md)을 계속 진행하세요.
+* 새롭게 시작하시나요? [요구사항](../../installation/requirements/)을 계속 진행하세요.
 * 2.5.x에서 업그레이드하시나요? [업그레이드](../../installation/upgrade/)로 시작한 다음 [실행 전 확인](../../installation/upgrade/preflight/)을 실행하세요.

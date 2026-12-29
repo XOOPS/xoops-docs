@@ -190,10 +190,10 @@ class ApiController
 ## Povezana dokumentacija
 
 Glej tudi:
-- [Service-Layer](../Patterns/Service-Layer.md) za integracijo storitve
-- [Repository-Pattern](../Patterns/Repository-Pattern.md) za dostop do podatkov
-- [MVC-Vzorec](../Patterns/MVC-Pattern.md) za uporabo krmilnika
-- [Testiranje](../Best-Practices/Testing.md) za DTO testiranje
+- [Service-Layer](../service-layer/) za integracijo storitve
+- [Repository-Pattern](../repository/) za dostop do podatkov
+- [MVC-Vzorec](../mvc/) za uporabo krmilnika
+- [Testiranje](../../best-practices/testing/) za DTO testiranje
 
 ---
 

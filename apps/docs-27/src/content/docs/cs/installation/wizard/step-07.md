@@ -64,4 +64,4 @@ chmod g+w mainfile.php
 
 ### Prostředí SELinux
 
-Kontexty zabezpečení SELinux mohou být zdrojem problémů. Pokud by to mohlo platit, další informace naleznete v části [Speciální témata](../specialtopics.md).
+Kontexty zabezpečení SELinux mohou být zdrojem problémů. Pokud by to mohlo platit, další informace naleznete v části [Speciální témata](../../special-topics/).

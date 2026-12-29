@@ -816,8 +816,8 @@ function log_publisher_events($data) {
 ## Források
 
 - [Publisher GitHub](https://github.com/XOOPSmodules25x/publisher)
-- [XOOPS Events System](../../03-module-Development/module-Development.md)
-- [Plugin fejlesztés](../../03-module-Development/module-Development.md)
+- [XOOPS Events System](../../../../module-guide/introduction/)
+- [Plugin fejlesztés](../../../../module-guide/introduction/)
 
 ---
 

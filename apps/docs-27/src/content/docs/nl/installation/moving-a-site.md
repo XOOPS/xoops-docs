@@ -3,7 +3,7 @@ title: "Een site verplaatsen"
 ---
 Het kan een zeer nuttige techniek zijn om een ​​prototype te maken van een nieuwe XOOPS-site op een lokaal systeem of een ontwikkelingsserver. Het kan ook erg verstandig zijn om een ​​XOOPS-upgrade eerst op een kopie van uw productiesite te testen, voor het geval er iets misgaat. Om dit te bereiken moet u uw XOOPS-site van de ene site naar de andere kunnen verplaatsen. Dit is wat u moet weten om uw XOOPS-site succesvol te verplaatsen.
 
-De eerste stap is het opzetten van uw nieuwe siteomgeving. Dezelfde items die worden behandeld in de sectie [Voorbereidingen](../installation/preparations/) zijn hier ook van toepassing.
+De eerste stap is het opzetten van uw nieuwe siteomgeving. Dezelfde items die worden behandeld in de sectie [Voorbereidingen](../preparations/) zijn hier ook van toepassing.
 
 Kort samengevat zijn deze stappen:
 
@@ -37,7 +37,7 @@ XOOPS 2.7.0 beheert de PHP-afhankelijkheden via Composer, binnen `xoops_lib/`. D
 
 ## Stel de nieuwe omgeving in
 
-Dezelfde items die worden behandeld in de sectie [Voorbereidingen](../installation/preparations/) zijn hier ook van toepassing. We gaan er hier van uit dat u over de hosting beschikt die u nodig heeft voor de site die u verplaatst.
+Dezelfde items die worden behandeld in de sectie [Voorbereidingen](../preparations/) zijn hier ook van toepassing. We gaan er hier van uit dat u over de hosting beschikt die u nodig heeft voor de site die u verplaatst.
 
 ### Belangrijke informatie (mainfile.php en secure.php)
 
@@ -103,7 +103,7 @@ Het wijzigen van dit soort koppelingen is niet eenvoudig te automatiseren, omdat
 
 ### Kopieer de bestanden naar de nieuwe site
 
-Kopieer uw nu gewijzigde bestanden naar uw nieuwe site. De technieken zijn dezelfde als die werden gebruikt tijdens [Installatie](../installation/installation/), d.w.z. met behulp van FTP.
+Kopieer uw nu gewijzigde bestanden naar uw nieuwe site. De technieken zijn dezelfde als die werden gebruikt tijdens [Installatie](../wizard/), d.w.z. met behulp van FTP.
 
 ## Kopieer de bestaande sitedatabase
 
@@ -121,11 +121,11 @@ Als u tabellen in uw database heeft die niet afkomstig zijn uit XOOPS of de modu
 
 ### Herstel de database naar de nieuwe server
 
-Op uw nieuwe host, met behulp van uw nieuwe database, herstelt u de database met behulp van [tools](../tools/tools.md), zoals het tabblad _Import_ in _phpMyAdmin_ (of _bigdump_ indien nodig).
+Op uw nieuwe host, met behulp van uw nieuwe database, herstelt u de database met behulp van [tools](../../getting-started/tools/), zoals het tabblad _Import_ in _phpMyAdmin_ (of _bigdump_ indien nodig).
 
 ### Update URL's en paden in de database
 
-Update alle http-links naar bronnen op uw site in uw database. Dit kan een enorme inspanning zijn, en er is een [tool](../tools/tools.md) om dit gemakkelijker te maken.Interconnect/it heeft een product genaamd Search-Replace-DB dat hierbij kan helpen. Het wordt geleverd met ingebouwde kennis van Wordpress- en Drupal-omgevingen. Zoals het nu is, kan deze tool erg nuttig zijn, maar het is nog beter als het op de hoogte is van uw XOOPS. U kunt een XOOPS-bewuste versie vinden op [https://github.com/geekwright/srdb](https://github.com/geekwright/srdb)
+Update alle http-links naar bronnen op uw site in uw database. Dit kan een enorme inspanning zijn, en er is een [tool](../../getting-started/tools/) om dit gemakkelijker te maken.Interconnect/it heeft een product genaamd Search-Replace-DB dat hierbij kan helpen. Het wordt geleverd met ingebouwde kennis van Wordpress- en Drupal-omgevingen. Zoals het nu is, kan deze tool erg nuttig zijn, maar het is nog beter als het op de hoogte is van uw XOOPS. U kunt een XOOPS-bewuste versie vinden op [https://github.com/geekwright/srdb](https://github.com/geekwright/srdb)
 
 Volg de instructies in het bestand README.md om dit hulpprogramma te downloaden en tijdelijk op uw site te installeren. Eerder hebben we de definitie van XOOPS_URL gewijzigd. Wanneer u dit hulpprogramma uitvoert, wilt u de originele XOOPS_URL-definitie vervangen door de nieuwe definitie, d.w.z. vervang [http://localhost/xoops](http://localhost/xoops) door [https://example.com](https://example.com)
 

@@ -55,4 +55,4 @@ chmod g+w mainfile.php
 ```
 ### Okolja SELinux
 
-Varnostni konteksti SELinux so lahko vir težav. Če to morda velja, si oglejte [Posebne teme](../specialtopics.md) za več informacij.
+Varnostni konteksti SELinux so lahko vir težav. Če to morda velja, si oglejte [Posebne teme](../../special-topics/) za več informacij.

@@ -7,7 +7,7 @@ Ta stran opisuje **konceptualno arhitekturo** XOOPS, ki velja tako za trenutno (
 
 **Za podrobnosti glede različice:**
 - **XOOPS 2.5.x Danes:** Uporablja `mainfile.php`, globalne vrednosti (`$xoopsDB`, `$xoopsUser`), prednalaganja in vzorec upravljalnika
-- **XOOPS 4.0 Target:** PSR-15 vmesna programska oprema, vsebnik DI, usmerjevalnik - glejte [Načrt](../../07-XOOPS-4.0/XOOPS-4.0-Roadmap.md)
+- **XOOPS 4.0 Target:** PSR-15 vmesna programska oprema, vsebnik DI, usmerjevalnik - glejte [Načrt](/xoops-docs/4.x/roadmap/)
 :::
 
 Ta dokument nudi obsežen pregled sistemske arhitekture XOOPS in pojasnjuje, kako različne komponente delujejo skupaj, da ustvarijo prilagodljiv in razširljiv sistem za upravljanje vsebine.
@@ -148,7 +148,7 @@ sequenceDiagram
 | `$xoopsConfig` | `array` | Nalaganje konfiguracije | Sistemska konfiguracija |
 
 :::opomba[XOOPS 4.0 Primerjava]
-V XOOPS 4.0 je vzorec krmilnika strani nadomeščen s cevovodom **PSR-15 Middleware Pipeline** in dispečiranjem na podlagi usmerjevalnika. Globali so nadomeščeni z vbrizgavanjem odvisnosti. Glejte [pogodbo o hibridnem načinu](../../07-XOOPS-4.0/Specifications/Hybrid-Mode-Contract.md) za jamstva združljivosti med selitvijo.
+V XOOPS 4.0 je vzorec krmilnika strani nadomeščen s cevovodom **PSR-15 Middleware Pipeline** in dispečiranjem na podlagi usmerjevalnika. Globali so nadomeščeni z vbrizgavanjem odvisnosti. Glejte [pogodbo o hibridnem načinu](/xoops-docs/4.x/reference/hybrid-mode/) za jamstva združljivosti med selitvijo.
 :::
 
 ### 1. Faza zagona
@@ -474,10 +474,10 @@ $content = $myts->displayTarea($rawContent, 1, 1, 1);
 
 ## Povezana dokumentacija
 
-- [Design-Patterns](Design-Patterns.md) - Oblikovalski vzorci, uporabljeni v XOOPS
-- [Sloj baze podatkov](../Database/Database-Layer.md) - Podrobnosti abstrakcije baze podatkov
-- [Smarty Basics](../Templates/Smarty-Basics.md) - Sistemska dokumentacija predloge
-- [Najboljše varnostne prakse](../Security/Security-Best-Practices.md) - Varnostne smernice
+- [Design-Patterns](../design-patterns/) - Oblikovalski vzorci, uporabljeni v XOOPS
+- [Sloj baze podatkov](../database/) - Podrobnosti abstrakcije baze podatkov
+- [Smarty Basics](../templates/smarty-basics/) - Sistemska dokumentacija predloge
+- [Najboljše varnostne prakse](../security/best-practices/) - Varnostne smernice
 
 ---
 

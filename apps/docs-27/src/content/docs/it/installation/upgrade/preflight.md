@@ -18,7 +18,7 @@ Non ogni problema può essere riparato automaticamente. Alcuni modelli avranno b
 
 ## Esecuzione dello scanner
 
-1. Copia la directory `upgrade/` della distribuzione nella radice web del tuo sito (se non lo hai già fatto come parte del passaggio [Preparazioni per l'aggiornamento](step-01.md)).
+1. Copia la directory `upgrade/` della distribuzione nella radice web del tuo sito (se non lo hai già fatto come parte del passaggio [Preparazioni per l'aggiornamento](../step-01/)).
 2. Punta il tuo browser all'URL di preflight:
 
    ```text
@@ -67,8 +67,8 @@ Con il preflight completato, puoi avviare l'aggiornatore principale su:
 http://example.com/upgrade/
 ```
 
-Vedi [Aggiornamento in esecuzione](step-02.md) per i passaggi successivi.
+Vedi [Aggiornamento in esecuzione](../step-02/) per i passaggi successivi.
 
 ## Se salti il preflight
 
-Saltare il preflight è fortemente sconsigliato, ma se hai aggiornato senza eseguirlo e ora stai vedendo errori di modello, vedi la sezione Errori di modello Smarty 4 di [Risoluzione dei problemi](step-03.md). Puoi eseguire il preflight dopo il fatto e cancellare `xoops_data/caches/smarty_compile/` per recuperare.
+Saltare il preflight è fortemente sconsigliato, ma se hai aggiornato senza eseguirlo e ora stai vedendo errori di modello, vedi la sezione Errori di modello Smarty 4 di [Risoluzione dei problemi](../step-03/). Puoi eseguire il preflight dopo il fatto e cancellare `xoops_data/caches/smarty_compile/` per recuperare.

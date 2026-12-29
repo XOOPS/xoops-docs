@@ -231,10 +231,10 @@ flowchart LR
 
 ## संबंधित दस्तावेज़ीकरण
 
-- [रिपॉजिटरी पैटर्न गाइड](Patterns/Repository-Pattern.md)
-- [सर्विस लेयर पैटर्न गाइड](Patterns/Service-Layer-Pattern.md)
-- [CQRS पैटर्न गाइड](../07-XOOPS-4.0/Implementation-Guides/CQRS-Pattern-Guide.md) *(उन्नत)*
-- [हाइब्रिड मोड अनुबंध](../07-XOOPS-4.0/Specifications/Hybrid-Mode-Contract.md)
+- [रिपॉजिटरी पैटर्न गाइड](../patterns/repository/)
+- [सर्विस लेयर पैटर्न गाइड](../patterns/service-layer/)
+- [CQRS पैटर्न गाइड](/xoops-docs/4.x/implementation/cqrs/) *(उन्नत)*
+- [हाइब्रिड मोड अनुबंध](/xoops-docs/4.x/reference/hybrid-mode/)
 
 ---
 

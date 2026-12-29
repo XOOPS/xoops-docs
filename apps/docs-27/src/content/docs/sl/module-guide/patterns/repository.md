@@ -5,7 +5,7 @@ description: "Implementacija plasti abstrakcije dostopa do podatkov"
 <span class="version-badge version-25x">2.5.x ✅</span> <span class="version-badge version-40x">4.0.x ✅</span>
 
 :::opomba[Niste prepričani, ali je to pravi vzorec?]
-Glejte [Izbira vzorca dostopa do podatkov](../Choosing-Data-Access-Pattern.md) za drevo odločitev, ki primerja obdelovalce, repozitorije, storitve in CQRS.
+Glejte [Izbira vzorca dostopa do podatkov](../../data-access-patterns/) za drevo odločitev, ki primerja obdelovalce, repozitorije, storitve in CQRS.
 :::
 
 :::nasvet[Deluje danes in jutri]
@@ -114,10 +114,10 @@ class UserService
 ## Povezana dokumentacija
 
 Glej tudi:
-- [MVC-Vzorec](../Patterns/MVC-Pattern.md) za integracijo krmilnika
-- [Service-Layer](../Patterns/Service-Layer.md) za izvedbo storitve
-- [DTO-Vzorec](DTO-Pattern.md) za objekte prenosa podatkov
-- [Testiranje](../Best-Practices/Testing.md) za testiranje repozitorija
+- [MVC-Vzorec](../mvc/) za integracijo krmilnika
+- [Service-Layer](../service-layer/) za izvedbo storitve
+- [DTO-Vzorec](../dto/) za objekte prenosa podatkov
+- [Testiranje](../../best-practices/testing/) za testiranje repozitorija
 
 ---
 

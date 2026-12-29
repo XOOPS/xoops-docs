@@ -39,6 +39,6 @@ Après la configuration, visitez:
 
 ## Étapes suivantes
 
-- [Guide d'installation complet](./installation/) — configuration du serveur, permissions, dépannage
-- [Guide des modules](./module-guide/introduction/) — construisez votre premier module
-- [Guide des thèmes](./theme-guide/introduction/) — créez ou personnalisez un thème
+- [Guide d'installation complet](../installation/) — configuration du serveur, permissions, dépannage
+- [Guide des modules](../module-guide/introduction/) — construisez votre premier module
+- [Guide des thèmes](../theme-guide/introduction/) — créez ou personnalisez un thème

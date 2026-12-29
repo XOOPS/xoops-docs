@@ -6,7 +6,7 @@ description: "Implementering af dataadgangsabstraktionslag"
 <span class="version-badge version-25x">2.5.x ✅</span> <span class="version-badge version-40x">4.0.x ✅</span>
 
 :::note[Ikke sikker på om dette er det rigtige mønster?]
-Se [Valg af et dataadgangsmønster](../Choosing-Data-Access-Pattern.md) for et beslutningstræ, der sammenligner handlere, lagre, tjenester og CQRS.
+Se [Valg af et dataadgangsmønster](../../data-access-patterns/) for et beslutningstræ, der sammenligner handlere, lagre, tjenester og CQRS.
 :::
 
 :::tip[Virker i dag og i morgen]
@@ -121,10 +121,10 @@ class UserService
 ## Relateret dokumentation
 
 Se også:
-- [MVC-Pattern](../Patterns/MVC-Pattern.md) til controllerintegration
-- [Service-Layer](../Patterns/Service-Layer.md) til serviceimplementering
-- [DTO-Pattern](DTO-Pattern.md) til dataoverførselsobjekter
-- [Test](../Best-Practices/Testing.md) til depottest
+- [MVC-Pattern](../mvc/) til controllerintegration
+- [Service-Layer](../service-layer/) til serviceimplementering
+- [DTO-Pattern](../dto/) til dataoverførselsobjekter
+- [Test](../../best-practices/testing/) til depottest
 
 ---
 

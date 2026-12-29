@@ -8,7 +8,7 @@ Esta página descreve a **arquitetura conceitual** do XOOPS que se aplica às ve
 
 **Para detalhes específicos da versão:**
 - **XOOPS 2.5.x Atual:** Usa `mainfile.php`, globais (`$xoopsDB`, `$xoopsUser`), preloads e padrão de handlers
-- **XOOPS 4.0 Alvo:** Middleware PSR-15, container DI, roteador - veja [Roadmap](../../07-XOOPS-4.0/XOOPS-4.0-Roadmap.md)
+- **XOOPS 4.0 Alvo:** Middleware PSR-15, container DI, roteador - veja [Roadmap](/xoops-docs/4.x/roadmap/)
 :::
 
 Este documento fornece uma visão geral abrangente da arquitetura do sistema XOOPS, explicando como os vários componentes funcionam juntos para criar um sistema de gerenciamento de conteúdo flexível e extensível.
@@ -153,7 +153,7 @@ sequenceDiagram
 | `$xoopsConfig` | `array` | Carregamento de configuração | Configuração do sistema |
 
 :::note[Comparação XOOPS 4.0]
-No XOOPS 4.0, o padrão Page Controller é substituído por um **Pipeline de Middleware PSR-15** e despacho baseado em roteador. As globais são substituídas por injeção de dependência. Veja [Contrato de Modo Híbrido](../../07-XOOPS-4.0/Specifications/Hybrid-Mode-Contract.md) para garantias de compatibilidade durante a migração.
+No XOOPS 4.0, o padrão Page Controller é substituído por um **Pipeline de Middleware PSR-15** e despacho baseado em roteador. As globais são substituídas por injeção de dependência. Veja [Contrato de Modo Híbrido](/xoops-docs/4.x/reference/hybrid-mode/) para garantias de compatibilidade durante a migração.
 :::
 
 ### 1. Fase de Bootstrap
@@ -505,10 +505,10 @@ $content = $myts->displayTarea($rawContent, 1, 1, 1);
 
 ## Documentação Relacionada
 
-- [Design-Patterns](Design-Patterns.md) - Padrões de design usados no XOOPS
-- [Database Layer](../Database/Database-Layer.md) - Detalhes de abstração de banco de dados
-- [Smarty Basics](../Templates/Smarty-Basics.md) - Documentação do sistema de templates
-- [Security Best Practices](../Security/Security-Best-Practices.md) - Diretrizes de segurança
+- [Design-Patterns](../design-patterns/) - Padrões de design usados no XOOPS
+- [Database Layer](../database/) - Detalhes de abstração de banco de dados
+- [Smarty Basics](../templates/smarty-basics/) - Documentação do sistema de templates
+- [Security Best Practices](../security/best-practices/) - Diretrizes de segurança
 
 ---
 

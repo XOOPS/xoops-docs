@@ -38,6 +38,6 @@ Nakon postavljanja posjetite:
 
 ## Sljedeći koraci
 
-- [Potpuni vodič za instalaciju](./installation/) — konfiguracija poslužitelja, dopuštenja, rješavanje problema
-- [Vodič za module](./module-guide/introduction/) — izgradite svoj prvi modul
-- [Vodič za teme](./theme-guide/introduction/) — izradite ili prilagodite temu
+- [Potpuni vodič za instalaciju](../installation/) — konfiguracija poslužitelja, dopuštenja, rješavanje problema
+- [Vodič za module](../module-guide/introduction/) — izgradite svoj prvi modul
+- [Vodič za teme](../theme-guide/introduction/) — izradite ili prilagodite temu

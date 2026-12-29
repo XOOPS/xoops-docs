@@ -904,7 +904,7 @@ block_latest.tpl   → publisher_block_latest.tpl إعادة تسمية، فحص
 
 - [وثائق Smarty](https://www.smarty.net/documentation)
 - [مستودع Publisher على GitHub](https://github.com/XoopsModules25x/publisher)
-- [دليل قوالب XOOPS](../../02-Core-Concepts/Templates/Smarty-Basics.md)
+- [دليل قوالب XOOPS](../../../../core-concepts/templates/smarty-basics/)
 
 ---
 

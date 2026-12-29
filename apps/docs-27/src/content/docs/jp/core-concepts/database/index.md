@@ -10,7 +10,7 @@ description: "XOOPSデータベース抽象化、XoopsObject、ハンドラー�
 > XOOPSデータベース抽象化、オブジェクト永続化、クエリ構築の理解。
 
 :::tip[将来プルーフなデータアクセス]
-ハンドラー/Criteriaパターンは両方のバージョンで動作します。XOOPS 4.0に向けて準備するため、ハンドラーを[Repositoryクラス](../../03-Module-Development/Patterns/Repository-Pattern.md)でラップすることを検討してください。テスト性を向上させます。[データアクセスパターン選択](../../03-Module-Development/Choosing-Data-Access-Pattern.md)を参照してください。
+ハンドラー/Criteriaパターンは両方のバージョンで動作します。XOOPS 4.0に向けて準備するため、ハンドラーを[Repositoryクラス](../../module-guide/patterns/repository/)でラップすることを検討してください。テスト性を向上させます。[データアクセスパターン選択](../../module-guide/data-access-patterns/)を参照してください。
 :::
 
 ---
@@ -564,10 +564,10 @@ CREATE TABLE `{PREFIX}_mymodule_articles` (
 
 ## 🔗 関連ドキュメント
 
-- [Criteria System Deep Dive](../../04-API-Reference/Kernel/Criteria.md)
-- [Design Patterns - Factory](../Architecture/Design-Patterns.md)
-- [SQL Injection Prevention](../Security/SQL-Injection-Prevention.md)
-- [XoopsDatabase API Reference](../../04-API-Reference/Database/XoopsDatabase.md)
+- [Criteria System Deep Dive](../../api-reference/kernel/criteria/)
+- [Design Patterns - Factory](../design-patterns/)
+- [SQL Injection Prevention](../security/sql-injection/)
+- [XoopsDatabase API Reference](../../api-reference/database/xoops-database/)
 
 ---
 

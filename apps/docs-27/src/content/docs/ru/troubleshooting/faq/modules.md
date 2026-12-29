@@ -51,8 +51,8 @@ description: "Часто задаваемые вопросы по использ
 
 ## Похожие FAQ
 
-- [Installation FAQ](installation.md)
-- [Performance FAQ](performance.md)
+- [Installation FAQ](../../../installation/)
+- [Performance FAQ](../performance/)
 
 ---
 

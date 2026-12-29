@@ -10,7 +10,7 @@ description: "מדריך מקיף להפשטת מסד נתונים XOOPS, XoopsO
 > הבנת הפשטת מסד נתונים של XOOPS, התמדה של אובייקטים ובניית שאילתות.
 
 :::טיפ[הוכחת עתיד את הגישה לנתונים שלך]
-תבנית handler/Criteria פועלת בשתי הגרסאות. כדי להתכונן ל-XOOPS 4.0, שקול לעטוף מטפלים ב-[מחלקות מאגר](../../03-Module-Development/Patterns/Repository-Pattern.md) לשיפור יכולת הבדיקה. ראה [בחירת דפוס גישה לנתונים](../../03-Module-Development/Choosing-Data-Access-Pattern.md).
+תבנית handler/Criteria פועלת בשתי הגרסאות. כדי להתכונן ל-XOOPS 4.0, שקול לעטוף מטפלים ב-[מחלקות מאגר](../../module-guide/patterns/repository/) לשיפור יכולת הבדיקה. ראה [בחירת דפוס גישה לנתונים](../../module-guide/data-access-patterns/).
 :::
 
 ---
@@ -564,10 +564,10 @@ CREATE TABLE `{PREFIX}_mymodule_articles` (
 
 ## 🔗 תיעוד קשור
 
-- [Criteria System Deep Dive](../../04-API-Reference/Kernel/Criteria.md)
-- [דפוסי עיצוב - מפעל](../Architecture/Design-Patterns.md)
-- [SQL מניעת הזרקה](../Security/SQL-Injection-Prevention.md)
-- [XoopsDatabase API הפניה](../../04-API-Reference/Database/XoopsDatabase.md)
+- [Criteria System Deep Dive](../../api-reference/kernel/criteria/)
+- [דפוסי עיצוב - מפעל](../design-patterns/)
+- [SQL מניעת הזרקה](../security/sql-injection/)
+- [XoopsDatabase API הפניה](../../api-reference/database/xoops-database/)
 
 ---
 

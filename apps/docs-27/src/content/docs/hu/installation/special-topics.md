@@ -82,7 +82,7 @@ Az aggodalom akkor érvényes, ha Ön:
 Mielőtt az élő forgalmat frissített webhelyre váltaná, futtassa a csomagban található repülés előtti szkennert
 `/upgrade/` könyvtár. Beolvassa a `/themes/` és `/modules/` Smarty 4 inkompatibilitást keresve
 és ezek közül sokat automatikusan megjavíthat. Lásd a
-[Preflight Check](../upgrading/upgrade/preflight.md) oldalon a részletekért.
+[Preflight Check](../upgrade/preflight/) oldalon a részletekért.
 
 Ha sablonhibákat talál a telepítés vagy frissítés után:
 

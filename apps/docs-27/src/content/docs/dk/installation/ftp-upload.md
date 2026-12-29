@@ -57,4 +57,4 @@ Gennem FTP-klientens CHMOD-dialog (eller SSH), gør de mapper, der er angivet i 
 
 ## 5. Start installationsprogrammet
 
-Peg med din browser på webstedets offentlige URL. Hvis alle filer er på plads, starter XOOPS installationsguiden, og du kan følge resten af ​​denne vejledning fra [Kapitel 2](chapter-2-introduction.md) og fremefter.
+Peg med din browser på webstedets offentlige URL. Hvis alle filer er på plads, starter XOOPS installationsguiden, og du kan følge resten af ​​denne vejledning fra [Kapitel 2](../) og fremefter.

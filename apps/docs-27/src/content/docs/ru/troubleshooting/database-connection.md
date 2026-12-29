@@ -73,8 +73,8 @@ mysql> exit;
 
 ## Похожие руководства
 
-- [Белый экран](white-screen.md)
-- [Установка](../modules/publisher/user-guide/installation.md)
+- [Белый экран](../white-screen/)
+- [Установка](../../modules/publisher/user-guide/installation/)
 
 ---
 

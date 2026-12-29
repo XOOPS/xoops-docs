@@ -7,7 +7,7 @@ Ez az oldal a XOOPS **koncepcionális architektúráját** írja le, amely a jel
 
 **Verzióspecifikus részletekért:**
 - **XOOPS 2.5.x Ma:** `mainfile.php`, globális (`$xoopsDB`, `$xoopsUser`), előtöltést és kezelőmintát használ
-- **XOOPS 4.0 Cél:** PSR-15 köztes szoftver, DI konténer, útválasztó - lásd [Útiterv](../../07-XOOPS-4.0/XOOPS-4.0-Roadmap.md)
+- **XOOPS 4.0 Cél:** PSR-15 köztes szoftver, DI konténer, útválasztó - lásd [Útiterv](/xoops-docs/4.x/roadmap/)
 :::
 
 Ez a dokumentum átfogó áttekintést nyújt a XOOPS rendszerarchitektúráról, elmagyarázva, hogyan működnek együtt a különböző összetevők egy rugalmas és bővíthető tartalomkezelő rendszer létrehozásában.
@@ -152,7 +152,7 @@ sequenceDiagram
 | `$xoopsConfig` | `array` | Config load | Rendszerkonfiguráció |
 
 :::megjegyzés[XOOPS 4.0 összehasonlítás]
-A XOOPS 4.0 verzióban az oldalvezérlő mintát egy **PSR-15 Middleware Pipeline** és útválasztó alapú diszpécsere váltja fel. A globálisokat felváltja a függőségi injekció. Lásd a [Hibrid mód szerződés](../../07-XOOPS-4.0/Specifications/Hybrid-Mode-Contract.md) című részt a kompatibilitási garanciákért az átállás során.
+A XOOPS 4.0 verzióban az oldalvezérlő mintát egy **PSR-15 Middleware Pipeline** és útválasztó alapú diszpécsere váltja fel. A globálisokat felváltja a függőségi injekció. Lásd a [Hibrid mód szerződés](/xoops-docs/4.x/reference/hybrid-mode/) című részt a kompatibilitási garanciákért az átállás során.
 :::
 
 ### 1. Bootstrap fázis
@@ -504,10 +504,10 @@ $content = $myts->displayTarea($rawContent, 1, 1, 1);
 
 ## Kapcsolódó dokumentáció
 
-- [Tervezési minták](Design-Patterns.md) - A XOOPS-ban használt tervezési minták
-- [Adatbázisréteg](../Database/Database-Layer.md) - Adatbázis-absztrakció részletei
-- [Smarty Basics](../Templates/Smarty-Basics.md) - Sablonrendszerdokumentáció
-- [Bevált biztonsági gyakorlatok](../Security/Security-Best-Practices.md) - Biztonsági irányelvek
+- [Tervezési minták](../design-patterns/) - A XOOPS-ban használt tervezési minták
+- [Adatbázisréteg](../database/) - Adatbázis-absztrakció részletei
+- [Smarty Basics](../templates/smarty-basics/) - Sablonrendszerdokumentáció
+- [Bevált biztonsági gyakorlatok](../security/best-practices/) - Biztonsági irányelvek
 
 ---
 

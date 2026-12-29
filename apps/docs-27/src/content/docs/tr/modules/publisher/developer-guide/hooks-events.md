@@ -744,8 +744,8 @@ function log_publisher_events($data) {
 ## Kaynaklar
 
 - [Publisher GitHub](https://github.com/XoopsModules25x/publisher)
-- [XOOPS Etkinlik Sistemi](../../03-Module-Development/Module-Development.md)
-- [Eklenti Geliştirme](../../03-Module-Development/Module-Development.md)
+- [XOOPS Etkinlik Sistemi](../../../../module-guide/introduction/)
+- [Eklenti Geliştirme](../../../../module-guide/introduction/)
 
 ---
 

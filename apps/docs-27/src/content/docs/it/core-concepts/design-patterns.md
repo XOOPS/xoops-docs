@@ -9,8 +9,8 @@ I pattern di design sono soluzioni riutilizzabili a problemi comuni di progettaz
 
 :::note[Selezione rapida dei pattern]
 Non sei sicuro di quale pattern usare? Vedi:
-- [Scelta di un pattern di accesso ai dati](../../03-Module-Development/Choosing-Data-Access-Pattern.md) — handler vs repository vs service vs CQRS
-- [Scelta di un sistema di eventi](../Choosing-Event-System.md) — preload vs eventi PSR-14
+- [Scelta di un pattern di accesso ai dati](../../module-guide/data-access-patterns/) — handler vs repository vs service vs CQRS
+- [Scelta di un sistema di eventi](../event-system/) — preload vs eventi PSR-14
 :::
 
 ## Panoramica
@@ -896,9 +896,9 @@ class ArticleServiceTest extends \PHPUnit\Framework\TestCase
 
 ## Related Documentation
 
-- [XOOPS-Architecture](XOOPS-Architecture.md) - Overall system architecture
-- [Database Layer](../Database/Database-Layer.md) - Data persistence patterns
-- [Security Best Practices](../Security/Security-Best-Practices.md) - Secure pattern implementation
+- [XOOPS-Architecture](../architecture/) - Overall system architecture
+- [Database Layer](../database/) - Data persistence patterns
+- [Security Best Practices](../security/best-practices/) - Secure pattern implementation
 
 ---
 

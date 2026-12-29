@@ -8,7 +8,7 @@ XOOPS 2.7.0 是從 2.5.x 系列的重要更新。在安裝或升級前，請檢�
 
 XOOPS 2.7.0 需要 **PHP 8.2 或更新版本**。不再支援 PHP 7.x 及更早版本。強烈建議使用 PHP 8.4 或更高版本。
 
-**動作：** 開始前，請確認您的主機提供 PHP 8.2+。請參閱[要求](installation/requirements.md)。
+**動作：** 開始前，請確認您的主機提供 PHP 8.2+。請參閱[要求](../../installation/requirements/)。
 
 ## MySQL 5.7 是新的最小值
 
@@ -28,7 +28,7 @@ XOOPS 2.7.0 需要 **PHP 8.2 或更新版本**。不再支援 PHP 7.x 及更早�
 
 XOOPS 2.7.0 使用 **Composer** 管理其 PHP 相依性。這些住在 `xoops_lib/vendor/` 中。以前捆綁到核心或模組中的第三方程式庫 — PHPMailer、HTMLPurifier、Smarty 等 — 現在透過 Composer 提供。
 
-**動作：** 大多數網站營運者不需要做任何事 — 發行 tarball 隨附已填充的 `vendor/`。如果您移動或升級網站，請複製整個 `xoops_lib/` 樹，包括 `vendor/`。複製 git 儲存庫的開發人員應在 `htdocs/xoops_lib/` 內執行 `composer install`。請參閱[開發人員注意事項](notes-for-developers/developers.md)。
+**動作：** 大多數網站營運者不需要做任何事 — 發行 tarball 隨附已填充的 `vendor/`。如果您移動或升級網站，請複製整個 `xoops_lib/` 樹，包括 `vendor/`。複製 git 儲存庫的開發人員應在 `htdocs/xoops_lib/` 內執行 `composer install`。請參閱[開發人員注意事項](../../contributing/notes-for-developers/)。
 
 ## 新的加強工作階段 Cookie 偏好設定
 
@@ -57,7 +57,7 @@ XOOPS 2.7.0 隨附更新的前端主題：
 
 新的 **DebugBar** 模組基於 Symfony VarDumper，作為可選的可安裝模組之一提供。它適用於開發和中繼環境，但通常不在公開生產網站上安裝。
 
-請參閱[選擇主題](installation/installation/step-12.md)和[模組安裝](installation/installation/step-13.md)。
+請參閱[選擇主題](../../installation/wizard/step-12/)和[模組安裝](../../installation/wizard/step-13/)。
 
 ## 複製新版本不再覆寫設定
 
@@ -81,5 +81,5 @@ XOOPS 2.7.0 中的管理員主題現在可以覆寫個別系統管理員樣板�
 
 ## 接下來要去的地方
 
-* 從頭開始？繼續進行[要求](installation/requirements.md)。
+* 從頭開始？繼續進行[要求](../../installation/requirements/)。
 * 從 2.5.x 升級？開始使用[升級](../../installation/upgrade/)，然後執行[預檢檢查](../../installation/upgrade/preflight/)。

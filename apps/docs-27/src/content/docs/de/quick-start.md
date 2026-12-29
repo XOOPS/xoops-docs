@@ -39,6 +39,6 @@ Nach der Einrichtung besuchen Sie:
 
 ## Nächste Schritte
 
-- [Vollständiger Installationsleitfaden](./installation/) — Serverkonfiguration, Berechtigungen, Fehlerbehebung
-- [Modulleitfaden](./module-guide/introduction/) — erstellen Sie Ihr erstes Modul
-- [Design-Leitfaden](./theme-guide/introduction/) — erstellen oder passen Sie ein Design an
+- [Vollständiger Installationsleitfaden](../installation/) — Serverkonfiguration, Berechtigungen, Fehlerbehebung
+- [Modulleitfaden](../module-guide/introduction/) — erstellen Sie Ihr erstes Modul
+- [Design-Leitfaden](../theme-guide/introduction/) — erstellen oder passen Sie ein Design an

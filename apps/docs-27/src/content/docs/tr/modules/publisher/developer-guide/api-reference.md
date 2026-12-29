@@ -805,7 +805,7 @@ if (!$itemHandler->insert($item)) {
 ## Kaynaklar
 
 - [Publisher GitHub](https://github.com/XoopsModules25x/publisher)
-- [XOOPS API](../../04-API-Reference/API-Reference.md)
+- [XOOPS API](../../../../api-reference/)
 - [PHP Belgeler](https://www.php.net/docs.php)
 
 ---

@@ -6,7 +6,7 @@ description: "Model-View-Controller-Architektur-Implementierung in XOOPS-Modulen
 <span class="version-badge version-xmf">XMF Required</span> <span class="version-badge version-40x">4.0.x Native</span>
 
 :::note[Not sicher, ob dies das richtige Muster ist?]
-Siehe [Auswahl eines Datenzugriffsmuster](../Choosing-Data-Access-Pattern.md) für Hinweise zur Verwendung von MVC vs. einfacheren Mustern.
+Siehe [Auswahl eines Datenzugriffsmuster](../../data-access-patterns/) für Hinweise zur Verwendung von MVC vs. einfacheren Mustern.
 :::
 
 :::caution[Klarstellung: XOOPS-Architektur]
@@ -16,7 +16,7 @@ Siehe [Auswahl eines Datenzugriffsmuster](../Choosing-Data-Access-Pattern.md) f�
 
 **XOOPS 4.0** wird nativ MVC mit PSR-15-Middleware und ordnungsgemäßem Routing unterstützen.
 
-Siehe auch: [Aktuelle XOOPS-Architektur](../../02-Core-Concepts/Architecture/XOOPS-Architecture.md)
+Siehe auch: [Aktuelle XOOPS-Architektur](../../../core-concepts/architecture/)
 :::
 
 Das Model-View-Controller (MVC)-Muster ist ein grundlegendes Architekturmuster zur Trennung von Bedenken in XOOPS-Modulen. Dieses Muster teilt eine Anwendung in drei miteinander verbundene Komponenten auf.
@@ -105,10 +105,10 @@ class UserController
 ## Verwandte Dokumentation
 
 Siehe auch:
-- [Repository-Pattern](../Patterns/Repository-Pattern.md) für erweiterten Datenzugriff
-- [Service-Layer](../Patterns/Service-Layer.md) für Abstrahierung von Geschäftslogik
-- [Code-Organization](../Best-Practices/Code-Organization.md) für Projektstruktur
-- [Testing](../Best-Practices/Testing.md) für MVC-Test-Strategien
+- [Repository-Pattern](../repository/) für erweiterten Datenzugriff
+- [Service-Layer](../service-layer/) für Abstrahierung von Geschäftslogik
+- [Code-Organization](../../best-practices/code-organization/) für Projektstruktur
+- [Testing](../../best-practices/testing/) für MVC-Test-Strategien
 
 ---
 

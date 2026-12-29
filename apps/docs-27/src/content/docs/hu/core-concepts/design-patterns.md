@@ -8,8 +8,8 @@ A tervezési minták újrafelhasználható megoldások a gyakori szoftvertervez�
 
 :::note[Gyors mintaválasztás]
 Nem biztos benne, hogy melyik mintát használja? Lásd:
-- [Adathozzáférési minta kiválasztása](../../03-module-Development/Choosing-Data-Access-Pattern.md) – kezelők vs adattár vs szolgáltatás vs CQRS
-- [Eseményrendszer kiválasztása](../Choosing-Event-System.md) – előtöltések vs PSR-14 események
+- [Adathozzáférési minta kiválasztása](../../module-guide/data-access-patterns/) – kezelők vs adattár vs szolgáltatás vs CQRS
+- [Eseményrendszer kiválasztása](../event-system/) – előtöltések vs PSR-14 események
 :::
 
 ## Áttekintés
@@ -893,9 +893,9 @@ class ArticleServiceTest extends \PHPUnit\Framework\TestCase
 
 ## Kapcsolódó dokumentáció
 
-- [XOOPS-Architecture](XOOPS-Architecture.md) - Általános rendszerarchitektúra
-- [Adatbázis réteg](../Database/Database-Layer.md) - Adatmegmaradási minták
-- [Bevált biztonsági gyakorlatok](../Security/Security-Best-Practices.md) - Biztonságos mintamegvalósítás
+- [XOOPS-Architecture](../architecture/) - Általános rendszerarchitektúra
+- [Adatbázis réteg](../database/) - Adatmegmaradási minták
+- [Bevált biztonsági gyakorlatok](../security/best-practices/) - Biztonságos mintamegvalósítás
 
 ---
 

@@ -30,7 +30,7 @@ Die Fähigkeit, Ihre Datenbank zu sichern und _wiederherzustellen_, ist eine wic
 
 ## Neue Dateien auf die Website kopieren
 
-Das Kopieren der neuen Dateien auf Ihre Website ist praktisch identisch mit dem [Vorbereitung](../../installation/preparations/) Schritt während der Installation. Sie sollten die Verzeichnisse _xoops_data_ und _xoops_lib_ dorthin kopieren, wo diese während der Installation verlegt wurden. Kopieren Sie dann den Rest des Inhalts des _htdocs_-Verzeichnisses der Distribution (mit einigen Ausnahmen, die im nächsten Abschnitt behandelt werden) über die bestehenden Dateien und Verzeichnisse in Ihrem Web-Root.
+Das Kopieren der neuen Dateien auf Ihre Website ist praktisch identisch mit dem [Vorbereitung](../../preparations/) Schritt während der Installation. Sie sollten die Verzeichnisse _xoops_data_ und _xoops_lib_ dorthin kopieren, wo diese während der Installation verlegt wurden. Kopieren Sie dann den Rest des Inhalts des _htdocs_-Verzeichnisses der Distribution (mit einigen Ausnahmen, die im nächsten Abschnitt behandelt werden) über die bestehenden Dateien und Verzeichnisse in Ihrem Web-Root.
 
 In XOOPS 2.7.0 werden beim Kopieren einer neuen Distribution auf eine bestehende Website **bestehende Konfigurationsdateien nicht überschrieben**, wie `mainfile.php` oder `xoops_data/data/secure.php`. Dies ist eine willkommene Änderung gegenüber früheren Versionen, aber Sie sollten trotzdem eine vollständige Sicherung erstellen, bevor Sie beginnen.
 
@@ -47,7 +47,7 @@ Bevor Sie den Haupt-`/upgrade/`-Workflow starten, müssen Sie den Preflight-Scan
 5. Führen Sie den Scan erneut aus, bis er sauber ist
 6. Nur dann zum Hauptupgrade weitergehen
 
-Siehe die [Preflight-Check](preflight.md) Seite für eine vollständige Anleitung.
+Siehe die [Preflight-Check](../preflight/) Seite für eine vollständige Anleitung.
 
 ### Dinge, die Sie möglicherweise nicht kopieren möchten
 

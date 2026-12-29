@@ -5,7 +5,7 @@ description: "Adathozzáférési absztrakciós réteg megvalósítása"
 <span class="version-badge version-25x">2.5.x ✅</span> <span class="version-badge version-40x">4.0.x ✅</span>
 
 :::megjegyzés[Nem biztos benne, hogy ez a megfelelő minta?]
-A kezelőket, adattárakat, szolgáltatásokat és a CQRS-t összehasonlító döntési fát az [Adat-hozzáférési minta kiválasztása](../Choosing-Data-Access-Pattern.md) részben talál.
+A kezelőket, adattárakat, szolgáltatásokat és a CQRS-t összehasonlító döntési fát az [Adat-hozzáférési minta kiválasztása](../../data-access-patterns/) részben talál.
 :::
 
 :::tipp [Ma és holnap működik]
@@ -120,10 +120,10 @@ class UserService
 ## Kapcsolódó dokumentáció
 
 Lásd még:
-- [MVC-Pattern](../Patterns/MVC-Pattern.md) a vezérlő integrációjához
-- [Service-Layer](../Patterns/Service-Layer.md) a szolgáltatás megvalósításához
-- [DTO-Pattern](DTO-Pattern.md) adatátviteli objektumokhoz
-- [Tesztelés](../Best-Practices/Testing.md) az adattár teszteléséhez
+- [MVC-Pattern](../mvc/) a vezérlő integrációjához
+- [Service-Layer](../service-layer/) a szolgáltatás megvalósításához
+- [DTO-Pattern](../dto/) adatátviteli objektumokhoz
+- [Tesztelés](../../best-practices/testing/) az adattár teszteléséhez
 
 ---
 

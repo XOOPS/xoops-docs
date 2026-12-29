@@ -55,4 +55,4 @@ Putem CHMOD dijaloga (ili SSH) FTP klijenta, web poslužitelju omogućite upisiv
 
 ## 5. Pokrenite instalacijski program
 
-Usmjerite svoj preglednik na javni URL stranice. Ako su sve datoteke na mjestu, pokreće se čarobnjak za instalaciju XOOPS i možete pratiti ostatak ovog vodiča od [Poglavlja 2](chapter-2-introduction.md) nadalje.
+Usmjerite svoj preglednik na javni URL stranice. Ako su sve datoteke na mjestu, pokreće se čarobnjak za instalaciju XOOPS i možete pratiti ostatak ovog vodiča od [Poglavlja 2](../) nadalje.

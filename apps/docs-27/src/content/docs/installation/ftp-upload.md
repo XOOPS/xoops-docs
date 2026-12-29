@@ -55,4 +55,4 @@ Through the FTP client's CHMOD dialog (or SSH), make the directories listed in C
 
 ## 5. Launch the installer
 
-Point your browser at the public URL of the site. If all files are in place, the XOOPS Installation Wizard starts and you can follow the rest of this guide from [Chapter 2](chapter-2-introduction.md) onwards.
+Point your browser at the public URL of the site. If all files are in place, the XOOPS Installation Wizard starts and you can follow the rest of this guide from [Chapter 2](../) onwards.

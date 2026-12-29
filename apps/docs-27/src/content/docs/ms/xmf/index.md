@@ -76,7 +76,7 @@ $helper = Helper::getHelper('mymodule');
 ```
 ### Pengendalian Permintaan Selamat
 
-[Kelas Permintaan](../05-XMF-Framework/Basics/XMF-Request.md) menyediakan akses selamat jenis kepada data permintaan HTTP dengan sanitasi terbina dalam:
+[Kelas Permintaan](request/) menyediakan akses selamat jenis kepada data permintaan HTTP dengan sanitasi terbina dalam:
 ```mermaid
 flowchart LR
     subgraph Input["Raw Input"]
@@ -120,7 +120,7 @@ $email = Request::getEmail('email', '');
 ```
 ### Sistem Pembantu Modul
 
-[Module Helper](../05-XMF-Framework/Basics/XMF-Module-Helper.md) menyediakan akses mudah kepada kefungsian berkaitan modul:
+[Module Helper](module-helper/) menyediakan akses mudah kepada kefungsian berkaitan modul:
 ```php
 $helper = \Xmf\Module\Helper::getHelper('mymodule');
 
@@ -135,7 +135,7 @@ $handler = $helper->getHandler('items');
 ```
 ### Pengurusan Kebenaran
 
-[Permission-Helper](../05-XMF-Framework/Recipes/Permission-Helper.md) memudahkan XOOPS pengendalian kebenaran:
+[Permission-Helper](recipes/permission-helper/) memudahkan XOOPS pengendalian kebenaran:
 ```php
 $permHelper = new \Xmf\Module\Helper\Permission();
 
@@ -148,20 +148,20 @@ if ($permHelper->checkPermission('view', $itemId)) {
 
 ### Asas
 
-- [Bermula-dengan-XMF](../05-XMF-Framework/Basics/Getting-Started-with-XMF.md) - Pemasangan dan penggunaan asas
-- [XMF-Permintaan](../05-XMF-Framework/Basics/XMF-Request.md) - Permintaan pengendalian dan pengesahan input
-- [XMF-Modul-Helper](../05-XMF-Framework/Basics/XMF-Module-Helper.md) - Penggunaan kelas penolong modul
+- [Bermula-dengan-XMF](getting-started/) - Pemasangan dan penggunaan asas
+- [XMF-Permintaan](request/) - Permintaan pengendalian dan pengesahan input
+- [XMF-Modul-Helper](module-helper/) - Penggunaan kelas penolong modul
 
 ### Resipi
 
-- [Permission-Helper](../05-XMF-Framework/Recipes/Permission-Helper.md) - Bekerja dengan kebenaran
-- [Modul-Admin-Pages](../05-XMF-Framework/Recipes/Module-Admin-Pages.md) - Mencipta antara muka pentadbir piawai
+- [Permission-Helper](recipes/permission-helper/) - Bekerja dengan kebenaran
+- [Modul-Admin-Pages](recipes/admin-pages/) - Mencipta antara muka pentadbir piawai
 
 ### Rujukan
 
-- [JWT](../05-XMF-Framework/Reference/JWT.md) - JSON pelaksanaan Token Web
-- [Pangkalan Data](../05-XMF-Framework/Reference/Database.md) - Utiliti pangkalan data dan pengurusan skema
-- [Metagen](Reference/Metagen.md) - Metadata dan SEO utiliti
+- [JWT](reference/jwt/) - JSON pelaksanaan Token Web
+- [Pangkalan Data](reference/database/) - Utiliti pangkalan data dan pengurusan skema
+- [Metagen](reference/metagen/) - Metadata dan SEO utiliti
 
 ## Keperluan
 

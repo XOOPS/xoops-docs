@@ -36,6 +36,6 @@ Kurulumdan sonra şu adresi ziyaret edin:
 
 ## Sonraki Adımlar
 
-- [Tam Kurulum Kılavuzu](./installation/) — sunucu yapılandırması, permissions, sorun giderme
-- [module Rehberi](./module-guide/introduction/) — ilk modülünüzü oluşturun
-- [theme Kılavuzu](./theme-guide/introduction/) — bir theme oluşturun veya özelleştirin
+- [Tam Kurulum Kılavuzu](../installation/) — sunucu yapılandırması, permissions, sorun giderme
+- [module Rehberi](../module-guide/introduction/) — ilk modülünüzü oluşturun
+- [theme Kılavuzu](../theme-guide/introduction/) — bir theme oluşturun veya özelleştirin

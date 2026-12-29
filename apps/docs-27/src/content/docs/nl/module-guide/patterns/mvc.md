@@ -5,7 +5,7 @@ description: "Implementatie van Model-View-Controller-architectuur in XOOPS-modu
 <span class="version-badgeversion-xmf">XMF Vereist</span> <span class="version-badgeversion-40x">4.0.x Native</span>
 
 :::note[Weet je niet zeker of dit het juiste patroon is?]
-Zie [Een patroon voor gegevenstoegang kiezen](../Choosing-Data-Access-Pattern.md) voor richtlijnen over wanneer u MVC moet gebruiken in plaats van eenvoudigere patronen.
+Zie [Een patroon voor gegevenstoegang kiezen](../../data-access-patterns/) voor richtlijnen over wanneer u MVC moet gebruiken in plaats van eenvoudigere patronen.
 :::
 
 :::let op[Verduidelijking: XOOPS-architectuur]
@@ -15,7 +15,7 @@ Zie [Een patroon voor gegevenstoegang kiezen](../Choosing-Data-Access-Pattern.md
 
 **XOOPS 4.0** ondersteunt standaard MVC met PSR-15 middleware en de juiste routering.
 
-Zie ook: [Huidige XOOPS-architectuur](../../02-Core-Concepts/Architecture/XOOPS-Architecture.md)
+Zie ook: [Huidige XOOPS-architectuur](../../../core-concepts/architecture/)
 :::
 
 Het Model-View-Controller-patroon (MVC) is een fundamenteel architectonisch patroon voor het scheiden van aandachtspunten in XOOPS-modules. Dit patroon verdeelt een applicatie in drie onderling verbonden componenten.
@@ -104,10 +104,10 @@ class UserController
 ## Gerelateerde documentatie
 
 Zie ook:
-- [Repository-Pattern](../Patterns/Repository-Pattern.md) voor geavanceerde gegevenstoegang
-- [Service-Layer](../Patterns/Service-Layer.md) voor bedrijfslogica-abstractie
-- [Code-organisatie](../Best-Practices/Code-Organization.md) voor projectstructuur
-- [Testen](../Best-Practices/Testing.md) voor MVC-teststrategieën
+- [Repository-Pattern](../repository/) voor geavanceerde gegevenstoegang
+- [Service-Layer](../service-layer/) voor bedrijfslogica-abstractie
+- [Code-organisatie](../../best-practices/code-organization/) voor projectstructuur
+- [Testen](../../best-practices/testing/) voor MVC-teststrategieën
 
 ---
 

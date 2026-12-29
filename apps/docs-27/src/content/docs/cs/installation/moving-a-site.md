@@ -4,7 +4,7 @@ title: "Přesouvání webu"
 
 Může to být velmi užitečná technika prototypování nového webu XOOPS na místním systému nebo vývojovém serveru. Může být také velmi prozíravé nejprve otestovat upgrade XOOPS na kopii vašeho produkčního webu, pro případ, že by se něco pokazilo. Abyste toho dosáhli, musíte být schopni přesunout svůj web XOOPS z jednoho webu na druhý. Zde je to, co potřebujete vědět, abyste mohli úspěšně přesunout svůj web XOOPS.
 
-Prvním krokem je vytvoření nového prostředí webu. Stejné položky, které jsou uvedeny v části [Pokročilé přípravy](../installation/preparations/), platí i zde.
+Prvním krokem je vytvoření nového prostředí webu. Stejné položky, které jsou uvedeny v části [Pokročilé přípravy](../preparations/), platí i zde.
 
 V přehledu jsou tyto kroky:
 
@@ -38,7 +38,7 @@ XOOPS 2.7.0 spravuje své závislosti PHP prostřednictvím Composer uvnitř `xo
 
 ## Nastavte nové prostředí
 
-Stejné položky, které jsou popsány v části [Pokročilé přípravy](../installation/preparations/), platí i zde. Budeme předpokládat, že máte jakýkoli hosting, který budete potřebovat pro web, který přesouváte.
+Stejné položky, které jsou popsány v části [Pokročilé přípravy](../preparations/), platí i zde. Budeme předpokládat, že máte jakýkoli hosting, který budete potřebovat pro web, který přesouváte.
 
 ### Klíčové informace (mainfile.php a secure.php)
 
@@ -104,7 +104,7 @@ Změnu těchto typů přidružení nelze snadno automatizovat, protože připoje
 
 ### Zkopírujte soubory na nový web
 
-Zkopírujte nyní upravené soubory na svůj nový web. Techniky jsou stejné, jaké byly použity během [Instalace](../installation/installation/), tj. pomocí FTP.
+Zkopírujte nyní upravené soubory na svůj nový web. Techniky jsou stejné, jaké byly použity během [Instalace](../wizard/), tj. pomocí FTP.
 
 ## Zkopírujte databázi existujících stránek
 
@@ -122,11 +122,11 @@ Pokud máte v databázi tabulky, které nepocházejí ze XOOPS nebo jeho modulů
 
 ### Obnovte databázi na nový server
 
-Na svém novém hostiteli pomocí nové databáze obnovte databázi pomocí [tools](../tools/tools.md), jako je karta _Import_ v _phpMyAdmin_ (nebo _bigdump_ v případě potřeby.)
+Na svém novém hostiteli pomocí nové databáze obnovte databázi pomocí [tools](../../getting-started/tools/), jako je karta _Import_ v _phpMyAdmin_ (nebo _bigdump_ v případě potřeby.)
 
 ### Aktualizujte adresy URL a cesty v databázi
 
-Aktualizujte všechny http odkazy na zdroje na vašem webu ve vaší databázi. To může být obrovské úsilí a existuje [nástroj](../tools/tools.md), který to usnadní.
+Aktualizujte všechny http odkazy na zdroje na vašem webu ve vaší databázi. To může být obrovské úsilí a existuje [nástroj](../../getting-started/tools/), který to usnadní.
 
 Interconnect/it má produkt s názvem Search-Replace-DB, který s tím může pomoci. Dodává se s vestavěným povědomím o prostředích Wordpress a Drupal. Jako takový může být tento nástroj velmi užitečný, ale je ještě lepší, když si je vědom vašeho XOOPS. Verzi s podporou XOOPS najdete na [https://github.com/geekwright/srdb](https://github.com/geekwright/srdb)
 

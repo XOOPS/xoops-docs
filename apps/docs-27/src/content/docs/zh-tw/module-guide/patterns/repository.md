@@ -6,7 +6,7 @@ description: "數據訪問抽象層實現"
 <span class="version-badge version-25x">2.5.x ✅</span> <span class="version-badge version-40x">4.0.x ✅</span>
 
 :::note[不確定這是否是正確的模式？]
-請查看[選擇數據訪問模式](../Choosing-Data-Access-Pattern.md)以獲取比較處理程序、存儲庫、服務和 CQRS 的決策樹。
+請查看[選擇數據訪問模式](../../data-access-patterns/)以獲取比較處理程序、存儲庫、服務和 CQRS 的決策樹。
 :::
 
 :::tip[今天和明天都能運行]
@@ -121,10 +121,10 @@ class UserService
 ## 相關文檔
 
 另見：
-- [MVC-Pattern](../Patterns/MVC-Pattern.md) 用於控制器集成
-- [Service-Layer](../Patterns/Service-Layer.md) 用於服務實現
-- [DTO-Pattern](DTO-Pattern.md) 用於數據傳輸對象
-- [Testing](../Best-Practices/Testing.md) 用於 Repository 測試
+- [MVC-Pattern](../mvc/) 用於控制器集成
+- [Service-Layer](../service-layer/) 用於服務實現
+- [DTO-Pattern](../dto/) 用於數據傳輸對象
+- [Testing](../../best-practices/testing/) 用於 Repository 測試
 
 ---
 

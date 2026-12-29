@@ -83,7 +83,7 @@ $helper = Helper::getHelper('mymodule');
 
 ### Penanganan Permintaan Aman
 
-[Kelas Permintaan](../05-XMF-Framework/Basics/XMF-Request.md) menyediakan akses aman tipe ke data permintaan HTTP dengan sanitasi bawaan:
+[Kelas Permintaan](request/) menyediakan akses aman tipe ke data permintaan HTTP dengan sanitasi bawaan:
 
 ```mermaid
 flowchart LR
@@ -129,7 +129,7 @@ $email = Request::getEmail('email', '');
 
 ### Sistem Pembantu module
 
-[Module Helper](../05-XMF-Framework/Basics/XMF-Module-Helper.md) menyediakan akses mudah ke fungsionalitas terkait module:
+[Module Helper](module-helper/) menyediakan akses mudah ke fungsionalitas terkait module:
 
 ```php
 $helper = \Xmf\Module\Helper::getHelper('mymodule');
@@ -146,7 +146,7 @@ $handler = $helper->getHandler('items');
 
 ### Manajemen Izin
 
-[Permission-Helper](../05-XMF-Framework/Recipes/Permission-Helper.md) menyederhanakan penanganan izin XOOPS:
+[Permission-Helper](recipes/permission-helper/) menyederhanakan penanganan izin XOOPS:
 
 ```php
 $permHelper = new \Xmf\Module\Helper\Permission();
@@ -161,20 +161,20 @@ if ($permHelper->checkPermission('view', $itemId)) {
 
 ### Dasar-dasar
 
-- [Memulai-dengan-XMF](../05-XMF-Framework/Basics/Getting-Started-with-XMF.md) - Instalasi dan penggunaan dasar
-- [XMF-Request](../05-XMF-Framework/Basics/XMF-Request.md) - Penanganan permintaan dan validasi input
-- [XMF-Module-Helper](../05-XMF-Framework/Basics/XMF-Module-Helper.md) - Penggunaan kelas pembantu module
+- [Memulai-dengan-XMF](getting-started/) - Instalasi dan penggunaan dasar
+- [XMF-Request](request/) - Penanganan permintaan dan validasi input
+- [XMF-Module-Helper](module-helper/) - Penggunaan kelas pembantu module
 
 ### Resep
 
-- [Izin-Pembantu](../05-XMF-Framework/Recipes/Permission-Helper.md) - Bekerja dengan izin
-- [Module-Admin-Pages](../05-XMF-Framework/Recipes/Module-Admin-Pages.md) - Membuat antarmuka admin standar
+- [Izin-Pembantu](recipes/permission-helper/) - Bekerja dengan izin
+- [Module-Admin-Pages](recipes/admin-pages/) - Membuat antarmuka admin standar
 
 ### Referensi
 
-- [JWT](../05-XMF-Framework/Reference/JWT.md) - Implementasi Token Web JSON
-- [Database](../05-XMF-Framework/Reference/Database.md) - Utilitas database dan manajemen skema
-- [Metagen](Reference/Metagen.md) - Metadata dan utilitas SEO
+- [JWT](reference/jwt/) - Implementasi Token Web JSON
+- [Database](reference/database/) - Utilitas database dan manajemen skema
+- [Metagen](reference/metagen/) - Metadata dan utilitas SEO
 
 ## Persyaratan
 

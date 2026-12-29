@@ -10,7 +10,7 @@ description: "Πλήρης οδηγός για την αφαίρεση βάση�
 > Κατανόηση της αφαίρεσης βάσης δεδομένων XOOPS, της εμμονής αντικειμένων και της δημιουργίας ερωτημάτων.
 
 :::tip[Future-Proof Your Data Access]
-Το μοτίβο handler/Criteria λειτουργεί και στις δύο εκδόσεις. Για να προετοιμαστείτε για το XOOPS 4.0, εξετάστε το ενδεχόμενο να τυλίξετε τους χειριστές σε [Repository classes](../../03-Module-Development/Patterns/Repository-Pattern.md) για καλύτερη δυνατότητα δοκιμής. Ανατρέξτε στην ενότητα [Επιλογή μοτίβου πρόσβασης δεδομένων](../../03-Module-Development/Choosing-Data-Access-Pattern.md).
+Το μοτίβο handler/Criteria λειτουργεί και στις δύο εκδόσεις. Για να προετοιμαστείτε για το XOOPS 4.0, εξετάστε το ενδεχόμενο να τυλίξετε τους χειριστές σε [Repository classes](../../module-guide/patterns/repository/) για καλύτερη δυνατότητα δοκιμής. Ανατρέξτε στην ενότητα [Επιλογή μοτίβου πρόσβασης δεδομένων](../../module-guide/data-access-patterns/).
 :::
 
 ---
@@ -564,10 +564,10 @@ CREATE TABLE `{PREFIX}_mymodule_articles` (
 
 ## 🔗 Σχετική τεκμηρίωση
 
-- [Criteria System Deep Dive](../../04-API-Reference/Kernel/Criteria.md)
-- [Design Patterns - Factory](../Architecture/Design-Patterns.md)
-- [SQL Πρόληψη ένεσης](../Security/SQL-Injection-Prevention.md)
-- [XoopsDatabase API Αναφορά](../../04-API-Reference/Database/XoopsDatabase.md)
+- [Criteria System Deep Dive](../../api-reference/kernel/criteria/)
+- [Design Patterns - Factory](../design-patterns/)
+- [SQL Πρόληψη ένεσης](../security/sql-injection/)
+- [XoopsDatabase API Αναφορά](../../api-reference/database/xoops-database/)
 
 ---
 

@@ -29,7 +29,7 @@ Veritabanınızı yedekleme ve geri yükleme konusunda akıcı olmak önemli bir
 
 ## Yeni Dosyaları Siteye Kopyalayın
 
-Yeni dosyaları sitenize kopyalamak, kurulum sırasındaki [Hazırlıklar](../../installation/preparations/) adımıyla hemen hemen aynıdır. _xoops_data_ ve _xoops_lib_ dizinlerini kurulum sırasında taşındıkları yere kopyalamalısınız. Ardından, dağıtımın _htdocs_ dizininin geri kalan içeriğini (sonraki bölümde ele alınan birkaç istisna dışında) web kökünüzdeki mevcut dosya ve dizinlerin üzerine kopyalayın.
+Yeni dosyaları sitenize kopyalamak, kurulum sırasındaki [Hazırlıklar](../../preparations/) adımıyla hemen hemen aynıdır. _xoops_data_ ve _xoops_lib_ dizinlerini kurulum sırasında taşındıkları yere kopyalamalısınız. Ardından, dağıtımın _htdocs_ dizininin geri kalan içeriğini (sonraki bölümde ele alınan birkaç istisna dışında) web kökünüzdeki mevcut dosya ve dizinlerin üzerine kopyalayın.
 
 XOOPS 2.7.0'da, yeni bir dağıtımın mevcut bir sitenin üstüne kopyalanması **`mainfile.php` veya `xoops_data/data/secure.php` gibi **mevcut yapılandırma dosyalarının üzerine yazılmaz**. Bu, önceki sürümlere göre hoş bir değişikliktir, ancak başlamadan önce yine de tam bir yedekleme yapmalısınız.
 
@@ -46,7 +46,7 @@ Ana `/upgrade/` iş akışını başlatmadan önce, `upgrade/` dizininde gönder
 5. Temizlenene kadar taramayı yeniden çalıştırın
 6. Ancak bundan sonra ana yükseltmeye devam edin
 
-Tam bir açıklama için [Ön Kontrol Kontrolü](preflight.md) sayfasına bakın.
+Tam bir açıklama için [Ön Kontrol Kontrolü](../preflight/) sayfasına bakın.
 
 ### Kopyalamak istemeyebileceğiniz şeyler
 

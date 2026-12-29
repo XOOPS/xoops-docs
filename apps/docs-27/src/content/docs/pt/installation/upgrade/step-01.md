@@ -30,7 +30,7 @@ Ser fluente em fazer backup e _restaurar_ seu banco de dados é uma habilidade i
 
 ## Copiar Novos Arquivos para o Site
 
-Copiar os novos arquivos para seu site é praticamente idêntico à etapa [Preparações](../../installation/preparations/) durante a instalação. Você deve copiar os diretórios _xoops_data_ e _xoops_lib_ para onde quer que tenham sido relocalizados durante a instalação. Depois, copie o resto do conteúdo do diretório _htdocs_ da distribuição (com algumas exceções cobertas na próxima seção) sobre os arquivos e diretórios existentes em sua raiz da web.
+Copiar os novos arquivos para seu site é praticamente idêntico à etapa [Preparações](../../preparations/) durante a instalação. Você deve copiar os diretórios _xoops_data_ e _xoops_lib_ para onde quer que tenham sido relocalizados durante a instalação. Depois, copie o resto do conteúdo do diretório _htdocs_ da distribuição (com algumas exceções cobertas na próxima seção) sobre os arquivos e diretórios existentes em sua raiz da web.
 
 No XOOPS 2.7.0, copiar uma nova distribuição sobre um site existente **não sobrescrita arquivos de configuração existentes** como `mainfile.php` ou `xoops_data/data/secure.php`. Esta é uma mudança bem-vinda em relação às versões anteriores, mas você ainda deve fazer um backup completo antes de começar.
 
@@ -47,7 +47,7 @@ Antes de iniciar o fluxo de trabalho principal do `/upgrade/`, você deve execut
 5. Re-execute a varredura até que esteja limpa
 6. Apenas então continue para o upgrade principal
 
-Veja a página [Verificação de Pré-voo](preflight.md) para um guia completo.
+Veja a página [Verificação de Pré-voo](../preflight/) para um guia completo.
 
 ### Coisas Que Você Pode Não Querer Copiar
 

@@ -4,7 +4,7 @@ title: "Odstraňování problémů"
 
 ## Smarty 4 Chyby šablony
 
-Nejčastější třídou problémů při upgradu ze XOOPS 2.5.x na 2.7.0 je nekompatibilita šablony Smarty 4. Pokud jste přeskočili nebo nedokončili [Preflight Check](preflight.md), můžete po upgradu vidět chyby šablony na frontendu nebo v oblasti pro správu.
+Nejčastější třídou problémů při upgradu ze XOOPS 2.5.x na 2.7.0 je nekompatibilita šablony Smarty 4. Pokud jste přeskočili nebo nedokončili [Preflight Check](../preflight/), můžete po upgradu vidět chyby šablony na frontendu nebo v oblasti pro správu.
 
 Postup obnovení:
 
@@ -13,7 +13,7 @@ Postup obnovení:
 3. **Dočasně přepněte na dodaný motiv.** V oblasti pro správu vyberte jako aktivní motiv `xbootstrap5` nebo `default`. Tím potvrdíte, zda je problém omezen na vlastní motiv nebo zda se týká celého webu.
 4. **Před opětovným zapnutím produkčního provozu ověřte všechna vlastní témata a šablony modulů**. Věnujte zvláštní pozornost šablonám, které používají bloky `{php}`, zastaralé modifikátory nebo nestandardní syntaxi oddělovačů – to jsou nejčastější poruchy Smarty 4.
 
-Viz také část Smarty 4 v [Speciální témata](../../installation/specialtopics.md).
+Viz také část Smarty 4 v [Speciální témata](../../special-topics/).
 
 ## Problémy s oprávněním
 

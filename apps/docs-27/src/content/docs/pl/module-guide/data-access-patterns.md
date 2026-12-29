@@ -234,10 +234,10 @@ flowchart LR
 
 ## Powiązana dokumentacja
 
-- [Przewodnik wzorca Repository](Patterns/Repository-Pattern.md)
-- [Przewodnik wzorca Service Layer](Patterns/Service-Layer-Pattern.md)
-- [Przewodnik wzorca CQRS](../07-XOOPS-4.0/Implementation-Guides/CQRS-Pattern-Guide.md) *(zaawansowany)*
-- [Umowa trybu hybrydowego](../07-XOOPS-4.0/Specifications/Hybrid-Mode-Contract.md)
+- [Przewodnik wzorca Repository](../patterns/repository/)
+- [Przewodnik wzorca Service Layer](../patterns/service-layer/)
+- [Przewodnik wzorca CQRS](/xoops-docs/4.x/implementation/cqrs/) *(zaawansowany)*
+- [Umowa trybu hybrydowego](/xoops-docs/4.x/reference/hybrid-mode/)
 
 ---
 

@@ -9,8 +9,8 @@ Designmønstre er genanvendelige løsninger på almindelige softwaredesignproble
 
 :::note[Hurtigt mønstervalg]
 Ikke sikker på hvilket mønster du skal bruge? Se:
-- [Valg af et dataadgangsmønster](../../03-Module-Development/Choosing-Data-Access-Pattern.md) — handlere vs. lager vs. service vs. CQRS
-- [Valg af et hændelsessystem](../Choosing-Event-System.md) — forudindlæsninger vs. PSR-14 hændelser
+- [Valg af et dataadgangsmønster](../../module-guide/data-access-patterns/) — handlere vs. lager vs. service vs. CQRS
+- [Valg af et hændelsessystem](../event-system/) — forudindlæsninger vs. PSR-14 hændelser
 :::
 
 ## Oversigt
@@ -894,9 +894,9 @@ class ArticleServiceTest extends \PHPUnit\Framework\TestCase
 
 ## Relateret dokumentation
 
-- [XOOPS-Architecture](XOOPS-Architecture.md) - Overordnet systemarkitektur
-- [Database Layer](../Database/Database-Layer.md) - Datapersistensmønstre
-- [Best Practices for sikkerhed](../Security/Security-Best-Practices.md) - Sikker mønsterimplementering
+- [XOOPS-Architecture](../architecture/) - Overordnet systemarkitektur
+- [Database Layer](../database/) - Datapersistensmønstre
+- [Best Practices for sikkerhed](../security/best-practices/) - Sikker mønsterimplementering
 
 ---
 

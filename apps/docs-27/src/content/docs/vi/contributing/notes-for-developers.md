@@ -9,7 +9,7 @@ Một điểm khác biệt nữa là các thư mục _xoops_data_ và _xoops_lib
 
 Hầu hết các nhà phát triển đều làm việc trên hệ thống _localhost_, có mã nguồn, ngăn xếp máy chủ web và mọi công cụ cần thiết để làm việc với mã và cơ sở dữ liệu.
 
-Bạn có thể tìm thêm thông tin trong chương [Công cụ giao dịch](../tools/tools.md).
+Bạn có thể tìm thêm thông tin trong chương [Công cụ giao dịch](../../getting-started/tools/).
 
 ## Git và máy chủ ảo
 

@@ -199,10 +199,10 @@ class ApiController
 ## Dokumentasi Terkait
 
 Lihat juga:
-- [Layer-Layer](../Patterns/Service-Layer.md) untuk integrasi layanan
-- [Pola-Repositori](../Patterns/Repository-Pattern.md) untuk akses data
-- [MVC-Pattern](../Patterns/MVC-Pattern.md) untuk penggunaan pengontrol
-- [Pengujian](../Best-Practices/Testing.md) untuk pengujian DTO
+- [Layer-Layer](../service-layer/) untuk integrasi layanan
+- [Pola-Repositori](../repository/) untuk akses data
+- [MVC-Pattern](../mvc/) untuk penggunaan pengontrol
+- [Pengujian](../../best-practices/testing/) untuk pengujian DTO
 
 ---
 

@@ -96,8 +96,8 @@ XOOPS将需要创建、修改和查询MySQL中的表。为此，您将需要：
 * 文本编辑器
 * 存档软件可处理 XOOPS 版本（_.zip_ 或 _.tar.gz_）文件。
 
-如果需要，请参阅 [Tools of the Trade](../tools/tools.md) 部分，了解有关合适工具和 Web 服务器堆栈的一些建议。
+如果需要，请参阅 [Tools of the Trade](../../getting-started/tools/) 部分，了解有关合适工具和 Web 服务器堆栈的一些建议。
 
 ## 专题
 
-某些特定的系统软件组合可能需要一些额外的配置才能与XOOPS配合使用。如果您使用 SELinux 环境，或使用自定义主题升级旧站点，请参阅[Special Topics](specialtopics.md)了解更多信息。
+某些特定的系统软件组合可能需要一些额外的配置才能与XOOPS配合使用。如果您使用 SELinux 环境，或使用自定义主题升级旧站点，请参阅[Special Topics](../special-topics/)了解更多信息。

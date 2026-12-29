@@ -817,8 +817,8 @@ function log_publisher_events($data) {
 ## Ressourcer
 
 - [Udgiver GitHub](https://github.com/XoopsModules25x/publisher)
-- [XOOPS Event System](../../03-Module-Development/Module-Development.md)
-- [Pluginudvikling](../../03-Module-Development/Module-Development.md)
+- [XOOPS Event System](../../../../module-guide/introduction/)
+- [Pluginudvikling](../../../../module-guide/introduction/)
 
 ---
 

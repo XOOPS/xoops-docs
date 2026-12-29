@@ -817,8 +817,8 @@ function log_publisher_events($data) {
 ## Recursos
 
 - [GitHub do Publisher](https://github.com/XoopsModules25x/publisher)
-- [Sistema de Eventos XOOPS](../../03-Module-Development/Module-Development.md)
-- [Desenvolvimento de Plugin](../../03-Module-Development/Module-Development.md)
+- [Sistema de Eventos XOOPS](../../../../module-guide/introduction/)
+- [Desenvolvimento de Plugin](../../../../module-guide/introduction/)
 
 ---
 

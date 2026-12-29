@@ -2,7 +2,7 @@
 title: "Uruchomienie aktualizacji"
 ---
 
-Przed uruchomieniem głównego aktualizatora upewnij się, że ukończyłeś [Sprawdzenie preflightu](preflight.md). Interfejs aktualizacji wymaga uruchomienia preflightu co najmniej raz i skieruje Cię tam, jeśli nie.
+Przed uruchomieniem głównego aktualizatora upewnij się, że ukończyłeś [Sprawdzenie preflightu](../preflight/). Interfejs aktualizacji wymaga uruchomienia preflightu co najmniej raz i skieruje Cię tam, jeśli nie.
 
 Uruchom aktualizację, wskazując przeglądarkę na katalog _upgrade_ witryny:
 

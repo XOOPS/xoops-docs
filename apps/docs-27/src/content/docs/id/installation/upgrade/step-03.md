@@ -4,7 +4,7 @@ title: "Pemecahan Masalah"
 
 ## Smarty 4 Kesalahan template
 
-Kelas masalah yang paling umum saat memutakhirkan dari XOOPS 2.5.x ke 2.7.0 adalah ketidakcocokan template Smarty 4. Jika Anda melewatkan atau tidak menyelesaikan [Pemeriksaan Preflight](preflight.md), Anda mungkin melihat kesalahan template di bagian depan atau di area admin setelah peningkatan.
+Kelas masalah yang paling umum saat memutakhirkan dari XOOPS 2.5.x ke 2.7.0 adalah ketidakcocokan template Smarty 4. Jika Anda melewatkan atau tidak menyelesaikan [Pemeriksaan Preflight](../preflight/), Anda mungkin melihat kesalahan template di bagian depan atau di area admin setelah peningkatan.
 
 Untuk memulihkan:
 
@@ -13,7 +13,7 @@ Untuk memulihkan:
 3. **Beralih ke theme yang dikirimkan untuk sementara.** Dari area admin, pilih `xbootstrap5` atau `default` sebagai theme aktif. Ini akan mengonfirmasi apakah masalahnya terbatas pada theme khusus atau seluruh situs.
 4. **Validasi semua theme khusus dan template module** sebelum mengaktifkan kembali lalu lintas produksi. Berikan perhatian khusus pada template yang menggunakan block `{php}`, pengubah yang tidak digunakan lagi, atau sintaksis pembatas non-standar — ini adalah kerusakan Smarty 4 yang paling umum.
 
-Lihat juga bagian Smarty 4 di [Topik Khusus](../../installation/specialtopics.md).
+Lihat juga bagian Smarty 4 di [Topik Khusus](../../special-topics/).
 
 ## Masalah Izin
 

@@ -10,7 +10,7 @@ En anden forskel er, at mapperne _xoops_data_ og _xoops_lib_ normalt kan forbliv
 
 De fleste udviklere arbejder på et _localhost_-system, der har kildekoden, en webserverstak og alle nødvendige værktøjer til at arbejde med koden og databasen.
 
-Du kan finde flere oplysninger i kapitlet [Tools of the Trade](../tools/tools.md).
+Du kan finde flere oplysninger i kapitlet [Tools of the Trade](../../getting-started/tools/).
 
 ## Git og virtuelle værter
 

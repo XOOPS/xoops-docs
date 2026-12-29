@@ -83,7 +83,7 @@ $helper = Helper::getHelper('mymodule');
 
 ### 安全請求處理
 
-[Request 類別](../05-XMF-Framework/Basics/XMF-Request.md)提供對 HTTP 請求資料的型別安全存取，具有內建清理功能：
+[Request 類別](request/)提供對 HTTP 請求資料的型別安全存取，具有內建清理功能：
 
 ```mermaid
 flowchart LR
@@ -129,7 +129,7 @@ $email = Request::getEmail('email', '');
 
 ### 模組協助者系統
 
-[模組協助者](../05-XMF-Framework/Basics/XMF-Module-Helper.md)提供對模組相關功能的便利存取：
+[模組協助者](module-helper/)提供對模組相關功能的便利存取：
 
 ```php
 $helper = \Xmf\Module\Helper::getHelper('mymodule');
@@ -146,7 +146,7 @@ $handler = $helper->getHandler('items');
 
 ### 權限管理
 
-[Permission-Helper](../05-XMF-Framework/Recipes/Permission-Helper.md)簡化了 XOOPS 權限處理：
+[Permission-Helper](recipes/permission-helper/)簡化了 XOOPS 權限處理：
 
 ```php
 $permHelper = new \Xmf\Module\Helper\Permission();
@@ -161,20 +161,20 @@ if ($permHelper->checkPermission('view', $itemId)) {
 
 ### 基礎
 
-- [Getting-Started-with-XMF](../05-XMF-Framework/Basics/Getting-Started-with-XMF.md) - 安裝和基本用法
-- [XMF-Request](../05-XMF-Framework/Basics/XMF-Request.md) - 請求處理和輸入驗證
-- [XMF-Module-Helper](../05-XMF-Framework/Basics/XMF-Module-Helper.md) - 模組協助者類別用法
+- [Getting-Started-with-XMF](getting-started/) - 安裝和基本用法
+- [XMF-Request](request/) - 請求處理和輸入驗證
+- [XMF-Module-Helper](module-helper/) - 模組協助者類別用法
 
 ### 食譜
 
-- [Permission-Helper](../05-XMF-Framework/Recipes/Permission-Helper.md) - 使用權限
-- [Module-Admin-Pages](../05-XMF-Framework/Recipes/Module-Admin-Pages.md) - 建立標準化管理介面
+- [Permission-Helper](recipes/permission-helper/) - 使用權限
+- [Module-Admin-Pages](recipes/admin-pages/) - 建立標準化管理介面
 
 ### 參考資料
 
-- [JWT](../05-XMF-Framework/Reference/JWT.md) - JSON Web Token 實作
-- [Database](../05-XMF-Framework/Reference/Database.md) - 資料庫公用程式和綱要管理
-- [Metagen](Reference/Metagen.md) - 中繼資料和 SEO 公用程式
+- [JWT](reference/jwt/) - JSON Web Token 實作
+- [Database](reference/database/) - 資料庫公用程式和綱要管理
+- [Metagen](reference/metagen/) - 中繼資料和 SEO 公用程式
 
 ## 要求
 

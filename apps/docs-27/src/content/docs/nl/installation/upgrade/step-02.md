@@ -1,7 +1,7 @@
 ---
 title: "Upgrade uitvoeren"
 ---
-Voordat u de hoofdupgrade uitvoert, moet u ervoor zorgen dat u de [Preflight-controle](preflight.md) hebt voltooid. De upgrade-UI vereist dat preflight minstens één keer wordt uitgevoerd en zal u daarheen leiden als u dat nog niet heeft gedaan.
+Voordat u de hoofdupgrade uitvoert, moet u ervoor zorgen dat u de [Preflight-controle](../preflight/) hebt voltooid. De upgrade-UI vereist dat preflight minstens één keer wordt uitgevoerd en zal u daarheen leiden als u dat nog niet heeft gedaan.
 
 Start de upgrade door uw browser naar de map _upgrade_ van uw site te verwijzen:
 

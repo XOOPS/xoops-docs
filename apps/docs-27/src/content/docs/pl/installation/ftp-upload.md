@@ -55,4 +55,4 @@ Przez dialog CHMOD klienta FTP (lub SSH), uczyń katalogi wymienione w rozdziale
 
 ## 5. Uruchom instalator
 
-Wskaż przeglądarkę na publiczny adres URL witryny. Jeśli wszystkie pliki są na miejscu, Kreator instalacji XOOPS się uruchamia i możesz kontynuować ten przewodnik z [Rozdziału 2](chapter-2-introduction.md) dalej.
+Wskaż przeglądarkę na publiczny adres URL witryny. Jeśli wszystkie pliki są na miejscu, Kreator instalacji XOOPS się uruchamia i możesz kontynuować ten przewodnik z [Rozdziału 2](../) dalej.

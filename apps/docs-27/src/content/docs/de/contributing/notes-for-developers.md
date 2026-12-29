@@ -10,7 +10,7 @@ Ein anderer Unterschied ist, dass die _xoops_data_ und _xoops_lib_ Verzeichnisse
 
 Die meisten Entwickler arbeiten auf einem _localhost_ System, das den Quellcode, einen Webserver-Stack und alle Tools enthält, die zum Arbeiten mit dem Code und der Datenbank benötigt werden.
 
-Du kannst mehr Informationen im Kapitel [Tools of the Trade](../tools/tools.md) finden.
+Du kannst mehr Informationen im Kapitel [Tools of the Trade](../../getting-started/tools/) finden.
 
 ## Git und Virtual Hosts
 

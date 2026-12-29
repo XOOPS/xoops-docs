@@ -27,7 +27,7 @@ Za izdelavo varnostne kopije podatkovne baze lahko uporabite vgrajene funkcije v
 
 ## Kopiraj nove datoteke na spletno mesto
 
-Kopiranje novih datotek na vaše spletno mesto je praktično enako koraku [Priprave](../../installation/preparations/) med namestitvijo. Imenika _xoops_data_ in _xoops_lib_ kopirajte tja, kamor sta bila prestavljena med namestitvijo. Nato prekopirajte preostalo vsebino distribucijskega imenika _htdocs_ (z nekaj izjemami, obravnavanimi v naslednjem razdelku) čez obstoječe datoteke in imenike v vašem spletnem korenu.
+Kopiranje novih datotek na vaše spletno mesto je praktično enako koraku [Priprave](../../preparations/) med namestitvijo. Imenika _xoops_data_ in _xoops_lib_ kopirajte tja, kamor sta bila prestavljena med namestitvijo. Nato prekopirajte preostalo vsebino distribucijskega imenika _htdocs_ (z nekaj izjemami, obravnavanimi v naslednjem razdelku) čez obstoječe datoteke in imenike v vašem spletnem korenu.
 
 V XOOPS 2.7.0 kopiranje nove distribucije na vrh obstoječega mesta **ne bo prepisalo obstoječih konfiguracijskih datotek**, kot sta `mainfile.php` ali `xoops_data/data/secure.php`. To je dobrodošla sprememba glede na prejšnje različice, vendar morate pred začetkom vseeno narediti popolno varnostno kopijo.
 
@@ -42,7 +42,7 @@ Preden zaženete glavni potek dela `/upgrade/`, morate zagnati optični bralnik 
 5. Ponovno zaženite skeniranje, dokler ni čisto
 6. Šele nato nadaljujte z glavno nadgradnjo
 
-Oglejte si stran [Preverjanje pred tiskom](preflight.md) za celoten potek.
+Oglejte si stran [Preverjanje pred tiskom](../preflight/) za celoten potek.
 
 ### Stvari, ki jih morda ne želite kopirati
 

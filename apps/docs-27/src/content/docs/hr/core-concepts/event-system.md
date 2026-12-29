@@ -4,7 +4,7 @@ title: "XOOPS sustav događaja"
 <span class="version-badge version-25x">2.5.x: Predučitavanja</span> <span class="version-badge version-40x">4.0.x: PSR-14</span>
 
 :::note[Niste sigurni koji sustav događaja koristiti?]
-Pogledajte [Odabir sustava događaja](Choosing-Event-System.md) za stablo odlučivanja s primjerima kodova za oba pristupa.
+Pogledajte [Odabir sustava događaja](./) za stablo odlučivanja s primjerima kodova za oba pristupa.
 :::
 
 :::napomena[Dva sustava događaja u XOOPS]
@@ -259,7 +259,7 @@ final class ContentModerationListener
 
 ## Povezana dokumentacija
 
-- [Razvoj modula](../03-Module-Development/Module-Development.md) - Razvoj modula
-- [Vodič za sustav događaja](../07-XOOPS-4.0/Implementation-Guides/Event-System-Guide.md) - PSR-14 vodič
-- [Udice-događaji](Hooks-Events.md) - Naslijeđene udice
-- [Events-and-Hooks](../10-Vision2026-Module/Developer-Guide/Events-and-Hooks.md) - Primjeri događaja
+- [Razvoj modula](../../module-guide/introduction/) - Razvoj modula
+- [Vodič za sustav događaja](/xoops-docs/4.x/implementation/event-system/) - PSR-14 vodič
+- [Udice-događaji](../hooks-events/) - Naslijeđene udice
+- [Events-and-Hooks](../../modules/publisher/developer-guide/hooks-events/) - Primjeri događaja

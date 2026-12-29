@@ -4,8 +4,8 @@ description: "Panduan komprehensif untuk reka bentuk corak yang digunakan dalam 
 ---
 <span class="version-badge version-25x">2.5.x ✅</span> <span class="version-badge version-40x">4.0.x ✅</span>Corak reka bentuk ialah penyelesaian yang boleh digunakan semula untuk masalah reka bentuk perisian biasa. XOOPS menggunakan beberapa corak mantap yang membantu mengekalkan kualiti kod, meningkatkan kebolehujian dan meningkatkan fleksibiliti sistem.:::nota[Pemilihan Corak Pantas]
 Tidak pasti corak mana yang hendak digunakan? Lihat:
-- [Memilih Corak Akses Data](../../03-Module-Development/Choosing-Data-Access-Pattern.md) — pengendali lwn repositori lwn perkhidmatan lwn CQRS
-- [Memilih Sistem Acara](../Choosing-Event-System.md) — pramuat lwn acara PSR-14
+- [Memilih Corak Akses Data](../../module-guide/data-access-patterns/) — pengendali lwn repositori lwn perkhidmatan lwn CQRS
+- [Memilih Sistem Acara](../event-system/) — pramuat lwn acara PSR-14
 :::## Gambaran KeseluruhanMemahami dan melaksanakan corak reka bentuk dengan betul adalah penting untuk mencipta modul XOOPS yang boleh diselenggara. Panduan ini merangkumi corak yang paling biasa digunakan dalam pembangunan XOOPS.| Corak | Tujuan | Kes Penggunaan Biasa |
 |---------|---------|------------------|
 | MVC | Pengasingan kebimbangan | Struktur modul |
@@ -796,8 +796,8 @@ class ArticleServiceTest extends \PHPUnit\Framework\TestCase
     }
 }
 ```
-## Dokumentasi Berkaitan- [XOOPS-Architecture](XOOPS-Architecture.md) - Keseluruhan seni bina sistem
-- [Lapisan Pangkalan Data](../Database/Database-Layer.md) - Corak kegigihan data
-- [Amalan Terbaik Keselamatan](../Security/Security-Best-Practices.md) - Pelaksanaan corak selamat---
+## Dokumentasi Berkaitan- [XOOPS-Architecture](../architecture/) - Keseluruhan seni bina sistem
+- [Lapisan Pangkalan Data](../database/) - Corak kegigihan data
+- [Amalan Terbaik Keselamatan](../security/best-practices/) - Pelaksanaan corak selamat---
 
 #XOOPS #corak-rekaan #senibina #mvc #singleton #kilang #pemerhati

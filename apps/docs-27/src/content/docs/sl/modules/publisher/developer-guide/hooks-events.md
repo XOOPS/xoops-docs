@@ -744,8 +744,8 @@ function log_publisher_events($data) {
 ## Viri
 
 - [Založnik GitHub](https://github.com/XoopsModules25x/publisher)
-- [XOOPS Sistem dogodkov](../../03-Module-Development/Module-Development.md)
-- [Razvoj vtičnika](../../03-Module-Development/Module-Development.md)
+- [XOOPS Sistem dogodkov](../../../../module-guide/introduction/)
+- [Razvoj vtičnika](../../../../module-guide/introduction/)
 
 ---
 

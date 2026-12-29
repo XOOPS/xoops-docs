@@ -3,7 +3,7 @@ title: "Xử lý sự cố"
 ---
 ## Smarty 4 lỗi mẫu
 
-Sự cố phổ biến nhất của class khi nâng cấp từ XOOPS 2.5.x lên 2.7.0 là không tương thích mẫu Smarty 4. Nếu bạn bỏ qua hoặc không hoàn thành [Kiểm tra trước chuyến bay](preflight.md), bạn có thể thấy lỗi mẫu ở giao diện người dùng hoặc trong khu vực admin sau khi nâng cấp.
+Sự cố phổ biến nhất của class khi nâng cấp từ XOOPS 2.5.x lên 2.7.0 là không tương thích mẫu Smarty 4. Nếu bạn bỏ qua hoặc không hoàn thành [Kiểm tra trước chuyến bay](../preflight/), bạn có thể thấy lỗi mẫu ở giao diện người dùng hoặc trong khu vực admin sau khi nâng cấp.
 
 Để phục hồi:
 
@@ -12,7 +12,7 @@ Sự cố phổ biến nhất của class khi nâng cấp từ XOOPS 2.5.x lên 
 3. **Chuyển tạm thời sang chủ đề đã gửi.** Từ khu vực admin, chọn `xbootstrap5` hoặc `default` làm chủ đề hiện hoạt. Điều này sẽ xác nhận xem sự cố chỉ giới hạn ở một chủ đề tùy chỉnh hay trên toàn trang web.
 4. **Xác thực mọi themes và mô-đun templates tùy chỉnh** trước khi bật lại lưu lượng sản xuất. Đặc biệt chú ý đến templates sử dụng khối `{php}`, công cụ sửa đổi không được dùng nữa hoặc cú pháp dấu phân cách không chuẩn — đây là những sự cố Smarty 4 phổ biến nhất.
 
-Xem thêm phần Smarty 4 trong [Chủ đề đặc biệt](../../installation/specialtopics.md).
+Xem thêm phần Smarty 4 trong [Chủ đề đặc biệt](../../special-topics/).
 
 ## Vấn đề về quyền
 

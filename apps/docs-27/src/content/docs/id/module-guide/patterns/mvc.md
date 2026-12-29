@@ -6,7 +6,7 @@ description: "Implementasi arsitektur Model-View-Controller dalam module XOOPS"
 <span class="version-badge version-xmf">XMF Diperlukan</span> <span class="version-badge version-40x">4.0.x Asli</span>
 
 :::note[Tidak yakin apakah ini pola yang benar?]
-Lihat [Memilih Pola Akses Data](../Choosing-Data-Access-Pattern.md) untuk panduan kapan menggunakan MVC vs pola yang lebih sederhana.
+Lihat [Memilih Pola Akses Data](../../data-access-patterns/) untuk panduan kapan menggunakan MVC vs pola yang lebih sederhana.
 :::
 
 :::hati-hati[Klarifikasi: Arsitektur XOOPS]
@@ -16,7 +16,7 @@ Lihat [Memilih Pola Akses Data](../Choosing-Data-Access-Pattern.md) untuk pandua
 
 **XOOPS 4.0** secara asli akan mendukung MVC dengan middleware PSR-15 dan perutean yang tepat.
 
-Lihat juga: [Arsitektur XOOPS Saat Ini](../../02-Core-Concepts/Architecture/XOOPS-Architecture.md)
+Lihat juga: [Arsitektur XOOPS Saat Ini](../../../core-concepts/architecture/)
 :::
 
 Pola Model-View-Controller (MVC) adalah pola arsitektur mendasar untuk memisahkan masalah dalam module XOOPS. Pola ini membagi aplikasi menjadi tiga komponen yang saling berhubungan.
@@ -105,10 +105,10 @@ class UserController
 ## Dokumentasi Terkait
 
 Lihat juga:
-- [Pola-Repositori](../Patterns/Repository-Pattern.md) untuk akses data tingkat lanjut
-- [Layer-Layanan](../Patterns/Service-Layer.md) untuk abstraksi logika bisnis
-- [Kode-Organisasi](../Best-Practices/Code-Organization.md) untuk struktur proyek
-- [Pengujian](../Best-Practices/Testing.md) untuk strategi pengujian MVC
+- [Pola-Repositori](../repository/) untuk akses data tingkat lanjut
+- [Layer-Layanan](../service-layer/) untuk abstraksi logika bisnis
+- [Kode-Organisasi](../../best-practices/code-organization/) untuk struktur proyek
+- [Pengujian](../../best-practices/testing/) untuk strategi pengujian MVC
 
 ---
 

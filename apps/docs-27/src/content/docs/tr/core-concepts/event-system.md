@@ -4,7 +4,7 @@ title: "XOOPS Etkinlik Sistemi"
 <span class="version-badge version-25x">2.5.x: Ön yüklemeler</span> <span class="version-badge version-40x">4.0.x: PSR-14</span>
 
 :::note[Hangi etkinlik sistemini kullanacağınızdan emin değil misiniz?]
-Her iki yaklaşıma yönelik kod örnekleri içeren bir karar ağacı için [Olay Sistemi Seçme](Choosing-Event-System.md) konusuna bakın.
+Her iki yaklaşıma yönelik kod örnekleri içeren bir karar ağacı için [Olay Sistemi Seçme](./) konusuna bakın.
 :::
 
 :::note[XOOPS'da İki Etkinlik Sistemi]
@@ -245,7 +245,7 @@ final class ContentModerationListener
 
 ## İlgili Belgeler
 
-- [module-Geliştirme](../03-Module-Development/Module-Development.md) - module geliştirme
-- [Olay-Sistem-Kılavuzu](../07-XOOPS-4.0/Implementation-Guides/Event-System-Guide.md) - PSR-14 kılavuzu
-- [Hook-Events](Hooks-Events.md) - Eski hooks
-- [events ve hooks](../10-Vision2026-Module/Developer-Guide/Events-and-Hooks.md) - Etkinlik örnekleri
+- [module-Geliştirme](../../module-guide/introduction/) - module geliştirme
+- [Olay-Sistem-Kılavuzu](/xoops-docs/4.x/implementation/event-system/) - PSR-14 kılavuzu
+- [Hook-Events](../hooks-events/) - Eski hooks
+- [events ve hooks](../../modules/publisher/developer-guide/hooks-events/) - Etkinlik örnekleri

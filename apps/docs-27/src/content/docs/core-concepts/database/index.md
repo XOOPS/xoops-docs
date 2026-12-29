@@ -10,7 +10,7 @@ description: "Comprehensive guide to XOOPS database abstraction, XoopsObject, ha
 > Understanding XOOPS database abstraction, object persistence, and query building.
 
 :::tip[Future-Proof Your Data Access]
-The handler/Criteria pattern works in both versions. To prepare for XOOPS 4.0, consider wrapping handlers in [Repository classes](../../03-Module-Development/Patterns/Repository-Pattern.md) for better testability. See [Choosing a Data Access Pattern](../../03-Module-Development/Choosing-Data-Access-Pattern.md).
+The handler/Criteria pattern works in both versions. To prepare for XOOPS 4.0, consider wrapping handlers in [Repository classes](../../module-guide/patterns/repository/) for better testability. See [Choosing a Data Access Pattern](../../module-guide/data-access-patterns/).
 :::
 
 ---
@@ -564,10 +564,10 @@ CREATE TABLE `{PREFIX}_mymodule_articles` (
 
 ## 🔗 Related Documentation
 
-- [Criteria System Deep Dive](../../04-API-Reference/Kernel/Criteria.md)
-- [Design Patterns - Factory](../Architecture/Design-Patterns.md)
-- [SQL Injection Prevention](../Security/SQL-Injection-Prevention.md)
-- [XoopsDatabase API Reference](../../04-API-Reference/Database/XoopsDatabase.md)
+- [Criteria System Deep Dive](../../api-reference/kernel/criteria/)
+- [Design Patterns - Factory](../design-patterns/)
+- [SQL Injection Prevention](../security/sql-injection/)
+- [XoopsDatabase API Reference](../../api-reference/database/xoops-database/)
 
 ---
 

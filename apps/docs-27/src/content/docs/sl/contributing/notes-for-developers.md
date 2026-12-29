@@ -9,7 +9,7 @@ Druga razlika je, da lahko imenika _xoops_data_ in _xoops_lib_ običajno ostanet
 
 Večina razvijalcev dela na sistemu _localhost_, ki ima izvorno kodo, sklad spletnega strežnika in vsa orodja, potrebna za delo s kodo in bazo podatkov.
 
-Več informacij najdete v poglavju [Tools of the Trade](../tools/tools.md).
+Več informacij najdete v poglavju [Tools of the Trade](../../getting-started/tools/).
 
 ## Git in virtualni gostitelji
 

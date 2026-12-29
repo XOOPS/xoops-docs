@@ -199,10 +199,10 @@ class ApiController
 ## 相關文檔
 
 另見：
-- [Service-Layer](../Patterns/Service-Layer.md) 用於服務集成
-- [Repository-Pattern](../Patterns/Repository-Pattern.md) 用於數據訪問
-- [MVC-Pattern](../Patterns/MVC-Pattern.md) 用於控制器使用
-- [Testing](../Best-Practices/Testing.md) 用於 DTO 測試
+- [Service-Layer](../service-layer/) 用於服務集成
+- [Repository-Pattern](../repository/) 用於數據訪問
+- [MVC-Pattern](../mvc/) 用於控制器使用
+- [Testing](../../best-practices/testing/) 用於 DTO 測試
 
 ---
 

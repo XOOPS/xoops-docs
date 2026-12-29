@@ -199,10 +199,10 @@ class ApiController
 ## Související dokumentace
 
 Viz také:
-- [Service-Layer](../Patterns/Service-Layer.md) pro integraci služeb
-- [Repository-Pattern](../Patterns/Repository-Pattern.md) pro přístup k datům
-- [MVC-Pattern](../Patterns/MVC-Pattern.md) pro použití ovladače
-- [Testování](../Best-Practices/Testing.md) pro testování DTO
+- [Service-Layer](../service-layer/) pro integraci služeb
+- [Repository-Pattern](../repository/) pro přístup k datům
+- [MVC-Pattern](../mvc/) pro použití ovladače
+- [Testování](../../best-practices/testing/) pro testování DTO
 
 ---
 

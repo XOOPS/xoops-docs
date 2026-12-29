@@ -55,4 +55,4 @@ Machen Sie über das CHMOD-Dialogfeld des FTP-Clients (oder SSH) die in Kapitel 
 
 ## 5. Installer starten
 
-Weisen Sie Ihren Browser auf die öffentliche URL der Website hin. Wenn alle Dateien vorhanden sind, startet der XOOPS-Installationsassistent und Sie können den Rest dieser Anleitung ab [Kapitel 2](chapter-2-introduction.md) befolgen.
+Weisen Sie Ihren Browser auf die öffentliche URL der Website hin. Wenn alle Dateien vorhanden sind, startet der XOOPS-Installationsassistent und Sie können den Rest dieser Anleitung ab [Kapitel 2](../) befolgen.

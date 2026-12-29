@@ -95,8 +95,8 @@ XOOPS kurulumunuzu ayarlamak ve özelleştirmek için bazı ek araçlara ihtiyac
 * Metin Düzenleyici
 * XOOPS sürümü (_.zip_ veya _.tar.gz_) dosyalarıyla çalışacak Arşiv Yazılımı.
 
-Uygun araçlara ve gerekirse web sunucusu yığınlarına ilişkin bazı öneriler için [Ticaret Araçları](../tools/tools.md) bölümüne bakın.
+Uygun araçlara ve gerekirse web sunucusu yığınlarına ilişkin bazı öneriler için [Ticaret Araçları](../../getting-started/tools/) bölümüne bakın.
 
 ## Özel Konular
 
-Bazı özel sistem yazılımı kombinasyonlarının XOOPS ile çalışması için bazı ek yapılandırmalar gerekebilir. Bir SELinux ortamı kullanıyorsanız veya özel temalara sahip eski bir siteyi yükseltiyorsanız, daha fazla bilgi için lütfen [Özel Konular](specialtopics.md)'a bakın.
+Bazı özel sistem yazılımı kombinasyonlarının XOOPS ile çalışması için bazı ek yapılandırmalar gerekebilir. Bir SELinux ortamı kullanıyorsanız veya özel temalara sahip eski bir siteyi yükseltiyorsanız, daha fazla bilgi için lütfen [Özel Konular](../special-topics/)'a bakın.

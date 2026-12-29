@@ -233,10 +233,10 @@ flowchart LR
 
 ## Gerelateerde documentatie
 
-- [Repositorypatroongids](Patterns/Repository-Pattern.md)
-- [Servicelaagpatroongids](Patterns/Service-Layer-Pattern.md)
-- [CQRS-patroongids](../07-XOOPS-4.0/Implementation-Guides/CQRS-Pattern-Guide.md) *(geavanceerd)*
-- [Hybride moduscontract](../07-XOOPS-4.0/Specifications/Hybrid-Mode-Contract.md)
+- [Repositorypatroongids](../patterns/repository/)
+- [Servicelaagpatroongids](../patterns/service-layer/)
+- [CQRS-patroongids](/xoops-docs/4.x/implementation/cqrs/) *(geavanceerd)*
+- [Hybride moduscontract](/xoops-docs/4.x/reference/hybrid-mode/)
 
 ---
 

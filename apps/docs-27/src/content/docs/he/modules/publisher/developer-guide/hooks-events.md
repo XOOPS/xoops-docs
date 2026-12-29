@@ -744,8 +744,8 @@ function log_publisher_events($data) {
 ## משאבים
 
 - [Publisher GitHub](https://github.com/XoopsModules25x/publisher)
-- [XOOPS מערכת אירועים](../../03-Module-Development/Module-Development.md)
-- [פיתוח פלאגין](../../03-Module-Development/Module-Development.md)
+- [XOOPS מערכת אירועים](../../../../module-guide/introduction/)
+- [פיתוח פלאגין](../../../../module-guide/introduction/)
 
 ---
 

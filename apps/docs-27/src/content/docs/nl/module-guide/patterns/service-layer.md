@@ -5,7 +5,7 @@ description: "Bedrijfslogica-abstractie en afhankelijkheidsinjectie"
 <span class="version-badge versie-25x">2.5.x ✅</span> <span class="version-badge versie-40x">4.0.x ✅</span>
 
 :::note[Weet je niet zeker of dit het juiste patroon is?]
-Zie [Een patroon voor gegevenstoegang kiezen](../Choosing-Data-Access-Pattern.md) voor een beslissingsboom waarin handlers, opslagplaatsen, services en CQRS worden vergeleken.
+Zie [Een patroon voor gegevenstoegang kiezen](../../data-access-patterns/) voor een beslissingsboom waarin handlers, opslagplaatsen, services en CQRS worden vergeleken.
 :::
 
 :::tip[Werkt vandaag en morgen]
@@ -187,10 +187,10 @@ class UserController
 ## Gerelateerde documentatie
 
 Zie ook:
-- [MVC-patroon](../Patterns/MVC-Pattern.md) voor controllerintegratie
-- [Repository-Pattern](../Patterns/Repository-Pattern.md) voor gegevenstoegang
-- [DTO-Patroon](DTO-Pattern.md) voor objecten voor gegevensoverdracht
-- [Testen](../Best-Practices/Testing.md) voor servicetests
+- [MVC-patroon](../mvc/) voor controllerintegratie
+- [Repository-Pattern](../repository/) voor gegevenstoegang
+- [DTO-Patroon](../dto/) voor objecten voor gegevensoverdracht
+- [Testen](../../best-practices/testing/) voor servicetests
 
 ---
 

@@ -30,7 +30,7 @@ Pour faire une sauvegarde de la base de données, vous pouvez utiliser les fonct
 
 ## Copier les nouveaux fichiers sur le site
 
-Copier les nouveaux fichiers vers votre site est pratiquement identique à l'étape [Préparations](../../installation/preparations/) lors de l'installation. Vous devez copier les répertoires _xoops_data_ et _xoops_lib_ où ceux-ci ont été déplacés lors de l'installation. Ensuite, copiez le reste du contenu du répertoire _htdocs_ de la distribution (avec quelques exceptions couvertes dans la section suivante) sur les fichiers et répertoires existants dans votre racine web.
+Copier les nouveaux fichiers vers votre site est pratiquement identique à l'étape [Préparations](../../preparations/) lors de l'installation. Vous devez copier les répertoires _xoops_data_ et _xoops_lib_ où ceux-ci ont été déplacés lors de l'installation. Ensuite, copiez le reste du contenu du répertoire _htdocs_ de la distribution (avec quelques exceptions couvertes dans la section suivante) sur les fichiers et répertoires existants dans votre racine web.
 
 Dans XOOPS 2.7.0, copier une nouvelle distribution sur un site existant **ne remplacera pas les fichiers de configuration existants** tels que `mainfile.php` ou `xoops_data/data/secure.php`. C'est un changement bienvenu par rapport aux versions antérieures, mais vous devriez toujours faire une sauvegarde complète avant de commencer.
 
@@ -47,7 +47,7 @@ Avant de lancer le principal flux `/upgrade/`, vous devez exécuter le scanner d
 5. Réexécutez l'analyse jusqu'à ce qu'elle soit propre
 6. Seulement ensuite, continuez vers la principale mise à niveau
 
-Consultez la page [Vérification de pré-vol](preflight.md) pour une procédure complète.
+Consultez la page [Vérification de pré-vol](../preflight/) pour une procédure complète.
 
 ### Choses que vous pourriez ne pas vouloir copier
 

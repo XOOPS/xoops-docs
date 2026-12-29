@@ -98,8 +98,8 @@ Do konfiguracji i dostosowania instalacji XOOPS może być potrzebne kilka dodat
 * Edytor tekstu
 * Oprogramowanie archiwizujące do pracy z plikami wydania XOOPS (_.zip_ lub _.tar.gz_).
 
-Zapoznaj się z sekcją [Narzędzia zawodu](../tools/tools.md) w celu uzyskania kilku sugestii dla odpowiednich narzędzi i stosów serwerów WWW jeśli będzie to potrzebne.
+Zapoznaj się z sekcją [Narzędzia zawodu](../../getting-started/tools/) w celu uzyskania kilku sugestii dla odpowiednich narzędzi i stosów serwerów WWW jeśli będzie to potrzebne.
 
 ## Tematy specjalne
 
-Niektóre określone kombinacje oprogramowania systemowego mogą wymagać dodatkowych konfiguracji do pracy z XOOPS. Jeśli używasz środowiska SELinux lub uaktualnisz starszą witrynę z niestandardowymi motywami, prosimy zapoznaj się z [Tematami specjalnymi](specialtopics.md) dla więcej informacji.
+Niektóre określone kombinacje oprogramowania systemowego mogą wymagać dodatkowych konfiguracji do pracy z XOOPS. Jeśli używasz środowiska SELinux lub uaktualnisz starszą witrynę z niestandardowymi motywami, prosimy zapoznaj się z [Tematami specjalnymi](../special-topics/) dla więcej informacji.

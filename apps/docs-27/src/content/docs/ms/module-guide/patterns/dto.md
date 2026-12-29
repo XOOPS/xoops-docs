@@ -190,10 +190,10 @@ class ApiController
 ## Dokumentasi Berkaitan
 
 Lihat juga:
-- [Lapisan Perkhidmatan](../Patterns/Service-Layer.md) untuk penyepaduan perkhidmatan
-- [Repositori-Corak](../Patterns/Repository-Pattern.md) untuk akses data
-- [MVC-Corak](../Patterns/MVC-Pattern.md) untuk kegunaan pengawal
-- [Ujian](../Best-Practices/Testing.md) untuk ujian DTO
+- [Lapisan Perkhidmatan](../service-layer/) untuk penyepaduan perkhidmatan
+- [Repositori-Corak](../repository/) untuk akses data
+- [MVC-Corak](../mvc/) untuk kegunaan pengawal
+- [Ujian](../../best-practices/testing/) untuk ujian DTO
 
 ---
 

@@ -201,10 +201,10 @@ class ApiController
 ## الوثائق ذات الصلة
 
 انظر أيضاً:
-- [Service-Layer](../Patterns/Service-Layer.md) للتكامل مع الخدمة
-- [Repository-Pattern](../Patterns/Repository-Pattern.md) للوصول للبيانات
-- [MVC-Pattern](../Patterns/MVC-Pattern.md) لاستخدام متحكمات
-- [Testing](../Best-Practices/Testing.md) لاختبار DTO
+- [Service-Layer](../service-layer/) للتكامل مع الخدمة
+- [Repository-Pattern](../repository/) للوصول للبيانات
+- [MVC-Pattern](../mvc/) لاستخدام متحكمات
+- [Testing](../../best-practices/testing/) لاختبار DTO
 
 ---
 

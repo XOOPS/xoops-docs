@@ -98,6 +98,6 @@ Možná budete potřebovat nějaké další nástroje k nastavení a přizpůsob
 * Textový editor
 * Archivační software pro práci se soubory verze XOOPS (_.zip_ nebo _.tar.gz_).
 
-V části [Tools of the Trade](../tools/tools.md) naleznete několik návrhů vhodných nástrojů a zásobníků webových serverů v případě potřeby.
+V části [Tools of the Trade](../../getting-started/tools/) naleznete několik návrhů vhodných nástrojů a zásobníků webových serverů v případě potřeby.
 
-## Speciální témataNěkteré specifické kombinace systémového softwaru mohou vyžadovat některé další konfigurace, aby fungovaly se XOOPS. Pokud používáte prostředí SELinux nebo upgradujete starší web s vlastními motivy, další informace naleznete v části [Speciální témata](specialtopics.md).
+## Speciální témataNěkteré specifické kombinace systémového softwaru mohou vyžadovat některé další konfigurace, aby fungovaly se XOOPS. Pokud používáte prostředí SELinux nebo upgradujete starší web s vlastními motivy, další informace naleznete v části [Speciální témata](../special-topics/).

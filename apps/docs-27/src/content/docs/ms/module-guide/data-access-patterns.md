@@ -175,9 +175,9 @@ flowchart LR
 | **"Saya perlu skala bacaan secara berasingan"** | CQRS |
 | **"Saya sedang bersiap untuk XOOPS 4.0"** | Repositori + Lapisan Perkhidmatan |---
 
-## Dokumentasi Berkaitan- [Panduan Corak Repositori](Patterns/Repository-Pattern.md)
-- [Panduan Corak Lapisan Perkhidmatan](Patterns/Service-Layer-Pattern.md)
-- [Panduan Corak CQRS](../07-XOOPS-4.0/Implementation-Guides/CQRS-Pattern-Guide.md) *(lanjutan)*
-- [Kontrak Mod Hibrid](../07-XOOPS-4.0/Specifications/Hybrid-Mode-Contract.md)---
+## Dokumentasi Berkaitan- [Panduan Corak Repositori](../patterns/repository/)
+- [Panduan Corak Lapisan Perkhidmatan](../patterns/service-layer/)
+- [Panduan Corak CQRS](/xoops-docs/4.x/implementation/cqrs/) *(lanjutan)*
+- [Kontrak Mod Hibrid](/xoops-docs/4.x/reference/hybrid-mode/)---
 
 #patterns #data-access #decision-tree #best-practices #XOOPS

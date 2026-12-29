@@ -9,8 +9,8 @@ Wzorce projektowe to wielokrotnego użytku rozwiązania dla powszechnych problem
 
 :::note[Szybki wybór wzorca]
 Nie masz pewności, który wzorzec użyć? Wejdź do:
-- [Choosing a Data Access Pattern](../../03-Module-Development/Choosing-Data-Access-Pattern.md) — obsługiwacze vs repozytorium vs usługa vs CQRS
-- [Choosing an Event System](../Choosing-Event-System.md) — preloads vs zdarzenia PSR-14
+- [Choosing a Data Access Pattern](../../module-guide/data-access-patterns/) — obsługiwacze vs repozytorium vs usługa vs CQRS
+- [Choosing an Event System](../event-system/) — preloads vs zdarzenia PSR-14
 :::
 
 ## Przegląd
@@ -896,9 +896,9 @@ class ArticleServiceTest extends \PHPUnit\Framework\TestCase
 
 ## Powiązana dokumentacja
 
-- [XOOPS-Architecture](XOOPS-Architecture.md) - Ogólna architektura systemu
-- [Database Layer](../Database/Database-Layer.md) - Wzorce trwałości danych
-- [Security Best Practices](../Security/Security-Best-Practices.md) - Bezpieczna implementacja wzorca
+- [XOOPS-Architecture](../architecture/) - Ogólna architektura systemu
+- [Database Layer](../database/) - Wzorce trwałości danych
+- [Security Best Practices](../security/best-practices/) - Bezpieczna implementacja wzorca
 
 ---
 

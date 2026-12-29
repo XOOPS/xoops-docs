@@ -8,7 +8,7 @@ Cette page décrit l'**architecture conceptuelle** de XOOPS qui s'applique aux v
 
 **Pour les détails spécifiques aux versions :**
 - **XOOPS 2.5.x Aujourd'hui :** Utilise `mainfile.php`, globals (`$xoopsDB`, `$xoopsUser`), preloads et pattern handler
-- **XOOPS 4.0 Cible :** Middleware PSR-15, conteneur DI, router - voir [Roadmap](../../07-XOOPS-4.0/XOOPS-4.0-Roadmap.md)
+- **XOOPS 4.0 Cible :** Middleware PSR-15, conteneur DI, router - voir [Roadmap](/xoops-docs/4.x/roadmap/)
 :::
 
 Ce document fournit une vue d'ensemble complète de l'architecture système XOOPS, expliquant comment les différents composants fonctionnent ensemble pour créer un système de gestion de contenu flexible et extensible.
@@ -153,7 +153,7 @@ sequenceDiagram
 | `$xoopsConfig` | `array` | Chargement de la configuration | Configuration du système |
 
 :::note[Comparaison XOOPS 4.0]
-En XOOPS 4.0, le modèle Page Controller est remplacé par un **Pipeline Middleware PSR-15** et une dépêche basée sur le router. Les globals sont remplacés par l'injection de dépendances. Voir [Hybrid Mode Contract](../../07-XOOPS-4.0/Specifications/Hybrid-Mode-Contract.md) pour les garanties de compatibilité lors de la migration.
+En XOOPS 4.0, le modèle Page Controller est remplacé par un **Pipeline Middleware PSR-15** et une dépêche basée sur le router. Les globals sont remplacés par l'injection de dépendances. Voir [Hybrid Mode Contract](/xoops-docs/4.x/reference/hybrid-mode/) pour les garanties de compatibilité lors de la migration.
 :::
 
 ### 1. Phase de démarrage
@@ -505,10 +505,10 @@ $content = $myts->displayTarea($rawContent, 1, 1, 1);
 
 ## Documentation connexe
 
-- [Design-Patterns](Design-Patterns.md) - Modèles de conception utilisés dans XOOPS
-- [Database Layer](../Database/Database-Layer.md) - Détails de l'abstraction de base de données
-- [Smarty Basics](../Templates/Smarty-Basics.md) - Documentation du système de templates
-- [Security Best Practices](../Security/Security-Best-Practices.md) - Directives de sécurité
+- [Design-Patterns](../design-patterns/) - Modèles de conception utilisés dans XOOPS
+- [Database Layer](../database/) - Détails de l'abstraction de base de données
+- [Smarty Basics](../templates/smarty-basics/) - Documentation du système de templates
+- [Security Best Practices](../security/best-practices/) - Directives de sécurité
 
 ---
 
