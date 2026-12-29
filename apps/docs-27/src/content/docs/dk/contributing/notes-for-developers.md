@@ -66,6 +66,6 @@ Bemærk, at der ikke er nogen `composer.json` ved reporoden - projektet lever un
 
 Release tarballs sendes med `vendor/` forudbefolket, men git-kloner er muligvis ikke. Hold `vendor/` intakt ved udviklingsinstallationer - XOOPS indlæser sine afhængigheder derfra under kørsel.
 
-[XMF (XOOPS Module Framework)](https://github.com/XOOPS/xmf)-biblioteket leveres som en Composer-afhængighed i 2.7.0, så du kan bruge `Xmf\Request`, `Xmf\Database\TableLoad` og relaterede klasser i din modulkode uden ekstra installation.
+[XMF (XOOPS Module Framework)](https://github.com/XOOPS/xmf)-biblioteket leveres som en Composer-afhængighed i 2.7.0, så du kan bruge `Xmf\Request`, `Xmf\Database\TableLoad` og relaterede klasser i din modulkode uden yderligere installation.
 
 ## DebugBar modulXOOPS 2.7.0 sender et **DebugBar**-modul baseret på Symfony VarDumper. Det tilføjer en fejlretningsværktøjslinje til gengivet sider, der afslører oplysninger om anmodning, database og skabelon. Installer det fra modulets administrationsområde på udviklings- og iscenesættelsessteder. Lad det ikke være installeret på et offentligt vendt produktionssted, medmindre du ved, at du vil.
