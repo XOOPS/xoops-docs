@@ -11,16 +11,16 @@ description: "Συχνές ερωτήσεις σχετικά με την εγκ�
 
 ## # Ε: Ποιες είναι οι ελάχιστες απαιτήσεις διακομιστή;
 
-**Α:** XOOPS 2.5.x απαιτεί:
-- PHP 7,4 ή υψηλότερο (PHP 8,x συνιστάται)
-- MySQL 5.7+ or MariaDB 10.6+
+**Α:** XOOPS 2.7 απαιτεί:
+- PHP 8.2 ή υψηλότερο (PHP 8.4 συνιστάται)
+- MySQL 5.7.8+ or MariaDB 10.6+
 - Apache με mod_rewrite ή Nginx
 - Όριο μνήμης τουλάχιστον 64MB PHP (συνιστάται 128MB+)
 
 ```mermaid
 graph LR
-    A[PHP 7.4+] --> D[XOOPS]
-    B[MySQL 5.7+] --> D
+    A[PHP 8.2+] --> D[XOOPS]
+    B[MySQL 5.7.8+] --> D
     C[Apache/Nginx] --> D
 ```
 
