@@ -32,7 +32,7 @@ XOOPS 2.7.0 menggunakan **Komposer** untuk mengurus kebergantungan PHPnya. Merek
 Dua pilihan baharu ditambah semasa naik taraf:
 
 * **`session_cookie_samesite`** — mengawal atribut SameSite pada kuki sesi (`Lax`, `Strict`, atau `None`).
-* **`session_cookie_secure`** — apabila didayakan, kuki sesi hanya dihantar melalui HTTPS.**Tindakan:** Selepas menaik taraf, semak ini di bawah Pilihan Sistem → Keutamaan → Tetapan Umum. Lihat [Selepas Naik Taraf](upgrading/upgrade/ustep-04.md).
+* **`session_cookie_secure`** — apabila didayakan, kuki sesi hanya dihantar melalui HTTPS.**Tindakan:** Selepas menaik taraf, semak ini di bawah Pilihan Sistem → Keutamaan → Tetapan Umum. Lihat [Selepas Naik Taraf](../../installation/upgrade/step-04/).
 
 ## Meja `tokens` baharu
 

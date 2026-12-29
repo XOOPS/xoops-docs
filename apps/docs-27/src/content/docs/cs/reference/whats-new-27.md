@@ -37,7 +37,7 @@ Během upgradu jsou přidány dvě nové předvolby:
 * **`session_cookie_samesite`** – řídí atribut SameSite u souborů cookie relace (`Lax`, `Strict` nebo `None`).
 * **`session_cookie_secure`** — když je povoleno, soubory cookie relace se odesílají pouze přes HTTPS.
 
-**Akce:** Po upgradu je zkontrolujte v části Možnosti systému → Předvolby → Obecná nastavení. Viz [Po upgradu](upgrading/upgrade/ustep-04.md).
+**Akce:** Po upgradu je zkontrolujte v části Možnosti systému → Předvolby → Obecná nastavení. Viz [Po upgradu](../../installation/upgrade/step-04/).
 
 ## Nový stůl `tokens`
 

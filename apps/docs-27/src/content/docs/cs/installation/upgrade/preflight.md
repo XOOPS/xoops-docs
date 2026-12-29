@@ -18,7 +18,7 @@ Ne každý problém lze opravit automaticky. Některé šablony budou vyžadovat
 
 ## Spuštění skeneru
 
-1. Zkopírujte distribuční adresář `upgrade/` do kořenového adresáře webu (pokud jste tak již neučinili v rámci kroku [Přípravy na upgrade](ustep-01.md)).
+1. Zkopírujte distribuční adresář `upgrade/` do kořenového adresáře webu (pokud jste tak již neučinili v rámci kroku [Přípravy na upgrade](../step-01/)).
 2. Nasměrujte svůj prohlížeč na preflight URL:
 
    
@@ -69,8 +69,8 @@ Po dokončení přípravy před výstupem můžete spustit hlavní upgrade na:
 http://example.com/upgrade/
 ```
 
-Další kroky naleznete v části [Spuštění upgradu](ustep-02.md).
+Další kroky naleznete v části [Spuštění upgradu](../step-02/).
 
 ## Pokud přeskočíte kontrolu před výstupem
 
-Důrazně se nedoporučuje přeskakování kontroly před výstupem, ale pokud jste provedli upgrade bez spuštění a nyní se vám zobrazují chyby šablony, podívejte se do části Chyby šablony Smarty v části [Odstraňování problémů](ustep-03.md). Můžete spustit kontrolu před výstupem a vymazat `xoops_data/caches/smarty_compile/` pro obnovení.
+Důrazně se nedoporučuje přeskakování kontroly před výstupem, ale pokud jste provedli upgrade bez spuštění a nyní se vám zobrazují chyby šablony, podívejte se do části Chyby šablony Smarty v části [Odstraňování problémů](../step-03/). Můžete spustit kontrolu před výstupem a vymazat `xoops_data/caches/smarty_compile/` pro obnovení.

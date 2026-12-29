@@ -30,7 +30,7 @@ Bu ayarları Sistem Seçenekleri → Tercihler → Genel Ayarlar altında incele
 
 ## Özel Temaları Doğrulayın
 
-Siteniz özel bir theme kullanıyorsa sayfaların doğru şekilde oluşturulduğunu doğrulamak için ön uç ve yönetici alanını inceleyin. Smarty 4'e yükseltme, ön kontrol taraması başarılı olsa bile özel şablonları etkileyebilir. Oluşturma sorunlarıyla karşılaşırsanız [Sorun Giderme](ustep-03.md) sayfasını tekrar ziyaret edin.
+Siteniz özel bir theme kullanıyorsa sayfaların doğru şekilde oluşturulduğunu doğrulamak için ön uç ve yönetici alanını inceleyin. Smarty 4'e yükseltme, ön kontrol taraması başarılı olsa bile özel şablonları etkileyebilir. Oluşturma sorunlarıyla karşılaşırsanız [Sorun Giderme](../step-03/) sayfasını tekrar ziyaret edin.
 
 ## Kurulum ve Yükseltme Dosyalarını Temizleyin
 

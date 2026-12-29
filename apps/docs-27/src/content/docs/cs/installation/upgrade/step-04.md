@@ -31,7 +31,7 @@ Tato nastavení můžete zkontrolovat v části Možnosti systému → Předvolb
 
 ## Ověření vlastních motivů
 
-Pokud váš web používá vlastní motiv, projděte rozhraním frontend a oblastí pro správu a ujistěte se, že se stránky vykreslují správně. Upgrade na Smarty 4 může ovlivnit vlastní šablony, i když kontrola před výstupem proběhla úspěšně. Pokud zaznamenáte problémy s vykreslováním, navštivte znovu [Odstraňování problémů](ustep-03.md).
+Pokud váš web používá vlastní motiv, projděte rozhraním frontend a oblastí pro správu a ujistěte se, že se stránky vykreslují správně. Upgrade na Smarty 4 může ovlivnit vlastní šablony, i když kontrola před výstupem proběhla úspěšně. Pokud zaznamenáte problémy s vykreslováním, navštivte znovu [Odstraňování problémů](../step-03/).
 
 ## Vyčistit soubory instalace a aktualizace
 

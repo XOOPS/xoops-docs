@@ -28,7 +28,7 @@ Při upgradu ze XOOPS 2.5.11 na 2.7.0 upgradovatel aplikuje následující oprav
 2. **Odstraňte zastaralou složku HTMLPurifier.** Podobně se odstraní stará složka HTMLPurifier v modulu Protector. HTMLPurifier je nyní dodáván prostřednictvím Composer.
 3. **Vytvořte tabulku `tokens`.** Byla přidána nová tabulka `tokens` pro obecné úložiště tokenů s rozsahem. Tabulka obsahuje sloupce pro ID tokenu, ID uživatele, rozsah, hash a časová razítka issued/expires/used a používají ji funkce založené na tokenech v XOOPS 2.7.0.
 4. **Rozšířit `bannerclient.passwd`.** Sloupec `bannerclient.passwd` je rozšířen na `VARCHAR(255)`, takže může ukládat moderní hash hesel (bcrypt, argon2) namísto starého úzkého sloupce.
-5. **Přidat předvolby souborů cookie relace.** Jsou vloženy dvě nové předvolby: `session_cookie_samesite` (pro atribut cookie SameSite) a `session_cookie_secure` (k vynucení souborů cookie pouze HTTPS). Podívejte se na [Po upgradu](ustep-04.md), kde najdete, jak je zkontrolovat po dokončení upgradu.
+5. **Přidat předvolby souborů cookie relace.** Jsou vloženy dvě nové předvolby: `session_cookie_samesite` (pro atribut cookie SameSite) a `session_cookie_secure` (k vynucení souborů cookie pouze HTTPS). Podívejte se na [Po upgradu](../step-04/), kde najdete, jak je zkontrolovat po dokončení upgradu.
 
 Žádný z těchto kroků se nedotýká vašich dat obsahu. Vaši uživatelé, příspěvky, obrázky a data modulu zůstanou nedotčeny.
 

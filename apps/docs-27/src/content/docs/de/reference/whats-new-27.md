@@ -37,7 +37,7 @@ Zwei neue Einstellungen werden während des Upgrades hinzugefügt:
 * **`session_cookie_samesite`** — kontrolliert das SameSite-Attribut auf Session-Cookies (`Lax`, `Strict` oder `None`).
 * **`session_cookie_secure`** — wenn aktiviert, werden Session-Cookies nur über HTTPS gesendet.
 
-**Aktion:** Nach dem Upgrade überprüfen Sie diese unter System-Optionen → Einstellungen → Allgemeine Einstellungen. Siehe [Nach dem Upgrade](upgrading/upgrade/ustep-04.md).
+**Aktion:** Nach dem Upgrade überprüfen Sie diese unter System-Optionen → Einstellungen → Allgemeine Einstellungen. Siehe [Nach dem Upgrade](../../installation/upgrade/step-04/).
 
 ## Neue `tokens`-Tabelle
 

@@ -37,7 +37,7 @@ XOOPS 2.7.0 使用 **Composer** 管理其 PHP 相依性。這些住在 `xoops_li
 * **`session_cookie_samesite`** — 控制工作階段 Cookie 上的 SameSite 屬性 (`Lax`、`Strict` 或 `None`)。
 * **`session_cookie_secure`** — 啟用時，工作階段 Cookie 只能透過 HTTPS 傳送。
 
-**動作：** 升級後，在系統選項 → 偏好設定 → 一般設定下檢查這些。請參閱[升級後](upgrading/upgrade/ustep-04.md)。
+**動作：** 升級後，在系統選項 → 偏好設定 → 一般設定下檢查這些。請參閱[升級後](../../installation/upgrade/step-04/)。
 
 ## 新的 `tokens` 表
 

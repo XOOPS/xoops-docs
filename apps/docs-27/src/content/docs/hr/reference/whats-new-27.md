@@ -36,7 +36,7 @@ Tijekom nadogradnje dodaju se dvije nove postavke:
 * **`session_cookie_samesite`** — kontrolira atribut SameSite na kolačićima sesije (`Lax`, `Strict` ili `None`).
 * **`session_cookie_secure`** — kada je omogućeno, kolačići sesije šalju se samo preko HTTPS-a.
 
-**Akcija:** Nakon nadogradnje, pregledajte ih pod System Options → Preferences → General Settings. Pogledajte [Nakon nadogradnje](upgrading/upgrade/ustep-04.md).
+**Akcija:** Nakon nadogradnje, pregledajte ih pod System Options → Preferences → General Settings. Pogledajte [Nakon nadogradnje](../../installation/upgrade/step-04/).
 
 ## Novi stol `tokens`
 

@@ -17,7 +17,7 @@ Vsake težave ni mogoče samodejno popraviti. Nekatere predloge boste morali ro�
 
 ## Zagon optičnega bralnika
 
-1. Kopirajte distribucijski imenik `upgrade/` v spletni koren vašega mesta (če tega še niste storili v okviru koraka [Priprave za nadgradnjo](ustep-01.md).
+1. Kopirajte distribucijski imenik `upgrade/` v spletni koren vašega mesta (če tega še niste storili v okviru koraka [Priprave za nadgradnjo](../step-01/).
 2. Usmerite svoj brskalnik na pred tiskom URL:   
 ```text
    http://example.com/upgrade/preflight.php
@@ -61,8 +61,8 @@ Ko je predtisk končan, lahko zaženete glavno nadgradnjo na:
 ```text
 http://example.com/upgrade/
 ```
-Glejte [Izvajanje nadgradnje](ustep-02.md) za naslednje korake.
+Glejte [Izvajanje nadgradnje](../step-02/) za naslednje korake.
 
 ## Če preskočite pregled pred tiskom
 
-Preskakovanje preverjanja pred tiskom močno odsvetujemo, vendar če ste nadgradili, ne da bi ga zagnali in zdaj vidite napake predloge, glejte razdelek Napake predloge Smarty 4 v [Odpravljanje težav](ustep-03.md). Pred tiskom lahko zaženete naknadno in počistite `xoops_data/caches/smarty_compile/` za obnovitev.
+Preskakovanje preverjanja pred tiskom močno odsvetujemo, vendar če ste nadgradili, ne da bi ga zagnali in zdaj vidite napake predloge, glejte razdelek Napake predloge Smarty 4 v [Odpravljanje težav](../step-03/). Pred tiskom lahko zaženete naknadno in počistite `xoops_data/caches/smarty_compile/` za obnovitev.

@@ -37,7 +37,7 @@ XOOPS 2.7.0 は **Composer** を使用して PHP 依存関係を管理します�
 * **`session_cookie_samesite`** — セッションクッキーの SameSite 属性を制御します(`Lax`、`Strict`、または `None`)。
 * **`session_cookie_secure`** — 有効にするとセッションクッキーは HTTPS でのみ送信されます。
 
-**アクション:** アップグレード後、System Options → Preferences → General Settings でこれらを確認してください。[アップグレード後](upgrading/upgrade/ustep-04.md)を参照してください。
+**アクション:** アップグレード後、System Options → Preferences → General Settings でこれらを確認してください。[アップグレード後](../../installation/upgrade/step-04/)を参照してください。
 
 ## 新しい `tokens` テーブル
 

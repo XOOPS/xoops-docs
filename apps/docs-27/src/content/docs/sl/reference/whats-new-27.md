@@ -32,7 +32,7 @@ XOOPS 2.7.0 uporablja **Composer** za upravljanje svojih PHP odvisnosti. Ti živ
 Med nadgradnjo sta dodani dve novi nastavitvi:
 
 * **`session_cookie_samesite`** — nadzoruje atribut SameSite v sejnih piškotkih (`Lax`, `Strict` ali `None`).
-* **`session_cookie_secure`** — ko je omogočeno, se sejni piškotki pošiljajo samo nad HTTPS.**Ukrep:** Po nadgradnji jih preglejte pod Sistemske možnosti → Nastavitve → Splošne nastavitve. Glejte [Po nadgradnji](upgrading/upgrade/ustep-04.md).
+* **`session_cookie_secure`** — ko je omogočeno, se sejni piškotki pošiljajo samo nad HTTPS.**Ukrep:** Po nadgradnji jih preglejte pod Sistemske možnosti → Nastavitve → Splošne nastavitve. Glejte [Po nadgradnji](../../installation/upgrade/step-04/).
 
 ## Nova tabela `tokens`
 

@@ -31,7 +31,7 @@ Sie können diese Einstellungen unter System-Optionen → Einstellungen → Allg
 
 ## Überprüfen Sie benutzerdefinierte Designs
 
-Wenn Ihre Website ein benutzerdefiniertes Design verwendet, gehen Sie die Vorderseite und den Admin-Bereich durch, um zu bestätigen, dass Seiten korrekt gerendert werden. Das Upgrade auf Smarty 4 kann benutzerdefinierte Templates beeinflussen, auch wenn der Preflight-Scan bestanden hat. Wenn Sie Rendering-Probleme sehen, überprüfen Sie erneut [Troubleshooting](ustep-03.md).
+Wenn Ihre Website ein benutzerdefiniertes Design verwendet, gehen Sie die Vorderseite und den Admin-Bereich durch, um zu bestätigen, dass Seiten korrekt gerendert werden. Das Upgrade auf Smarty 4 kann benutzerdefinierte Templates beeinflussen, auch wenn der Preflight-Scan bestanden hat. Wenn Sie Rendering-Probleme sehen, überprüfen Sie erneut [Troubleshooting](../step-03/).
 
 ## Bereinigen Sie Installations- und Upgrade-Dateien
 

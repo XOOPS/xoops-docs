@@ -36,7 +36,7 @@ Tijdens de upgrade worden twee nieuwe voorkeuren toegevoegd:
 * **`session_cookie_samesite`** — beheert het SameSite-kenmerk voor sessiecookies (`Lax`, `Strict` of `None`).
 * **`session_cookie_secure`** — indien ingeschakeld, worden sessiecookies alleen verzonden via HTTPS.
 
-**Actie:** Controleer deze na het upgraden onder Systeemopties → Voorkeuren → Algemene instellingen. Zie [Na de upgrade](upgrading/upgrade/ustep-04.md).
+**Actie:** Controleer deze na het upgraden onder Systeemopties → Voorkeuren → Algemene instellingen. Zie [Na de upgrade](../../installation/upgrade/step-04/).
 
 ## Nieuwe `tokens`-tabel
 

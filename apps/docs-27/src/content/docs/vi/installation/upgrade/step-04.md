@@ -30,7 +30,7 @@ Bạn có thể xem lại các cài đặt này trong Tùy chọn hệ thống �
 
 ## Xác thực chủ đề tùy chỉnh
 
-Nếu trang web của bạn sử dụng chủ đề tùy chỉnh, hãy xem qua giao diện người dùng và khu vực admin để xác nhận rằng các trang hiển thị chính xác. Việc nâng cấp lên Smarty 4 có thể ảnh hưởng đến templates tùy chỉnh ngay cả khi quá trình quét trước đã vượt qua. Nếu bạn thấy vấn đề kết xuất, hãy truy cập lại [Xử lý sự cố](ustep-03.md).
+Nếu trang web của bạn sử dụng chủ đề tùy chỉnh, hãy xem qua giao diện người dùng và khu vực admin để xác nhận rằng các trang hiển thị chính xác. Việc nâng cấp lên Smarty 4 có thể ảnh hưởng đến templates tùy chỉnh ngay cả khi quá trình quét trước đã vượt qua. Nếu bạn thấy vấn đề kết xuất, hãy truy cập lại [Xử lý sự cố](../step-03/).
 
 ## Dọn dẹp các tập tin cài đặt và nâng cấp
 

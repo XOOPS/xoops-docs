@@ -27,7 +27,7 @@ Amikor XOOPS 2.5.11-ről 2.7.0-ra frissít, a frissítő a következő javítás
 2. **Távolítsa el az elavult HTMLPurifier mappát.** Hasonlóképpen, a Protector modulban lévő régi HTMLPurifier mappa törlődik. A HTMLPurifier mostantól a Composeren keresztül érhető el.
 3. **Hozza létre a `tokens` táblát.** Egy új `tokens` tábla került hozzáadásra az általános hatókörű token tároláshoz. A táblázatban vannak oszlopok a token azonosítóhoz, a felhasználói azonosítóhoz, a hatókörhöz, a hash-hez és a issued/expires/used időbélyegekhez, és a XOOPS 2.7.0 token alapú szolgáltatásai használják.
 4. **A `bannerclient.passwd` kiszélesítése.** A `bannerclient.passwd` oszlop `VARCHAR(255)`-ra bővült, így modern jelszókivonatokat (bcrypt, argon2) tud tárolni az örökölt szűk oszlop helyett.
-5. **Adja hozzá a munkamenet-cookie-beállításokat.** Két új beállítás került beillesztésre: `session_cookie_samesite` (a SameSite cookie-attribútumhoz) és `session_cookie_secure` (csak a HTTPS-alapú cookie-k kényszerítéséhez). Tekintse meg a [Frissítés után](ustep-04.md) részt, hogy hogyan tekintheti át ezeket a frissítés befejezése után.
+5. **Adja hozzá a munkamenet-cookie-beállításokat.** Két új beállítás került beillesztésre: `session_cookie_samesite` (a SameSite cookie-attribútumhoz) és `session_cookie_secure` (csak a HTTPS-alapú cookie-k kényszerítéséhez). Tekintse meg a [Frissítés után](../step-04/) részt, hogy hogyan tekintheti át ezeket a frissítés befejezése után.
 
 E lépések egyike sem érinti a tartalomadatait. Felhasználói, bejegyzései, képei és moduladatai érintetlenek maradnak.
 

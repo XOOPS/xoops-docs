@@ -18,7 +18,7 @@ Nicht jedes Problem kann automatisch repariert werden. Einige Templates müssen 
 
 ## Scanner ausführen
 
-1. Kopieren Sie das Distributions-`upgrade/`-Verzeichnis in Ihr Websites-Web-Root (falls Sie dies nicht bereits als Teil des [Vorbereitung zum Upgrade](ustep-01.md) Schritts getan haben).
+1. Kopieren Sie das Distributions-`upgrade/`-Verzeichnis in Ihr Websites-Web-Root (falls Sie dies nicht bereits als Teil des [Vorbereitung zum Upgrade](../step-01/) Schritts getan haben).
 2. Zeigen Sie Ihren Browser auf die Preflight-URL:
 
    ```text
@@ -67,8 +67,8 @@ Mit vollständigem Preflight können Sie das Hauptupgrade unter starten:
 http://example.com/upgrade/
 ```
 
-Siehe [Upgrade ausführen](ustep-02.md) für die nächsten Schritte.
+Siehe [Upgrade ausführen](../step-02/) für die nächsten Schritte.
 
 ## Wenn Sie Preflight überspringen
 
-Das Überspringen des Preflight wird dringend nicht empfohlen, aber wenn Sie ein Upgrade durchgeführt haben, ohne es auszuführen, und jetzt Template-Fehler sehen, siehe den Abschnitt Smarty 4 Template-Fehler unter [Troubleshooting](ustep-03.md). Sie können Preflight im Nachhinein ausführen und `xoops_data/caches/smarty_compile/` löschen, um es zu beheben.
+Das Überspringen des Preflight wird dringend nicht empfohlen, aber wenn Sie ein Upgrade durchgeführt haben, ohne es auszuführen, und jetzt Template-Fehler sehen, siehe den Abschnitt Smarty 4 Template-Fehler unter [Troubleshooting](../step-03/). Sie können Preflight im Nachhinein ausführen und `xoops_data/caches/smarty_compile/` löschen, um es zu beheben.

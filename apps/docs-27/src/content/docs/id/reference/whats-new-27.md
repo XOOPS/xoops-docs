@@ -37,7 +37,7 @@ Dua preferensi baru ditambahkan selama peningkatan:
 * **`session_cookie_samesite`** — mengontrol atribut SameSite pada cookie sesi (`Lax`, `Strict`, atau `None`).
 * **`session_cookie_secure`** — jika diaktifkan, cookie sesi hanya dikirim melalui HTTPS.
 
-**Tindakan:** Setelah memutakhirkan, tinjau ini di bawah Opsi Sistem → Preferensi → Pengaturan Umum. Lihat [Setelah Peningkatan](upgrading/upgrade/ustep-04.md).
+**Tindakan:** Setelah memutakhirkan, tinjau ini di bawah Opsi Sistem → Preferensi → Pengaturan Umum. Lihat [Setelah Peningkatan](../../installation/upgrade/step-04/).
 
 ## Tabel `tokens` baru
 

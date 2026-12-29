@@ -31,7 +31,7 @@ Você pode revisar essas configurações em Opções de Sistema → Preferência
 
 ## Validar Temas Personalizados
 
-Se seu site usar um tema personalizado, caminhe pelo frontend e pela área de administração para confirmar que as páginas são renderizadas corretamente. O upgrade para Smarty 4 pode afetar templates personalizados mesmo que a varredura de pré-voo tenha passado. Se você ver problemas de renderização, revise [Solução de Problemas](ustep-03.md).
+Se seu site usar um tema personalizado, caminhe pelo frontend e pela área de administração para confirmar que as páginas são renderizadas corretamente. O upgrade para Smarty 4 pode afetar templates personalizados mesmo que a varredura de pré-voo tenha passado. Se você ver problemas de renderização, revise [Solução de Problemas](../step-03/).
 
 ## Limpar Arquivos de Instalação e Upgrade
 

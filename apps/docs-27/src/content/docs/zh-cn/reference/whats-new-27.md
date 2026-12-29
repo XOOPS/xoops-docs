@@ -37,7 +37,7 @@ XOOPS 2.7.0 使用 **Composer** 来管理其 PHP 依赖项。这些住在`XOOPS_
 * **`session_cookie_samesite`** — 控制会话 cookie 上的 SameSite 属性（`Lax`、`Strict` 或 `None`）。
 * **`session_cookie_secure`** — 启用后，会话 cookie 仅通过 HTTPS 发送。
 
-**操作：** 升级后，请在“系统选项”→“首选项”→“常规设​​置”下查看这些内容。参见[After the Upgrade](upgrading/upgrade/ustep-04.md)。
+**操作：** 升级后，请在“系统选项”→“首选项”→“常规设​​置”下查看这些内容。参见[After the Upgrade](../../installation/upgrade/step-04/)。
 
 ## 新`tokens`表
 

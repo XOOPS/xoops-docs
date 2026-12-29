@@ -37,7 +37,7 @@ XOOPS 2.7.0은 **Composer**를 사용하여 PHP 종속성을 관리합니다. `x
 * **`session_cookie_samesite`** — 세션 쿠키(`Lax`, `Strict` 또는 `None`)의 SameSite 속성을 제어합니다.
 * **`session_cookie_secure`** — 활성화되면 세션 쿠키는 HTTPS를 통해서만 전송됩니다.
 
-**조치:** 업그레이드 후 시스템 옵션 → 기본 설정 → 일반 설정에서 이를 검토하세요. [업그레이드 후](upgrading/upgrade/ustep-04.md)를 참조하세요.
+**조치:** 업그레이드 후 시스템 옵션 → 기본 설정 → 일반 설정에서 이를 검토하세요. [업그레이드 후](../../installation/upgrade/step-04/)를 참조하세요.
 
 ## 새로운 `tokens` 테이블
 

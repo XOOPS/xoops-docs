@@ -36,7 +36,7 @@ Hai tùy chọn mới được thêm vào trong quá trình nâng cấp:
 * **`session_cookie_samesite`** — kiểm soát thuộc tính SameSite trên cookie phiên (`Lax`, `Strict` hoặc `None`).
 * **`session_cookie_secure`** — khi được bật, cookie phiên chỉ được gửi qua HTTPS.
 
-**Hành động:** Sau khi nâng cấp, hãy xem lại các mục này trong Tùy chọn hệ thống → Tùy chọn → Cài đặt chung. Xem [Sau khi nâng cấp](upgrading/upgrade/ustep-04.md).
+**Hành động:** Sau khi nâng cấp, hãy xem lại các mục này trong Tùy chọn hệ thống → Tùy chọn → Cài đặt chung. Xem [Sau khi nâng cấp](../../installation/upgrade/step-04/).
 
 ## Bảng `tokens` mới
 

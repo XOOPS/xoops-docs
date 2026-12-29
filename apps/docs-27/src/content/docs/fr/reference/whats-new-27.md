@@ -37,7 +37,7 @@ Deux nouvelles préférences sont ajoutées lors de la mise à niveau:
 * **`session_cookie_samesite`** — contrôle l'attribut SameSite sur les cookies de session (`Lax`, `Strict` ou `None`).
 * **`session_cookie_secure`** — lorsqu'elle est activée, les cookies de session ne sont envoyés que via HTTPS.
 
-**Action:** Après la mise à niveau, passez en revue ces paramètres sous Options système → Préférences → Paramètres généraux. Voir [Après la mise à niveau](upgrading/upgrade/ustep-04.md).
+**Action:** Après la mise à niveau, passez en revue ces paramètres sous Options système → Préférences → Paramètres généraux. Voir [Après la mise à niveau](../../installation/upgrade/step-04/).
 
 ## Nouvelle table `tokens`
 

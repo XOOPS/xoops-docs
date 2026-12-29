@@ -37,7 +37,7 @@ Dwie nowe preferencje są dodawane podczas aktualizacji:
 * **`session_cookie_samesite`** - kontroluje atrybut SameSite na plikach cookie sesji (`Lax`, `Strict` lub `None`).
 * **`session_cookie_secure`** - po włączeniu, pliki cookie sesji są wysyłane tylko przez HTTPS.
 
-**Działanie:** Po aktualizacji przejrzyj te opcje w System Options → Preferences → General Settings. Patrz [Po aktualizacji](upgrading/upgrade/ustep-04.md).
+**Działanie:** Po aktualizacji przejrzyj te opcje w System Options → Preferences → General Settings. Patrz [Po aktualizacji](../../installation/upgrade/step-04/).
 
 ## Nowa tabela `tokens`
 

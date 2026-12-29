@@ -36,7 +36,7 @@ Yükseltme sırasında iki yeni tercih eklenir:
 * **`session_cookie_samesite`** — oturum çerezlerindeki SameSite özelliğini kontrol eder (`Lax`, `Strict` veya `None`).
 * **`session_cookie_secure`** — etkinleştirildiğinde, oturum çerezleri yalnızca HTTPS üzerinden gönderilir.
 
-**Eylem:** Yükseltmeden sonra bunları Sistem Seçenekleri → Tercihler → Genel Ayarlar altında inceleyin. Bkz. [Yükseltme Sonrası](upgrading/upgrade/ustep-04.md).
+**Eylem:** Yükseltmeden sonra bunları Sistem Seçenekleri → Tercihler → Genel Ayarlar altında inceleyin. Bkz. [Yükseltme Sonrası](../../installation/upgrade/step-04/).
 
 ## Yeni `tokens` tablosu
 

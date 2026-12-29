@@ -25,7 +25,7 @@ Pri nadgradnji z XOOPS 2.5.11 na 2.7.0 nadgrajevalec uporabi naslednje popravke.
 2. **Odstranite zastarelo mapo HTMLPurifier.** Podobno se izbriše stara mapa HTMLPurifier znotraj modula Protector. HTMLPurifier je zdaj na voljo prek Composerja.
 3. **Ustvarite tabelo `tokens`.** Dodana je nova tabela `tokens` za generično shranjevanje žetonov v obsegu. Tabela ima stolpce za ID žetona, ID uporabnika, obseg, zgoščeno vrednost in časovne žige issued/expires/used, uporabljajo pa jo funkcije na osnovi žetonov v XOOPS 2.7.0.
 4. **Razširite `bannerclient.passwd`.** Stolpec `bannerclient.passwd` je razširjen na `VARCHAR(255)`, tako da lahko shranjuje sodobne zgoščene vrednosti gesel (bcrypt, argon2) namesto podedovanega ozkega stolpca.
-5. **Dodajte nastavitve piškotkov seje.** Vstavljeni sta dve novi nastavitvi: `session_cookie_samesite` (za atribut piškotka SameSite) in `session_cookie_secure` (za vsilitev piškotkov samo HTTPS). Glejte [Po nadgradnji](ustep-04.md), kako jih pregledati po končani nadgradnji.Noben od teh korakov se ne dotika vaših podatkov o vsebini. Vaši uporabniki, objave, slike in podatki modulov ostanejo nedotaknjeni.
+5. **Dodajte nastavitve piškotkov seje.** Vstavljeni sta dve novi nastavitvi: `session_cookie_samesite` (za atribut piškotka SameSite) in `session_cookie_secure` (za vsilitev piškotkov samo HTTPS). Glejte [Po nadgradnji](../step-04/), kako jih pregledati po končani nadgradnji.Noben od teh korakov se ne dotika vaših podatkov o vsebini. Vaši uporabniki, objave, slike in podatki modulov ostanejo nedotaknjeni.
 
 ## Izbira jezika
 

@@ -37,7 +37,7 @@ To nye præferencer tilføjes under opgraderingen:
 * **`session_cookie_samesite`** — styrer SameSite-attributten på sessionscookies (`Lax`, `Strict` eller `None`).
 * **`session_cookie_secure`** — når aktiveret, sendes sessionscookies kun over HTTPS.
 
-**Handling:** Efter opgradering skal du gennemgå disse under Systemindstillinger → Indstillinger → Generelle indstillinger. Se [Efter opgraderingen](upgrading/upgrade/ustep-04.md).
+**Handling:** Efter opgradering skal du gennemgå disse under Systemindstillinger → Indstillinger → Generelle indstillinger. Se [Efter opgraderingen](../../installation/upgrade/step-04/).
 
 ## Ny `tokens` tabel
 

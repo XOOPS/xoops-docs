@@ -17,7 +17,7 @@ Her sorun otomatik olarak onarılamaz. Bazı şablonların, özellikle Smarty 4'
 
 ## Tarayıcıyı Çalıştırma
 
-1. `upgrade/` dağıtım dizinini sitenizin web köküne kopyalayın ([Yükseltme Hazırlıkları](ustep-01.md) adımının bir parçası olarak henüz yapmadıysanız).
+1. `upgrade/` dağıtım dizinini sitenizin web köküne kopyalayın ([Yükseltme Hazırlıkları](../step-01/) adımının bir parçası olarak henüz yapmadıysanız).
 2. Tarayıcınızı ön kontrole yönlendirin URL:   
 ```text
    http://example.com/upgrade/preflight.php
@@ -63,8 +63,8 @@ Tarama temizlendikten sonra, tarayıcı arayüzündeki **Tarayıcıdan Çık** d
 ```text
 http://example.com/upgrade/
 ```
-Sonraki adımlar için [Yükseltme Çalıştırılıyor](ustep-02.md) konusuna bakın.
+Sonraki adımlar için [Yükseltme Çalıştırılıyor](../step-02/) konusuna bakın.
 
 ## Ön Kontrolü Atlarsanız
 
-Ön kontrolün atlanması kesinlikle önerilmez, ancak yükseltme işlemini çalıştırmadan yaptıysanız ve şimdi template hataları görüyorsanız, [Sorun Giderme](ustep-03.md) bölümünün Smarty 4 template Hataları bölümüne bakın. Bu olaydan sonra ön kontrolü çalıştırabilir ve kurtarmak için `xoops_data/caches/smarty_compile/` işaretini temizleyebilirsiniz.
+Ön kontrolün atlanması kesinlikle önerilmez, ancak yükseltme işlemini çalıştırmadan yaptıysanız ve şimdi template hataları görüyorsanız, [Sorun Giderme](../step-03/) bölümünün Smarty 4 template Hataları bölümüne bakın. Bu olaydan sonra ön kontrolü çalıştırabilir ve kurtarmak için `xoops_data/caches/smarty_compile/` işaretini temizleyebilirsiniz.

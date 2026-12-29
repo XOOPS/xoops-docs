@@ -31,7 +31,7 @@ Puedes revisar estas configuración bajo Opciones del Sistema → Preferencias �
 
 ## Validar Temas Personalizados
 
-Si tu sitio usa un tema personalizado, recorre el frontend y el área de admin para confirmar que las páginas se renderizan correctamente. La actualización a Smarty 4 puede afectar plantillas personalizadas incluso si el escaneo previa pasó. Si ves problemas de representación, revisita [Solución de Problemas](ustep-03.md).
+Si tu sitio usa un tema personalizado, recorre el frontend y el área de admin para confirmar que las páginas se renderizan correctamente. La actualización a Smarty 4 puede afectar plantillas personalizadas incluso si el escaneo previa pasó. Si ves problemas de representación, revisita [Solución de Problemas](../step-03/).
 
 ## Limpiar Archivos de Instalación y Actualización
 

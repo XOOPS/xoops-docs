@@ -28,7 +28,7 @@ Cuando actualizas de XOOPS 2.5.11 a 2.7.0, el actualizador aplica los siguientes
 2. **Eliminar carpeta HTMLPurifier obsoleta.** De manera similar, la carpeta HTMLPurifier antigua dentro del módulo Protector se elimina. HTMLPurifier ahora se suministra a través de Composer.
 3. **Crear la tabla `tokens`.** Una nueva tabla `tokens` se añade para almacenamiento genérico de tokens alcanzados. La tabla tiene columnas para id de token, id de usuario, alcance, hash, y marcas de tiempo de emisión/expiración/uso, y es usada por características basadas en tokens en XOOPS 2.7.0.
 4. **Ampliar `bannerclient.passwd`.** La columna `bannerclient.passwd` se amplía a `VARCHAR(255)` para que pueda almacenar valores hash de contraseña modernos (bcrypt, argon2) en lugar de la columna antigua angosta.
-5. **Añadir preferencias de cookie de sesión.** Dos nuevas preferencias se insertan: `session_cookie_samesite` (para el atributo de cookie SameSite) y `session_cookie_secure` (para forzar cookies solo HTTPS). Consulta [Después de la Actualización](ustep-04.md) para cómo revisar estos después de que la actualización se complete.
+5. **Añadir preferencias de cookie de sesión.** Dos nuevas preferencias se insertan: `session_cookie_samesite` (para el atributo de cookie SameSite) y `session_cookie_secure` (para forzar cookies solo HTTPS). Consulta [Después de la Actualización](../step-04/) para cómo revisar estos después de que la actualización se complete.
 
 Ninguno de estos pasos toca tus datos de contenido. Tus usuarios, publicaciones, imágenes y datos de módulo permanecen sin tocar.
 

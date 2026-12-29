@@ -36,7 +36,7 @@ A frissítés során két új beállítást adunk hozzá:
 * **`session_cookie_samesite`** – a SameSite attribútumot vezérli a munkamenet-cookie-kon (`Lax`, `Strict` vagy `None`).
 * **`session_cookie_secure`** – ha engedélyezve van, a munkamenet-cookie-k csak a HTTPS-n keresztül kerülnek elküldésre.
 
-**Teendő:** A frissítés után tekintse át ezeket a Rendszerbeállítások → Beállítások → Általános beállítások alatt. Lásd: [A frissítés után](upgrading/upgrade/ustep-04.md).
+**Teendő:** A frissítés után tekintse át ezeket a Rendszerbeállítások → Beállítások → Általános beállítások alatt. Lásd: [A frissítés után](../../installation/upgrade/step-04/).
 
 ## Új `tokens` asztal
 

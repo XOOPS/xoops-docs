@@ -37,7 +37,7 @@ XOOPS 2.7.0 שימושים **Composer** לנהל את זה PHP תלות. אלה 
 ***`session_cookie_samesite`** - שולט בתכונת SameSite בקובצי Cookie של הפעלה (`Lax`, `Strict`, או `None`).
 ***`session_cookie_secure`** - כאשר מופעל, עוגיות הפעלה נשלחות רק HTTPS.
 
-**פעולה:** לאחר השדרוג, סקור אותם תחת אפשרויות מערכת ← העדפות ← הגדרות כלליות. לִרְאוֹת [After the Upgrade](upgrading/upgrade/ustep-04.md).
+**פעולה:** לאחר השדרוג, סקור אותם תחת אפשרויות מערכת ← העדפות ← הגדרות כלליות. לִרְאוֹת [After the Upgrade](../../installation/upgrade/step-04/).
 
 ## חדש `tokens` לוּחַ
 

@@ -28,7 +28,7 @@ Lors de la mise à niveau de XOOPS 2.5.11 vers 2.7.0, le upgraded applique les c
 2. **Supprimer le dossier HTMLPurifier obsolète.** De même, l'ancien dossier HTMLPurifier à l'intérieur du module Protector est supprimé. HTMLPurifier est maintenant fourni via Composer.
 3. **Créer la table `tokens`.** Une nouvelle table `tokens` est ajoutée pour le stockage générique de jetons scoped. La table a des colonnes pour l'id de jeton, l'id utilisateur, la portée, le hachage et les horodatages émis/expires/utilisés, et est utilisée par les fonctionnalités basées sur les jetons dans XOOPS 2.7.0.
 4. **Élargir `bannerclient.passwd`.** La colonne `bannerclient.passwd` est élargie à `VARCHAR(255)` afin qu'elle puisse stocker les hachages de mot de passe modernes (bcrypt, argon2) au lieu de la colonne étroite héritée.
-5. **Ajouter des préférences de cookie de session.** Deux nouvelles préférences sont insérées : `session_cookie_samesite` (pour l'attribut SameSite du cookie) et `session_cookie_secure` (pour forcer les cookies HTTPS uniquement). Consultez [Après la mise à niveau](ustep-04.md) pour savoir comment les vérifier après la fin de la mise à niveau.
+5. **Ajouter des préférences de cookie de session.** Deux nouvelles préférences sont insérées : `session_cookie_samesite` (pour l'attribut SameSite du cookie) et `session_cookie_secure` (pour forcer les cookies HTTPS uniquement). Consultez [Après la mise à niveau](../step-04/) pour savoir comment les vérifier après la fin de la mise à niveau.
 
 Aucune de ces étapes ne touche à vos données de contenu. Vos utilisateurs, publications, images et données de module restent inchangés.
 

@@ -18,7 +18,7 @@ Tout problème ne peut pas être réparé automatiquement. Certains modèles dev
 
 ## Exécution du scanner
 
-1. Copiez le répertoire `upgrade/` de la distribution dans votre racine web du site (si vous ne l'avez pas déjà fait dans le cadre de l'étape [Préparations pour la mise à niveau](ustep-01.md)).
+1. Copiez le répertoire `upgrade/` de la distribution dans votre racine web du site (si vous ne l'avez pas déjà fait dans le cadre de l'étape [Préparations pour la mise à niveau](../step-01/)).
 2. Pointez votre navigateur vers l'URL de pré-vol :
 
    ```text
@@ -67,8 +67,8 @@ Avec le pré-vol terminé, vous pouvez lancer le principal upgraded à :
 http://example.com/upgrade/
 ```
 
-Consultez [Exécution de la mise à niveau](ustep-02.md) pour les prochaines étapes.
+Consultez [Exécution de la mise à niveau](../step-02/) pour les prochaines étapes.
 
 ## Si vous sautez le pré-vol
 
-Sauter le pré-vol est fortement déconseillé, mais si vous avez mis à niveau sans l'exécuter et que vous voyez maintenant des erreurs de modèle, consultez la section Erreurs de modèle Smarty 4 du [Dépannage](ustep-03.md). Vous pouvez exécuter le pré-vol après le fait et effacer `xoops_data/caches/smarty_compile/` pour récupérer.
+Sauter le pré-vol est fortement déconseillé, mais si vous avez mis à niveau sans l'exécuter et que vous voyez maintenant des erreurs de modèle, consultez la section Erreurs de modèle Smarty 4 du [Dépannage](../step-03/). Vous pouvez exécuter le pré-vol après le fait et effacer `xoops_data/caches/smarty_compile/` pour récupérer.

@@ -17,7 +17,7 @@ Nem minden probléma javítható automatikusan. Egyes sablonok manuális szerkes
 
 ## A szkenner futtatása
 
-1. Másolja a terjesztési `upgrade/` könyvtárat a webhely gyökérkönyvtárába (ha még nem tette meg a [Frissítés előkészítése](ustep-01.md) lépés részeként).
+1. Másolja a terjesztési `upgrade/` könyvtárat a webhely gyökérkönyvtárába (ha még nem tette meg a [Frissítés előkészítése](../step-01/) lépés részeként).
 2. Irányítsa böngészőjét a URL elővizsgálatra:
 
    
@@ -67,8 +67,8 @@ Az elővizsgálat befejeztével elindíthatja a fő frissítőt a következő c�
 http://example.com/upgrade/
 ```
 
-A következő lépésekért lásd a [Futó frissítés](ustep-02.md) részt.
+A következő lépésekért lásd a [Futó frissítés](../step-02/) részt.
 
 ## Ha kihagyja az előrepülést
 
-Az elővizsgálat kihagyása erősen nem javasolt, de ha futtatása nélkül frissített, és most sablonhibákat lát, tekintse meg a [Hibaelhárítás](ustep-03.md) Smarty 4 sablonhibái című részét. Utána futtathatja az elővizsgálatot, és törölheti a `xoops_data/caches/smarty_compile/`-t a helyreállításhoz.
+Az elővizsgálat kihagyása erősen nem javasolt, de ha futtatása nélkül frissített, és most sablonhibákat lát, tekintse meg a [Hibaelhárítás](../step-03/) Smarty 4 sablonhibái című részét. Utána futtathatja az elővizsgálatot, és törölheti a `xoops_data/caches/smarty_compile/`-t a helyreállításhoz.

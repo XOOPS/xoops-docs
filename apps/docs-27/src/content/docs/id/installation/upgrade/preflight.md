@@ -18,7 +18,7 @@ Tidak semua masalah dapat diperbaiki secara otomatis. Beberapa template memerluk
 
 ## Menjalankan Pemindai
 
-1. Salin direktori distribusi `upgrade/` ke root web situs Anda (jika Anda belum melakukannya sebagai bagian dari langkah [Persiapan untuk Peningkatan](ustep-01.md)).
+1. Salin direktori distribusi `upgrade/` ke root web situs Anda (jika Anda belum melakukannya sebagai bagian dari langkah [Persiapan untuk Peningkatan](../step-01/)).
 2. Arahkan browser Anda ke preflight URL:
 
    
@@ -69,8 +69,8 @@ Setelah preflight selesai, Anda dapat meluncurkan pemutakhiran utama di:
 http://example.com/upgrade/
 ```
 
-Lihat [Menjalankan Peningkatan](ustep-02.md) untuk langkah selanjutnya.
+Lihat [Menjalankan Peningkatan](../step-02/) untuk langkah selanjutnya.
 
 ## Jika Anda Melewati Pra-Penerbangan
 
-Melewati pra-penerbangan sangat tidak disarankan, namun jika Anda meningkatkan versi tanpa menjalankannya dan sekarang melihat kesalahan template, lihat bagian Kesalahan template Smarty 4 pada [Pemecahan Masalah](ustep-03.md). Anda dapat menjalankan preflight setelah kejadian tersebut dan menghapus `xoops_data/caches/smarty_compile/` untuk memulihkan.
+Melewati pra-penerbangan sangat tidak disarankan, namun jika Anda meningkatkan versi tanpa menjalankannya dan sekarang melihat kesalahan template, lihat bagian Kesalahan template Smarty 4 pada [Pemecahan Masalah](../step-03/). Anda dapat menjalankan preflight setelah kejadian tersebut dan menghapus `xoops_data/caches/smarty_compile/` untuk memulihkan.

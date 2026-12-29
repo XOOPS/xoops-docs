@@ -37,7 +37,7 @@ XOOPS 2.7.0 использует **Composer** для управления сво
 * **`session_cookie_samesite`** — управляет атрибутом SameSite на cookies сеанса (`Lax`, `Strict`, или `None`).
 * **`session_cookie_secure`** — при включении, cookies сеанса отправляются только через HTTPS.
 
-**Действие:** После обновления просмотрите эти параметры в System Options → Preferences → General Settings. См. [After the Upgrade](upgrading/upgrade/ustep-04.md).
+**Действие:** После обновления просмотрите эти параметры в System Options → Preferences → General Settings. См. [After the Upgrade](../../installation/upgrade/step-04/).
 
 ## Новая таблица `tokens`
 

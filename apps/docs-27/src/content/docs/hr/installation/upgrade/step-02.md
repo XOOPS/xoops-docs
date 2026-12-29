@@ -27,7 +27,7 @@ Prilikom nadogradnje sa XOOPS 2.5.11 na 2.7.0, program za nadogradnju primjenjuj
 2. **Uklonite zastarjelu mapu HTMLPurifier.** Slično, briše se stara mapa HTMLPurifier unutar modula Protector. HTMLPurifier se sada isporučuje kroz Composer.
 3. **Kreirajte tablicu `tokens`.** Dodana je nova tablica `tokens` za generičku pohranu tokena s opsegom. Tablica ima stupce za ID tokena, ID korisnika, opseg, hash i vremenske oznake izdano/isteklo/korišteno, a koriste je značajke temeljene na tokenu u XOOPS 2.7.0.
 4. **Proširite `bannerclient.passwd`.** Stupac `bannerclient.passwd` proširen je na `VARCHAR(255)` tako da može pohraniti moderne hashove zaporki (bcrypt, argon2) umjesto naslijeđenog uskog stupca.
-5. **Dodajte postavke kolačića sesije.** Umetnute su dvije nove postavke: `session_cookie_samesite` (za atribut kolačića SameSite) i `session_cookie_secure` (za prisilno postavljanje kolačića samo za HTTPS). Pogledajte [Nakon nadogradnje](ustep-04.md) kako biste ih pregledali nakon završetka nadogradnje.
+5. **Dodajte postavke kolačića sesije.** Umetnute su dvije nove postavke: `session_cookie_samesite` (za atribut kolačića SameSite) i `session_cookie_secure` (za prisilno postavljanje kolačića samo za HTTPS). Pogledajte [Nakon nadogradnje](../step-04/) kako biste ih pregledali nakon završetka nadogradnje.
 
 Nijedan od ovih koraka ne dotiče vaše podatke o sadržaju. Vaši korisnici, postovi, slike i podaci modula ostaju netaknuti.
 
