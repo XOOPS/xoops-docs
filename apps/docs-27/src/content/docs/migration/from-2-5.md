@@ -21,12 +21,12 @@ Your content, your members and your settings stay.
 
 Try everything on a copy first. When it works there, do the same on the real site:
 
-1. Turn your site off for visitors: System > Preferences > General Settings. Stop cron jobs, ask other administrators to wait, and make your backup now.
-2. Update to the latest XOOPS 2.5.11, with its own `/upgrade/preflight.php` and `/upgrade/`. If your PHP is older than 7.4, switch to 7.4 after you have copied the new files and before you open the site again. Search your own templates for `<{php}>`: this tag no longer works.
-3. Update your modules.
-4. Switch to PHP 8.2 to 8.5. The latest XOOPS 2.5.11 and XOOPS 2.7 both run on it, so you find modules that are too old **before** the upgrade.
-5. Click through your site and look at the error log.
-6. Write down your modules and their versions, and every file of XOOPS that you have changed yourself, for example in a theme that came with it. The upgrade replaces these files. A theme with a name of its own is safe.
+1. Write down your modules with their versions, your PHP version, and every file of XOOPS that you have changed yourself, for example in a theme that came with it. An update replaces these files. A theme with a name of its own is safe.
+2. Turn your site off for visitors: System > Preferences > General Settings. Stop cron jobs, ask other administrators to wait, and make your backup now.
+3. Update to the latest XOOPS 2.5.11, with its own `/upgrade/preflight.php` and `/upgrade/`. If your PHP is older than 7.4, switch to 7.4 after you have copied the new files and before you open the site again. Search your own templates for `<{php}>`: this tag no longer works. Look in your own template sets, too (System > Templates).
+4. Update your modules.
+5. Switch to PHP 8.2 to 8.5. The latest XOOPS 2.5.11 and XOOPS 2.7 both run on it, so you find modules that are too old **before** the upgrade.
+6. Click through your site and look at the error log.
 
 ## The upgrade
 
@@ -47,4 +47,4 @@ Try everything on a copy first. When it works there, do the same on the real sit
 - **A page of a module stays empty or shows an error.** Look for a new version of the module, for example in the organization [XoopsModules](https://github.com/XoopsModules). Until then, deactivate the module, and the rest of the site works. Protector is the exception: it guards your site, so do not leave it off.
 - **The site looks broken.** Empty the cache folders: System > Maintenance. Then try another theme to find out whether your theme is the reason.
 - **Protector has locked you out, or the button Finish does not work.** The file `docs/README.txt` in the download has a section for each of them.
-- **You want to go back.** Restore the files and the database from your backup, always both together.
+- **You want to go back.** Restore the files and the database from your backup, always both together, and switch back to the PHP version that you wrote down.
