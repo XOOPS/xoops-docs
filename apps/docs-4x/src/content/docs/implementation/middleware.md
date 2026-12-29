@@ -162,7 +162,7 @@ All of them are in `Xmf\Http\Middleware`:
 | `GuestFragmentCache` | The same for parts of a page |
 
 :::caution[Before you use a cache for guests]
-Both cache classes work only when the attribute `is_guest` of the request is `true`. Set it before the request goes into the pipeline: `$request = $request->with('is_guest', !$xoops->user()->isMember());`. If visitors can choose a theme, set `theme`, too. Every address and every language has its own place in the cache.
+Both cache classes work only when the attribute `is_guest` of the request is `true`. Set it before the request goes into the pipeline: `$request = $request->with('is_guest', !$xoops->user()->isMember());`. If visitors can choose a theme, set `theme`, too. Every address has its own place in the cache, and so has every language that a browser asks for. If visitors can choose the language on your site, add it to the name of the page: `$request = $request->with('uri', $request->uri() . '#' . $language);`.
 :::
 
 ## Middleware for everybody: PSR-15
