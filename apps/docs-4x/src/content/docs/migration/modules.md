@@ -13,7 +13,7 @@ This guide takes a real module through four such steps. After each one, the modu
 |---|---|---|
 | [0](#step-0-does-it-run) | Certainty that it runs | 2.7 and 4.0 |
 | [1](#step-1-repair-the-locks) | Safe forms and buttons | 2.7 and 4.0 |
-| [2](#step-2-give-the-rules-a-home) | Rules in one place, with tests | 2.7 and 4.0 |
+| [2](#step-2-give-the-rules-a-home) | The rules for new notices in one place, with tests | 2.7 and 4.0 |
 | [3](#step-3-a-new-way-to-the-same-table) | Pages without handlers | 4.0 |
 | [4](#step-4-the-last-room) | No old class left | 4.0 |
 
@@ -186,6 +186,8 @@ final class Notice
 
 `readonly` says that nobody changes a notice after it was written. This class runs with PHP 8.2, so it works on XOOPS 2.7 as well.
 
+The third rule is still in `index.php`. It is there only once, and it is about a notice that is in the table already. Its turn comes in step 3.
+
 The handler stays. The page asks the new class first, and stores what comes out:
 
 ```php title="index.php"
@@ -208,7 +210,7 @@ The page and the block use the same line for the 30 days, so they cannot disagre
 $criteria = new Criteria('posted', Notice::oldestVisible(time()), '>=');
 ```
 
-XOOPS does not know your folder `src` yet. Load this small file at the top of `index.php` and of the block:
+XOOPS does not know your folder `src` yet. Load this small file at the top of `index.php` and of the block, and add `use XoopsModules\Noticeboard\Notice;` to both:
 
 ```php title="autoload.php"
 <?php
@@ -225,7 +227,7 @@ spl_autoload_register(static function (string $class): void {
 
 ### Now you can test
 
-Before, a test needed a database, a member and a browser. The rules need none of them:
+Before, a test needed a database, a member and a browser. The rules need none of them, only PHPUnit and the small file from above:
 
 ```php title="tests/NoticeTest.php"
 <?php
@@ -259,6 +261,7 @@ final class NoticeTest extends TestCase
 ```
 
 ```text
+> phpunit --bootstrap autoload.php tests
 OK (4 tests, 4 assertions)
 ```
 
@@ -370,8 +373,7 @@ require XOOPS_ROOT_PATH . '/header.php';
 
 $query = $notices->query()
     ->where('posted', '>=', Notice::oldestVisible(time()))
-    ->orderBy('posted', 'DESC')
-    ->limit(200);
+    ->orderBy('posted', 'DESC');
 $rows  = [];
 foreach ($notices->findAll($query) as $notice) {
     $rows[] = [
