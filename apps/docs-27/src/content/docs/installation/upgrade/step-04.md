@@ -31,7 +31,7 @@ You can review these settings under System Options → Preferences → General S
 
 ## Validate Custom Themes
 
-If your site uses a custom theme, walk through the front end and admin area to confirm that pages render correctly. The upgrade to Smarty 4 may affect custom templates even if the preflight scan passed. If you see rendering problems, revisit [Troubleshooting](ustep-03.md).
+If your site uses a custom theme, walk through the front end and admin area to confirm that pages render correctly. The upgrade to Smarty 4 may affect custom templates even if the preflight scan passed. If you see rendering problems, revisit [Troubleshooting](../step-03/).
 
 ## Clean Up Installation and Upgrade Files
 
