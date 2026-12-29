@@ -9,8 +9,15 @@ One page to keep open beside your editor. Each part links to the guide that expl
 
 ```text
 modules/toolshed/
+├── admin/
+│   ├── about.php                     version, author, license
+│   ├── index.php                     the overview
+│   ├── menu.php                      the tabs
+│   └── workspace-tools.php           styles and search of the administration
 ├── assets/images/logoModule.png      92 by 52 pixels
 ├── language/english/
+│   ├── help/help.tpl                 the manual
+│   ├── admin.php                     texts for the administration
 │   ├── main.php                      texts for your pages
 │   └── modinfo.php                   texts for the module list
 ├── preloads/core.php                 reacts to the core
@@ -48,14 +55,32 @@ $xoops->footer();
 | May the visitor do this? | `$xoops->user()->may('toolshed_offer')` |
 | Does the visitor look after this module? | `$xoops->user()->isAdmin()` |
 | The old object of the member, or `null` | `$xoops->user()->account()` |
-| The name of a member, ready for HTML | `XoopsUser::getUnameFromId($id)` |
+| The name of a member, ready for HTML | `XoopsUser::getUnameFromId($id)`, in a template `<{$id\|member}>` |
 | The database | `$xoops->db()` |
-| A date for the visitor | `formatTimestamp($time, 's')` |
+| A date for the visitor | `formatTimestamp($time, 's')`, in a template `<{$time\|day}>` |
 | A message, then another page | `$xoops->redirect('index.php', $message)` |
 
 In a function or a class, where `$xoops` is not at hand, `\Xoops::getInstance()` gives you the same object.
 
 [Getting Started, step 4](../module-guide/getting-started/#step-4-the-page)
+
+## A page of the administration
+
+```php title="admin/index.php"
+require dirname(__DIR__, 3) . '/include/cp_header.php';
+
+$xoops->header();
+$xoops->admin()->home(['Tools' => 12, 'Lent' => 3]);
+$xoops->footer();
+```
+
+| You need | Write |
+|---|---|
+| The page About | `$xoops->admin()->about()` |
+| A template of your own, from `templates/admin` | `$page = $xoops->header('toolshed_tools.tpl')` |
+| Work that waits for somebody | `$xoops->admin()->home($numbers, [['label' => $text, 'url' => $address, 'count' => 2]])` |
+
+[Getting Started, step 6](../module-guide/getting-started/#step-6-an-administration)
 
 ## A form, safely
 
