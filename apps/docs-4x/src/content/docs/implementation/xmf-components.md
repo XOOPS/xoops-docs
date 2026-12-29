@@ -5,7 +5,7 @@ description: "What is in the toolbox of the XOOPS Module Framework, with short e
 
 XMF, the XOOPS Module Framework, is a toolbox. You do not learn a toolbox from the first drawer to the last. You look where the screwdriver is when you need one. So this page is sorted by what you want to do.
 
-Every example ran on XOOPS 4.0 with XMF 2.0.0 Alpha 2, and the output below it is what it printed.
+Every example ran on XOOPS 4.0 with XMF 2.0.0 Alpha 3, and the output below it is what it printed.
 
 :::note[Alpha]
 Names can still change before XMF 2.0. Parts that are marked with "since 1.x" are also in the XMF of XOOPS 2.7 and stay as they are.
@@ -15,6 +15,7 @@ Names can still change before XMF 2.0. Parts that are marked with "since 1.x" ar
 
 | You want to | Use | Read |
 |---|---|---|
+| Open a page, know the visitor, receive a form | `$xoops`, or `Xmf\Module\Page`, `Visitor` and `Submission` | [Getting Started](../../module-guide/getting-started/#step-4-the-page) |
 | Read what a visitor has sent | `Xmf\Request` (since 1.x) | [below](#read-what-a-visitor-has-sent) |
 | Load and save the objects of your module | `Xmf\Repository`, `Xmf\Query` | [Getting Started](../../module-guide/getting-started/) and [below](#ask-the-database) |
 | Tell other parts that something happened | `Xmf\Event` | [Events](../event-system/) |
@@ -65,7 +66,7 @@ A repository finds objects, and its query builder says which ones. Values are ne
 use Xmf\Repository\EntityRepository;
 use XoopsModules\Toolshed\Tool;
 
-$tools = new EntityRepository($xoopsDB, Tool::class);
+$tools = new EntityRepository($xoops->db(), Tool::class);
 $query = $tools->query()
     ->where('borrower_id', '=', 0)
     ->where('name', 'LIKE', '%a%')

@@ -65,7 +65,7 @@ To try it, print it as plain text:
 ```php
 use XoopsModules\Toolshed\ToolList;
 
-foreach (new ToolList($xoopsDB)->page(start: 0) as $tool) {
+foreach (new ToolList($xoops->db())->page(start: 0) as $tool) {
     echo $tool['name'], ', from ', $tool['owner'], $tool['borrower'] === null ? '' : ', lent to ' . $tool['borrower'], "\n";
 }
 ```
@@ -161,14 +161,14 @@ use XoopsModules\Toolshed\BorrowTool;
 use XoopsModules\Toolshed\BorrowToolHandler;
 use XoopsModules\Toolshed\Tool;
 
-$tools = new EntityRepository($xoopsDB, Tool::class);
+$tools = new EntityRepository($xoops->db(), Tool::class);
 
 $bus = new SimpleCommandBus(
     new MapHandlerResolver([BorrowTool::class => new BorrowToolHandler($tools)]),
     new LoggingMiddleware(static function (string $line): void {
         echo $line, "\n";
     }),
-    new TransactionMiddleware($xoopsDB),
+    new TransactionMiddleware($xoops->db()),
 );
 
 $tool = $bus->dispatch(new BorrowTool(toolId: 1, memberId: 3));
@@ -177,7 +177,7 @@ echo $tool->name, ' is lent.';
 
 ```text
 [CommandBus] Dispatching: XoopsModules\Toolshed\BorrowTool
-[CommandBus] Completed: XoopsModules\Toolshed\BorrowTool (114.02ms)
+[CommandBus] Completed: XoopsModules\Toolshed\BorrowTool (32.60ms)
 Hedge trimmer is lent.
 ```
 

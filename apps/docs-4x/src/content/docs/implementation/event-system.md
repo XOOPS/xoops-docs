@@ -41,7 +41,7 @@ final class ToolshedCorePreload extends XoopsPreloadItem
     public static function eventCoreBehaviorUserDelete(XoopsUser $user): void
     {
         $memberId = (int) $user->getVar('uid');
-        $tools    = new EntityRepository($GLOBALS['xoopsDB'], Tool::class);
+        $tools    = new EntityRepository(Xoops::getInstance()->db(), Tool::class);
 
         foreach ($tools->findAll($tools->query()->where('borrower_id', '=', $memberId)) as $tool) {
             $tool->giveBack($memberId);
@@ -94,7 +94,7 @@ For the parts of your own module, use the events of XMF. They have four parts, a
 $listeners = new ListenerProvider();
 $listeners->addListener(ToolBorrowed::class, new TellTheOwner());
 
-$tools = new EntityRepository($xoopsDB, Tool::class, new EventBus($listeners));
+$tools = new EntityRepository($xoops->db(), Tool::class, new EventBus($listeners));
 ```
 
 `EntityRepository` saves the tool first and sends its events after that.
@@ -170,10 +170,10 @@ final class VolunteersToolshedPreload extends XoopsPreloadItem
 {
     public static function eventToolshedToolBorrowed(ToolBorrowed $event): void
     {
-        $xoopsDB = $GLOBALS['xoopsDB'];
-        $xoopsDB->exec(sprintf(
+        $db = Xoops::getInstance()->db();
+        $db->exec(sprintf(
             'INSERT INTO %s (member_id, points) VALUES (%u, 1) ON DUPLICATE KEY UPDATE points = points + 1',
-            $xoopsDB->prefix('volunteers_points'),
+            $db->prefix('volunteers_points'),
             $event->ownerId,
         ));
     }
