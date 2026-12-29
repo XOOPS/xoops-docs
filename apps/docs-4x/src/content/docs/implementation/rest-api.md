@@ -388,12 +388,13 @@ for (const button of document.querySelectorAll('[data-borrow]')) {
                 method: 'PUT',
                 headers: {'Content-Type': 'application/json'},
                 body: JSON.stringify({mine: true}),
+                signal: AbortSignal.timeout(10_000),
             });
             const {success, data, message} = await response.json();
             done = success === true;
             text = done ? `Yours until ${new Date(data.dueAt).toLocaleDateString()}.` : message ?? text;
         } catch {
-            // No connection, or the answer is no JSON
+            // No connection, no answer after ten seconds, or the answer is no JSON
         }
         status.textContent = text;
         button.disabled = done;
@@ -480,19 +481,29 @@ final class WishApi extends ApiController
     /** The fields that may be changed */
     protected function fill(object $entity, array $data): void
     {
-        $text = $data['text'] ?? null;
-        if (is_string($text) && trim($text) !== '') {
-            $entity->text = mb_substr(trim($text), 0, 200);
-        }
+        $entity->text = mb_substr(trim($data['text']), 0, 200);
     }
 
     protected function handleStore(HttpRequest $request): ApiResponse
     {
+        return $this->hasText($request) ? parent::handleStore($request) : $this->noText();
+    }
+
+    protected function handleUpdate(HttpRequest $request): ApiResponse
+    {
+        return $this->hasText($request) ? parent::handleUpdate($request) : $this->noText();
+    }
+
+    private function hasText(HttpRequest $request): bool
+    {
         $text = $request->body['text'] ?? null;
 
-        return is_string($text) && trim($text) !== ''
-            ? parent::handleStore($request)
-            : new ApiResponse(false, null, 'Please send a "text".', 422);
+        return is_string($text) && trim($text) !== '';
+    }
+
+    private function noText(): ApiResponse
+    {
+        return new ApiResponse(false, null, 'Please send a "text".', 422);
     }
 }
 ```
@@ -533,14 +544,15 @@ $response = match ($request->method) {
     'POST'   => $api->store($request),
     'PUT'    => $api->update($request),
     'DELETE' => $api->destroy($request),
-    default  => HttpResponse::json(['success' => false, 'data' => null], 405, ['Allow' => 'GET, POST, PUT, DELETE']),
+    default  => $pipeline->handle($request, static fn(): HttpResponse =>
+        HttpResponse::json(['success' => false, 'data' => null], 405, ['Allow' => 'GET, POST, PUT, DELETE'])),
 };
 $response->emit();
 ```
 
 Create the table `toolshed_wishes` with the columns `id` and `text` as in Getting Started, and you can list, read, add, change and delete wishes.
 
-To change one of the actions, override its method, as `handleStore()` does here to refuse an empty wish. The others are `handleIndex()`, `handleShow()`, `handleUpdate()` and `handleDestroy()`. They run after the middleware, so a guest never gets that far. Override `handleIndex()` as soon as the list can get long, because it returns all rows.
+To change one of the actions, override its method, as `handleStore()` and `handleUpdate()` do here to refuse an empty wish. The others are `handleIndex()`, `handleShow()` and `handleDestroy()`. They run after the middleware, so a guest never gets that far. Override `handleIndex()` as soon as the list can get long, because it returns all rows.
 
 :::note
 Here every member may delete the wish of another one. As soon as you think "but only the one who wrote it", you have a rule. Give it a class of its own, as we did for `Tool`.
