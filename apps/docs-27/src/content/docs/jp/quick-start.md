@@ -14,7 +14,7 @@ description: XOOPS 2.7 を 5 分以内で起動して実行します。
 
 ## ダウンロード
 
-[GitHub Releases](https://github.com/XOOPS/xoops/releases) から最新リリースをダウンロードします。
+[GitHub Releases](https://github.com/XOOPS/xoops/releases/latest) から最新リリースをダウンロードします。
 
 ```bash
 # または直接クローン

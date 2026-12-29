@@ -14,7 +14,7 @@ description: XOOPS 2.7 in unter 5 Minuten zum Laufen bringen.
 
 ## Download
 
-Laden Sie die neueste Version von [GitHub Releases](https://github.com/XOOPS/xoops/releases) herunter.
+Laden Sie die neueste Version von [GitHub Releases](https://github.com/XOOPS/xoops/releases/latest) herunter.
 
 ```bash
 # Oder klonen Sie direkt

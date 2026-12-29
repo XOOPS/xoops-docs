@@ -14,7 +14,7 @@ description: Lancez XOOPS 2.7 en moins de 5 minutes.
 
 ## Téléchargement
 
-Téléchargez la dernière version depuis [GitHub Releases](https://github.com/XOOPS/xoops/releases).
+Téléchargez la dernière version depuis [GitHub Releases](https://github.com/XOOPS/xoops/releases/latest).
 
 ```bash
 # Ou clonez directement

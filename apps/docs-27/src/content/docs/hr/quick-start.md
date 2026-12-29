@@ -13,7 +13,7 @@ description: Pokrenite XOOPS 2.7 za manje od 5 minuta.
 
 ## Preuzmi
 
-Preuzmite najnovije izdanje s [GitHub izdanja](https://github.com/XOOPS/xoops/releases).
+Preuzmite najnovije izdanje s [GitHub izdanja](https://github.com/XOOPS/xoops/releases/latest).
 
 ```bash
 # Or clone directly

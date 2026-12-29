@@ -13,7 +13,7 @@ description: 5 मिनट से कम समय में XOOPS 2.7 चा�
 
 ## डाउनलोड करें
 
-[GitHub रिलीज़](https://github.com/XOOPS/xoops/releases) से नवीनतम रिलीज़ डाउनलोड करें।
+[GitHub रिलीज़](https://github.com/XOOPS/xoops/releases/latest) से नवीनतम रिलीज़ डाउनलोड करें।
 
 ```bash
 # Or clone directly

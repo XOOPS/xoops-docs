@@ -14,7 +14,7 @@ description: Εκτελέστε το XOOPS 2.7 σε λιγότερο από 5 λ
 
 ## Λήψη
 
-Κάντε λήψη της πιο πρόσφατης έκδοσης από το [GitHub Releases](https://github.com/XOOPS/xoops/releases).
+Κάντε λήψη της πιο πρόσφατης έκδοσης από το [GitHub Releases](https://github.com/XOOPS/xoops/releases/latest).
 
 ```bash
 # Or clone directly

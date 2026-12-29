@@ -13,7 +13,7 @@ description: Zorg dat XOOPS 2.7 binnen 5 minuten actief is.
 
 ## Downloaden
 
-Download de nieuwste release van [GitHub Releases](https://github.com/XOOPS/xoops/releases).
+Download de nieuwste release van [GitHub Releases](https://github.com/XOOPS/xoops/releases/latest).
 
 ```bash
 # Or clone directly

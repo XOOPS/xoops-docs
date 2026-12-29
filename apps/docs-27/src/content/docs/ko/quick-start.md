@@ -14,7 +14,7 @@ description: 5분 이내에 XOOPS 2.7을 실행해 보세요.
 
 ## 다운로드
 
-[GitHub 릴리스](https://github.com/XOOPS/xoops/releases)에서 최신 릴리스를 다운로드하세요.
+[GitHub 릴리스](https://github.com/XOOPS/xoops/releases/latest)에서 최신 릴리스를 다운로드하세요.
 
 ```bash
 # Or clone directly

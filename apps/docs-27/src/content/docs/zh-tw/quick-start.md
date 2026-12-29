@@ -14,7 +14,7 @@ description: 在 5 分鐘內讓 XOOPS 2.7 運行起來。
 
 ## 下載
 
-從 [GitHub Releases](https://github.com/XOOPS/xoops/releases) 下載最新版本。
+從 [GitHub Releases](https://github.com/XOOPS/xoops/releases/latest) 下載最新版本。
 
 ```bash
 # 或直接克隆

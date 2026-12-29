@@ -13,7 +13,7 @@ description: קבל XOOPS 2.7 בריצה תוך פחות מ-5 דקות.
 
 ## הורד
 
-הורד את המהדורה האחרונה מ-[GitHub מהדורות](https://github.com/XOOPS/xoops/releases).
+הורד את המהדורה האחרונה מ-[GitHub מהדורות](https://github.com/XOOPS/xoops/releases/latest).
 ```bash
 # Or clone directly
 git clone https://github.com/XOOPS/xoops.git mysite

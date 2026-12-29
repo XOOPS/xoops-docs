@@ -13,7 +13,7 @@ description: XOOPS 2.7'yi 5 dakikadan kısa sürede çalıştırın.
 
 ## İndir
 
-En son sürümü [GitHub Releases](https://github.com/XOOPS/xoops/releases) adresinden indirin.
+En son sürümü [GitHub Releases](https://github.com/XOOPS/xoops/releases/latest) adresinden indirin.
 ```bash
 # Or clone directly
 git clone https://github.com/XOOPS/xoops.git mysite

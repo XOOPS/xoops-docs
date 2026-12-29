@@ -14,7 +14,7 @@ description: Få XOOPS 2.7 til at køre på under 5 minutter.
 
 ## Download
 
-Download den seneste udgivelse fra [GitHub Releases](https://github.com/XOOPS/xoops/releases).
+Download den seneste udgivelse fra [GitHub Releases](https://github.com/XOOPS/xoops/releases/latest).
 
 ```bash
 # Or clone directly

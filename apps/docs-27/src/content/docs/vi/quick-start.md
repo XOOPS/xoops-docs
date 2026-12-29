@@ -13,7 +13,7 @@ description: Để XOOPS 2.7 chạy trong chưa đầy 5 phút.
 
 ## Tải xuống
 
-Tải xuống bản phát hành mới nhất từ [Bản phát hành GitHub](https://github.com/XOOPS/xoops/releases).
+Tải xuống bản phát hành mới nhất từ [Bản phát hành GitHub](https://github.com/XOOPS/xoops/releases/latest).
 
 ```bash
 # Or clone directly

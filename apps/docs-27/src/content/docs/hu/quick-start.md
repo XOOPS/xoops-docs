@@ -13,7 +13,7 @@ description: Futtassa az XOOPS 2.7-et kevesebb mint 5 perc alatt.
 
 ## Letöltés
 
-Töltse le a legújabb kiadást a [GitHub Releases](https://github.com/XOOPS/xoops/releases) oldalról.
+Töltse le a legújabb kiadást a [GitHub Releases](https://github.com/XOOPS/xoops/releases/latest) oldalról.
 
 ```bash
 # Or clone directly

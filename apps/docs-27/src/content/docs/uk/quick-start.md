@@ -13,7 +13,7 @@ description: Запустіть XOOPS 2.7 менш ніж за 5 хвилин.
 
 ## Завантажити
 
-Завантажте останню версію з [GitHub Releases](https://github.com/XOOPS/xoops/releases).
+Завантажте останню версію з [GitHub Releases](https://github.com/XOOPS/xoops/releases/latest).
 ```bash
 # Or clone directly
 git clone https://github.com/XOOPS/xoops.git mysite

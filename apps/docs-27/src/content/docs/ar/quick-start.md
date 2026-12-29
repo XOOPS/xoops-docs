@@ -16,7 +16,7 @@ lang: ar
 
 ## التنزيل
 
-قم بتنزيل أحدث إصدار من [GitHub Releases](https://github.com/XOOPS/xoops/releases).
+قم بتنزيل أحدث إصدار من [GitHub Releases](https://github.com/XOOPS/xoops/releases/latest).
 
 ```bash
 # أو استنساخ مباشرة

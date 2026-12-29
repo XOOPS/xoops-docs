@@ -13,7 +13,7 @@ description: Zaženite XOOPS 2.7 v manj kot 5 minutah.
 
 ## Prenos
 
-Prenesite najnovejšo izdajo iz [GitHub Releases](https://github.com/XOOPS/xoops/releases).
+Prenesite najnovejšo izdajo iz [GitHub Releases](https://github.com/XOOPS/xoops/releases/latest).
 ```bash
 # Or clone directly
 git clone https://github.com/XOOPS/xoops.git mysite

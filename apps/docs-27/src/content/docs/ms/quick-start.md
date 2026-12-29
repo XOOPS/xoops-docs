@@ -13,7 +13,7 @@ description: Dapatkan XOOPS 2.7 berjalan dalam masa kurang dari 5 minit.
 
 ## Muat turun
 
-Muat turun keluaran terbaharu daripada [GitHub Releases](https://github.com/XOOPS/xoops/releases).
+Muat turun keluaran terbaharu daripada [GitHub Releases](https://github.com/XOOPS/xoops/releases/latest).
 ```bash
 # Or clone directly
 git clone https://github.com/XOOPS/xoops.git mysite

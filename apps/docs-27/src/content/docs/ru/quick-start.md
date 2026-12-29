@@ -14,7 +14,7 @@ description: Запустите XOOPS 2.7 менее чем за 5 минут.
 
 ## Загрузка
 
-Загрузите последний релиз с [GitHub Releases](https://github.com/XOOPS/xoops/releases).
+Загрузите последний релиз с [GitHub Releases](https://github.com/XOOPS/xoops/releases/latest).
 
 ```bash
 # Или клонируйте напрямую

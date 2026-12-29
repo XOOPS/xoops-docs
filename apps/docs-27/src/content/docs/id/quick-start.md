@@ -14,7 +14,7 @@ description: Jalankan XOOPS 2.7 dalam waktu kurang dari 5 menit.
 
 ## Unduh
 
-Unduh rilis terbaru dari [Rilis GitHub](https://github.com/XOOPS/xoops/releases).
+Unduh rilis terbaru dari [Rilis GitHub](https://github.com/XOOPS/xoops/releases/latest).
 
 ```bash
 # Or clone directly

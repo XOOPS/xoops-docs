@@ -13,7 +13,7 @@ description: รับ XOOPS 2.7 ทำงานได้ภายในเว�
 
 ## ดาวน์โหลด
 
-ดาวน์โหลดรุ่นล่าสุดจาก [GitHub Releases](https://github.com/XOOPS/xoops/releases)
+ดาวน์โหลดรุ่นล่าสุดจาก [GitHub Releases](https://github.com/XOOPS/xoops/releases/latest)
 ```bash
 # Or clone directly
 git clone https://github.com/XOOPS/xoops.git mysite

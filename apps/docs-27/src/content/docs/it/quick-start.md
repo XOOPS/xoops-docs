@@ -14,7 +14,7 @@ description: Metti XOOPS 2.7 in esecuzione in meno di 5 minuti.
 
 ## Download
 
-Scarica l'ultima versione da [GitHub Releases](https://github.com/XOOPS/xoops/releases).
+Scarica l'ultima versione da [GitHub Releases](https://github.com/XOOPS/xoops/releases/latest).
 
 ```bash
 # Oppure clona direttamente

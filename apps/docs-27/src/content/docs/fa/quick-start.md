@@ -13,7 +13,7 @@ description: XOOPS 2.7 را در کمتر از 5 دقیقه اجرا کنید.
 
 ## دانلود کنید
 
-آخرین نسخه را از [نسخه های GitHub](https://github.com/XOOPS/xoops/releases) دانلود کنید.
+آخرین نسخه را از [نسخه های GitHub](https://github.com/XOOPS/xoops/releases/latest) دانلود کنید.
 
 ```bash
 # Or clone directly
