@@ -1,843 +1,583 @@
 ---
-title: "REST API Design Guide"
-description: "Complete guide to building RESTful APIs in XOOPS 4.0"
+title: "Web API"
+description: "Let apps, scripts and other websites work with your module on XOOPS 4.0"
 ---
 
-:::caution[From the planning phase]
-This page describes ideas from the planning of XOOPS 4.0. The class names and commands in its examples differ from the published libraries or do not exist. The patterns are still worth reading. See [XOOPS 4.0 Architecture](../../architecture/) for what exists today.
+A page is for people. A web API is for programs: a phone app, a button that works without loading the page again, or the website of a partner club. It gives the same data and follows the same rules, but answers in JSON.
+
+Think of the tool shed as a shop with two counters. At one counter you see shelves and price tags, at the other a clerk hands parcels to the delivery service. The goods and the house rules are the same. Only the way they are handed over is different.
+
+We use the tool shed from [Getting Started](../../module-guide/getting-started/) again. All examples ran on XOOPS 4.0 with XMF 2.0.0 Alpha 2.
+
+## What the shed offers
+
+Start with a small table, before any code. What may a program do?
+
+| Request | Meaning | Who |
+|---|---|---|
+| `GET api.php` | All tools | Everybody |
+| `GET api.php?id=1` | One tool | Everybody |
+| `POST api.php` with `{"name": "Hedge trimmer"}` | Offer a tool | Members |
+| `PUT api.php?id=1` with `{"mine": true}` | Borrow it | Members |
+| `PUT api.php?id=1` with `{"mine": false}` | Give it back | The borrower |
+
+The program does not send "set `borrower_id` to 3". It says what it wants, and the shed decides. So a program cannot get around the rules any more than a person can.
+
+## Step 1: Answer a question
+
+One class turns requests into answers. It asks the repository for tools and calls the methods that you already know, `lendTo()` and `giveBack()`:
+
+```php title="src/Api/ToolApi.php"
+<?php
+
+declare(strict_types=1);
+
+namespace XoopsModules\Toolshed\Api;
+
+use Xmf\Api\ApiResponse;
+use Xmf\Http\Message\HttpRequest;
+use Xmf\Http\Message\HttpResponse;
+use Xmf\Repository\EntityRepository;
+use XoopsModules\Toolshed\Tool;
+
+/** The tool shed for programs: the same rules as on the page, but the answers are JSON. */
+final readonly class ToolApi
+{
+    /** @param EntityRepository $tools of the class Tool */
+    public function __construct(private EntityRepository $tools, private int $memberId)
+    {
+    }
+
+    public function answer(HttpRequest $request): HttpResponse
+    {
+        $hasId = isset($request->query['id']);
+
+        $response = match (true) {
+            $request->isMethod('GET') && !$hasId  => $this->all(),
+            $request->isMethod('GET')             => $this->one($request),
+            $request->isMethod('POST') && !$hasId => $this->offer($request),
+            $request->isMethod('PUT') && $hasId   => $this->change($request),
+            default                               => new ApiResponse(false, null, 'This is not possible here.', 405),
+        };
+
+        $answer = $response->toHttpResponse();
+
+        // Who asks for something impossible learns what is possible.
+        return $answer->status === 405 ? $answer->withHeader('Allow', $hasId ? 'GET, PUT' : 'GET, POST') : $answer;
+    }
+
+    private function all(): ApiResponse
+    {
+        $tools = $this->tools->findAll($this->tools->query()->orderBy('name')->limit(200));
+
+        return new ApiResponse(true, array_map($this->present(...), $tools));
+    }
+
+    private function one(HttpRequest $request): ApiResponse
+    {
+        $tool = $this->find($request);
+
+        return $tool === null ? $this->unknown() : new ApiResponse(true, $this->present($tool));
+    }
+
+    /** {"name": "Hedge trimmer"} */
+    private function offer(HttpRequest $request): ApiResponse
+    {
+        $name = $request->body['name'] ?? null;
+        if (!is_string($name)) {
+            return new ApiResponse(false, null, 'Please send a "name".', 422);
+        }
+
+        $tool = new Tool($name, $this->memberId);
+        $this->tools->save($tool);
+
+        return new ApiResponse(true, $this->present($tool), null, 201);
+    }
+
+    /** {"mine": true} borrows the tool, {"mine": false} gives it back */
+    private function change(HttpRequest $request): ApiResponse
+    {
+        $mine = $request->body['mine'] ?? null;
+        if (!is_bool($mine)) {
+            return new ApiResponse(false, null, 'Please send "mine" as true or false.', 422);
+        }
+
+        $tool = $this->find($request);
+        if ($tool === null) {
+            return $this->unknown();
+        }
+        $mine ? $tool->lendTo($this->memberId, time()) : $tool->giveBack($this->memberId);
+        $this->tools->saveIfUnchanged($tool);
+
+        return new ApiResponse(true, $this->present($tool));
+    }
+
+    private function find(HttpRequest $request): ?Tool
+    {
+        $id = filter_var($request->query['id'], FILTER_VALIDATE_INT);
+
+        return $id === false ? null : $this->tools->find($id);
+    }
+
+    private function unknown(): ApiResponse
+    {
+        return new ApiResponse(false, null, _MD_TOOLSHED_UNKNOWN, 404);
+    }
+
+    /** What others may know about a tool. */
+    private function present(Tool $tool): array
+    {
+        return [
+            'id'    => $tool->id,
+            'name'  => $tool->name,
+            // XOOPS gives the name ready for HTML. JSON needs the plain text.
+            'owner' => html_entity_decode(\XoopsUser::getUnameFromId($tool->ownerId), ENT_QUOTES, 'UTF-8'),
+            'free'  => $tool->isFree(),
+            'mine'  => $this->memberId > 0 && $tool->borrowerId === $this->memberId,
+            'dueAt' => $tool->isFree() ? null : gmdate('Y-m-d\TH:i:s\Z', $tool->dueAt),
+        ];
+    }
+}
+```
+
+Three things are worth a look:
+
+- **`present()` decides what others see.** Do not send your object as it is. A column that you add next year, such as a phone number, would be public at once.
+- **There are no new rules here.** "Nobody borrows a tool of their own" is still only in `Tool`.
+- **`saveIfUnchanged()`** saves only when the tool is still as it was when we read it. If two members press the button in the same second, one of them gets the tool, and the other one gets an answer.
+
+`ApiResponse` gives the answers of the shed the same form: `success`, `data`, and sometimes a `message`.
+
+## Step 2: Guards at the counter
+
+Before a request reaches the shed, a few questions have the same answer every time. Is this a member? Is this JSON? Each question goes into a small class of its own, a *middleware*. It either answers itself, or passes the request on with `$next($request)`.
+
+**Everybody may look, only members may change something:**
+
+```php title="src/Api/MembersOnly.php"
+<?php
+
+declare(strict_types=1);
+
+namespace XoopsModules\Toolshed\Api;
+
+use Xmf\Api\ApiResponse;
+use Xmf\Http\Message\HttpRequest;
+use Xmf\Http\Message\HttpResponse;
+use Xmf\Http\Middleware\MiddlewareInterface;
+
+/** Everybody may look. Only members may change something. */
+final readonly class MembersOnly implements MiddlewareInterface
+{
+    public function __construct(private int $memberId)
+    {
+    }
+
+    public function process(HttpRequest $request, \Closure $next): HttpResponse
+    {
+        if ($this->memberId === 0 && !$request->isMethod('GET')) {
+            return (new ApiResponse(false, null, _MD_TOOLSHED_SIGN_IN, 401))->toHttpResponse();
+        }
+
+        return $next($request);
+    }
+}
+```
+
+**A change has to be JSON:**
+
+```php title="src/Api/JsonOnly.php"
+<?php
+
+declare(strict_types=1);
+
+namespace XoopsModules\Toolshed\Api;
+
+use Xmf\Api\ApiResponse;
+use Xmf\Http\Message\HttpRequest;
+use Xmf\Http\Message\HttpResponse;
+use Xmf\Http\Middleware\MiddlewareInterface;
+
+/** A change has to be JSON. A form on another website cannot send that. */
+final readonly class JsonOnly implements MiddlewareInterface
+{
+    public function process(HttpRequest $request, \Closure $next): HttpResponse
+    {
+        if ($request->isMethod('GET')) {
+            return $next($request);
+        }
+
+        $type = strtolower(trim(explode(';', $request->header('content-type', ''))[0]));
+        if ($type !== 'application/json') {
+            return (new ApiResponse(false, null, 'Please send application/json.', 415))->toHttpResponse();
+        }
+        if ($request->attribute(HttpRequest::INVALID_BODY) === true) {
+            return (new ApiResponse(false, null, 'This is no valid JSON.', 400))->toHttpResponse();
+        }
+
+        return $next($request);
+    }
+}
+```
+
+:::caution[Do not leave this one out]
+The browser of your member sends the sign-in along with every request, also when the button is on another website. That website could borrow tools in the name of your member. A form cannot send `application/json`, and a script has to ask your site for permission first. This check does here what the hidden token does for the form on your page.
 :::
 
-> **Build robust, well-documented RESTful APIs for XOOPS 4.0 modules.**
+**When the shed says no, the program learns why:**
 
-REST APIs enable external applications to interact with your XOOPS modules. This guide covers best practices for designing, implementing, and documenting APIs.
+```php title="src/Api/RefusalToResponse.php"
+<?php
 
----
+declare(strict_types=1);
 
-## API Architecture Overview
+namespace XoopsModules\Toolshed\Api;
 
-```mermaid
-flowchart TB
-    subgraph Client["Client Applications"]
-        WEB[Web App]
-        MOB[Mobile App]
-        CLI[CLI Tool]
-        EXT[Third Party]
-    end
+use Xmf\Api\ApiResponse;
+use Xmf\Http\Message\HttpRequest;
+use Xmf\Http\Message\HttpResponse;
+use Xmf\Http\Middleware\MiddlewareInterface;
+use Xmf\Repository\OptimisticLockException;
+use XoopsModules\Toolshed\LoanRefused;
+use XoopsModules\Toolshed\Refusal;
 
-    subgraph API["XOOPS API Layer"]
-        GW[API Gateway]
-        AUTH[Authentication]
-        RATE[Rate Limiting]
-        ROUTE[Router]
-    end
-
-    subgraph Handlers["Request Handlers"]
-        CTRL[API Controllers]
-        VAL[Validators]
-        TRANS[Transformers]
-    end
-
-    subgraph Core["Business Logic"]
-        SVC[Services]
-        REPO[Repositories]
-        ENT[Entities]
-    end
-
-    Client --> GW
-    GW --> AUTH --> RATE --> ROUTE
-    ROUTE --> Handlers
-    Handlers --> Core
-```
-
----
-
-## Configuration
-
-### Enable API in module.json
-
-```json
+/** The shed says no: tell the program why. */
+final readonly class RefusalToResponse implements MiddlewareInterface
 {
-    "api": {
-        "enabled": true,
-        "version": "1.0",
-        "prefix": "/api/v1/articles",
-        "authentication": ["bearer", "api_key"],
-        "rate_limit": {
-            "requests": 100,
-            "window": 60
-        },
-        "cors": {
-            "origins": ["*"],
-            "methods": ["GET", "POST", "PUT", "DELETE"],
-            "headers": ["Authorization", "Content-Type"]
+    public function process(HttpRequest $request, \Closure $next): HttpResponse
+    {
+        try {
+            return $next($request);
+        } catch (LoanRefused $refused) {
+            $reason = $refused->reason;
+        } catch (OptimisticLockException) {
+            $reason = Refusal::Lent; // Somebody pressed the button in the same second
         }
+
+        return (new ApiResponse(
+            false,
+            ['reason' => $reason->value],
+            constant('_MD_TOOLSHED_REFUSED_' . $reason->value),
+            $reason === Refusal::BadName ? 422 : 409,
+        ))->toHttpResponse();
     }
 }
 ```
 
-### Route Definition
+The `reason` is for the program, and it stays the same in every language. The `message` is for people.
 
-```php
+## Step 3: Open the counter
+
+Now `api.php` puts everything together:
+
+```php title="api.php"
 <?php
-// config/api-routes.php
 
 declare(strict_types=1);
 
-use Xoops\Routing\Router;
+use Xmf\Event\EventBus;
+use Xmf\Event\ListenerProvider;
+use Xmf\Http\Message\HttpRequest;
+use Xmf\Http\Middleware\ExceptionToResponse;
+use Xmf\Http\Middleware\Pipeline;
+use Xmf\Http\Middleware\SilenceDebugLogger;
+use Xmf\Repository\EntityRepository;
+use XoopsModules\Toolshed\Api\JsonOnly;
+use XoopsModules\Toolshed\Api\MembersOnly;
+use XoopsModules\Toolshed\Api\RefusalToResponse;
+use XoopsModules\Toolshed\Api\ToolApi;
+use XoopsModules\Toolshed\TellTheOwner;
+use XoopsModules\Toolshed\Tool;
+use XoopsModules\Toolshed\ToolBorrowed;
 
-return static function (Router $router): void {
-    $router->group([
-        'prefix' => '/api/v1/articles',
-        'middleware' => ['api', 'throttle:100,60'],
-    ], function (Router $router) {
+require dirname(__DIR__, 2) . '/mainfile.php';
+require __DIR__ . '/autoload.php';
 
-        // Collection routes
-        $router->get('/', [ArticleApiController::class, 'index']);
-        $router->post('/', [ArticleApiController::class, 'store']);
+$listeners = new ListenerProvider();
+$listeners->addListener(ToolBorrowed::class, new TellTheOwner());
 
-        // Resource routes
-        $router->get('/{id}', [ArticleApiController::class, 'show']);
-        $router->put('/{id}', [ArticleApiController::class, 'update']);
-        $router->delete('/{id}', [ArticleApiController::class, 'destroy']);
+$tools    = new EntityRepository($xoopsDB, Tool::class, new EventBus($listeners));
+$memberId = is_object($xoopsUser) ? (int) $xoopsUser->getVar('uid') : 0;
 
-        // Nested resources
-        $router->get('/{id}/comments', [CommentApiController::class, 'index']);
-        $router->post('/{id}/comments', [CommentApiController::class, 'store']);
+$pipeline = new Pipeline([
+    new SilenceDebugLogger(),
+    new ExceptionToResponse(static fn(string $id, Throwable $error) => error_log("Tool shed, error $id: $error")),
+    new MembersOnly($memberId),
+    new JsonOnly(),
+    new RefusalToResponse(),
+]);
 
-        // Actions
-        $router->post('/{id}/publish', [ArticleApiController::class, 'publish']);
-        $router->post('/{id}/archive', [ArticleApiController::class, 'archive']);
+$pipeline->handle(HttpRequest::fromGlobals(), new ToolApi($tools, $memberId)->answer(...))->emit();
+```
+
+The request goes through the list from top to bottom:
+
+1. `SilenceDebugLogger` switches the debug output off. It would stand at the end of the JSON and break it.
+2. `ExceptionToResponse` catches every surprise. The program gets status 500 and a number, `{"error": "Internal server error", "correlation_id": "…"}`, and you find the details under this number in the log of PHP. Never send the text of an error to others: it can contain names of tables and folders.
+3. `MembersOnly` and `JsonOnly` stand before the shed.
+4. `RefusalToResponse` stands next to it, because it translates what the shed says.
+
+The order matters. A guest gets "Please sign in first" before anything looks at the data.
+
+## Step 4: Try it
+
+Install the module, and ask for the tools:
+
+```bash
+curl https://your-site.example.org/modules/toolshed/api.php?id=1
+```
+
+```json
+{"success":true,"data":{"id":1,"name":"Hedge trimmer","owner":"admin","free":true,"mine":false,"dueAt":null}}
+```
+
+Then try to borrow one without a sign-in:
+
+```bash
+curl -X PUT https://your-site.example.org/modules/toolshed/api.php?id=1 \
+     -H "Content-Type: application/json" -d '{"mine": true}'
+```
+
+```json
+{"success":false,"data":null,"message":"Please sign in first."}
+```
+
+These are all the answers of the shed:
+
+| Status | When |
+|---|---|
+| 200 | Done, or here is what you asked for |
+| 201 | The new tool is in the shed |
+| 400 | This is no valid JSON |
+| 401 | Please sign in first |
+| 404 | There is no such tool |
+| 405 | This is not possible here. The header `Allow` says what is |
+| 409 | The rules say no, or somebody else was faster |
+| 415 | This is not JSON |
+| 422 | It is JSON, but a value is missing or wrong |
+| 500 | A fault in the module. The log knows more |
+
+## A button without a new page
+
+On your own site, the browser sends the sign-in along, so a page can use the API at once. The member presses "Borrow", and only one line of the page changes:
+
+```smarty title="templates/toolshed_index.tpl"
+<button type="button" data-borrow="<{$tool.id}>"><{$smarty.const._MD_TOOLSHED_BORROW}></button>
+<p role="status" id="toolshed-answer"></p>
+
+<script type="module">
+const address = '<{$xoops_url}>/modules/toolshed/api.php';
+const answer  = document.querySelector('#toolshed-answer');
+
+for (const button of document.querySelectorAll('[data-borrow]')) {
+    button.addEventListener('click', async () => {
+        const response = await fetch(`${address}?id=${button.dataset.borrow}`, {
+            method: 'PUT',
+            headers: {'Content-Type': 'application/json'},
+            body: JSON.stringify({mine: true}),
+        });
+        const {success, data, message} = await response.json();
+
+        answer.textContent = success ? `Yours until ${new Date(data.dueAt).toLocaleDateString()}.` : message;
+        button.disabled = success;
     });
+}
+</script>
+```
+
+`role="status"` lets a screen reader read the answer aloud. `textContent` shows a text as text, even if somebody gives a tool a name with HTML in it.
+
+## Other websites and apps
+
+**Another website wants to show your tools.** Its visitors have no account at your site, so they may only look. Allow this website, and only this method:
+
+```php title="api.php"
+use Xmf\Http\Middleware\Cors;
+
+$pipeline = new Pipeline([
+    new Cors(['https://garden.example.org'], ['GET']),
+    // ... the others as before
+]);
+```
+
+It has to be the first of the list. Every other website is still turned away by the browser.
+
+**A phone app wants to borrow tools.** It has no sign-in of a browser, so it needs a key of its own, a *token*: the member signs in once, and the app shows the token with every request. That is more than a few lines, because a token has to expire, and a member must be able to take it back. Do not send the password of a member with every request instead. We will add a guide for it.
+
+## When a row is all you need
+
+The tool shed has rules, so it has methods with names. Some data has none. The club keeps a list of tools to buy, and every member may add to it:
+
+```php title="src/Wish.php"
+<?php
+
+declare(strict_types=1);
+
+namespace XoopsModules\Toolshed;
+
+use Xmf\Attribute\Column;
+use Xmf\Attribute\Table;
+
+/** A tool that the club should buy. */
+#[Table('toolshed_wishes')]
+final class Wish
+{
+    #[Column(primaryKey: true, autoIncrement: true)]
+    public int $id = 0;
+
+    #[Column]
+    public string $text = '';
+}
+```
+
+For this, XMF brings a finished `ApiController`. You only say how the fields of a request get into your object:
+
+```php title="src/Api/WishApi.php"
+<?php
+
+declare(strict_types=1);
+
+namespace XoopsModules\Toolshed\Api;
+
+use Xmf\Api\ApiController;
+use XoopsModules\Toolshed\Wish;
+
+final class WishApi extends ApiController
+{
+    protected function tableName(): string
+    {
+        return 'toolshed_wishes';
+    }
+
+    /** A new wish from the fields of the body */
+    protected function hydrate(array $data): Wish
+    {
+        $wish = new Wish();
+        $this->fill($wish, $data);
+
+        return $wish;
+    }
+
+    /** The fields that may be changed */
+    protected function fill(object $entity, array $data): void
+    {
+        if (is_string($data['text'] ?? null)) {
+            $entity->text = mb_substr(trim($data['text']), 0, 200);
+        }
+    }
+}
+```
+
+```php title="wishes.php"
+<?php
+
+declare(strict_types=1);
+
+use Xmf\Http\Message\HttpRequest;
+use Xmf\Http\Middleware\Pipeline;
+use Xmf\Repository\EntityRepository;
+use XoopsModules\Toolshed\Api\JsonOnly;
+use XoopsModules\Toolshed\Api\MembersOnly;
+use XoopsModules\Toolshed\Api\WishApi;
+use XoopsModules\Toolshed\Wish;
+
+require dirname(__DIR__, 2) . '/mainfile.php';
+require __DIR__ . '/autoload.php';
+
+$memberId = is_object($xoopsUser) ? (int) $xoopsUser->getVar('uid') : 0;
+$pipeline = new Pipeline([new MembersOnly($memberId), new JsonOnly()]);
+
+$api     = new WishApi(new EntityRepository($xoopsDB, Wish::class), $pipeline);
+$request = HttpRequest::fromGlobals();
+$hasId   = isset($request->query['id']);
+
+$response = match ($request->method) {
+    'POST'   => $api->store($request),
+    'PUT'    => $api->update($request),
+    'DELETE' => $api->destroy($request),
+    default  => $hasId ? $api->show($request) : $api->index($request),
 };
+$response->emit();
 ```
 
----
+Create the table `toolshed_wishes` with the columns `id` and `text` as in Getting Started, and you can list, read, add, change and delete wishes.
 
-## RESTful URL Design
+To change one of the actions, override its method: `handleIndex()`, `handleShow()`, `handleStore()`, `handleUpdate()` or `handleDestroy()`. They run after the middleware, so a guest never gets that far. Override `handleIndex()` as soon as the list can get long, because it returns all rows.
 
-### Resource Naming
+:::note
+Here every member may delete the wish of another one. As soon as you think "but only the one who wrote it", you have a rule. Give it a class of its own, as we did for `Tool`.
+:::
 
-```mermaid
-flowchart LR
-    subgraph Good["✅ Good URLs"]
-        G1["/api/v1/articles"]
-        G2["/api/v1/articles/123"]
-        G3["/api/v1/articles/123/comments"]
-        G4["/api/v1/users/456/articles"]
-    end
+## Test it without a website
 
-    subgraph Bad["❌ Bad URLs"]
-        B1["/api/v1/getArticles"]
-        B2["/api/v1/article/get/123"]
-        B3["/api/v1/articleComments/123"]
-        B4["/api/v1/get-user-articles"]
-    end
-```
+A middleware needs no browser and no database. Give it a request, and look at the answer:
 
-### HTTP Methods
-
-| Method | URL | Action | Description |
-|--------|-----|--------|-------------|
-| GET | `/articles` | index | List all articles |
-| POST | `/articles` | store | Create new article |
-| GET | `/articles/{id}` | show | Get single article |
-| PUT | `/articles/{id}` | update | Update entire article |
-| PATCH | `/articles/{id}` | update | Partial update |
-| DELETE | `/articles/{id}` | destroy | Delete article |
-
-### URL Patterns
-
-```
-# Collection
-GET    /api/v1/articles              # List articles
-POST   /api/v1/articles              # Create article
-
-# Single resource
-GET    /api/v1/articles/123          # Get article 123
-PUT    /api/v1/articles/123          # Update article 123
-DELETE /api/v1/articles/123          # Delete article 123
-
-# Nested resources
-GET    /api/v1/articles/123/comments # List comments for article 123
-POST   /api/v1/articles/123/comments # Add comment to article 123
-
-# Filtering & searching
-GET    /api/v1/articles?status=published
-GET    /api/v1/articles?category=5&author=10
-GET    /api/v1/articles?search=xoops
-
-# Pagination
-GET    /api/v1/articles?page=2&per_page=20
-
-# Sorting
-GET    /api/v1/articles?sort=created_at&order=desc
-
-# Including relations
-GET    /api/v1/articles?include=author,comments,tags
-```
-
----
-
-## API Controllers
-
-### Basic Controller
-
-```php
+```php title="tests/ApiTest.php"
 <?php
 
 declare(strict_types=1);
 
-namespace MyModule\Controller\Api;
+use PHPUnit\Framework\TestCase;
+use Xmf\Http\Message\HttpRequest;
+use Xmf\Http\Message\HttpResponse;
+use Xmf\Http\Middleware\Pipeline;
+use XoopsModules\Toolshed\Api\JsonOnly;
+use XoopsModules\Toolshed\Api\MembersOnly;
+use XoopsModules\Toolshed\Api\RefusalToResponse;
+use XoopsModules\Toolshed\LoanRefused;
+use XoopsModules\Toolshed\Refusal;
 
-use Psr\Http\Message\ResponseInterface;
-use Psr\Http\Message\ServerRequestInterface;
-use Xoops\Http\Controller\ApiController;
+require_once dirname(__DIR__) . '/language/english/main.php';
 
-final class ArticleApiController extends ApiController
+final class ApiTest extends TestCase
 {
-    public function __construct(
-        private readonly ArticleService $service,
-        private readonly ArticleTransformer $transformer,
-    ) {}
+    private const array JSON = ['content-type' => 'application/json; charset=utf-8'];
 
-    public function index(ServerRequestInterface $request): ResponseInterface
+    public function testAGuestMayLookButNotChange(): void
     {
-        $params = $request->getQueryParams();
-
-        $articles = $this->service->paginate(
-            page: (int) ($params['page'] ?? 1),
-            perPage: (int) ($params['per_page'] ?? 15),
-            filters: $this->extractFilters($params),
-        );
-
-        return $this->json([
-            'data' => $this->transformer->collection($articles->items()),
-            'meta' => [
-                'current_page' => $articles->currentPage(),
-                'per_page' => $articles->perPage(),
-                'total' => $articles->total(),
-                'last_page' => $articles->lastPage(),
-            ],
-            'links' => [
-                'first' => $this->buildPageUrl(1),
-                'last' => $this->buildPageUrl($articles->lastPage()),
-                'prev' => $articles->currentPage() > 1
-                    ? $this->buildPageUrl($articles->currentPage() - 1)
-                    : null,
-                'next' => $articles->hasMorePages()
-                    ? $this->buildPageUrl($articles->currentPage() + 1)
-                    : null,
-            ],
-        ]);
+        self::assertSame(200, $this->send(0, new HttpRequest('GET', '/api.php')));
+        self::assertSame(401, $this->send(0, new HttpRequest('PUT', '/api.php', headers: self::JSON)));
     }
 
-    public function show(ServerRequestInterface $request, int $id): ResponseInterface
+    public function testAFormOfAnotherWebsiteIsRefused(): void
     {
-        $article = $this->service->find($id);
+        $form = ['content-type' => 'application/x-www-form-urlencoded'];
 
-        if ($article === null) {
-            return $this->notFound('Article not found');
-        }
-
-        return $this->json([
-            'data' => $this->transformer->transform($article),
-        ]);
+        self::assertSame(415, $this->send(2, new HttpRequest('POST', '/api.php', headers: $form)));
+        self::assertSame(200, $this->send(2, new HttpRequest('POST', '/api.php', headers: self::JSON)));
     }
 
-    public function store(ServerRequestInterface $request): ResponseInterface
+    public function testTheShedSaysWhy(): void
     {
-        $data = $request->getParsedBody();
+        $lent   = static fn(): HttpResponse => throw new LoanRefused(Refusal::Lent);
+        $answer = new RefusalToResponse()->process(new HttpRequest('PUT', '/api.php'), $lent);
 
-        $validator = $this->validate($data, [
-            'title' => 'required|string|min:3|max:255',
-            'content' => 'required|string',
-            'category_id' => 'required|integer|exists:categories,id',
-        ]);
-
-        if ($validator->fails()) {
-            return $this->validationError($validator->errors());
-        }
-
-        $article = $this->service->create(
-            new CreateArticleCommand(
-                title: $data['title'],
-                content: $data['content'],
-                categoryId: $data['category_id'],
-                authorId: $request->getAttribute('user')->id,
-            )
-        );
-
-        return $this->created([
-            'data' => $this->transformer->transform($article),
-        ]);
+        self::assertSame(409, $answer->status);
+        self::assertSame('LENT', $answer->body['data']['reason']);
     }
 
-    public function update(ServerRequestInterface $request, int $id): ResponseInterface
+    private function send(int $memberId, HttpRequest $request): int
     {
-        $article = $this->service->find($id);
+        $pipeline = new Pipeline([new MembersOnly($memberId), new JsonOnly()]);
 
-        if ($article === null) {
-            return $this->notFound('Article not found');
-        }
-
-        $data = $request->getParsedBody();
-
-        $validator = $this->validate($data, [
-            'title' => 'string|min:3|max:255',
-            'content' => 'string',
-            'category_id' => 'integer|exists:categories,id',
-        ]);
-
-        if ($validator->fails()) {
-            return $this->validationError($validator->errors());
-        }
-
-        $article = $this->service->update($id, $data);
-
-        return $this->json([
-            'data' => $this->transformer->transform($article),
-        ]);
-    }
-
-    public function destroy(ServerRequestInterface $request, int $id): ResponseInterface
-    {
-        $article = $this->service->find($id);
-
-        if ($article === null) {
-            return $this->notFound('Article not found');
-        }
-
-        $this->service->delete($id);
-
-        return $this->noContent();
+        return $pipeline->handle($request, static fn(): HttpResponse => HttpResponse::text('Done'))->status;
     }
 }
 ```
 
----
-
-## Response Formats
-
-### Success Response
-
-```json
-{
-    "data": {
-        "id": 123,
-        "type": "article",
-        "attributes": {
-            "title": "Getting Started with XOOPS 4.0",
-            "slug": "getting-started-xoops-4.0",
-            "content": "Article content here...",
-            "status": "published",
-            "created_at": "2026-01-29T10:30:00Z",
-            "updated_at": "2026-01-29T14:45:00Z",
-            "published_at": "2026-01-29T12:00:00Z"
-        },
-        "relationships": {
-            "author": {
-                "data": {"type": "user", "id": 456}
-            },
-            "category": {
-                "data": {"type": "category", "id": 5}
-            }
-        }
-    },
-    "included": [
-        {
-            "id": 456,
-            "type": "user",
-            "attributes": {
-                "name": "John Doe",
-                "email": "john@example.com"
-            }
-        }
-    ]
-}
+```bash
+vendor/bin/phpunit tests
 ```
 
-### Collection Response
-
-```json
-{
-    "data": [
-        {"id": 1, "type": "article", "attributes": {...}},
-        {"id": 2, "type": "article", "attributes": {...}},
-        {"id": 3, "type": "article", "attributes": {...}}
-    ],
-    "meta": {
-        "current_page": 1,
-        "per_page": 15,
-        "total": 47,
-        "last_page": 4
-    },
-    "links": {
-        "first": "/api/v1/articles?page=1",
-        "last": "/api/v1/articles?page=4",
-        "prev": null,
-        "next": "/api/v1/articles?page=2"
-    }
-}
+```text
+OK (7 tests, 12 assertions)
 ```
 
-### Error Response
-
-```json
-{
-    "error": {
-        "code": "VALIDATION_ERROR",
-        "message": "The given data was invalid.",
-        "details": [
-            {
-                "field": "title",
-                "message": "The title field is required."
-            },
-            {
-                "field": "category_id",
-                "message": "The selected category is invalid."
-            }
-        ]
-    }
-}
-```
-
----
-
-## HTTP Status Codes
-
-```mermaid
-flowchart TB
-    subgraph Success["2xx Success"]
-        S200[200 OK]
-        S201[201 Created]
-        S204[204 No Content]
-    end
-
-    subgraph ClientError["4xx Client Error"]
-        E400[400 Bad Request]
-        E401[401 Unauthorized]
-        E403[403 Forbidden]
-        E404[404 Not Found]
-        E422[422 Validation Error]
-        E429[429 Too Many Requests]
-    end
-
-    subgraph ServerError["5xx Server Error"]
-        E500[500 Internal Error]
-        E503[503 Service Unavailable]
-    end
-```
-
-| Code | Meaning | Use Case |
-|------|---------|----------|
-| 200 | OK | Successful GET, PUT, PATCH |
-| 201 | Created | Successful POST (resource created) |
-| 204 | No Content | Successful DELETE |
-| 400 | Bad Request | Malformed request |
-| 401 | Unauthorized | Missing/invalid authentication |
-| 403 | Forbidden | Authenticated but not authorized |
-| 404 | Not Found | Resource doesn't exist |
-| 422 | Unprocessable Entity | Validation errors |
-| 429 | Too Many Requests | Rate limit exceeded |
-| 500 | Internal Server Error | Server-side error |
-
----
-
-## Authentication
-
-### Bearer Token
-
-```php
-<?php
-// Middleware checks Authorization header
-// Authorization: Bearer eyJhbGciOiJIUzI1NiIs...
-
-final class BearerAuthMiddleware implements MiddlewareInterface
-{
-    public function process(
-        ServerRequestInterface $request,
-        RequestHandlerInterface $handler
-    ): ResponseInterface {
-        $header = $request->getHeaderLine('Authorization');
-
-        if (!str_starts_with($header, 'Bearer ')) {
-            return $this->unauthorized('Missing bearer token');
-        }
-
-        $token = substr($header, 7);
-        $user = $this->tokenService->validateAndGetUser($token);
-
-        if ($user === null) {
-            return $this->unauthorized('Invalid or expired token');
-        }
-
-        return $handler->handle(
-            $request->withAttribute('user', $user)
-        );
-    }
-}
-```
-
-### API Key
-
-```php
-<?php
-// Header: X-API-Key: your-api-key-here
-
-final class ApiKeyMiddleware implements MiddlewareInterface
-{
-    public function process(
-        ServerRequestInterface $request,
-        RequestHandlerInterface $handler
-    ): ResponseInterface {
-        $apiKey = $request->getHeaderLine('X-API-Key');
-
-        if (empty($apiKey)) {
-            return $this->unauthorized('Missing API key');
-        }
-
-        $client = $this->apiKeyService->validate($apiKey);
-
-        if ($client === null) {
-            return $this->unauthorized('Invalid API key');
-        }
-
-        return $handler->handle(
-            $request
-                ->withAttribute('api_client', $client)
-                ->withAttribute('user', $client->getUser())
-        );
-    }
-}
-```
-
-### Authentication Flow
-
-```mermaid
-sequenceDiagram
-    participant C as Client
-    participant API as API Gateway
-    participant AUTH as Auth Service
-    participant H as Handler
-
-    C->>API: POST /api/auth/login
-    API->>AUTH: Validate credentials
-    AUTH-->>API: JWT Token
-    API-->>C: 200 {token: "eyJ..."}
-
-    C->>API: GET /api/articles (Bearer token)
-    API->>AUTH: Validate token
-    AUTH-->>API: User context
-    API->>H: Forward request
-    H-->>API: Response
-    API-->>C: 200 {data: [...]}
-```
-
----
-
-## Data Transformers
-
-### Transformer Class
-
-```php
-<?php
-
-declare(strict_types=1);
-
-namespace MyModule\Transformer;
-
-use Xoops\Api\Transformer;
-
-final class ArticleTransformer extends Transformer
-{
-    protected array $availableIncludes = [
-        'author',
-        'category',
-        'comments',
-        'tags',
-    ];
-
-    protected array $defaultIncludes = [
-        'author',
-    ];
-
-    public function transform(Article $article): array
-    {
-        return [
-            'id' => $article->getId(),
-            'type' => 'article',
-            'attributes' => [
-                'title' => $article->getTitle(),
-                'slug' => $article->getSlug(),
-                'excerpt' => $article->getExcerpt(),
-                'content' => $article->getContent(),
-                'status' => $article->getStatus()->value,
-                'views' => $article->getViews(),
-                'created_at' => $article->getCreatedAt()->format('c'),
-                'updated_at' => $article->getUpdatedAt()?->format('c'),
-                'published_at' => $article->getPublishedAt()?->format('c'),
-            ],
-            'links' => [
-                'self' => "/api/v1/articles/{$article->getId()}",
-                'web' => "/articles/{$article->getSlug()}",
-            ],
-        ];
-    }
-
-    public function includeAuthor(Article $article): array
-    {
-        $author = $article->getAuthor();
-
-        return [
-            'data' => [
-                'id' => $author->getId(),
-                'type' => 'user',
-                'attributes' => [
-                    'name' => $author->getName(),
-                    'avatar' => $author->getAvatarUrl(),
-                ],
-            ],
-        ];
-    }
-
-    public function includeComments(Article $article): array
-    {
-        $comments = $article->getComments();
-        $transformer = new CommentTransformer();
-
-        return [
-            'data' => array_map(
-                fn($c) => $transformer->transform($c),
-                $comments->toArray()
-            ),
-            'meta' => [
-                'count' => $comments->count(),
-            ],
-        ];
-    }
-}
-```
-
----
-
-## Validation
-
-### Request Validation
-
-```php
-<?php
-
-declare(strict_types=1);
-
-namespace MyModule\Request;
-
-use Xoops\Http\Request\FormRequest;
-
-final class CreateArticleRequest extends FormRequest
-{
-    public function rules(): array
-    {
-        return [
-            'title' => [
-                'required',
-                'string',
-                'min:3',
-                'max:255',
-            ],
-            'content' => [
-                'required',
-                'string',
-                'min:50',
-            ],
-            'category_id' => [
-                'required',
-                'integer',
-                'exists:categories,id',
-            ],
-            'tags' => [
-                'array',
-                'max:10',
-            ],
-            'tags.*' => [
-                'string',
-                'max:50',
-            ],
-            'publish_at' => [
-                'nullable',
-                'date',
-                'after:now',
-            ],
-        ];
-    }
-
-    public function messages(): array
-    {
-        return [
-            'title.required' => 'Please provide an article title.',
-            'content.min' => 'Article content must be at least 50 characters.',
-            'category_id.exists' => 'The selected category does not exist.',
-        ];
-    }
-}
-```
-
----
-
-## Rate Limiting
-
-### Configuration
-
-```php
-<?php
-
-// Apply to routes
-$router->group([
-    'middleware' => ['throttle:100,60'], // 100 requests per 60 seconds
-], function ($router) {
-    // ...
-});
-
-// Different limits for different endpoints
-$router->get('/articles', 'index')->middleware('throttle:200,60');
-$router->post('/articles', 'store')->middleware('throttle:10,60');
-```
-
-### Rate Limit Headers
-
-```http
-HTTP/1.1 200 OK
-X-RateLimit-Limit: 100
-X-RateLimit-Remaining: 95
-X-RateLimit-Reset: 1706529600
-```
-
-```mermaid
-flowchart LR
-    subgraph Limiting["Rate Limit Flow"]
-        REQ[Request] --> CHECK{Under Limit?}
-        CHECK -->|Yes| PROCESS[Process Request]
-        CHECK -->|No| REJECT[429 Too Many Requests]
-        PROCESS --> DEC[Decrement Counter]
-        REJECT --> RETRY[Retry-After Header]
-    end
-```
-
----
-
-## API Versioning
-
-### URL Versioning
-
-```
-/api/v1/articles
-/api/v2/articles
-```
-
-### Header Versioning
-
-```http
-GET /api/articles HTTP/1.1
-Accept: application/vnd.xoops.v2+json
-```
-
-### Version Handling
-
-```php
-<?php
-
-$router->group(['prefix' => '/api/v1'], function ($router) {
-    $router->get('/articles', [ArticleV1Controller::class, 'index']);
-});
-
-$router->group(['prefix' => '/api/v2'], function ($router) {
-    $router->get('/articles', [ArticleV2Controller::class, 'index']);
-});
-```
-
----
-
-## API Documentation
-
-### OpenAPI Specification
-
-```yaml
-openapi: 3.0.3
-info:
-  title: Articles API
-  version: 1.0.0
-  description: API for managing articles
-
-paths:
-  /api/v1/articles:
-    get:
-      summary: List articles
-      parameters:
-        - name: page
-          in: query
-          schema:
-            type: integer
-            default: 1
-        - name: per_page
-          in: query
-          schema:
-            type: integer
-            default: 15
-            maximum: 100
-      responses:
-        '200':
-          description: Successful response
-          content:
-            application/json:
-              schema:
-                $ref: '#/components/schemas/ArticleCollection'
-
-    post:
-      summary: Create article
-      security:
-        - bearerAuth: []
-      requestBody:
-        required: true
-        content:
-          application/json:
-            schema:
-              $ref: '#/components/schemas/CreateArticle'
-      responses:
-        '201':
-          description: Article created
-        '422':
-          description: Validation error
-
-components:
-  schemas:
-    Article:
-      type: object
-      properties:
-        id:
-          type: integer
-        title:
-          type: string
-        content:
-          type: string
-        status:
-          type: string
-          enum: [draft, published, archived]
-
-  securitySchemes:
-    bearerAuth:
-      type: http
-      scheme: bearer
-      bearerFormat: JWT
-```
-
----
-
-## 🔗 Related Documentation
-
-- PSR-15 Middleware
-- Dependency Injection
-- Vision 2026 API
-- Architecture Vision
-
----
-
-#rest #api #http #json #xoops-4.0
+## Before you publish
+
+- `present()` contains only what everybody may see.
+- Every change needs a sign-in and `application/json`.
+- The rules are in your domain classes, not in the API.
+- Lists have a limit.
+- A fault is in the log, not in the answer.
+- You keep the names in your JSON. A program that somebody wrote last year still uses them.
