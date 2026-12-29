@@ -1,7 +1,7 @@
 ---
 title: "Hoş geldin"
 ---
-_PH000001¤ sitenize hoş geldiniz_, mevcut bazı XOOPS kaynaklarını kısaca kapsar ve sitenizi yönetmeye yönelik birkaç öneri sunar.
+_XOOPS sitenize hoş geldiniz_, mevcut bazı XOOPS kaynaklarını kısaca kapsar ve sitenizi yönetmeye yönelik birkaç öneri sunar.
 
 İnceledikten sonra yeni sitenize ilerlemek için "Devam Et" düğmesini seçin.
 

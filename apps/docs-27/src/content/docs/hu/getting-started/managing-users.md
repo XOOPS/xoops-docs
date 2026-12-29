@@ -681,7 +681,7 @@ Ha EU-felhasználókat szolgál ki:
 
 A kezdeti beállításhoz:
 
-- [ ](instant/email/admin) Felhasználó regisztrációs típusának beállítása
+- [ ] (instant/email/admin) Felhasználó regisztrációs típusának beállítása
 - [ ] Hozzon létre szükséges felhasználói csoportokat
 - [ ] Csoportengedélyek konfigurálása
 - [ ] Jelszóházirend beállítása

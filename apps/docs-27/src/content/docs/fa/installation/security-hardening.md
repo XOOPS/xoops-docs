@@ -18,7 +18,7 @@ title: "پیوست 5: امنیت نصب XOOPS خود را افزایش دهید"
 - `mainfile.php` → `0444` (مالک، گروه، دیگر فقط خواندنی)
 - `xoops_data/data/secure.php` → `0444`
 
-`mainfile.php` ثابت‌های مسیر را تعریف می‌کند (`XOOPS_ROOT_PATH`، `XOOPS_PATH`، `XOOPS_VAR_PATH`، `XOOPS_URL`، ZXQKEEP000016QXEPX0، و ZXQKEEP000016QXEPX0، و ZXQKEEP000016QXEPX0 `secure.php` اعتبار پایگاه داده را نگه می دارد:
+`mainfile.php` ثابت‌های مسیر را تعریف می‌کند (`XOOPS_ROOT_PATH`، `XOOPS_PATH`، `XOOPS_VAR_PATH`، `XOOPS_URL`، `XOOPS_COOKIE_DOMAIN` و `XOOPS_COOKIE_DOMAIN_USE_PSL`) و فلگ‌های محیط عملیاتی. `secure.php` اعتبار پایگاه داده را نگه می دارد:
 
 - در 2.5.x، اعتبار پایگاه داده در `mainfile.php` زندگی می کرد. آنها اکنون در `xoops_data/data/secure.php` ذخیره می شوند که توسط `mainfile.php` در زمان اجرا بارگذاری می شود. نگه داشتن `secure.php` در `xoops_data/` - دایرکتوری که شما تشویق می‌شوید به خارج از ریشه سند منتقل کنید - دسترسی مهاجم به اعتبارنامه‌ها از طریق HTTP را بسیار سخت‌تر می‌کند.
 

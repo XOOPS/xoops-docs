@@ -50,7 +50,7 @@ A `bannerclient.passwd` oszlop `VARCHAR(255)`-ra bővült, így modern jelszóki
 
 A XOOPS 2.7.0 frissített előtértémákkal érkezik:
 
-* `default`, `xbootstrap` (örökölt), `xbootstrap5`, `xswatch4`, `xswatch5`, QZXPH000084PXZ5HPHQZ8P
+* `default`, `xbootstrap` (örökölt), `xbootstrap5`, `xswatch4`, `xswatch5`, `xtailwind`, `xtailwind2`
 
 Egy új **Modern** adminisztrátori téma is bekerült a meglévő Átmeneti téma mellé.
 

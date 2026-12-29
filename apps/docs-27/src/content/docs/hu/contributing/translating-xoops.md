@@ -7,7 +7,7 @@ A XOOPS 2.7.0 csak angol nyelvű fájlokkal szállítható. A más nyelvekre tö
 
 - **GitHub** – a közösségi fordítások egyre gyakrabban jelennek meg a [XOOPS szervezet](https://github.com/XOOPS) és az egyéni közreműködők fiókjaiban, külön tárolókban. Keressen a GitHubban a `xoops-language-<your-language>` kifejezésre, vagy böngésszen a XOOPS szervezetben az aktuális csomagokért.
 - **Helyi XOOPS támogatási webhelyek** — sok regionális XOOPS közösség tesz közzé fordításokat saját webhelyén. Látogassa meg a [https://xoops.org](https://xoops.org) oldalt, és kövesse a helyi közösségekre mutató hivatkozásokat.
-- **modulfordítások** — az egyes közösségi modulok fordításai általában maga a modul mellett találhatók a `XOOPSmodules25x` GitHub szervezetben (a névben szereplő `25x` történeti; a modulok mind a QZXPH000062HPXZxQ 2..7.5.2.2.2.
+- **modulfordítások** — az egyes közösségi modulok fordításai általában maga a modul mellett találhatók a `XOOPSmodules25x` GitHub szervezetben (a névben szereplő `25x` történeti; a modulok mind a XOOPS 2.5.x, mind a 2.7.x verzióhoz karban vannak tartva).
 
 Ha már létezik fordítás az Ön nyelvére, dobja be a nyelvi könyvtárakat a XOOPS telepítésébe (lásd alább, „A fordítás telepítése”).
 

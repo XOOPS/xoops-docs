@@ -380,7 +380,7 @@ git push origin --delete bugfix/123-fix-database-connection
 - [गिट दस्तावेज़ीकरण](https://git-scm.com/doc)
 - [GitHub पुल अनुरोध सहायता](https://help.github.com/en/github/collaborating-with-issues-and-pull-requests)
 - [परंपरागत प्रतिबद्धताएं](https://www.conventionalcommits.org/)
-- [XOOPS GitHub संगठन](@000019@@)
+- [XOOPS GitHub संगठन](https://github.com/XOOPS)
 
 ---
 

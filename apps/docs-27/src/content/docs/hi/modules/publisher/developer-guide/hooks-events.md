@@ -815,7 +815,7 @@ function log_publisher_events($data) {
 
 ## संसाधन
 
-- [प्रकाशक GitHub](@000036@@)
+- [प्रकाशक GitHub](https://github.com/XoopsModules25x/publisher)
 - [XOOPS इवेंट सिस्टम](../../../../module-guide/introduction/)
 - [प्लगइन विकास](../../../../module-guide/introduction/)
 

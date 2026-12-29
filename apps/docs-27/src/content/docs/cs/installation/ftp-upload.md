@@ -23,7 +23,7 @@ Vytvořte e-mailovou schránku, která bude přijímat upozornění pro správu 
 
 ## 3. Nahrajte soubory
 
-XOOPS 2.7.0 se dodává s předinstalovanými závislostmi třetích stran v `xoops_lib/vendor/` (balíčky Composer, Smarty 4, HTMLPurifier, PHPMailer, Monolog, ZXQ a další). Díky tomu je `xoops_lib/` výrazně větší než v 2.5.x – očekávejte desítky megabajtů.
+XOOPS 2.7.0 se dodává s předinstalovanými závislostmi třetích stran v `xoops_lib/vendor/` (balíčky Composer, Smarty 4, HTMLPurifier, PHPMailer, Monolog, TCPDF a další). Díky tomu je `xoops_lib/` výrazně větší než v 2.5.x – očekávejte desítky megabajtů.
 
 **Selektivně nevynechávejte soubory uvnitř `xoops_lib/vendor/`.** Přeskakování souborů ve stromu dodavatele Composer přeruší automatické načítání a instalace se nezdaří.
 

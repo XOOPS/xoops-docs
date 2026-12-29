@@ -47,7 +47,7 @@ Základní metoda, kterou vyvolává většina ostatních metod `get*()`. Načte
 **Parametry:**
 - `$name` - Název proměnné k načtení
 - `$default` - Výchozí hodnota, pokud proměnná neexistuje
-- `$hash` - Zdroj hash: GET, POST, FILES, COOKIE, ENV, ZX01XQ09001, ZX01XQ0001 nebo REQUEST (výchozí)
+- `$hash` - Zdroj hash: GET, POST, FILES, COOKIE, ENV, SERVER, METHOD nebo REQUEST (výchozí)
 - `$type` - Typ dat pro čištění (viz typy vstupu filtru níže)
 - `$mask` - Bitová maska pro možnosti čištění
 

@@ -92,7 +92,7 @@ $input = Request::getString('input', '');
 $id = Request::getInt('id', 0);
 $op = Request::getCmd('op', 'display');
 ```
-Otomatik yükleyici, [PSR-4](PH000000¤) standardını izler ve aynı zamanda XMF'ün dayandığı bağımlılıkları da yönetir.
+Otomatik yükleyici, [PSR-4](http://www.php-fig.org/psr/psr-4/) standardını izler ve aynı zamanda XMF'ün dayandığı bağımlılıkları da yönetir.
 
 ## Temel Kullanım Örnekleri
 

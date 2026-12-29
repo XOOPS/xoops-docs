@@ -563,7 +563,7 @@ CREATE TABLE `{PREFIX}_mymodule_articles` (
 
 ## 🔗संबंधित दस्तावेज
 
-- [Criteria सिस्टम डीप डाइव](@000024@@)
+- [Criteria सिस्टम डीप डाइव](../../api-reference/kernel/criteria/)
 - [डिज़ाइन पैटर्न - फ़ैक्टरी](../design-patterns/)
 - [SQL इंजेक्शन रोकथाम](../security/sql-injection/)
 - [XoopsDatabase API संदर्भ](../../api-reference/database/xoops-database/)

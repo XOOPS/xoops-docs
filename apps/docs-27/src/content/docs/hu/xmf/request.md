@@ -46,7 +46,7 @@ Az alapvető metódus, amelyet a legtöbb `get*()` metódus hív meg. Lekér és
 **Paraméterek:**
 - `$name` - A lekérendő változó neve
 - `$default` - Alapértelmezett érték, ha a változó nem létezik
-- `$hash` - Forrás hash: GET, POST, FILES, COOKIE, QZXPH00012Q4H SERVER, METHOD vagy REQUEST (alapértelmezett)
+- `$hash` - Forrás hash: GET, POST, FILES, COOKIE, ENV, SERVER, METHOD vagy REQUEST (alapértelmezett)
 - `$type` - Adattípus a tisztításhoz (lásd alább a szűrőbemeneti típusokat)
 - `$mask` - Bitmaszk a tisztítási lehetőségekhez
 

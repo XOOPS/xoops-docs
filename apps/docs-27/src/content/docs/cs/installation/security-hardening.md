@@ -19,7 +19,7 @@ Po dokončení instalace se pokusí označit oba soubory jako pouze pro čtení,
 - `mainfile.php` → `0444` (vlastník, skupina, ostatní pouze pro čtení)
 - `xoops_data/data/secure.php` → `0444`
 
-`mainfile.php` definuje konstanty cesty (`XOOPS_ROOT_PATH`, `XOOPS_PATH`, `XOOPS_VAR_PATH`, `XOOPS_URL`, `XOOPS_COOKIE_DOMAIN`, ZX8QPHZ000) a výrobní příznaky. `secure.php` obsahuje přihlašovací údaje k databázi:
+`mainfile.php` definuje konstanty cesty (`XOOPS_ROOT_PATH`, `XOOPS_PATH`, `XOOPS_VAR_PATH`, `XOOPS_URL`, `XOOPS_COOKIE_DOMAIN`, `XOOPS_COOKIE_DOMAIN_USE_PSL`) a výrobní příznaky. `secure.php` obsahuje přihlašovací údaje k databázi:
 
 - Ve verzi 2.5.x jsou přihlašovací údaje k databázi používané v `mainfile.php`. Nyní jsou uloženy v `xoops_data/data/secure.php`, který je načten `mainfile.php` za běhu. Uchovávání `secure.php` uvnitř `xoops_data/` – adresáře, který se doporučuje přemístit mimo kořen dokumentu – značně ztěžuje útočníkovi získat přihlašovací údaje přes HTTP.
 

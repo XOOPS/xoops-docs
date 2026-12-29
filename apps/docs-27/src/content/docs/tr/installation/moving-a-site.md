@@ -41,7 +41,7 @@ XOOPS 2.7.0, PHP bağımlılıklarını `xoops_lib/` içindeki Composer aracıl�
 
 ### Anahtar Bilgiler (mainfile.php ve secure.php)
 
-Bir siteyi başarıyla taşımak, mutlak dosya ve yol adlarına, URLs'ye, database parametrelerine ve erişim kimlik bilgilerine yapılan tüm referansların değiştirilmesini içerir.Sitenizin web kökündeki `mainfile.php` ve sitenizin (yeniden adlandırıldı: PH000032¤ yeri değiştirildi) _xoops_data_ dizinindeki `data/secure.php` adlı iki dosya, sitenizin URL, ana dosya sisteminde nerede olduğu ve veritabanına nasıl bağlandığı gibi temel parametrelerini tanımlar.
+Bir siteyi başarıyla taşımak, mutlak dosya ve yol adlarına, URLs'ye, database parametrelerine ve erişim kimlik bilgilerine yapılan tüm referansların değiştirilmesini içerir.Sitenizin web kökündeki `mainfile.php` ve sitenizin (yeniden adlandırıldı ve/veya yeri değiştirildi) _xoops_data_ dizinindeki `data/secure.php` adlı iki dosya, sitenizin URL, ana dosya sisteminde nerede olduğu ve veritabanına nasıl bağlandığı gibi temel parametrelerini tanımlar.
 
 Hem eski sistemdeki değerlerin ne olduğunu, hem de yeni sistemde ne olacağını bilmeniz gerekecek.
 

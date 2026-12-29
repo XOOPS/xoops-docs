@@ -48,7 +48,7 @@ Az adatbázis tartalmazza a webhely összes tartalmát, a webhelyet testreszabó
 
 A **phpMyAdmin** a legnépszerűbb webalapú eszköz a MySQL adatbázisokkal való munkavégzéshez, beleértve az egyszeri biztonsági mentések készítését is.
 
-A **BigDump** egy áldás a korlátozott tárhelyfiókok számára, ahol segít a nagy adatbázis-mentési kiíratások visszaállításában, miközben elkerüli az időtúllépést és a méretkorlátozásokat.**srdb**, Keresés Csere DB a XOOPS XOOPS adaptációja a [Keresés és csere DB](QZXPH0000097 from Q0ZH) különösen hasznos az URL-ek és a fájlrendszer-hivatkozások megváltoztatásához a MySQL adatokban, amikor webhelyet helyez át.
+A **BigDump** egy áldás a korlátozott tárhelyfiókok számára, ahol segít a nagy adatbázis-mentési kiíratások visszaállításában, miközben elkerüli az időtúllépést és a méretkorlátozásokat.**srdb**, Keresés Csere DB a XOOPS XOOPS adaptációja a [Keresés és csere DB](https://github.com/interconnectit/Search-Replace-DB) az interconnect/it-től. Ez különösen hasznos az URL-ek és a fájlrendszer-hivatkozások megváltoztatásához a MySQL adatokban, amikor webhelyet helyez át.
 
 | Név | Link | Licenc | Platform |
 | :--- | :--- | :--- | :--- |

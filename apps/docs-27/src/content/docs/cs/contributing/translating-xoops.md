@@ -8,7 +8,7 @@ XOOPS 2.7.0 se dodává pouze se soubory v angličtině. Překlady do jiných ja
 
 - **GitHub** — překlady komunity jsou stále častěji zveřejňovány jako samostatná úložiště pod organizací [XOOPS](https://github.com/XOOPS) a na účtech jednotlivých přispěvatelů. Vyhledejte GitHub pro `xoops-language-<your-language>` nebo vyhledejte aktuální balíčky v organizaci XOOPS.
 - **Místní stránky podpory XOOPS** – mnoho regionálních komunit XOOPS publikuje překlady na svých vlastních stránkách. Navštivte [https://xoops.org](https://xoops.org) a postupujte podle odkazů na místní komunity.
-- **Překlady modulů** — překlady pro jednotlivé moduly komunity jsou obvykle umístěny vedle modulu samotného v organizaci `XOOPSModules25x` GitHub (`25x` v názvu je historický; moduly jsou udržovány jak pro ZXQPH000082QX7.xZ, tak pro 2.x).
+- **Překlady modulů** — překlady pro jednotlivé moduly komunity jsou obvykle umístěny vedle modulu samotného v organizaci `XOOPSModules25x` GitHub (`25x` v názvu je historický; moduly jsou udržovány jak pro XOOPS 2.5.x, tak pro 2.7.x).
 
 Pokud již překlad pro váš jazyk existuje, přetáhněte jazykové adresáře do instalace XOOPS (viz „Jak nainstalovat překlad“ níže).
 

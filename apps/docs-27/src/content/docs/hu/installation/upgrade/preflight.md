@@ -1,7 +1,7 @@
 ---
 title: "Repülés előtti ellenőrzés"
 ---
-A XOOPS 2.7.0 a Smarty 3-ról Smarty 4-re frissítette sablonmotorját. A Smarty 4 szigorúbb a sablon szintaxisát illetően, mint a Smarty 3, és előfordulhat, hogy bizonyos egyéni témákat és modulsablonokat módosítani kell, mielőtt megfelelően működnének a QZXPH000023HPXZ.0.0.
+A XOOPS 2.7.0 a Smarty 3-ról Smarty 4-re frissítette sablonmotorját. A Smarty 4 szigorúbb a sablon szintaxisát illetően, mint a Smarty 3, és előfordulhat, hogy bizonyos egyéni témákat és modulsablonokat módosítani kell, mielőtt megfelelően működnének a XOOPS 2.7.0 rendszeren.
 
 A problémák azonosítása és kijavítása érdekében, _mielőtt_ elindítaná a fő frissítőt, a XOOPS 2.7.0 egy **preflight szkennert** tartalmaz a `upgrade/` könyvtárban. Legalább egyszer le kell futtatnia az előzetes vizsgálatot, mielőtt a fő frissítési munkafolyamat lehetővé teszi a folytatást.
 

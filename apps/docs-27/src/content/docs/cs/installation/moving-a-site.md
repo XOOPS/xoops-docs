@@ -44,7 +44,7 @@ Stejné položky, které jsou popsány v části [Pokročilé přípravy](../pre
 
 Úspěšné přesunutí webu zahrnuje změnu veškerých odkazů na absolutní názvy souborů a cest, adresy URL, parametry databáze a přístupové údaje.
 
-Dva soubory, `mainfile.php` ve webovém kořenovém adresáři vašeho webu a `data/secure.php` v adresáři _xoops_data_ vašeho webu (přejmenovaném na and/or přemístěný), definují základní parametry vašeho webu, jako je jeho ZXQPH00Z, kde se systém připojuje k hostitelskému souboru sitsQ, kde je systém sitsQ. databáze.
+Dva soubory, `mainfile.php` ve webovém kořenovém adresáři vašeho webu a `data/secure.php` v adresáři _xoops_data_ vašeho webu (přejmenovaném na and/or přemístěný), definují základní parametry vašeho webu, jako je jeho URL, kde se nachází v souborovém systému hostitele a jak se připojuje k databázi.
 
 Budete potřebovat vědět, jaké hodnoty jsou ve starém systému a jaké budou v novém systému.
 

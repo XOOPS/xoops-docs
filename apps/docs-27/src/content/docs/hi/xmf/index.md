@@ -231,7 +231,7 @@ switch ($op) {
 ## संसाधन
 
 - [XMF GitHub रिपॉजिटरी](https://github.com/XOOPS/XMF)
-- [XOOPS प्रोजेक्ट वेबसाइट](@000021@@)
+- [XOOPS प्रोजेक्ट वेबसाइट](https://xoops.org)
 
 ---
 

@@ -52,7 +52,7 @@ XOOPS 2.7.0 از [Composer](https://getcomposer.org/) برای مدیریت وا
 * `composer.dist.json` فهرست اصلی وابستگی‌هایی است که همراه با انتشار ارسال می‌شوند.
 * `composer.json` کپی محلی است که در صورت نیاز می توانید آن را برای محیط توسعه خود سفارشی کنید.
 * `composer.lock` نسخه های دقیق را پین می کند تا نصب ها تکرار شوند.
-* `vendor/` شامل کتابخانه های نصب شده است (Smarty 4، PHPMailer، HTMLPurifier، firebase/php-jwt، monolog، symfony/var-dumper، xoops/xmf، ZXQ3KEEPQ0، و دیگران).
+* `vendor/` شامل کتابخانه های نصب شده است (Smarty 4، PHPMailer، HTMLPurifier، firebase/php-jwt، monolog، symfony/var-dumper، xoops/xmf، xoops/regdom، و دیگران).
 
 برای یک git clone of XOOPS 2.7.0, starting from ریشه مخزن جدید، اجرا کنید:
 

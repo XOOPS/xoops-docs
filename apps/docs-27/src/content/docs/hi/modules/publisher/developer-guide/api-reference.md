@@ -870,8 +870,8 @@ if (!$itemHandler->insert($item)) {
 
 ## संसाधन
 
-- [प्रकाशक GitHub](@000033@@)
-- [XOOPS API](@000034@@)
+- [प्रकाशक GitHub](https://github.com/XoopsModules25x/publisher)
+- [XOOPS API](../../../../api-reference/)
 - [PHP दस्तावेज़ीकरण](https://www.php.net/docs.php)
 
 ---
