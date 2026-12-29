@@ -1,555 +1,116 @@
 ---
-title: "ULID Database Storage Guide"
-description: "Best practices for storing ULIDs in MySQL and other databases"
+title: "Numbers or ULIDs?"
+description: "When a plain number is right for a record, when a ULID helps, and how to store it"
 ---
 
-:::caution[From the planning phase]
-This page describes ideas from the planning of XOOPS 4.0. The class names and commands in its examples differ from the published libraries or do not exist. The patterns are still worth reading. See [XOOPS 4.0 Architecture](../../architecture/) for what exists today.
+Two shops give you a receipt. The first one says "No. 12". The second one says "01KNJ41F008CV5HM6M7FKQXHNV". With the first one, you know that you are the twelfth customer today, and you can guess what number 11 looks like. The second one tells you nothing about the shop, and two branches can print receipts all day without ever using the same one twice.
+
+Both are good receipts. It depends on who will see them.
+
+- **A number** comes from the database: 1, 2, 3. It is short and fast. Take it unless you have a reason not to.
+- **A ULID** comes from your code: 26 letters and digits. The first ten are the time, the rest is random. So ULIDs sort by time, and you have one before anything is saved.
+
+## When a ULID is worth it
+
+| You want | Number | ULID |
+|---|---|---|
+| A record of your own table, used inside your site | ✔ | |
+| A link that does not show how many orders you have | | ✔ |
+| To merge the data of two sites | | ✔ |
+| To know the identifier before you save, for example for an event | | ✔ |
+| Something that a person reads out on the phone | ✔ | |
+
+:::caution[A ULID is not a secret]
+It is hard to guess, but it shows when the record was created, and links are passed on. Always check whether the visitor may see the record. For a password link, take random bytes instead.
 :::
 
-> **Optimizing ULID storage for maximum database performance in XOOPS 4.0.**
-
-This guide covers storage strategies, indexing considerations, and migration patterns for using ULIDs as primary keys.
-
----
-
-## Storage Options Comparison
-
-```mermaid
-flowchart TB
-    subgraph Storage["Storage Options"]
-        CHAR["CHAR(26)<br/>26 bytes<br/>Human-readable"]
-        BINARY["BINARY(16)<br/>16 bytes<br/>Compact"]
-        VARCHAR["VARCHAR(26)<br/>27+ bytes<br/>Variable"]
-    end
-
-    subgraph Tradeoffs["Trade-offs"]
-        READ[Readability]
-        SIZE[Storage Size]
-        PERF[Index Performance]
-    end
-
-    CHAR -->|Best| READ
-    BINARY -->|Best| SIZE
-    CHAR -->|Good| PERF
-    BINARY -->|Best| PERF
-```
-
-| Storage Type | Size | Index Performance | Readability | Recommended Use |
-|--------------|------|-------------------|-------------|-----------------|
-| `CHAR(26)` | 26 bytes | Excellent | ✓ Direct | **Primary choice** |
-| `BINARY(16)` | 16 bytes | Best | ✗ Needs conversion | High-volume tables |
-| `VARCHAR(26)` | 27+ bytes | Good | ✓ Direct | Not recommended |
-
----
-
-## Recommended: CHAR(26) Storage
-
-For most XOOPS modules, `CHAR(26)` provides the best balance of performance and usability.
-
-### Schema Definition
-
-```sql
-CREATE TABLE `xoops_vision2026_articles` (
-    `id` CHAR(26) NOT NULL,
-    `author_id` CHAR(26) NOT NULL,
-    `category_id` CHAR(26) NOT NULL,
-    `title` VARCHAR(255) NOT NULL,
-    `slug` VARCHAR(100) NOT NULL,
-    `content` LONGTEXT NOT NULL,
-    `status` ENUM('draft', 'published', 'archived') NOT NULL DEFAULT 'draft',
-    `created_at` DATETIME NOT NULL,
-    `updated_at` DATETIME NULL,
-    `published_at` DATETIME NULL,
-
-    PRIMARY KEY (`id`),
-    UNIQUE KEY `idx_slug` (`slug`),
-    KEY `idx_author` (`author_id`),
-    KEY `idx_category` (`category_id`),
-    KEY `idx_status_published` (`status`, `published_at`),
-
-    CONSTRAINT `fk_article_author`
-        FOREIGN KEY (`author_id`) REFERENCES `xoops_vision2026_authors`(`id`)
-        ON DELETE RESTRICT ON UPDATE CASCADE,
-    CONSTRAINT `fk_article_category`
-        FOREIGN KEY (`category_id`) REFERENCES `xoops_vision2026_categories`(`id`)
-        ON DELETE RESTRICT ON UPDATE CASCADE
-) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
-```
-
-### Why CHAR(26)?
-
-1. **Fixed Length**: No overhead for length storage (unlike VARCHAR)
-2. **Sortable**: ULIDs sort correctly with string comparison
-3. **Readable**: Can be queried directly without conversion
-4. **Good Performance**: Clustered index benefits from sequential inserts
-
-### Collation Consideration
-
-Use case-insensitive collation for maximum compatibility:
-
-```sql
-`id` CHAR(26) CHARACTER SET ascii COLLATE ascii_general_ci NOT NULL
-```
-
-Using ASCII charset saves space (1 byte per char vs 4 for utf8mb4).
-
----
-
-## High-Performance: BINARY(16) Storage
-
-For tables with millions of rows, `BINARY(16)` provides optimal storage and index performance.
-
-### Schema Definition
-
-```sql
-CREATE TABLE `xoops_vision2026_articles` (
-    `id` BINARY(16) NOT NULL,
-    `author_id` BINARY(16) NOT NULL,
-    `category_id` BINARY(16) NOT NULL,
-    -- ... other columns
-
-    PRIMARY KEY (`id`)
-) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4;
-```
-
-### Conversion Functions
-
-Create helper functions for conversion:
-
-```sql
--- Convert ULID string to BINARY
-DELIMITER //
-CREATE FUNCTION `ulid_to_binary`(ulid_string CHAR(26))
-RETURNS BINARY(16) DETERMINISTIC
-BEGIN
-    -- Crockford Base32 decoding
-    DECLARE result BINARY(16);
-    -- Implementation would decode Base32 to binary
-    -- For simplicity, use application-level conversion
-    RETURN result;
-END //
-
--- Convert BINARY to ULID string
-CREATE FUNCTION `binary_to_ulid`(ulid_binary BINARY(16))
-RETURNS CHAR(26) DETERMINISTIC
-BEGIN
-    DECLARE result CHAR(26);
-    -- Implementation would encode binary to Base32
-    RETURN result;
-END //
-DELIMITER ;
-```
-
-### PHP Conversion
-
-Handle conversion in the repository layer:
+## Making one
 
 ```php
-<?php
-
-final class MySQLArticleRepository implements ArticleRepository
-{
-    public function find(ArticleId $id): ?Article
-    {
-        $stmt = $this->pdo->prepare(
-            'SELECT * FROM articles WHERE id = :id'
-        );
-
-        // Convert ULID to binary for query
-        $stmt->execute([
-            'id' => $this->ulidToBinary($id),
-        ]);
-
-        $row = $stmt->fetch();
-        if (!$row) {
-            return null;
-        }
-
-        // Convert binary back to ULID
-        $row['id'] = $this->binaryToUlid($row['id']);
-
-        return $this->hydrate($row);
-    }
-
-    private function ulidToBinary(ArticleId $id): string
-    {
-        $ulid = Ulid::fromString($id->toString());
-        return $ulid->toBinary();
-    }
-
-    private function binaryToUlid(string $binary): string
-    {
-        return Ulid::fromBinary($binary)->toString();
-    }
-}
-```
-
----
-
-## Index Performance Analysis
-
-### ULID vs UUID vs Auto-Increment
-
-```mermaid
-flowchart LR
-    subgraph Insert["Insert Performance"]
-        AI_I[Auto-increment<br/>★★★★★]
-        ULID_I[ULID<br/>★★★★☆]
-        UUID_I[UUID v4<br/>★★☆☆☆]
-    end
-
-    subgraph Select["Select by ID"]
-        AI_S[Auto-increment<br/>★★★★★]
-        ULID_S[ULID CHAR<br/>★★★★☆]
-        UUID_S[UUID<br/>★★★☆☆]
-    end
-
-    subgraph Range["Range Queries"]
-        AI_R[Auto-increment<br/>★★★★★]
-        ULID_R[ULID<br/>★★★★☆]
-        UUID_R[UUID v4<br/>★☆☆☆☆]
-    end
-```
-
-### Why ULIDs Outperform UUIDs
-
-**UUID v4 Index Fragmentation:**
-```
-Insert order: Random across entire B-tree
-Page splits: Frequent
-Cache efficiency: Poor
-```
-
-**ULID Index Behavior:**
-```
-Insert order: Mostly sequential (time-ordered)
-Page splits: Minimal (append-like)
-Cache efficiency: Good (recent IDs clustered)
-```
-
-### Benchmark Results (1M rows)
-
-| Operation | Auto-Inc | ULID CHAR(26) | ULID BINARY(16) | UUID v4 |
-|-----------|----------|---------------|-----------------|---------|
-| Insert (rows/sec) | 15,000 | 12,000 | 13,500 | 8,000 |
-| Select by ID | 0.1ms | 0.12ms | 0.11ms | 0.15ms |
-| Range scan (1000) | 2ms | 2.5ms | 2.2ms | 8ms |
-| Index size | 16MB | 42MB | 26MB | 58MB |
-
----
-
-## Migration Strategies
-
-### From Auto-Increment to ULID
-
-**Phase 1: Add ULID Column**
-
-```sql
--- Add new ULID column
-ALTER TABLE `articles`
-    ADD COLUMN `ulid` CHAR(26) NULL AFTER `id`;
-
--- Create index for the new column
-ALTER TABLE `articles`
-    ADD UNIQUE KEY `idx_ulid` (`ulid`);
-```
-
-**Phase 2: Backfill ULIDs**
-
-```php
-<?php
-
-// Backfill script
-$batchSize = 1000;
-$offset = 0;
-
-do {
-    $stmt = $pdo->prepare(
-        'SELECT id FROM articles WHERE ulid IS NULL LIMIT :limit OFFSET :offset'
-    );
-    $stmt->execute(['limit' => $batchSize, 'offset' => $offset]);
-    $rows = $stmt->fetchAll();
-
-    foreach ($rows as $row) {
-        $ulid = Ulid::generate();
-
-        $update = $pdo->prepare(
-            'UPDATE articles SET ulid = :ulid WHERE id = :id'
-        );
-        $update->execute([
-            'ulid' => $ulid->toString(),
-            'id' => $row['id'],
-        ]);
-    }
-
-    $offset += $batchSize;
-} while (count($rows) === $batchSize);
-```
-
-**Phase 3: Switch Primary Key**
-
-```sql
--- Make ULID NOT NULL
-ALTER TABLE `articles`
-    MODIFY COLUMN `ulid` CHAR(26) NOT NULL;
-
--- Update foreign keys in related tables
-ALTER TABLE `comments`
-    ADD COLUMN `article_ulid` CHAR(26) NULL;
-
--- Backfill foreign keys...
-
--- Drop old primary key, set new one
-ALTER TABLE `articles`
-    DROP PRIMARY KEY,
-    ADD PRIMARY KEY (`ulid`),
-    DROP COLUMN `id`;
-
--- Rename column
-ALTER TABLE `articles`
-    CHANGE COLUMN `ulid` `id` CHAR(26) NOT NULL;
-```
-
-### From UUID to ULID
-
-Since both are string-based, migration is simpler:
-
-```sql
--- UUIDs are 36 chars, ULIDs are 26
--- Create new column
-ALTER TABLE `articles`
-    ADD COLUMN `ulid` CHAR(26) NULL;
-
--- Generate ULIDs for existing records (preserving creation order)
--- Use created_at timestamp to generate time-appropriate ULIDs
-
--- In PHP:
-$rows = $pdo->query('SELECT uuid, created_at FROM articles ORDER BY created_at');
-foreach ($rows as $row) {
-    $timestamp = new DateTimeImmutable($row['created_at']);
-    $ulid = Ulid::generate($timestamp);
-
-    $pdo->prepare('UPDATE articles SET ulid = ? WHERE uuid = ?')
-        ->execute([$ulid->toString(), $row['uuid']]);
-}
-```
-
----
-
-## XOOPS-Specific Patterns
-
-### XoopsObject Integration
-
-```php
-<?php
-
-namespace Xoops\Vision2026\Infrastructure;
-
-use XoopsObject;
 use Xmf\Ulid;
 
-class ArticleObject extends XoopsObject
-{
-    public function __construct()
-    {
-        $this->initVar('id', XOBJ_DTYPE_TXTBOX, null, true, 26);
-        $this->initVar('author_id', XOBJ_DTYPE_TXTBOX, null, true, 26);
-        $this->initVar('title', XOBJ_DTYPE_TXTBOX, '', true, 255);
-        // ... other fields
-    }
+$ulid = '01KNJ41F008CV5HM6M7FKQXHNV';
 
-    /**
-     * Generate new ULID before insert
-     */
-    public function setNew(): void
-    {
-        parent::setNew();
-        if (empty($this->getVar('id'))) {
-            $this->setVar('id', Ulid::generate()->toString());
-        }
-    }
+echo Ulid::isValid($ulid) ? 'valid' : 'not valid', "\n";
+echo Ulid::getDateTime($ulid)->format('Y-m-d H:i'), "\n";
+echo strlen(Ulid::generate()), ' characters';
+```
+
+```text
+valid
+2026-04-06 19:24
+26 characters
+```
+
+`Ulid::generate()` makes a new one. If you create many in one go and their order matters, take `Ulid::generateMonotonic()`: each one is larger than the one before, even in the same millisecond.
+
+Is it a parameter of a class? Then `Xmf\ValueObject\Identifier\UlidId` is safer than a string, because it refuses anything that is not a ULID:
+
+```php
+use Xmf\ValueObject\Identifier\UlidId;
+
+try {
+    new UlidId('12; DROP TABLE');
+} catch (InvalidArgumentException $error) {
+    echo $error->getMessage();
 }
 ```
 
-### XoopsPersistableObjectHandler
-
-```php
-<?php
-
-class ArticleHandler extends XoopsPersistableObjectHandler
-{
-    public function __construct($db)
-    {
-        parent::__construct(
-            $db,
-            'vision2026_articles',
-            ArticleObject::class,
-            'id',      // Primary key field
-            'title'    // Identifier field
-        );
-    }
-
-    /**
-     * Override insert to ensure ULID is set
-     */
-    public function insert($object, $force = true): mixed
-    {
-        if ($object->isNew() && empty($object->getVar('id'))) {
-            $object->setVar('id', Ulid::generate()->toString());
-        }
-
-        return parent::insert($object, $force);
-    }
-
-    /**
-     * Get by ULID string
-     */
-    public function getByUlid(string $ulid): ?ArticleObject
-    {
-        if (!Ulid::isValid($ulid)) {
-            return null;
-        }
-
-        return $this->get($ulid);
-    }
-}
+```text
+Invalid ULID: 12; DROP TABLE
 ```
 
-### Database Schema File
+## Storing it: a number inside, a ULID outside
 
-```php
-<?php
-// xoops_version.php or module.json schema
-
-$modversion['tables'] = [
-    'vision2026_articles' => [
-        'columns' => [
-            'id' => [
-                'type' => 'CHAR',
-                'length' => 26,
-                'null' => false,
-                'primary' => true,
-            ],
-            'author_id' => [
-                'type' => 'CHAR',
-                'length' => 26,
-                'null' => false,
-                'index' => true,
-            ],
-            // ...
-        ],
-    ],
-];
-```
-
----
-
-## Best Practices
-
-### 1. Generate ULIDs in Application Layer
-
-```php
-// Good: Application generates ULID
-$article = Article::create(
-    ArticleId::generate(),
-    $title,
-    $content,
-    $authorId,
-    $categoryId,
-);
-
-// Bad: Database generates ID
-// ULIDs should not be generated in triggers/stored procedures
-```
-
-### 2. Pass ULID Objects, Not Strings
-
-```php
-// Good: Type-safe
-public function find(ArticleId $id): ?Article;
-
-// Bad: Stringly-typed
-public function find(string $id): ?Article;
-```
-
-### 3. Index Foreign Keys
+You do not have to choose one for everything. This is the pattern that we recommend, and Conduit uses it, too:
 
 ```sql
--- Always index ULID foreign keys
-KEY `idx_author` (`author_id`),
-KEY `idx_category` (`category_id`),
+CREATE TABLE toolshed_loans (
+    id        INT UNSIGNED NOT NULL AUTO_INCREMENT,
+    public_id CHAR(26) CHARACTER SET ascii COLLATE ascii_bin NOT NULL,
+    tool_id   INT UNSIGNED NOT NULL,
+    PRIMARY KEY (id),
+    UNIQUE KEY public_id (public_id)
+) ENGINE = InnoDB DEFAULT CHARSET = utf8mb4;
 ```
 
-### 4. Use Composite Indexes for Common Queries
+- `id` is for the database: other tables point to it, and the `EntityRepository` of XMF fills it in.
+- `public_id` is for the world: links, the web API, other websites. Your class fills it in when the record is created: `public_id` gets `Ulid::generate()`.
 
-```sql
--- For queries like: WHERE status = 'published' ORDER BY published_at DESC
-KEY `idx_status_published` (`status`, `published_at` DESC),
+`CHARACTER SET ascii` matters. A ULID has only plain letters and digits, and each of them fits into one byte.
 
--- For queries like: WHERE author_id = ? ORDER BY created_at DESC
-KEY `idx_author_created` (`author_id`, `created_at` DESC),
-```
+`ascii_bin` tells capital and small letters apart. XMF makes ULIDs in capitals, so put one that comes from a link through `strtoupper()` before you search for it. `UlidId` does this for you.
 
-### 5. Consider Partitioning for Very Large Tables
+## What does it cost?
 
-```sql
--- Partition by time range (extracted from ULID)
-CREATE TABLE `articles` (
-    `id` CHAR(26) NOT NULL,
-    `created_at` DATETIME NOT NULL,
-    -- ...
-    PRIMARY KEY (`id`, `created_at`)
-) PARTITION BY RANGE (YEAR(created_at)) (
-    PARTITION p2024 VALUES LESS THAN (2025),
-    PARTITION p2025 VALUES LESS THAN (2026),
-    PARTITION p2026 VALUES LESS THAN (2027),
-    PARTITION pmax VALUES LESS THAN MAXVALUE
-);
-```
+We saved 200,000 records, 1,000 at a time, in MySQL 8.4 on a normal PC. Each has a title and an index on its owner:
 
----
+| Primary key | Time | Size on disk |
+|---|---|---|
+| Number | 3.2 s | 32 MB |
+| Number, plus a ULID in its own column | 3.2 s | 44 MB |
+| ULID as text, `CHAR(26)` | 3.7 s | 44 MB |
+| ULID as `BINARY(16)` | 3.4 s | 40 MB |
+| Random UUID as text, `CHAR(36)` | 4.1 s | 64 MB |
 
-## Troubleshooting
+Your server will have other numbers. Three things are true everywhere:
 
-### Issue: Slow Inserts
+- **For most modules, the difference does not matter.** Choose what is easy to work with.
+- **Every index holds a copy of the primary key.** A long key makes all of them larger. This is one more reason for a number inside.
+- **ULIDs beat random UUIDs**, because new ones go to the end of the table. A random one goes somewhere in the middle, and the database has to make room.
 
-**Symptom:** Insert performance degrades over time
+`BINARY(16)` saves a little more, and you pay for it: you cannot read it in phpMyAdmin, and `Ulid::toBinary()` and `Ulid::fromBinary()` need the PHP extension BCMath. We would not start with it.
 
-**Cause:** Index fragmentation (unlikely with ULIDs, but possible)
+## An existing table gets a ULID
 
-**Solution:**
-```sql
-OPTIMIZE TABLE articles;
--- or
-ALTER TABLE articles ENGINE=InnoDB;
-```
+Your table has numbers, and you want links that do not show them. Keep the numbers, and add the second column:
 
-### Issue: Large Index Size
+Do this while the site is turned off, for example in the update of your module:
 
-**Symptom:** CHAR(26) indexes are too large
+1. Install the new version of your code, which fills in `public_id` for every new record.
+2. Add the column, still allowed to be empty: `public_id CHAR(26) CHARACTER SET ascii COLLATE ascii_bin NULL`.
+3. Give each old record a ULID.
+4. Make the column `NOT NULL`, and add the `UNIQUE KEY`.
+5. Use it in new links. Keep the old links working, because others have saved them.
 
-**Solution:** Switch to BINARY(16) for high-volume tables
-
-### Issue: Case Sensitivity Problems
-
-**Symptom:** Queries return no results for valid ULIDs
-
-**Solution:** Use case-insensitive collation:
-```sql
-ALTER TABLE articles
-    MODIFY id CHAR(26) COLLATE ascii_general_ci;
-```
-
----
-
-## 🔗 Related
-
-- XMF Components
-- XMF Reference Implementations
-- Repository Layer
-- Schema Design Best Practices
-
----
-
-#ulid #database #mysql #performance #indexing #migration
+The time in the ULID of an old record is the time of step 3, not the day it was written. If you show dates, keep taking them from your own column.

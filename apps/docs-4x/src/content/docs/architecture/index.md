@@ -188,6 +188,6 @@ XOOPS 4.0 needs PHP 8.4. Check your module with it, see the [PHP 8 Compatibility
 ## Related documentation
 
 - [Architecture Diagrams](./diagrams/)
-- [CQRS Pattern Guide](../implementation/cqrs/)
+- [Commands and Queries (CQRS)](../implementation/cqrs/)
 - [XMF Components Guide](../implementation/xmf-components/)
 - [Payroll with XBO](https://github.com/XOOPS/xbo/blob/master/docs/PAYROLL_TUTORIAL.md)

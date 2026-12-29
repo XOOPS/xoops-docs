@@ -837,5 +837,5 @@ flowchart TB
 - [XOOPS 4.0 Architecture](../)
 - [Getting Started with Module Development](../../module-guide/getting-started/)
 - [Quick Reference Card](../../quick-reference/)
-- [CQRS Pattern Guide](../../implementation/cqrs/)
-- [Domain Exception Handling Guide](../../implementation/domain-exceptions/)
+- [Commands and Queries (CQRS)](../../implementation/cqrs/)
+- [Saying No (Domain Exceptions)](../../implementation/domain-exceptions/)
