@@ -173,9 +173,11 @@ echo $tool->name, ' is lent.';
 
 ```text
 [CommandBus] Dispatching: XoopsModules\Toolshed\BorrowTool
-[CommandBus] Completed: XoopsModules\Toolshed\BorrowTool (44.40ms)
+[CommandBus] Completed: XoopsModules\Toolshed\BorrowTool (41.52ms)
 Hedge trimmer is lent.
 ```
+
+The example prints its log so that you can see it. In your module, leave the function away: then the lines go to the error log of PHP, and not into the answer of your web API. And give the repository the `EventBus` from [step 5](../../module-guide/getting-started/), so that the owner still gets a message.
 
 The bus finds the handler by the class of the command. The parts between the door and the handler are middleware, as in the [Middleware](../middleware/) guide, only for commands instead of requests. XMF has three of them:
 

@@ -21,17 +21,21 @@ XOOPS 2.5 gets security fixes until May 15, 2027. That is enough time to do this
 
 ## Before every trip
 
-- [ ] **Make a backup** of all files **and** of the database, and try once whether you can restore it.
-- [ ] **Try it on a copy** of your site first.
 - [ ] **Write down your modules and their versions**, and look for new ones.
-- [ ] **Turn the site off** for visitors while you work: System > Preferences > General Settings.
+- [ ] **Try it on a copy** of your site first. This also shows you that you can restore a backup.
+- [ ] **Turn the site off** for visitors: System > Preferences > General Settings.
+- [ ] **Then make a fresh backup** of all files **and** of the database. Now nobody can write something that is missing in it.
+
+When the trip is done and everything works, turn the site on again.
 
 ## Trip 1: The latest 2.5, on a new PHP
 
-1. Update to the latest XOOPS 2.5.11. It runs on PHP 7.4 to 8.5, so it is the bridge between the old and the new world.
-2. Update your modules.
-3. Switch to PHP 8.2 or newer, best to 8.4. Most hosting companies have a menu for this, and you can switch back.
-4. Click through your site, and look at the error log.
+1. Look up your PHP version in the menu of your hosting company. If it is older than 7.4, switch to 7.4 first.
+2. Update to the latest XOOPS 2.5.11. It runs on PHP 7.4 to 8.5, so it is the bridge between the old and the new world.
+3. Update your modules.
+4. Switch to PHP 8.2 or newer, best to 8.4. Most hosting companies have a menu for this, and you can switch back.
+5. Click through your site, and look at the error log.
+6. Turn your site on again.
 
 If a module stops, look for a new version in the organization [XoopsModules](https://github.com/XoopsModules). If there is none, see the [PHP 8 Compatibility Guide](../php-8/), or ask in the [forum](https://xoops.org/modules/newbb/). A module that nobody needs any more can go now. It will never be easier.
 

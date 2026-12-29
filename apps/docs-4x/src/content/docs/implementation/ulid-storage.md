@@ -107,9 +107,10 @@ Your table has numbers, and you want links that do not show them. Keep the numbe
 
 Do this while the site is turned off, for example in the update of your module:
 
-1. Add the column, still allowed to be empty: `public_id CHAR(26) CHARACTER SET ascii COLLATE ascii_bin NULL`.
-2. Give each old record a ULID.
-3. Make it `NOT NULL`, and add the `UNIQUE KEY`. From here on, your code has to fill it in for every new record.
-4. Use it in new links. Keep the old links working, because others have saved them.
+1. Install the new version of your code, which fills in `public_id` for every new record.
+2. Add the column, still allowed to be empty: `public_id CHAR(26) CHARACTER SET ascii COLLATE ascii_bin NULL`.
+3. Give each old record a ULID.
+4. Make the column `NOT NULL`, and add the `UNIQUE KEY`.
+5. Use it in new links. Keep the old links working, because others have saved them.
 
-The time in the ULID of an old record is the time of step 2, not the day it was written. If you show dates, keep taking them from your own column.
+The time in the ULID of an old record is the time of step 3, not the day it was written. If you show dates, keep taking them from your own column.
