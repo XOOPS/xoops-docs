@@ -1,7 +1,7 @@
 ---
 title: "XOOPS सीएमएस के बारे में"
 ---
-![]/xoops-docs/2.7/img/installation/logoxoops.jpg)
+![](/xoops-docs/2.7/img/installation/logoxoops.jpg)
 
 ## XOOPS सीएमएस के बारे में
 

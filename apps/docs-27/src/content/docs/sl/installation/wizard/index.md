@@ -6,8 +6,8 @@ description: "Korak za korakom predstavitev čarovnika za namestitev XOOPS — r
 
 ## Preden začnete
 
-- Ste [naložili XOOPS na svoj strežnik](/XOOPS-docs/2.7/installation/ftp-upload/) ali nastavili lokalno okolje
-- [preverili ste zahteve](/XOOPS-docs/2.7/installation/requirements/)
+- Ste [naložili XOOPS na svoj strežnik](/xoops-docs/2.7/installation/ftp-upload/) ali nastavili lokalno okolje
+- [preverili ste zahteve](/xoops-docs/2.7/installation/requirements/)
 – Poverilnice baze podatkov imate pripravljene
 
 ## Koraki čarovnika

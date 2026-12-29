@@ -7,8 +7,8 @@ XOOPS 安装向导将指导您完成 15-step 流程，配置数据库、创建�
 
 ## 开始之前
 
-- 您拥有[uploaded XOOPS to your server](/XOOPS-docs/2.7/installation/ftp-upload/)或设置了本地环境
-- 你有[verified the requirements](/XOOPS-docs/2.7/installation/requirements/)
+- 您拥有[uploaded XOOPS to your server](/xoops-docs/2.7/installation/ftp-upload/)或设置了本地环境
+- 你有[verified the requirements](/xoops-docs/2.7/installation/requirements/)
 - 您已准备好数据库凭据
 
 ## 向导步骤

@@ -1,7 +1,7 @@
 ---
 title: "Konfigurirajte e-pošto"
 ---
-![XOOPS E-poštna konfiguracija](/XOOPS-docs/2.7/img/installation/XOOPS-04-email-setup.png)
+![XOOPS E-poštna konfiguracija](/xoops-docs/2.7/img/installation/xoops-04-email-setup.png)
 
 XOOPS se zanaša na e-pošto za številne kritične uporabniške interakcije, kot je potrjevanje registracije ali ponastavitev gesla. Zato je pomembno, da je pravilno nastavljen.
 

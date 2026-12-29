@@ -2,8 +2,8 @@
 title: "Wizard Pemasangan"
 description: "Panduan langkah demi langkah wizard pemasangan XOOPS — 15 skrin dijelaskan."
 ---
-Wizard pemasangan XOOPS membimbing anda melalui proses 15 langkah yang mengkonfigurasi pangkalan data anda, mencipta akaun pentadbir dan menyediakan tapak anda untuk kegunaan pertama.## Sebelum anda bermula- Anda telah [memuat naik XOOPS ke pelayan anda](/XOOPS-docs/2.7/installation/ftp-upload/) atau menyediakan persekitaran setempat
-- Anda telah [mengesahkan keperluan](/XOOPS-docs/2.7/installation/requirements/)
+Wizard pemasangan XOOPS membimbing anda melalui proses 15 langkah yang mengkonfigurasi pangkalan data anda, mencipta akaun pentadbir dan menyediakan tapak anda untuk kegunaan pertama.## Sebelum anda bermula- Anda telah [memuat naik XOOPS ke pelayan anda](/xoops-docs/2.7/installation/ftp-upload/) atau menyediakan persekitaran setempat
+- Anda telah [mengesahkan keperluan](/xoops-docs/2.7/installation/requirements/)
 - Anda mempunyai bukti kelayakan pangkalan data anda sedia## Langkah wizard| Langkah | Skrin | Apa yang berlaku |
 |------|--------|--------------|
 | 1 | [Pemilihan Bahasa](./step-01/) | Pilih bahasa pemasangan |

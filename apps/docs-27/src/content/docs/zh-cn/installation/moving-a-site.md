@@ -116,7 +116,7 @@ XOOPS 2.7.0 通过 `XOOPS_lib/` 内的 Composer 管理其 PHP 依赖项。 `XOOP
 
 使用_Go_按钮下载数据库备份。
 
-![Exporting a Database with phpMyAdmin](/XOOPS-docs/2.7/img/installation/phpmyadmin-export-01.png)
+![Exporting a Database with phpMyAdmin](/xoops-docs/2.7/img/installation/phpmyadmin-export-01.png)
 
 如果数据库中的表不是来自 XOOPS 或其模区块，并且 NOT 应该被移动，则应选择 _Custom_ 的“导出方法”，并仅选择数据库中与 XOOPS 相关的表。 （这些以您在安装过程中指定的“前缀”开头。您可以在 `XOOPS_data/data/secure.php` 文件中查找数据库前缀。）
 
@@ -130,11 +130,11 @@ XOOPS 2.7.0 通过 `XOOPS_lib/` 内的 Composer 管理其 PHP 依赖项。 `XOOP
 
 按照 README.md 文件中的说明下载此实用程序并将其临时安装在您的站点上。早些时候，我们更改了 XOOPS_URL 定义。当您运行此工具时，您想要用新定义替换原始的 XOOPS_URL 定义，即将 [http://localhost/XOOPS](http://localhost/XOOPS) 替换为 [https://example.com](https://example.com)
 
-![Using Seach and Replace DB](/XOOPS-docs/2.7/img/installation/srdb-01.png)
+![Using Seach and Replace DB](/xoops-docs/2.7/img/installation/srdb-01.png)
 
 输入您的旧网址和新网址，然后选择试运行选项。检查更改，如果一切看起来都不错，请选择实时运行选项。此步骤将捕获内容中引用您的网站URL的配置项和链接。
 
-![Reviewing Changes in SRDB](/XOOPS-docs/2.7/img/installation/srdb-02.png)
+![Reviewing Changes in SRDB](/xoops-docs/2.7/img/installation/srdb-02.png)
 
 使用 XOOPS_ROOT_PATH 的旧值和新值重复此过程。
 

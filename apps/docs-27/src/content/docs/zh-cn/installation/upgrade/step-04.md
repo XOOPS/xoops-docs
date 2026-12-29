@@ -6,7 +6,7 @@ title: “升级后”
 
 应用所有需要的补丁后，选择_继续_将设置所有内容以更新**系统**模区块。这是非常重要的步骤，是正确完成升级所必需的。
 
-![XOOPS Update System Module](/XOOPS-docs/2.7/img/installation/upgrade-06-update-system-module.png)
+![XOOPS Update System Module](/xoops-docs/2.7/img/installation/upgrade-06-update-system-module.png)
 
 选择_更新_以执行系统模区块的更新。
 
@@ -14,7 +14,7 @@ title: “升级后”
 
 XOOPS 附带三个可选模区块 - pm（私人消息）、配置文件（用户配置文件）和保护器（保护器） 您应该对已安装的任何这些模区块进行更新。
 
-![XOOPS Update Other Modules](/XOOPS-docs/2.7/img/installation/upgrade-07-update-modules.png)
+![XOOPS Update Other Modules](/xoops-docs/2.7/img/installation/upgrade-07-update-modules.png)
 
 ## 更新其他模区块
 

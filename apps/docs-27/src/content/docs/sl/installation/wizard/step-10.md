@@ -11,4 +11,4 @@ Razdelek _Shranjevanje vaših nastavitev v bazo podatkov_ prikazuje število vno
 
 Spodaj je rezultat generiranja licenčnega ključa.
 
-![XOOPS Vnos podatkov namestitvenega programa](/XOOPS-docs/2.7/img/installation/installer-10.png)
+![XOOPS Vnos podatkov namestitvenega programa](/xoops-docs/2.7/img/installation/installer-10.png)

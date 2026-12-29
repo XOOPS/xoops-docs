@@ -12,13 +12,13 @@ http://example.com/upgrade/
 
 这应该显示这样的页面：
 
-![XOOPS Upgrade Startup](/XOOPS-docs/2.7/img/installation/upgrade-01.png)
+![XOOPS Upgrade Startup](/xoops-docs/2.7/img/installation/upgrade-01.png)
 
 选择“继续”按钮继续。
 
 每个“继续”都会推进另一个补丁。继续操作，直到应用所有补丁并显示“系统模区块更新”页面。
 
-![XOOPS Upgrade Applied Patch](/XOOPS-docs/2.7/img/installation/upgrade-05-applied.png)
+![XOOPS Upgrade Applied Patch](/xoops-docs/2.7/img/installation/upgrade-05-applied.png)
 
 ## 2.5.11 → 2.7.0 升级适用什么
 
@@ -40,4 +40,4 @@ XOOPS 翻译保留在 [transifex](https://www.transifex.com/XOOPS/public/) 上
 
 如果您的XOOPS升级程序有其他语言支持，您可以通过选择顶部菜单中的语言图标并选择其他语言来更改语言。
 
-![XOOPS Upgrade Language](/XOOPS-docs/2.7/img/installation/upgrade-02-change-language.png)
+![XOOPS Upgrade Language](/xoops-docs/2.7/img/installation/upgrade-02-change-language.png)

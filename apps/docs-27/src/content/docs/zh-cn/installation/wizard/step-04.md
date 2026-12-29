@@ -6,7 +6,7 @@ title: “路径设置”
 
 检查并纠正任何问题后，选择“继续”按钮继续。
 
-![XOOPS Installer Path Settings](/XOOPS-docs/2.7/img/installation/installer-04-02.png)
+![XOOPS Installer Path Settings](/xoops-docs/2.7/img/installation/installer-04-02.png)
 
 ## 本步骤收集的数据
 
@@ -40,10 +40,10 @@ XOOPS库目录的物理路径WITHOUT尾部斜杠。找到 XOOPS 文档根目录�
 
 如果找不到任何输入的路径，将显示错误。在继续之前纠正所有问题。
 
-![XOOPS Installer Path Settings Error](/XOOPS-docs/2.7/img/installation/installer-04-01.png)
+![XOOPS Installer Path Settings Error](/xoops-docs/2.7/img/installation/installer-04-01.png)
 
 ## 帮助
 
 您可以在安装过程中查看扩展说明。选择页面右上角的“救生圈”图标可切换扩展描述的显示。
 
-![XOOPS Installer Path Settings Help](/XOOPS-docs/2.7/img/installation/installer-04-03.png)
+![XOOPS Installer Path Settings Help](/xoops-docs/2.7/img/installation/installer-04-03.png)

@@ -6,7 +6,7 @@ title: “选择主题”
 
 输入所需信息并更正任何问题后，选择“继续”按钮继续。
 
-![XOOPS Installer Select Theme](/XOOPS-docs/2.7/img/installation/installer-12.png)
+![XOOPS Installer Select Theme](/xoops-docs/2.7/img/installation/installer-12.png)
 
 ## 本步骤收集的数据
 

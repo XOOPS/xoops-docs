@@ -10,7 +10,7 @@ title: “保存配置”
 
 _保存系统配置_部分显示已保存的信息。设置保存在两个文件之一中。 Web 根目录中的一个文件是 _mainfile.php_。另一个是 _XOOPS_data_ 目录中的 _data/secure.php_。
 
-![XOOPS Installer Save Configuration](/XOOPS-docs/2.7/img/installation/installer-07.png)
+![XOOPS Installer Save Configuration](/xoops-docs/2.7/img/installation/installer-07.png)
 
 这两个文件都是从 XOOPS 2.7.0 附带的模板文件生成的：
 
@@ -30,7 +30,7 @@ _保存系统配置_部分显示已保存的信息。设置保存在两个文件
 
 如果XOOPS检测到写入配置文件时出现错误，它将显示消息，详细说明错误所在。
 
-![XOOPS Installer Save Configuration Errors](/XOOPS-docs/2.7/img/installation/installer-07-errors.png)
+![XOOPS Installer Save Configuration Errors](/xoops-docs/2.7/img/installation/installer-07-errors.png)
 
 在许多情况下，在 Apache 中使用 mod_php 的 Debian-derived 系统的默认安装是错误的根源。大多数托管提供商的配置不存在这些问题。
 

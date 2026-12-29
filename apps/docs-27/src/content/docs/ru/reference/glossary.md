@@ -559,6 +559,6 @@ if ($xoopsUser) {
 ## Связанная документация
 
 - [Основные концепции](../../core-concepts/architecture/)
-- [Справочник API](../api-reference/index.md)
+- [Справочник API](../../api-reference/)
 - [Руководство по модулям](../../module-guide/introduction/)
 - [Паттерны проектирования](../../core-concepts/design-patterns/)

@@ -38,7 +38,7 @@ rsync -av --exclude='uploads/' --exclude='xoops_data/' \
 ```
 ### 4. Jalankan skrip naik tarafNavigasi ke `https://yourdomain.com/upgrade/` dalam penyemak imbas anda.
 Wizard peningkatan akan menggunakan migrasi pangkalan data.### 5. Kemas kini modulModul XOOPS 2.7 mestilah serasi dengan PHP 8.2.
-Semak [Ekosistem Modul](/XOOPS-docs/2.7/module-guide/introduction/) untuk versi yang dikemas kini.Dalam Pentadbiran → Modul, klik **Kemas kini** untuk setiap modul yang dipasang.### 6. Alih keluar mod penyelenggaraan dan ujiKeluarkan baris `XOOPS_MAINTENANCE` daripada `mainfile.php` dan
+Semak [Ekosistem Modul](/xoops-docs/2.7/module-guide/introduction/) untuk versi yang dikemas kini.Dalam Pentadbiran → Modul, klik **Kemas kini** untuk setiap modul yang dipasang.### 6. Alih keluar mod penyelenggaraan dan ujiKeluarkan baris `XOOPS_MAINTENANCE` daripada `mainfile.php` dan
 sahkan semua halaman dimuatkan dengan betul.## Isu Biasa**Ralat "Kelas tidak ditemui" selepas naik taraf**
 - Jalankan `composer dump-autoload` dalam akar XOOPS
 - Kosongkan direktori `xoops_data/caches/`**Modul rosak selepas kemas kini**

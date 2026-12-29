@@ -9,7 +9,7 @@ Ko pregledate in odpravite morebitne težave, za nadaljevanje izberite gumb »Na
 
 Razdelek _Ustvarjanje tabel baze podatkov_ prikazuje tabele baze podatkov, ki so bile ustvarjene.
 
-![XOOPS Ustvarjanje tabele namestitvenega programa](/XOOPS-docs/2.7/img/installation/installer-08.png)
+![XOOPS Ustvarjanje tabele namestitvenega programa](/xoops-docs/2.7/img/installation/installer-08.png)
 
 ## Napake
 

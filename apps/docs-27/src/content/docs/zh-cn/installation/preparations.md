@@ -16,11 +16,11 @@ PHP脚本只有一行：
 
 接下来，将此文件上传到您的网络根目录。
 
-![Filezilla info.php Upload](/XOOPS-docs/2.7/img/installation/filezilla-01-info.png)
+![Filezilla info.php Upload](/xoops-docs/2.7/img/installation/filezilla-01-info.png)
 
 通过在浏览器中打开脚本来访问脚本，即访问 `http://example.com/info.php`。如果一切正常，您应该看到如下所示的页面：
 
-![phpinfo() Example](/XOOPS-docs/2.7/img/installation/php-info.png)
+![phpinfo() Example](/xoops-docs/2.7/img/installation/php-info.png)
 
 注意：作为安全措施，某些托管服务可能会禁用 _phpinfo()_ 功能。如果是这种情况，您通常会收到一条消息。
 

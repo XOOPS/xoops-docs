@@ -17,7 +17,7 @@ Večina razvijalcev želi biti na tekočem s trenutnimi viri in prispevati sprem
 
 V okolju [WAMP](http://www.wampserver.com/) ima privzeta stran [localhost](http://localhost/) v razdelku _Orodja_ povezavo do _Dodaj navideznega gostitelja_, ki vodi sem:
 
-![WAMP Dodaj virtualnega gostitelja](/XOOPS-docs/2.7/img/installation/wamp-vhost-03.png)
+![WAMP Dodaj virtualnega gostitelja](/xoops-docs/2.7/img/installation/wamp-vhost-03.png)
 
 S tem lahko nastavite vnos VirtualHost, ki bo spuščen naravnost v vaš (še vedno) git controlled repository.
 

@@ -20,7 +20,7 @@ title: “开发人员须知”
 
 在 [WAMP](http://www.wampserver.com/) 环境中，默认的 [localhost](http://localhost/) 页面在_工具_部分中有一个指向_添加虚拟主机_的链接，该链接指向此处：
 
-![WAMP Add Virtual Host](/XOOPS-docs/2.7/img/installation/wamp-vhost-03.png)
+![WAMP Add Virtual Host](/xoops-docs/2.7/img/installation/wamp-vhost-03.png)
 
 使用它，您可以设置一个 VirtualHost 条目，该条目将直接放入您的（仍然）git 控制的存储库中。
 

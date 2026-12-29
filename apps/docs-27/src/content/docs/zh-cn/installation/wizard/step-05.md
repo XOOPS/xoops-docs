@@ -6,7 +6,7 @@ title: “数据库连接”
 
 输入所需信息并更正任何问题后，选择“继续”按钮继续。
 
-![XOOPS Installer Database Connection](/XOOPS-docs/2.7/img/installation/installer-05.png)
+![XOOPS Installer Database Connection](/xoops-docs/2.7/img/installation/installer-05.png)
 
 ## 本步骤收集的数据
 

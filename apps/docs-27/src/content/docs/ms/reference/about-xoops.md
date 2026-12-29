@@ -1,7 +1,7 @@
 ---
 title: "Kira-kira XOOPS CMS"
 ---
-![](/XOOPS-docs/2.7/img/installation/logoxoops.jpg)
+![](/xoops-docs/2.7/img/installation/logoxoops.jpg)
 
 ## Kira-kira XOOPS CMS
 

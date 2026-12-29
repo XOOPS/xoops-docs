@@ -2,7 +2,7 @@
 title: “配置电子邮件”
 ---
 
-![XOOPS Email Configuration](/XOOPS-docs/2.7/img/installation/XOOPS-04-email-setup.png)
+![XOOPS Email Configuration](/xoops-docs/2.7/img/installation/xoops-04-email-setup.png)
 
 XOOPS 依赖电子邮件进行许多关键的用户交互，例如验证注册或重置密码。因此，正确设置它很重要。
 

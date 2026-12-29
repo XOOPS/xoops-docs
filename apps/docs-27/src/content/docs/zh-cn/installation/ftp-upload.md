@@ -40,12 +40,12 @@ XOOPS 2.7.0 附带其第三个-party依赖项，位于`XOOPS_lib/vendor/`中的-
  
   ```
 
-   ![](/XOOPS-docs/2.7/img/installation/img_66.jpg)
-   ![](/XOOPS-docs/2.7/img/installation/img_67.jpg)
+   ![](/xoops-docs/2.7/img/installation/img_66.jpg)
+   ![](/xoops-docs/2.7/img/installation/img_67.jpg)
 
 2. 将分发`htdocs/`目录的剩余内容上传至`public_html/`。
 
-   ![](/XOOPS-docs/2.7/img/installation/img_68.jpg)
+   ![](/xoops-docs/2.7/img/installation/img_68.jpg)
 
 > **如果您的主机不允许文档根目录之外的目录**
 >

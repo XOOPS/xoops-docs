@@ -6,7 +6,7 @@ title: “初始设置”
 
 输入所需信息并更正任何问题后，选择“继续”按钮继续。
 
-![XOOPS Installer Initial Settings](/XOOPS-docs/2.7/img/installation/installer-09.png)
+![XOOPS Installer Initial Settings](/xoops-docs/2.7/img/installation/installer-09.png)
 
 ## 本步骤收集的数据
 

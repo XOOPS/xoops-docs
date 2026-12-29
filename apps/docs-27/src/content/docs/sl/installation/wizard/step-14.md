@@ -5,4 +5,4 @@ _Dobrodošli na vašem XOOPS mestu_ na kratko pokriva nekatere razpoložljive XO
 
 Po pregledu izberite gumb »Nadaljuj«, da nadaljujete na novo spletno mesto.
 
-![XOOPS Dobrodošli namestitveni program](/XOOPS-docs/2.7/img/installation/installer-14.png)
+![XOOPS Dobrodošli namestitveni program](/xoops-docs/2.7/img/installation/installer-14.png)

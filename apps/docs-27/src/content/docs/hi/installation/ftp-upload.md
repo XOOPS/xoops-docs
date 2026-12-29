@@ -37,12 +37,12 @@ XOOPS 2.7.0 अपनी तृतीय-पक्ष निर्भरता �
    └── xoops_lib/      ← upload here
    ```
 
-   ![]/xoops-docs/2.7/img/installation/img_66.jpg)
-   ![]/xoops-docs/2.7/img/installation/img_67.jpg)
+   ![](/xoops-docs/2.7/img/installation/img_66.jpg)
+   ![](/xoops-docs/2.7/img/installation/img_67.jpg)
 
 2. वितरण की शेष सामग्री `htdocs/` निर्देशिका को `public_html/` में अपलोड करें।
 
-   ![]/xoops-docs/2.7/img/installation/img_68.jpg)
+   ![](/xoops-docs/2.7/img/installation/img_68.jpg)
 
 > **यदि आपका होस्ट दस्तावेज़ रूट के बाहर निर्देशिकाओं की अनुमति नहीं देता है**
 >

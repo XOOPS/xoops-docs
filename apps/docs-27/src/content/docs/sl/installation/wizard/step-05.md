@@ -5,7 +5,7 @@ Na tej strani so zbrani podatki o uporabniškem računu baze podatkov, ki ga bo 
 
 Ko vnesete zahtevane informacije in odpravite morebitne težave, za nadaljevanje izberite gumb »Nadaljuj«.
 
-![XOOPS Povezava z bazo podatkov namestitvenega programa](/XOOPS-docs/2.7/img/installation/installer-05.png)
+![XOOPS Povezava z bazo podatkov namestitvenega programa](/xoops-docs/2.7/img/installation/installer-05.png)
 
 ## Podatki, zbrani v tem koraku
 

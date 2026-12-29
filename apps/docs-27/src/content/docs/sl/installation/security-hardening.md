@@ -7,7 +7,7 @@ Po namestitvi XOOPS 2.7.0 izvedite naslednje korake za utrjevanje mesta. Vsak ko
 
 Priloženi modul `protector` je požarni zid XOOPS. Če ga niste namestili med začetnim čarovnikom, ga zdaj namestite na zaslonu Admin → Modules.
 
-![](/XOOPS-docs/2.7/img/installation/img_73.jpg)
+![](/xoops-docs/2.7/img/installation/img_73.jpg)
 
 Odprite skrbniško ploščo Protectorja in preglejte opozorila, ki jih prikazuje. Podedovane direktive PHP, kot je `register_globals`, ne obstajajo več (PHP 8.2+ jih je odstranil), zato teh opozoril ne boste več videli. Trenutna opozorila se običajno nanašajo na dovoljenja imenika, nastavitve seje in konfiguracijo poti zaupanja.
 

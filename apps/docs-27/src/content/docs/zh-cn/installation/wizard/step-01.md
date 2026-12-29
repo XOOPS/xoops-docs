@@ -10,4 +10,4 @@ XOOPS 翻译保留在 [transifex](https://www.transifex.com/XOOPS/public/) 上
 
 选择“继续”按钮继续。
 
-![XOOPS Installer Language](/XOOPS-docs/2.7/img/installation/installer-01.png)
+![XOOPS Installer Language](/xoops-docs/2.7/img/installation/installer-01.png)

@@ -12,7 +12,8 @@ Lampiran ini berjalan melalui penggunaan XOOPS 2.7.0 ke hos jauh menggunakan FTP
    ├── public_html/
    ├── xoops_data/ ← muat naik di sini
    └── xoops_lib/ ← muat naik di sini
-   ```![](/XOOPS-docs/2.7/img/installation/img_66.jpg)
-   ![](/XOOPS-docs/2.7/img/installation/img_67.jpg)2. Muat naik kandungan selebihnya bagi direktori `htdocs/` ke dalam `public_html/`.![](/XOOPS-docs/2.7/img/installation/img_68.jpg)> **Jika hos anda tidak membenarkan direktori di luar akar dokumen**
+   ```
+   ![](/xoops-docs/2.7/img/installation/img_66.jpg)
+   ![](/xoops-docs/2.7/img/installation/img_67.jpg)2. Muat naik kandungan selebihnya bagi direktori `htdocs/` ke dalam `public_html/`.![](/xoops-docs/2.7/img/installation/img_68.jpg)> **Jika hos anda tidak membenarkan direktori di luar akar dokumen**
 >
 > Muat naik `xoops_data/` dan `xoops_lib/` **di dalam** `public_html/` dan **menamakan semula mereka kepada nama yang tidak jelas** (contohnya `xdata_8f3k2/` dan `xlib_7h2m1/`). Anda akan memasukkan laluan yang dinamakan semula ke dalam pemasang apabila ia meminta Laluan Data XOOPS dan Laluan Perpustakaan XOOPS.## 4. Jadikan direktori boleh tulis boleh ditulisMelalui dialog CHMOD pelanggan FTP (atau SSH), jadikan direktori yang disenaraikan dalam Bab 2 boleh ditulis oleh pelayan web. Pada kebanyakan hos kongsi, `0775` pada direktori dan `0664` pada `mainfile.php` sudah memadai. `0777` boleh diterima semasa pemasangan jika hos anda menjalankan PHP di bawah pengguna selain pengguna FTP, tetapi ketatkan kebenaran selepas pemasangan selesai.## 5. Lancarkan pemasangHalakan penyemak imbas anda pada URL awam tapak tersebut. Jika semua fail ada di tempatnya, Wizard Pemasangan XOOPS bermula dan anda boleh mengikuti panduan ini yang lain dari [Bab 2](../) dan seterusnya.

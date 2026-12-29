@@ -34,12 +34,12 @@ Struktura nalaganja (ob predpostavki, da je `public_html` koren dokumenta):
    └── xoops_lib/      ← upload here
    
 ```
-![](/XOOPS-docs/2.7/img/installation/img_66.jpg)
-   ![](/XOOPS-docs/2.7/img/installation/img_67.jpg)
+![](/xoops-docs/2.7/img/installation/img_66.jpg)
+   ![](/xoops-docs/2.7/img/installation/img_67.jpg)
 
 2. Naložite preostalo vsebino distribucijskega imenika `htdocs/` v `public_html/`.
 
-   ![](/XOOPS-docs/2.7/img/installation/img_68.jpg)
+   ![](/xoops-docs/2.7/img/installation/img_68.jpg)
 
 > **Če vaš gostitelj ne dovoljuje imenikov zunaj korena dokumenta**
 >

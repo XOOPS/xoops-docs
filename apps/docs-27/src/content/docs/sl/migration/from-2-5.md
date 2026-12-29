@@ -55,7 +55,7 @@ V brskalniku se pomaknite do `https://yourdomain.com/upgrade/`.
 ### 5. Posodobite module
 
 XOOPS 2.7 moduli morajo biti PHP 8.2 združljivi.
-Preverite [Ekosistem modula](/XOOPS-docs/2.7/module-guide/introduction/) za posodobljene različice.
+Preverite [Ekosistem modula](/xoops-docs/2.7/module-guide/introduction/) za posodobljene različice.
 
 V razdelku Admin → Modules kliknite **Posodobi** za vsak nameščen modul.
 

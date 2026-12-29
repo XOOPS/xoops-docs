@@ -9,4 +9,4 @@ Razdelek _Priporočene razširitve_ označuje dodatne PHP razširitve, ki jih XO
 
 Po pregledu izberite gumb »Nadaljuj« za nadaljevanje.
 
-![XOOPS Preverjanje konfiguracije namestitvenega programa](/XOOPS-docs/2.7/img/installation/installer-03.png)
+![XOOPS Preverjanje konfiguracije namestitvenega programa](/xoops-docs/2.7/img/installation/installer-03.png)

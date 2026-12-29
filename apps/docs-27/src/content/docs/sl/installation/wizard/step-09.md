@@ -5,7 +5,7 @@ Ta stran zbira podatke, ki se uporabljajo za ustvarjanje primarnega skrbniškega
 
 Ko vnesete zahtevane informacije in odpravite morebitne težave, za nadaljevanje izberite gumb »Nadaljuj«.
 
-![XOOPS Začetne nastavitve namestitvenega programa](/XOOPS-docs/2.7/img/installation/installer-09.png)
+![XOOPS Začetne nastavitve namestitvenega programa](/xoops-docs/2.7/img/installation/installer-09.png)
 
 ## Podatki, zbrani v tem koraku
 
