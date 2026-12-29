@@ -162,7 +162,7 @@ bool(false)
 bool(true)
 ```
 
-It contains the moment when it was made, so ULIDs sort by age. It also means that others can read this moment.
+It contains the moment when it was made, so ULIDs sort by age, to the millisecond. It also means that others can read this moment.
 
 ## Ask another website
 
@@ -191,7 +191,7 @@ A link for a download that works for one hour, without a table:
 ```php
 use Xmf\Key\SignedUrl;
 
-$links = new SignedUrl('a long secret that only your site knows');
+$links = new SignedUrl(bin2hex(random_bytes(32))); // a secret for this test
 $now   = strtotime('2027-05-01 12:00 UTC');
 $link  = $links->create('/modules/toolshed/manual.php', 3600, ['tool' => 3], $now);
 
@@ -206,7 +206,23 @@ NULL
 NULL
 ```
 
-Whoever has the link can use it. For your own secret, let XMF make a key: `SignedUrl::fromSigningKey(KeyFactory::build('toolshed'))`.
+Whoever has the link can use it.
+
+The secret has to stay the same as long as your links should work, and nobody else may know it. Let XMF make and keep it for you:
+
+```php
+use Xmf\Jwt\KeyFactory;
+use Xmf\Key\SignedUrl;
+
+$links = SignedUrl::fromSigningKey(KeyFactory::build('toolshed'));
+$link  = $links->create('/modules/toolshed/manual.php', 3600);
+
+var_dump($links->verify($link) !== null);
+```
+
+```text
+bool(true)
+```
 
 ## Remember an expensive result
 
@@ -214,7 +230,7 @@ Whoever has the link can use it. For your own secret, let XMF make a key: `Signe
 use Xmf\Module\Helper\Cache;
 
 $cache = new Cache('toolshed');
-$cache->delete('free-tools');
+$cache->delete('free-tools'); // only for this example, so that it starts empty
 
 $count = static function (): int {
     echo "counting ...\n";

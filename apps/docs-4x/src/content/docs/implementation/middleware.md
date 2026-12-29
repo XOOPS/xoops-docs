@@ -15,7 +15,7 @@ The pages that a XOOPS module has today, with `header.php` and `footer.php`, do 
 
 ## Write your own
 
-The club wants quiet nights: everybody may look at the list at any time, but tools are lent only between 8 and 20 o'clock. That is a rule of the counter, not of a tool, so it becomes a middleware:
+At night, nobody is at the counter. Everybody may look at the list at any time, but borrowing, giving back and offering have to wait until 8 o'clock. That is a rule of the counter, not of a tool, so it becomes a middleware:
 
 ```php title="src/Api/OpeningHours.php"
 <?php
@@ -29,7 +29,7 @@ use Xmf\Http\Message\HttpRequest;
 use Xmf\Http\Message\HttpResponse;
 use Xmf\Http\Middleware\MiddlewareInterface;
 
-/** The list is always open. Tools are lent from 8 to 20 o'clock. */
+/** The list is always open. Everything else happens from 8 to 20 o'clock. */
 final readonly class OpeningHours implements MiddlewareInterface
 {
     /** @param \Closure(): int $hour gives the hour of the day, so a test can choose it */
@@ -216,6 +216,8 @@ The idea is the same, only the names differ:
 | The request of this visit | `HttpRequest::fromGlobals()` | `new ServerRequestFactory()->fromGlobals()` |
 | Send the answer | `$response->emit()` | `new SapiResponseEmitter()->emit($response)` |
 
+The classes of XCF are in the namespace `Xoops\Core\Http`, and `SapiResponseEmitter` is in `Xoops\Core\Http\Emitter`.
+
 Choose one of them for a page. If you are not sure, start with XMF.
 
 ## Test it
@@ -240,7 +242,7 @@ final class OpeningHoursTest extends TestCase
     #[TestWith([19, 'PUT', 204])]
     #[TestWith([20, 'PUT', 403])]
     #[TestWith([3, 'GET', 204])]
-    public function testToolsAreLentFrom8To20(int $hour, string $method, int $status): void
+    public function testTheCounterIsOpenFrom8To20(int $hour, string $method, int $status): void
     {
         $guard  = new OpeningHours(static fn(): int => $hour);
         $answer = $guard->process(new HttpRequest($method, '/api.php'), static fn(): HttpResponse => HttpResponse::noContent());

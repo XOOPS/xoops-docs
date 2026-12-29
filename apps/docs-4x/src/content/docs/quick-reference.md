@@ -44,7 +44,7 @@ require XOOPS_ROOT_PATH . '/footer.php';
 | You need | Write |
 |---|---|
 | The member, or `null` for a guest | `is_object($xoopsUser) ? $xoopsUser : null` |
-| The number of the member | `$xoopsUser->getVar('uid')` |
+| The number of the member, 0 for a guest | `is_object($xoopsUser) ? (int) $xoopsUser->getVar('uid') : 0` |
 | The name of a member, ready for HTML | `XoopsUser::getUnameFromId($id)` |
 | A date for the visitor | `formatTimestamp($time, 's')` |
 | A message, then another page | `redirect_header('index.php', 2, $message)` |
@@ -83,7 +83,15 @@ final class Tool
     public private(set) string $name;
 
     #[Column]
-    public private(set) int $borrowerId = 0; // the column is borrower_id
+    public private(set) int $ownerId; // the column is owner_id
+
+    #[Column]
+    public private(set) int $borrowerId = 0;
+
+    #[Column]
+    public private(set) int $dueAt = 0;
+
+    // The constructor and the rules follow here
 }
 ```
 
@@ -91,7 +99,9 @@ final class Tool
 CREATE TABLE toolshed_tools (
     id          INT UNSIGNED NOT NULL AUTO_INCREMENT,
     name        VARCHAR(100) NOT NULL,
+    owner_id    INT UNSIGNED NOT NULL,
     borrower_id INT UNSIGNED NOT NULL DEFAULT 0,
+    due_at      INT UNSIGNED NOT NULL DEFAULT 0,
     PRIMARY KEY (id)
 ) ENGINE = InnoDB DEFAULT CHARSET = utf8mb4;
 ```
@@ -105,10 +115,10 @@ use Xmf\Repository\EntityRepository;
 use XoopsModules\Toolshed\Tool;
 
 $tools = new EntityRepository($xoopsDB, Tool::class);
-$free  = $tools->query()->where('borrower_id', '=', 0)->orderBy('name')->limit(20);
+$free  = $tools->query()->where('borrower_id', '=', 0);
 
 echo $tools->find(1)->name, "\n";
-echo count($tools->findAll($free)), ' of ', $tools->count(), " are free\n";
+echo $tools->count($free), ' of ', $tools->count(), " are free\n";
 var_dump($tools->exists(999));
 ```
 
@@ -124,7 +134,7 @@ bool(false)
 | Save only when nobody was faster | `$tools->saveIfUnchanged($tool)`, throws `OptimisticLockException` |
 | Delete | `$tools->delete($tool)` |
 | One of several | `$tools->findOne($query)` |
-| The next page | `->limit(20)->offset(20)` |
+| 20 at a time, the second page | `->orderBy('name')->limit(20)->offset(20)` |
 | All or nothing | `$tools->transaction(fn() => ...)` |
 
 ## A rule that says no
@@ -208,7 +218,7 @@ In a template: `<{$smarty.const._MD_TOOLSHED_TITLE}>`
 |---|---|
 | Install the tools for tests | `composer install` |
 | Run the tests | `vendor/bin/phpunit tests` |
-| Check a file for typing errors | `php -l index.php` |
+| Check the syntax of a file | `php -l index.php` |
 
 After you have changed a template, a setting or `xoops_version.php`, update the module in **System > Modules**.
 
