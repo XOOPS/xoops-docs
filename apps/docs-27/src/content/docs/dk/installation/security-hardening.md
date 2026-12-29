@@ -19,7 +19,7 @@ Når installationsprogrammet er færdigt, forsøger det at markere begge filer s
 - `mainfile.php` → `0444` (ejer, gruppe, andet skrivebeskyttet)
 - `xoops_data/data/secure.php` → `0444`
 
-`mainfile.php` definerer stikonstanterne (`XOOPS_ROOT_PATH`, `XOOPS_PATH`, `XOOPS_VAR_PATH`, `XOOPS_URL`, qzxph000028qx0s, 0zxph000028qx00s, 0zx produktion og produktion. `secure.php` har databaselegitimationsoplysningerne:
+`mainfile.php` definerer stikonstanterne (`XOOPS_ROOT_PATH`, `XOOPS_PATH`, `XOOPS_VAR_PATH`, `XOOPS_URL`, `XOOPS_COOKIE_DOMAIN`, `XOOPS_COOKIE_DOMAIN_USE_PSL`) og produktionsflag. `secure.php` har databaselegitimationsoplysningerne:
 
 - I 2.5.x levede databaselegitimationsoplysningerne tidligere i `mainfile.php`. De er nu gemt i `xoops_data/data/secure.php`, som indlæses af `mainfile.php` under kørsel. At holde `secure.php` inde i `xoops_data/` - en mappe, du opfordres til at flytte uden for dokumentroden - gør det meget sværere for en angriber at nå legitimationsoplysningerne over HTTP.
 
