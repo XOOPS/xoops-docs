@@ -774,4 +774,4 @@ echo '</form>';
 
 ---
 
-*Veja também: [API de Usuário XOOPS](https://github.com/XOOPS/XoopsCore27/tree/master/htdocs/class) | [Segurança PHP](https://www.php.net/manual/en/book.password.php)*
+*Veja também: [API de Usuário XOOPS](https://github.com/XOOPS/xoops/tree/2.7.x/htdocs/class) | [Segurança PHP](https://www.php.net/manual/en/book.password.php)*

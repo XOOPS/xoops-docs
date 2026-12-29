@@ -8,8 +8,8 @@ description: Spusťte XOOPS 2.7 za méně než 5 minut.
 | Komponenta | Minimálně | Doporučeno |
 |------------|-------------------------|---------------|
 | PHP | 8,2 | 8,4+ |
-| MySQL | 5,7 | 8,0+ |
-| MariaDB | 10,4 | 10.11+ |
+| MySQL | 5.7.8 | 8,0+ |
+| MariaDB | 10.6 | 10.11+ |
 | Webový server | Apache 2.4 / Nginx 1.20 | Nejnovější stabilní |
 
 ## Stáhnout

@@ -58,8 +58,8 @@ The theme system lets both administrators and users change the look of the entir
 
 To see what's coming, please check out our GitHub repositories:
 
-- [XOOPS 2.7.x Core](https://github.com/XOOPS/XoopsCore27)
-- [XOOPS 2.7.x Releases](https://github.com/XOOPS/XoopsCore27/releases)
+- [XOOPS 2.7.x Core](https://github.com/XOOPS/xoops)
+- [XOOPS 2.7.x Releases](https://github.com/XOOPS/xoops/releases)
 - [XOOPS Modules](https://github.com/XoopsModules25x) — community-maintained modules. The organization is named `XoopsModules25x` for historical reasons; it is the canonical home for modules used with both XOOPS 2.5.x and XOOPS 2.7.x. The 2.7.0 themes shipped in `XoopsCore27` (`xswatch4`, `xswatch5`) explicitly recommend modules from this org.
 - [XOOPS Documentation](https://github.com/XoopsDocs)
 - [XOOPS Themes](https://github.com/XoopsThemes)

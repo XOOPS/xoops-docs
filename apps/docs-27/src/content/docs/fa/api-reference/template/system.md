@@ -656,4 +656,4 @@ $xoopsTpl->registerPlugin('block', 'permission', 'smarty_block_permission');
 
 ---
 
-*همچنین ببینید: [اسناد هوشمند](https://www.smarty.net/docs) | [API الگوی XOOPS](https://github.com/XOOPS/XoopsCore27/tree/master/htdocs/class)*
+*همچنین ببینید: [اسناد هوشمند](https://www.smarty.net/docs) | [API الگوی XOOPS](https://github.com/XOOPS/xoops/tree/2.7.x/htdocs/class)*

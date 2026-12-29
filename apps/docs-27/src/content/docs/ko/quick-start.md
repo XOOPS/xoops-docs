@@ -8,17 +8,17 @@ description: 5분 이내에 XOOPS 2.7을 실행해 보세요.
 | 구성요소 | 최소 | 추천 |
 |------------|-------------------------|---------------|
 | PHP | 8.2 | 8.4+ |
-| MySQL | 5.7 | 8.0+ |
+| MySQL | 5.7.8 | 8.0+ |
 | MariaDB | 10.6 | 10.11+ |
 | 웹 서버 | Apache 2.4 / Nginx 1.20 | 최신 안정 |
 
 ## 다운로드
 
-[GitHub 릴리스](https://github.com/XOOPS/XoopsCore27/releases)에서 최신 릴리스를 다운로드하세요.
+[GitHub 릴리스](https://github.com/XOOPS/xoops/releases)에서 최신 릴리스를 다운로드하세요.
 
 ```bash
 # Or clone directly
-git clone https://github.com/XOOPS/XoopsCore27.git mysite
+git clone https://github.com/XOOPS/xoops.git mysite
 cd mysite
 ```
 

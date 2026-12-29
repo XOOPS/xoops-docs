@@ -61,7 +61,7 @@ title: "XOOPS 2.7.0 การตรวจสอบความเข้ากั
 - อัปเดตปีลิขสิทธิ์จาก `2018` เป็น `2026`
 - แทนที่การอ้างอิง XOOPS 2.5.x และ 2.6.0 เก่า โดยที่อธิบายรุ่นปัจจุบัน
 - แทนที่คำแนะนำการดาวน์โหลดในยุค SourceForge ด้วย GitHub Releases:
-  - `https://github.com/XOOPS/XoopsCore27/releases`
+  - `https://github.com/XOOPS/xoops/releases`
 
 ### 1.2 รีเฟรชลิงก์
 

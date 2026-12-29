@@ -13,7 +13,7 @@ description: "버그, 기능 요청 및 기타 문제를 효과적으로 보고�
 
 **항상 먼저 검색하세요.**
 
-1. [GitHub 문제](https://github.com/XOOPS/XoopsCore27/issues)로 이동합니다.
+1. [GitHub 문제](https://github.com/XOOPS/xoops/issues)로 이동합니다.
 2. 문제와 관련된 키워드를 검색하세요.
 3. 종료된 문제를 확인하세요. 이미 해결되었을 수도 있습니다.
 4. 풀 리퀘스트를 살펴보세요. 진행 중일 수 있습니다.

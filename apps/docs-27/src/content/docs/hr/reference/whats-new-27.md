@@ -21,7 +21,7 @@ Ovo je najveća pojedinačna promjena za postojeće stranice. XOOPS 2.7.0 korist
 
 Kako bi vam pomogao u prepoznavanju i popravljanju ovih problema, XOOPS 2.7.0 isporučuje **preflight skener** u direktoriju `upgrade/` koji ispituje vaš postojeći templates radi poznate nekompatibilnosti Smarty 4 i može automatski popraviti mnoge od njih.
 
-**Radnja:** Ako nadograđujete s 2.5.x i imate prilagođeni themes ili stariji modules, pokrenite [Preflight Check](upgrading/upgrade/preflight.md) _prije_ pokretanja glavnog programa za nadogradnju.
+**Radnja:** Ako nadograđujete s 2.5.x i imate prilagođeni themes ili stariji modules, pokrenite [Preflight Check](../../installation/upgrade/preflight/) _prije_ pokretanja glavnog programa za nadogradnju.
 
 ## Ovisnosti kojima upravlja skladatelj
 
@@ -79,4 +79,4 @@ Sigurnosti radi, ovi dijelovi XOOPS rade na isti način u 2.7.0 kao u 2.5.x:
 ## Kamo dalje
 
 * Počinjete iznova? Nastavite na [Zahtjevi](installation/requirements.md).
-* Nadogradnja s 2.5.x? Započnite s [Nadogradnjom](upgrading/upgrade/README.md), a zatim pokrenite [Provjeru prije leta](upgrading/upgrade/preflight.md).
+* Nadogradnja s 2.5.x? Započnite s [Nadogradnjom](../../installation/upgrade/), a zatim pokrenite [Provjeru prije leta](../../installation/upgrade/preflight/).

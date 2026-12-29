@@ -455,4 +455,4 @@ if ($article->validate() && $article->cleanVars()) {
 - ../Database/Criteria - Pembinaan pertanyaan dengan Kriteria
 - ../Database/XoopsDatabase - Operasi pangkalan data---
 
-*Lihat juga: [XOOPS Kod Sumber](https://github.com/XOOPS/XoopsCore27/blob/master/htdocs/class/xoopsobject.php)*
+*Lihat juga: [XOOPS Kod Sumber](https://github.com/XOOPS/xoops/blob/2.7.x/htdocs/class/xoopsobject.php)*

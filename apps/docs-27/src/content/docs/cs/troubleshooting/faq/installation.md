@@ -11,16 +11,16 @@ description: "Časté dotazy týkající se instalace XOOPS"
 
 ### Otázka: Jaké jsou minimální požadavky na server?
 
-**A:** XOOPS 2.5.x vyžaduje:
-- PHP 7.4 nebo vyšší (doporučeno PHP 8.x)
-- MySQL 5.7+ nebo MariaDB 10.6+
+**A:** XOOPS 2.7 vyžaduje:
+- PHP 8.2 nebo vyšší (doporučeno PHP 8.4)
+- MySQL 5.7.8+ nebo MariaDB 10.6+
 - Apache s mod_rewrite nebo Nginx
 - Limit paměti alespoň 64 MB PHP (doporučeno 128 MB+)
 
 ```mermaid
 graph LR
-    A[PHP 7.4+] --> D[XOOPS]
-    B[MySQL 5.7+] --> D
+    A[PHP 8.2+] --> D[XOOPS]
+    B[MySQL 5.7.8+] --> D
     C[Apache/Nginx] --> D
 ```
 

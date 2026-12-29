@@ -58,8 +58,8 @@ XOOPS は日本語、簡体字中国語、繁体字中国語、韓国語、お�
 
 次に予定されていることを確認するには、GitHub リポジトリを確認してください:
 
-- [XOOPS 2.7.x コア](https://github.com/XOOPS/XoopsCore27)
-- [XOOPS 2.7.x リリース](https://github.com/XOOPS/XoopsCore27/releases)
+- [XOOPS 2.7.x コア](https://github.com/XOOPS/xoops)
+- [XOOPS 2.7.x リリース](https://github.com/XOOPS/xoops/releases)
 - [XOOPS モジュール](https://github.com/XoopsModules25x) — コミュニティが保守するモジュール。組織は歴史的な理由から `XoopsModules25x` という名前になっており、XOOPS 2.5.x と XOOPS 2.7.x の両方で使用されるモジュールの正式なホームです。`XoopsCore27` に含まれる 2.7.0 テーマ(`xswatch4`、`xswatch5`)は、この組織のモジュールを明示的に推奨しています。
 - [XOOPS ドキュメント](https://github.com/XoopsDocs)
 - [XOOPS テーマ](https://github.com/XoopsThemes)

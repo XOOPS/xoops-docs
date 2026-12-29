@@ -21,7 +21,7 @@ define('XOOPS_MAINTENANCE', true);
 ### 2. Muat turun XOOPS 2.7
 ```
 bash
-wget https://github.com/XOOPS/XoopsCore27/releases/latest/download/XOOPS-2.7.x.zip
+wget https://github.com/XOOPS/xoops/releases/latest/download/XOOPS-2.7.x.zip
 unzip XOOPS-2.7.x.zip
 ```
 ### 3. Gantikan fail terasMuat naik fail baharu, **tidak termasuk**:

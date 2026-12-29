@@ -389,7 +389,7 @@ diff -r /path/to/xoops /path/to/fresh-xoops
 ## 📚 Εξωτερικοί πόροι
 
 - [XOOPS Φόρουμ](https://xoops.org/modules/newbb/)
-- [Ζητήματα GitHub](https://github.com/XOOPS/XoopsCore27/issues)
+- [Ζητήματα GitHub](https://github.com/XOOPS/xoops/issues)
 - [PHP Αναφορά σφάλματος](https://www.php.net/manual/en/errorfunc.constants.php)
 
 ---

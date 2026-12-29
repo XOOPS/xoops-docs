@@ -42,11 +42,11 @@ XOOPS, topluluğun katkılarıyla gelişen açık kaynaklı bir projedir. Hatala
 ```bash
 # Fork the repository on GitHub
 # Then clone your fork
-git clone https://github.com/YOUR_USERNAME/XoopsCore27.git
-cd XoopsCore27
+git clone https://github.com/YOUR_USERNAME/xoops.git
+cd xoops
 
 # Add upstream remote
-git remote add upstream https://github.com/XOOPS/XoopsCore27.git
+git remote add upstream https://github.com/XOOPS/xoops.git
 
 # Install dependencies
 composer install
@@ -332,8 +332,8 @@ Katkıda bulunanlar aşağıdakiler aracılığıyla tanınır:
 
 ## 📚 Kaynaklar
 
-- [GitHub Deposu](https://github.com/XOOPS/XoopsCore27)
-- [Sorun Takibi](https://github.com/XOOPS/XoopsCore27/issues)
+- [GitHub Deposu](https://github.com/XOOPS/xoops)
+- [Sorun Takibi](https://github.com/XOOPS/xoops/issues)
 - [XOOPS Forumlar](https://xoops.org/modules/newbb/)
 - [Discord Topluluğu](https://discord.gg/xoops)
 

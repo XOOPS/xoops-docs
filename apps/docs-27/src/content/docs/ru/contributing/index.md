@@ -44,11 +44,11 @@ XOOPS — это проект с открытым исходным кодом, �
 ```bash
 # Разветвите репозиторий на GitHub
 # Затем клонируйте свой форк
-git clone https://github.com/YOUR_USERNAME/XoopsCore27.git
-cd XoopsCore27
+git clone https://github.com/YOUR_USERNAME/xoops.git
+cd xoops
 
 # Добавьте удалённый репозиторий upstream
-git remote add upstream https://github.com/XOOPS/XoopsCore27.git
+git remote add upstream https://github.com/XOOPS/xoops.git
 
 # Установите зависимости
 composer install
@@ -352,8 +352,8 @@ What other options were evaluated?
 
 ## 📚 Ресурсы
 
-- [GitHub Repository](https://github.com/XOOPS/XoopsCore27)
-- [Issue Tracker](https://github.com/XOOPS/XoopsCore27/issues)
+- [GitHub Repository](https://github.com/XOOPS/xoops)
+- [Issue Tracker](https://github.com/XOOPS/xoops/issues)
 - [XOOPS Forums](https://xoops.org/modules/newbb/)
 - [Discord Community](https://discord.gg/xoops)
 

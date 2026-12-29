@@ -620,4 +620,4 @@ $db->commit();  // or $db->rollback();
 - QueryBuilder - Pembinaan pertanyaan yang lancar
 - ../Core/XoopsObjectHandler - Kegigihan objek---
 
-*Lihat juga: [XOOPS Kod Sumber](https://github.com/XOOPS/XoopsCore27/tree/master/htdocs/class/database)*
+*Lihat juga: [XOOPS Kod Sumber](https://github.com/XOOPS/xoops/tree/2.7.x/htdocs/class/database)*

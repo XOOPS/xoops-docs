@@ -22,7 +22,7 @@ Este es el cambio más importante para sitios existentes. XOOPS 2.7.0 utiliza **
 
 Para ayudarlo a identificar y reparar estos problemas, XOOPS 2.7.0 incluye un **escáner preflight** en el directorio `upgrade/` que examina sus plantillas existentes para detectar incompatibilidades conocidas de Smarty 4 y puede reparar muchas de ellas automáticamente.
 
-**Acción:** Si está actualizando desde 2.5.x y tiene temas personalizados o módulos antiguos, ejecute la [Verificación Preflight](upgrading/upgrade/preflight.md) _antes_ de ejecutar el actualizador principal.
+**Acción:** Si está actualizando desde 2.5.x y tiene temas personalizados o módulos antiguos, ejecute la [Verificación Preflight](../../installation/upgrade/preflight/) _antes_ de ejecutar el actualizador principal.
 
 ## Dependencias gestionadas por Composer
 
@@ -82,4 +82,4 @@ Para tranquilidad suya, estas partes de XOOPS funcionan de la misma manera en 2.
 ## Próximos pasos
 
 * ¿Comenzando desde cero? Continúe a [Requisitos](installation/requirements.md).
-* ¿Actualizando desde 2.5.x? Comience con [Actualización](upgrading/upgrade/README.md), luego ejecute la [Verificación Preflight](upgrading/upgrade/preflight.md).
+* ¿Actualizando desde 2.5.x? Comience con [Actualización](../../installation/upgrade/), luego ejecute la [Verificación Preflight](../../installation/upgrade/preflight/).

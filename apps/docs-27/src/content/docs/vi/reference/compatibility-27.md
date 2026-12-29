@@ -61,7 +61,7 @@ Những thay đổi bắt buộc:
 - Cập nhật năm bản quyền từ `2018` lên `2026`.
 - Thay thế các tham chiếu XOOPS 2.5.x và 2.6.0 cũ trong đó chúng mô tả bản phát hành hiện tại.
 - Thay thế hướng dẫn tải xuống thời SourceForge bằng Bản phát hành GitHub:
-  - `https://github.com/XOOPS/XoopsCore27/releases`
+  - `https://github.com/XOOPS/xoops/releases`
 
 ### 1.2 Làm mới liên kết
 

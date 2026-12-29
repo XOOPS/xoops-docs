@@ -43,11 +43,11 @@ XOOPS एक ओपन-सोर्स प्रोजेक्ट है जो
 ```bash
 # Fork the repository on GitHub
 # Then clone your fork
-git clone https://github.com/YOUR_USERNAME/XoopsCore27.git
-cd XoopsCore27
+git clone https://github.com/YOUR_USERNAME/xoops.git
+cd xoops
 
 # Add upstream remote
-git remote add upstream https://github.com/XOOPS/XoopsCore27.git
+git remote add upstream https://github.com/XOOPS/xoops.git
 
 # Install dependencies
 composer install
@@ -351,8 +351,8 @@ What other options were evaluated?
 
 ## 📚 संसाधन
 
-- [GitHub रिपॉजिटरी](https://github.com/XOOPS/XoopsCore27)
-- [इश्यू ट्रैकर](https://github.com/XOOPS/XoopsCore27/issues)
+- [GitHub रिपॉजिटरी](https://github.com/XOOPS/xoops)
+- [इश्यू ट्रैकर](https://github.com/XOOPS/xoops/issues)
 - [XOOPS फोरम](https://xoops.org/modules/newbb/)
 - [कलह समुदाय](https://discord.gg/xoops)
 

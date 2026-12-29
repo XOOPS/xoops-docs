@@ -46,11 +46,11 @@ XOOPS مشروع مفتوح المصدر يزدهر من خلال مساهمات
 ```bash
 # انسخ المستودع على GitHub
 # ثم استنسخ نسختك
-git clone https://github.com/YOUR_USERNAME/XoopsCore27.git
-cd XoopsCore27
+git clone https://github.com/YOUR_USERNAME/xoops.git
+cd xoops
 
 # أضف upstream remote
-git remote add upstream https://github.com/XOOPS/XoopsCore27.git
+git remote add upstream https://github.com/XOOPS/xoops.git
 
 # تثبيت الاعتماديات
 composer install
@@ -354,8 +354,8 @@ ADRs توثق قرارات العمارة المهمة.
 
 ## 📚 الموارد
 
-- [مستودع GitHub](https://github.com/XOOPS/XoopsCore27)
-- [متتبع المشاكل](https://github.com/XOOPS/XoopsCore27/issues)
+- [مستودع GitHub](https://github.com/XOOPS/xoops)
+- [متتبع المشاكل](https://github.com/XOOPS/xoops/issues)
 - [منتديات XOOPS](https://xoops.org/modules/newbb/)
 - [مجتمع Discord](https://discord.gg/xoops)
 

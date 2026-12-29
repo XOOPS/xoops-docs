@@ -58,8 +58,8 @@ Sistem theme memungkinkan administrator dan pengguna mengubah tampilan seluruh s
 
 Untuk melihat apa yang akan terjadi, silakan periksa repositori GitHub kami:
 
-- [XOOPS 2.7.x core](https://github.com/XOOPS/XoopsCore27)
-- [XOOPS 2.7.x Rilis](https://github.com/XOOPS/XoopsCore27/releases)
+- [XOOPS 2.7.x core](https://github.com/XOOPS/xoops)
+- [XOOPS 2.7.x Rilis](https://github.com/XOOPS/xoops/releases)
 - [XOOPS Modules](https://github.com/XoopsModules25x) — module yang dikelola komunitas. Organisasi ini diberi nama `XoopsModules25x` karena alasan sejarah; ini adalah rumah kanonik untuk module yang digunakan dengan XOOPS 2.5.x dan XOOPS 2.7.x. theme 2.7.0 dikirimkan dalam `XoopsCore27` (`xswatch4`, `xswatch5`) secara eksplisit merekomendasikan module dari organisasi ini.
 - [Dokumentasi XOOPS](https://github.com/XoopsDocs)
 - [theme XOOPS](https://github.com/XoopsThemes)

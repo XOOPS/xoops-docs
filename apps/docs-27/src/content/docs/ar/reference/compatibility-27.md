@@ -64,7 +64,7 @@ lang: ar
 - قم بتحديث سنة حقوق النشر من `2018` إلى `2026`.
 - استبدل مراجع XOOPS 2.5.x و 2.6.0 القديمة حيث تصف الإصدار الحالي.
 - استبدل التوجيه القديم لتنزيل SourceForge بـ GitHub Releases:
-  - `https://github.com/XOOPS/XoopsCore27/releases`
+  - `https://github.com/XOOPS/xoops/releases`
 
 ### 1.2 تحديث الرابط
 

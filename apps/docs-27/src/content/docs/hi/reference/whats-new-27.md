@@ -79,4 +79,4 @@ XOOPS 2.7.0 में एडमिन थीम अब अलग-अलग स�
 ## आगे कहाँ जाना है
 
 * नए सिरे से शुरुआत? [आवश्यकताएँ](installation/requirements.md) जारी रखें।
-* 2.5.x से अपग्रेड हो रहा है? [अपग्रेडिंग](upgrading/upgrade/README.md) से शुरू करें, फिर [प्रीफ्लाइट चेक](upgrading/upgrade/preflight.md) चलाएं।
+* 2.5.x से अपग्रेड हो रहा है? [अपग्रेडिंग](../../installation/upgrade/) से शुरू करें, फिर [प्रीफ्लाइट चेक](../../installation/upgrade/preflight/) चलाएं।

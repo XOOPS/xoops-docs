@@ -659,4 +659,4 @@ $xoopsTpl->registerPlugin('block', 'permission', 'smarty_block_permission');
 
 ---
 
-*参照: [Smartyドキュメンテーション](https://www.smarty.net/docs) | [XOOPS Template API](https://github.com/XOOPS/XoopsCore27/tree/master/htdocs/class)*
+*参照: [Smartyドキュメンテーション](https://www.smarty.net/docs) | [XOOPS Template API](https://github.com/XOOPS/xoops/tree/2.7.x/htdocs/class)*

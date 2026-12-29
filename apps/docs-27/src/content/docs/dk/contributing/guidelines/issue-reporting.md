@@ -13,7 +13,7 @@ description: "Sådan rapporteres fejl, funktionsanmodninger og andre problemer e
 
 **Søg altid først:**
 
-1. Gå til [GitHub Issues](https://github.com/XOOPS/XoopsCore27/issues)
+1. Gå til [GitHub Issues](https://github.com/XOOPS/xoops/issues)
 2. Søg efter søgeord relateret til dit problem
 3. Tjek lukkede problemer - er muligvis allerede løst
 4. Se på pull-anmodninger - er muligvis i gang

@@ -12,7 +12,7 @@ description: "כיצד לדווח ביעילות על באגים, בקשות ת�
 
 **חפש תמיד קודם:**
 
-1. עבור אל [GitHub Issues](https://github.com/XOOPS/XoopsCore27/issues)
+1. עבור אל [GitHub Issues](https://github.com/XOOPS/xoops/issues)
 2. חפש מילות מפתח הקשורות לבעיה שלך
 3. בדוק בעיות סגורות - ייתכן שכבר נפתרו
 4. תסתכל על בקשות משיכה - עשוי להיות בתהליך

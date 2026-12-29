@@ -11,16 +11,16 @@ description: “有关XOOPS安装的常见问题”
 
 ### 问：最低服务器要求是什么？
 
-**A：** XOOPS 2.5.x 要求：
-- PHP 7.4 或更高版本（推荐PHP 8.x）
-- MySQL 5.7+ 或 MariaDB 10.6+
+**A：** XOOPS 2.7 要求：
+- PHP 8.2 或更高版本（推荐PHP 8.4）
+- MySQL 5.7.8+ 或 MariaDB 10.6+
 - Apache 与 mod_rewrite 或 Nginx
 - 至少 64MB PHP 内存限制（建议 128MB+）
 
 ```mermaid
 graph LR
-    A[PHP 7.4+] --> D[XOOPS]
-    B[MySQL 5.7+] --> D
+    A[PHP 8.2+] --> D[XOOPS]
+    B[MySQL 5.7.8+] --> D
     C[Apache/Nginx] --> D
 ```
 

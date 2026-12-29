@@ -44,11 +44,11 @@ XOOPSはコミュニティの貢献で活動するオープンソースプロジ
 ```bash
 # GitHubでリポジトリをフォーク
 # 次に、フォークをクローン
-git clone https://github.com/YOUR_USERNAME/XoopsCore27.git
-cd XoopsCore27
+git clone https://github.com/YOUR_USERNAME/xoops.git
+cd xoops
 
 # アップストリームリモートを追加
-git remote add upstream https://github.com/XOOPS/XoopsCore27.git
+git remote add upstream https://github.com/XOOPS/xoops.git
 
 # 依存関係をインストール
 composer install
@@ -352,8 +352,8 @@ ADRsは重要なアーキテクチャの決定を文書化します。
 
 ## 📚 リソース
 
-- [GitHubリポジトリ](https://github.com/XOOPS/XoopsCore27)
-- [問題トラッカー](https://github.com/XOOPS/XoopsCore27/issues)
+- [GitHubリポジトリ](https://github.com/XOOPS/xoops)
+- [問題トラッカー](https://github.com/XOOPS/xoops/issues)
 - [XOOPSフォーラム](https://xoops.org/modules/newbb/)
 - [Discordコミュニティ](https://discord.gg/xoops)
 

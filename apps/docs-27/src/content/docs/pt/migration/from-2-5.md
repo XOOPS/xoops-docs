@@ -35,7 +35,7 @@ define('XOOPS_MAINTENANCE', true);
 ### 2. Baixe XOOPS 2.7
 
 ```bash
-wget https://github.com/XOOPS/XoopsCore27/releases/latest/download/xoops-2.7.x.zip
+wget https://github.com/XOOPS/xoops/releases/latest/download/xoops-2.7.x.zip
 unzip xoops-2.7.x.zip
 ```
 

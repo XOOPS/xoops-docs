@@ -58,8 +58,8 @@ Temasystemet lader både administratorer og brugere ændre udseendet af hele web
 
 For at se, hvad der kommer, tjek venligst vores GitHub repositories:
 
-- [XOOPS 2.7.x Core](https://github.com/XOOPS/XoopsCore27)
-- [XOOPS 2.7.x udgivelser](https://github.com/XOOPS/XoopsCore27/releases)
+- [XOOPS 2.7.x Core](https://github.com/XOOPS/xoops)
+- [XOOPS 2.7.x udgivelser](https://github.com/XOOPS/xoops/releases)
 - [XOOPS-moduler](https://github.com/XoopsModules25x) — community-vedligeholdte moduler. Organisationen hedder `XoopsModules25x` af historiske årsager; det er det kanoniske hjem for moduler, der bruges med både XOOPS 2.5.x og XOOPS 2.7.x. 2.7.0-temaerne leveret i `XoopsCore27` (`xswatch4`, `xswatch5`) anbefaler eksplicit moduler fra denne organisation.
 - [XOOPS dokumentation](https://github.com/XoopsDocs)
 - [XOOPS Themes](https://github.com/XoopsThemes)

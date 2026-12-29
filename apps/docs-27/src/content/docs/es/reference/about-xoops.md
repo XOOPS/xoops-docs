@@ -58,8 +58,8 @@ El sistema de temas permite tanto a administradores como a usuarios cambiar la a
 
 Para ver qué viene, consulte nuestros repositorios de GitHub:
 
-- [Núcleo XOOPS 2.7.x](https://github.com/XOOPS/XoopsCore27)
-- [Lanzamientos XOOPS 2.7.x](https://github.com/XOOPS/XoopsCore27/releases)
+- [Núcleo XOOPS 2.7.x](https://github.com/XOOPS/xoops)
+- [Lanzamientos XOOPS 2.7.x](https://github.com/XOOPS/xoops/releases)
 - [Módulos XOOPS](https://github.com/XoopsModules25x) — módulos mantenidos por la comunidad. La organización se llama `XoopsModules25x` por razones históricas; es el hogar canónico para módulos utilizados tanto con XOOPS 2.5.x como XOOPS 2.7.x. Los temas enviados en 2.7.0 en `XoopsCore27` (`xswatch4`, `xswatch5`) recomiendan explícitamente módulos de esta organización.
 - [Documentación XOOPS](https://github.com/XoopsDocs)
 - [Temas XOOPS](https://github.com/XoopsThemes)

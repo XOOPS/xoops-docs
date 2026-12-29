@@ -57,8 +57,8 @@ Met het themasysteem kunnen zowel beheerders als gebruikers het uiterlijk van de
 
 Bekijk onze GitHub-opslagplaatsen om te zien wat er gaat komen:
 
-- [XOOPS 2.7.x kern](https://github.com/XOOPS/XoopsCore27)
-- [XOOPS 2.7.x-versies](https://github.com/XOOPS/XoopsCore27/releases)
+- [XOOPS 2.7.x kern](https://github.com/XOOPS/xoops)
+- [XOOPS 2.7.x-versies](https://github.com/XOOPS/xoops/releases)
 - [XOOPS-modules](https://github.com/XoopsModules25x) — door de gemeenschap onderhouden modules. De organisatie heet om historische redenen `XoopsModules25x`; het is de canonieke thuisbasis voor modules die worden gebruikt met zowel XOOPS 2.5.x als XOOPS 2.7.x. De 2.7.0-thema's die worden geleverd in `XoopsCore27` (`xswatch4`, `xswatch5`) bevelen expliciet modules van deze organisatie aan.
 - [XOOPS-documentatie](https://github.com/XoopsDocs)
 - [XOOPS-thema's](https://github.com/XoopsThemes)

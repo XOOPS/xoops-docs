@@ -13,16 +13,16 @@ lang: ar
 
 ### س: ما هي متطلبات الخادم الأساسية؟
 
-**ج:** يتطلب XOOPS 2.5.x:
-- PHP 7.4 أو أعلى (يُنصح بـ PHP 8.x)
-- MySQL 5.7+ أو MariaDB 10.6+
+**ج:** يتطلب XOOPS 2.7:
+- PHP 8.2 أو أعلى (يُنصح بـ PHP 8.4)
+- MySQL 5.7.8+ أو MariaDB 10.6+
 - Apache مع mod_rewrite أو Nginx
 - ما لا يقل عن 64MB حد أقصى لذاكرة PHP (يُنصح بـ 128MB+)
 
 ```mermaid
 graph LR
-    A[PHP 7.4+] --> D[XOOPS]
-    B[MySQL 5.7+] --> D
+    A[PHP 8.2+] --> D[XOOPS]
+    B[MySQL 5.7.8+] --> D
     C[Apache/Nginx] --> D
 ```
 

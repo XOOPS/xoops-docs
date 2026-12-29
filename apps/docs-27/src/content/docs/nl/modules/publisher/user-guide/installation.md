@@ -16,7 +16,7 @@ description: "Stapsgewijze instructies voor het installeren en initialiseren van
 |------------|---------|-------|
 | XOOPS | 2.5.10+ | Kern CMS-platform |
 | PHP | 7,1+ | PHP 8.x aanbevolen |
-| MySQL | 5,7+ | Databaseserver |
+| MySQL | 5.7.8+ | Databaseserver |
 | Webserver | Apache/Nginx | Met herschrijfondersteuning |
 
 ### PHP-extensies

@@ -12,7 +12,7 @@ description: "Hatalar, özellik istekleri ve diğer sorunlar etkili bir şekilde
 
 **Her zaman önce arayın:**
 
-1. [GitHub Sorunları](https://github.com/XOOPS/XoopsCore27/issues)'na gidin
+1. [GitHub Sorunları](https://github.com/XOOPS/xoops/issues)'na gidin
 2. Sorununuzla ilgili anahtar kelimeleri arayın
 3. Kapatılan sorunları kontrol edin - zaten çözülmüş olabilir
 4. Çekme isteklerine bakın; devam ediyor olabilir

@@ -43,11 +43,11 @@ XOOPS یک پروژه منبع باز است که در مشارکت های جا�
 ```bash
 # Fork the repository on GitHub
 # Then clone your fork
-git clone https://github.com/YOUR_USERNAME/XoopsCore27.git
-cd XoopsCore27
+git clone https://github.com/YOUR_USERNAME/xoops.git
+cd xoops
 
 # Add upstream remote
-git remote add upstream https://github.com/XOOPS/XoopsCore27.git
+git remote add upstream https://github.com/XOOPS/xoops.git
 
 # Install dependencies
 composer install
@@ -351,8 +351,8 @@ What other options were evaluated?
 
 ## 📚 منابع
 
-- [مخزن GitHub](https://github.com/XOOPS/XoopsCore27)
-- [ردیاب مشکل](https://github.com/XOOPS/XoopsCore27/issues)
+- [مخزن GitHub](https://github.com/XOOPS/xoops)
+- [ردیاب مشکل](https://github.com/XOOPS/xoops/issues)
 - [تالارهای XOOPS](https://xoops.org/modules/newbb/)
 - [انجمن Discord](https://discord.gg/xoops)
 

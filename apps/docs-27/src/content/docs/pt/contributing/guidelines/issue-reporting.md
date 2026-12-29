@@ -13,7 +13,7 @@ description: "Como relatar bugs, requisições de recursos e outros problemas ef
 
 **Sempre procure primeiro:**
 
-1. Vá para [GitHub Issues](https://github.com/XOOPS/XoopsCore27/issues)
+1. Vá para [GitHub Issues](https://github.com/XOOPS/xoops/issues)
 2. Procure por palavras-chave relacionadas ao seu problema
 3. Verifique problemas fechados - podem já estar resolvidos
 4. Procure por pull requests - podem estar em andamento

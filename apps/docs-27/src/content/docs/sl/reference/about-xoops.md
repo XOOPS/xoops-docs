@@ -55,8 +55,8 @@ Sistem tem omogoča skrbnikom in uporabnikom spreminjanje videza celotnega mesta
 
 Če si želite ogledati, kaj prihaja, si oglejte naše repozitorije GitHub:
 
-- [XOOPS 2.7.x Core](https://github.com/XOOPS/XoopsCore27)
-- [XOOPS 2.7.x Izdaje](https://github.com/XOOPS/XoopsCore27/releases)
+- [XOOPS 2.7.x Core](https://github.com/XOOPS/xoops)
+- [XOOPS 2.7.x Izdaje](https://github.com/XOOPS/xoops/releases)
 - [XOOPS Moduli](https://github.com/XoopsModules25x) — moduli, ki jih vzdržuje skupnost. Organizacija je zaradi zgodovinskih razlogov poimenovana `XoopsModules25x`; je kanoničen dom za module, ki se uporabljajo z XOOPS 2.5.x in XOOPS 2.7.x. Teme 2.7.0, poslane v `XoopsCore27` (`xswatch4`, `xswatch5`), izrecno priporočajo module iz te organizacije.
 - [XOOPS Dokumentacija](https://github.com/XoopsDocs)
 - [XOOPS Teme](https://github.com/XoopsThemes)

@@ -14,7 +14,7 @@ title: "הערות למפתחים"
 
 ## Git ומארחים וירטואליים
 
-רוב המפתחים רוצים להיות מעודכנים עם המקורות הנוכחיים, ולתרום שינויים בחזרה למעלה הזרם [XOOPS/XoopsCore27 repository on GitHub](https://github.com/XOOPS/XoopsCore27). זה אומר שבמקום להוריד ארכיון מהדורות, תרצו [fork](https://help.github.com/articles/fork-a-repo/) עותק של XOOPS והשתמש ב-**git** כדי [clone](https://help.github.com/categories/bootcamp/) המאגר הזה לתיבת ה-dev שלך.
+רוב המפתחים רוצים להיות מעודכנים עם המקורות הנוכחיים, ולתרום שינויים בחזרה למעלה הזרם [XOOPS/XoopsCore27 repository on GitHub](https://github.com/XOOPS/xoops). זה אומר שבמקום להוריד ארכיון מהדורות, תרצו [fork](https://help.github.com/articles/fork-a-repo/) עותק של XOOPS והשתמש ב-**git** כדי [clone](https://help.github.com/categories/bootcamp/) המאגר הזה לתיבת ה-dev שלך.
 
 מכיוון שלמאגר יש מבנה ספציפי, במקום _להעתיק_ קבצים מהספרייה _htdocs_ לשרת האינטרנט שלך, עדיף להפנות את שרת האינטרנט שלך לתיקיית htdocs בתוך המאגר המשובט המקומי שלך. כדי להשיג זאת, אנו בדרך כלל יוצרים _Virtual Host_ חדש, או _vhost_ שמצביע על קוד המקור הנשלט על ידי git.
 

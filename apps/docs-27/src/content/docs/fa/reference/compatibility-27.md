@@ -61,7 +61,7 @@ title: "بررسی سازگاری XOOPS 2.7.0 برای این راهنما"
 - سال حق چاپ را از `2018` به `2026` به روز کنید.
 - منابع قدیمی XOOPS 2.5.x و 2.6.0 را در جایی که نسخه فعلی را توصیف می کنند جایگزین کنید.
 - راهنمای دانلود دوران SourceForge را با نسخه های GitHub جایگزین کنید:
-  - `https://github.com/XOOPS/XoopsCore27/releases`
+  - `https://github.com/XOOPS/xoops/releases`
 
 ### 1.2 بازخوانی پیوند
 

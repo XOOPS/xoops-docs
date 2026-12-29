@@ -10,16 +10,16 @@ description: "Često postavljana pitanja o instalaciji XOOPS"
 
 ### P: Koji su minimalni zahtjevi poslužitelja?
 
-**A:** XOOPS 2.5.x zahtijeva:
-- PHP 7.4 ili noviji (preporučuje se PHP 8.x)
-- MySQL 5.7+ ili MariaDB 10.6+
+**A:** XOOPS 2.7 zahtijeva:
+- PHP 8.2 ili noviji (preporučuje se PHP 8.4)
+- MySQL 5.7.8+ ili MariaDB 10.6+
 - Apache s mod_rewrite ili Nginx
 - Ograničenje memorije najmanje 64 MB PHP (preporučeno 128 MB+)
 
 ```mermaid
 graph LR
-    A[PHP 7.4+] --> D[XOOPS]
-    B[MySQL 5.7+] --> D
+    A[PHP 8.2+] --> D[XOOPS]
+    B[MySQL 5.7.8+] --> D
     C[Apache/Nginx] --> D
 ```
 

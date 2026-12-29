@@ -570,4 +570,4 @@ if ($article->validate() && $article->cleanVars()) {
 
 ---
 
-*Se også: [XOOPS kildekode](https://github.com/XOOPS/XoopsCore27/blob/master/htdocs/class/xoopsobject.php)*
+*Se også: [XOOPS kildekode](https://github.com/XOOPS/xoops/blob/2.7.x/htdocs/class/xoopsobject.php)*

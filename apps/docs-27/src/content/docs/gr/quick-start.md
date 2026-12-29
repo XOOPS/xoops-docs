@@ -8,17 +8,17 @@ description: Εκτελέστε το XOOPS 2.7 σε λιγότερο από 5 λ
 | Συστατικό | Ελάχιστο | Συνιστάται |
 |------------|-------------------------|---------------|
 | PHP | 8.2 | 8,4+ |
-| MySQL      | 5.7                     | 8.0+          |
+| MySQL      | 5.7.8                   | 8.0+          |
 | MariaDB | 10.6 | 10.11+ |
 | Διακομιστής Ιστού | Apache 2.4 / Nginx 1.20 | Τελευταίο σταθερό |
 
 ## Λήψη
 
-Κάντε λήψη της πιο πρόσφατης έκδοσης από το [GitHub Releases](https://github.com/XOOPS/XoopsCore27/releases).
+Κάντε λήψη της πιο πρόσφατης έκδοσης από το [GitHub Releases](https://github.com/XOOPS/xoops/releases).
 
 ```bash
 # Or clone directly
-git clone https://github.com/XOOPS/XoopsCore27.git mysite
+git clone https://github.com/XOOPS/xoops.git mysite
 cd mysite
 ```
 

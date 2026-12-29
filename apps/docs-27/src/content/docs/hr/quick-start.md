@@ -7,17 +7,17 @@ description: Pokrenite XOOPS 2.7 za manje od 5 minuta.
 | Komponenta | Minimalno | Preporučeno |
 |------------|------------------------|---------------|
 | PHP | 8.2 | 8,4+ |
-| MySQL | 5.7 | 8.0+ |
+| MySQL | 5.7.8 | 8.0+ |
 | MariaDB | 10.6 | 10.11+ |
 | Web poslužitelj | Apache 2.4 / Nginx 1.20 | Najnovija stabilna |
 
 ## Preuzmi
 
-Preuzmite najnovije izdanje s [GitHub izdanja](https://github.com/XOOPS/XoopsCore27/releases).
+Preuzmite najnovije izdanje s [GitHub izdanja](https://github.com/XOOPS/xoops/releases).
 
 ```bash
 # Or clone directly
-git clone https://github.com/XOOPS/XoopsCore27.git mysite
+git clone https://github.com/XOOPS/xoops.git mysite
 cd mysite
 ```
 

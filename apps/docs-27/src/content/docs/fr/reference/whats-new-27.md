@@ -22,7 +22,7 @@ C'est le plus grand changement pour les sites existants. XOOPS 2.7.0 utilise **S
 
 Pour vous aider à identifier et réparer ces problèmes, XOOPS 2.7.0 livre un **scanner de contrôle en amont** dans le répertoire `upgrade/` qui examine vos modèles existants à la recherche d'incompatibilités Smarty 4 connues et peut réparer automatiquement beaucoup d'entre elles.
 
-**Action:** Si vous effectuez une mise à niveau à partir de 2.5.x et disposez de thèmes personnalisés ou de modules plus anciens, exécutez le [Contrôle en amont](upgrading/upgrade/preflight.md) _avant_ d'exécuter le programme de mise à niveau principal.
+**Action:** Si vous effectuez une mise à niveau à partir de 2.5.x et disposez de thèmes personnalisés ou de modules plus anciens, exécutez le [Contrôle en amont](../../installation/upgrade/preflight/) _avant_ d'exécuter le programme de mise à niveau principal.
 
 ## Dépendances gérées par Composer
 
@@ -82,4 +82,4 @@ Pour vous rassurer, ces parties de XOOPS fonctionnent de la même manière dans 
 ## Où aller ensuite
 
 * Partir de zéro? Passez à [Exigences](installation/requirements.md).
-* Mise à niveau à partir de 2.5.x? Commencez par [Mise à niveau](upgrading/upgrade/README.md), puis exécutez le [Contrôle en amont](upgrading/upgrade/preflight.md).
+* Mise à niveau à partir de 2.5.x? Commencez par [Mise à niveau](../../installation/upgrade/), puis exécutez le [Contrôle en amont](../../installation/upgrade/preflight/).

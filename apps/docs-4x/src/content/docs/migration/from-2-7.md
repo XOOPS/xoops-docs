@@ -12,7 +12,7 @@ XOOPS 4.0 cannot be downloaded yet, and the Developer Preview will not be for li
 | Area | 2.7 | 4.0 |
 |---|---|---|
 | PHP | 8.2 or newer | 8.4 or newer |
-| Database | MySQL 5.7 or MariaDB 10.6 | MySQL 8.4 or MariaDB 10.11 |
+| Database | MySQL 5.7.8 or MariaDB 10.6 | MySQL 8.4 or MariaDB 10.11 |
 | Templates | Smarty 4 | Smarty 5 |
 | Module classes | `XoopsObject` and handlers | the same, plus the [four libraries](../../architecture/) |
 

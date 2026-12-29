@@ -386,7 +386,7 @@ diff -r /path/to/xoops /path/to/fresh-xoops
 ## 📚 Nguồn lực bên ngoài
 
 - [Diễn đàn XOOPS](https://xoops.org/modules/newbb/)
-- [Sự cố GitHub](https://github.com/XOOPS/XoopsCore27/issues)
+- [Sự cố GitHub](https://github.com/XOOPS/xoops/issues)
 - [Tham khảo lỗi PHP](https://www.php.net/manual/en/errorfunc.constants.php)
 
 ---

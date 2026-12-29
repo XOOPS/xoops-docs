@@ -613,4 +613,4 @@ $xoopsTpl->display($module->getPath() . '/templates/user/list.tpl');
 
 ---
 
-*انظر أيضاً: [توثيق Smarty](https://www.smarty.net/docs) | [واجهة برمجة تطبيقات قالب XOOPS](https://github.com/XOOPS/XoopsCore27/tree/master/htdocs/class)*
+*انظر أيضاً: [توثيق Smarty](https://www.smarty.net/docs) | [واجهة برمجة تطبيقات قالب XOOPS](https://github.com/XOOPS/xoops/tree/2.7.x/htdocs/class)*

@@ -19,7 +19,7 @@ Amaran lama tentang masalah keserasian PHP/MySQL 8 tidak lagi digunakan, kerana 
 
 Ini adalah satu-satunya perubahan terbesar untuk tapak sedia ada. XOOPS 2.7.0 menggunakan **Smarty 4** sebagai enjin templatnya. Smarty 4 lebih ketat tentang sintaks templat berbanding Smarty 3, dan beberapa tema tersuai dan templat modul mungkin memerlukan pelarasan sebelum ia akan dipaparkan dengan betul.Untuk membantu anda mengenal pasti dan membaiki isu ini, XOOPS 2.7.0 menghantar **pengimbas pra penerbangan** dalam direktori `upgrade/` yang memeriksa templat sedia ada anda untuk mengetahui ketidakserasian Smarty 4 yang diketahui dan boleh membaiki kebanyakannya secara automatik.
 
-**Tindakan:** Jika anda sedang menaik taraf daripada 2.5.x dan mempunyai tema tersuai atau modul yang lebih lama, jalankan [Semakan Preflight](upgrading/upgrade/preflight.md) _sebelum_ menjalankan peningkatan utama.
+**Tindakan:** Jika anda sedang menaik taraf daripada 2.5.x dan mempunyai tema tersuai atau modul yang lebih lama, jalankan [Semakan Preflight](../../installation/upgrade/preflight/) _sebelum_ menjalankan peningkatan utama.
 
 ## Kebergantungan yang diuruskan oleh komposer
 
@@ -75,4 +75,4 @@ Untuk jaminan, bahagian XOOPS ini berfungsi dengan cara yang sama dalam 2.7.0 se
 ## Ke mana hendak pergi seterusnya
 
 * Bermula segar? Teruskan ke [Keperluan](installation/requirements.md).
-* Menaik taraf daripada 2.5.x? Mulakan dengan [Menaik taraf](upgrading/upgrade/README.md), kemudian jalankan [Semakan Pralampu](upgrading/upgrade/preflight.md).
+* Menaik taraf daripada 2.5.x? Mulakan dengan [Menaik taraf](../../installation/upgrade/), kemudian jalankan [Semakan Pralampu](../../installation/upgrade/preflight/).

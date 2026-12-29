@@ -42,11 +42,11 @@ XOOPS เป็นโครงการโอเพ่นซอร์สที�
 ```bash
 # Fork the repository on GitHub
 # Then clone your fork
-git clone https://github.com/YOUR_USERNAME/XoopsCore27.git
-cd XoopsCore27
+git clone https://github.com/YOUR_USERNAME/xoops.git
+cd xoops
 
 # Add upstream remote
-git remote add upstream https://github.com/XOOPS/XoopsCore27.git
+git remote add upstream https://github.com/XOOPS/xoops.git
 
 # Install dependencies
 composer install
@@ -333,8 +333,8 @@ What other options were evaluated?
 
 ## 📚 แหล่งข้อมูล
 
-- [พื้นที่เก็บข้อมูล GitHub](https://github.com/XOOPS/XoopsCore27)
-- [ตัวติดตามปัญหา](https://github.com/XOOPS/XoopsCore27/issues)
+- [พื้นที่เก็บข้อมูล GitHub](https://github.com/XOOPS/xoops)
+- [ตัวติดตามปัญหา](https://github.com/XOOPS/xoops/issues)
 - [XOOPS ฟอรั่ม](https://xoops.org/modules/newbb/)
 - [ชุมชนที่ไม่ลงรอยกัน](https://discord.gg/xoops)
 

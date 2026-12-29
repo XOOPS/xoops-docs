@@ -492,4 +492,4 @@ set_exception_handler(function($exception) {
 
 ---
 
-*Lihat juga: [Sumber Kernel XOOPS](https://github.com/XOOPS/XoopsCore27/tree/master/htdocs/class)*
+*Lihat juga: [Sumber Kernel XOOPS](https://github.com/XOOPS/xoops/tree/2.7.x/htdocs/class)*

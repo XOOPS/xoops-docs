@@ -13,7 +13,7 @@ description: "如何有效地報告漏洞、功能請求和其他問題"
 
 **始終首先搜索：**
 
-1. 前往 [GitHub Issues](https://github.com/XOOPS/XoopsCore27/issues)
+1. 前往 [GitHub Issues](https://github.com/XOOPS/xoops/issues)
 2. 搜索與您的問題相關的關鍵字
 3. 檢查已關閉的問題 - 可能已解決
 4. 查看拉取請求 - 可能正在進行

@@ -13,7 +13,7 @@ description: "Wie man Fehler, Feature-Anfragen und andere Probleme effektiv meld
 
 **Suche immer zuerst:**
 
-1. Gehe zu [GitHub Issues](https://github.com/XOOPS/XoopsCore27/issues)
+1. Gehe zu [GitHub Issues](https://github.com/XOOPS/xoops/issues)
 2. Suche nach Schlüsselwörtern im Zusammenhang mit deinem Problem
 3. Überprüfe geschlossene Probleme - könnten bereits gelöst sein
 4. Schau Pull Requests an - könnten in Arbeit sein

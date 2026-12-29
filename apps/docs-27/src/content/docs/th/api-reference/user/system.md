@@ -702,4 +702,4 @@ echo '</form>';
 
 ---
 
-*ดูเพิ่มเติมที่: [¤XOOPS ผู้ใช้ API](https://github.com/XOOPS/XoopsCore27/tree/master/htdocs/class) | [PHP ความปลอดภัย](https://www.php.net/manual/en/book.password.php)*
+*ดูเพิ่มเติมที่: [¤XOOPS ผู้ใช้ API](https://github.com/XOOPS/xoops/tree/2.7.x/htdocs/class) | [PHP ความปลอดภัย](https://www.php.net/manual/en/book.password.php)*

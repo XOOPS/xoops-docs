@@ -13,7 +13,7 @@ description: "バグ、機能リクエスト、その他の問題を効果的に
 
 **常に最初に検索:**
 
-1. [GitHub Issues](https://github.com/XOOPS/XoopsCore27/issues) に進む
+1. [GitHub Issues](https://github.com/XOOPS/xoops/issues) に進む
 2. 問題に関連するキーワードを検索
 3. クローズされた問題を確認 - 既に解決されている可能性
 4. プルリクエストを確認 - 進行中の可能性

@@ -13,7 +13,7 @@ Više informacija možete pronaći u poglavlju [Alati zanata](../tools/tools.md)
 
 ## Git i virtualni hostovi
 
-Većina razvojnih programera želi biti u tijeku s trenutnim izvorima i doprinijeti promjenama u uzvodno [XOOPS/XoopsCore27 repozitorij na GitHubu](https://github.com/XOOPS/XoopsCore27). To znači da ćete umjesto preuzimanja arhive izdanja htjeti [forkirati](https://help.github.com/articles/fork-a-repo/) kopiju XOOPS i upotrijebiti **git** za [kloniranje](https://help.github.com/categories/bootcamp/) tog repozitorija u vaš razvojni okvir.
+Većina razvojnih programera želi biti u tijeku s trenutnim izvorima i doprinijeti promjenama u uzvodno [XOOPS/XoopsCore27 repozitorij na GitHubu](https://github.com/XOOPS/xoops). To znači da ćete umjesto preuzimanja arhive izdanja htjeti [forkirati](https://help.github.com/articles/fork-a-repo/) kopiju XOOPS i upotrijebiti **git** za [kloniranje](https://help.github.com/categories/bootcamp/) tog repozitorija u vaš razvojni okvir.
 
 Budući da repozitorij ima specifičnu strukturu, umjesto _kopiranja_ datoteka iz direktorija _htdocs_ na vaš web poslužitelj, bolje je usmjeriti vaš web poslužitelj na mapu htdocs unutar vašeg lokalno kloniranog repozitorija. Da bismo to postigli, obično stvaramo novi _Virtualni host_ ili _vhost_ koji upućuje na naš git controlled source code.
 

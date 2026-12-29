@@ -55,8 +55,8 @@ Sistem tema membolehkan kedua-dua pentadbir dan pengguna menukar rupa keseluruha
 
 Untuk melihat perkara yang akan datang, sila lihat repositori GitHub kami:
 
-- [XOOPS 2.7.x Teras](https://github.com/XOOPS/XoopsCore27)
-- [XOOPS 2.7.x Keluaran](https://github.com/XOOPS/XoopsCore27/releases)
+- [XOOPS 2.7.x Teras](https://github.com/XOOPS/xoops)
+- [XOOPS 2.7.x Keluaran](https://github.com/XOOPS/xoops/releases)
 - [XOOPS Modul](https://github.com/XoopsModules25x) — modul yang diselenggara komuniti. Organisasi ini dinamakan `XoopsModules25x` atas sebab sejarah; ia adalah rumah berkanun untuk modul yang digunakan dengan kedua-dua XOOPS 2.5.x dan XOOPS 2.7.x. Tema 2.7.0 yang dihantar dalam `XoopsCore27` (`xswatch4`, `xswatch5`) secara eksplisit mengesyorkan modul daripada org ini.
 - [XOOPS Dokumentasi](https://github.com/XoopsDocs)
 - [XOOPS Tema](https://github.com/XoopsThemes)

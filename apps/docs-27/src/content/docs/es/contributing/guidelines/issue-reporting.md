@@ -13,7 +13,7 @@ description: "Cómo reportar errores, solicitudes de características y otros pr
 
 **Siempre buscar primero:**
 
-1. Ir a [Problemas de GitHub](https://github.com/XOOPS/XoopsCore27/issues)
+1. Ir a [Problemas de GitHub](https://github.com/XOOPS/xoops/issues)
 2. Buscar palabras clave relacionadas con su problema
 3. Verificar problemas cerrados - podría estar ya resuelto
 4. Ver solicitudes de cambios - podría estar en progreso

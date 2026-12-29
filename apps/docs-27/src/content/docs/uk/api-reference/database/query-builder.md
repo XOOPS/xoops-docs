@@ -746,4 +746,4 @@ echo 'Average order value: $' . number_format($avgOrderValue, 2);
 
 ---
 
-*Див. також: [XOOPS База даних API](https://github.com/XOOPS/XoopsCore27/tree/master/htdocs/class)*
+*Див. також: [XOOPS База даних API](https://github.com/XOOPS/xoops/tree/2.7.x/htdocs/class)*

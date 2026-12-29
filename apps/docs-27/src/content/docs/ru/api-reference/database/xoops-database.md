@@ -217,4 +217,4 @@ if (!$result) {
 
 ---
 
-*См. также: [API БД XOOPS](https://github.com/XOOPS/XoopsCore27)*
+*См. также: [API БД XOOPS](https://github.com/XOOPS/xoops)*

@@ -62,7 +62,7 @@ Perubahan yang diperlukan:
 - Perbarui tahun hak cipta dari `2018` ke `2026`.
 - Ganti referensi XOOPS 2.5.x dan 2.6.0 lama yang menjelaskan rilis saat ini.
 - Ganti panduan pengunduhan era SourceForge dengan Rilis GitHub:
-  - `https://github.com/XOOPS/XoopsCore27/releases`
+  - `https://github.com/XOOPS/xoops/releases`
 
 ### 1.2 Penyegaran tautan
 

@@ -14,7 +14,7 @@ XOOPSΤο 2.7.0 απαιτεί **PHP 8.2 or newer**. PHP 7.x and earlier are no 
 
 Για να σας βοηθήσουμε να εντοπίσετε και να επιδιορθώσετε αυτά τα ζητήματα,XOOPS2.7.0 στέλνει έναν **σαρωτή πριν από την πτήση** στο `upgrade/` κατάλογο που εξετάζει τα υπάρχοντα πρότυπά σας για γνωστές ασυμβατότητες του Smarty 4 και μπορεί να επιδιορθώσει αυτόματα πολλά από αυτά.
 
-**Ενέργεια:** Εάν κάνετε αναβάθμιση από το 2.5.x και έχετε προσαρμοσμένα θέματα ή παλαιότερες ενότητες, εκτελέστε το [Έλεγχος πριν από την πτήση](upgrading/upgrade/preflight.md) _πριν_ τρέξει τον κύριο αναβαθμιστή.
+**Ενέργεια:** Εάν κάνετε αναβάθμιση από το 2.5.x και έχετε προσαρμοσμένα θέματα ή παλαιότερες ενότητες, εκτελέστε το [Έλεγχος πριν από την πτήση](../../installation/upgrade/preflight/) _πριν_ τρέξει τον κύριο αναβαθμιστή.
 
 ## Εξαρτήσεις που διαχειρίζονται ο συνθέτηςXOOPSΤο 2.7.0 χρησιμοποιεί το **Composer** για τη διαχείριση τουPHP dependencies. These live in `xoops_lib/vendor/`. Third-party libraries that were previously bundled into the core or into modules — PHPMailer, HTMLPurifier, Smarty, and others — are now supplied through Composer.**Ενέργεια:** Οι περισσότεροι χειριστές τοποθεσιών δεν χρειάζεται να κάνουν τίποτα — απελευθερώστε τα tarball με αποστολή ` vendor/` ήδη κατοικημένη. Εάν μετακινείτε ή αναβαθμίζετε έναν ιστότοπο, αντιγράψτε ολόκληρο ` xoops_lib/` δέντρο, συμπεριλαμβανομένων ` vendor/`. Προγραμματιστές που κλωνοποιούν τοgit repository should run ` composer install ` inside ` htdocs/xoops_lib/`. See [Notes for Developers](notes-for-developers/developers.md).## Νέες σκληρυμένες προτιμήσεις cookie περιόδου λειτουργίας
 
@@ -62,4 +62,4 @@ XOOPSΤο 2.7.0 απαιτεί **PHP 8.2 or newer**. PHP 7.x and earlier are no 
 ## Πού να πάτε μετά
 
 * Ξεκινάτε φρέσκα; Συνέχεια στις [Απαιτήσεις](installation/requirements.md).
-* Αναβάθμιση από 2.5.x; Ξεκινήστε με [Αναβάθμιση](upgrading/upgrade/README.md), στη συνέχεια εκτελέστε το [Έλεγχος πριν από την πτήση](upgrading/upgrade/preflight.md).
+* Αναβάθμιση από 2.5.x; Ξεκινήστε με [Αναβάθμιση](../../installation/upgrade/), στη συνέχεια εκτελέστε το [Έλεγχος πριν από την πτήση](../../installation/upgrade/preflight/).

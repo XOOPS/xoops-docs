@@ -21,7 +21,7 @@ Ez a legnagyobb változás a meglévő webhelyeken. A XOOPS 2.7.0 a **Smarty 4**
 
 A problémák azonosítása és kijavítása érdekében a XOOPS 2.7.0 egy **preflight scannert** szállít a `upgrade/` könyvtárban, amely megvizsgálja a meglévő sablonokat ismert Smarty 4-kompatibilitások keresésére, és ezek közül sokat automatikusan kijavít.
 
-**Teendő:** Ha a 2.5.x verzióról frissít, és egyéni témákkal vagy régebbi modulokkal rendelkezik, futtassa a [Futtatás előtti ellenőrzést](upgrading/upgrade/preflight.md) a fő frissítő futtatása előtt.
+**Teendő:** Ha a 2.5.x verzióról frissít, és egyéni témákkal vagy régebbi modulokkal rendelkezik, futtassa a [Futtatás előtti ellenőrzést](../../installation/upgrade/preflight/) a fő frissítő futtatása előtt.
 
 ## Zeneszerző által kezelt függőségek
 
@@ -79,4 +79,4 @@ A biztonság kedvéért a XOOPS ezen részei ugyanúgy működnek a 2.7.0-ban, m
 ## Merre tovább
 
 * Újra indul? Tovább a következőhöz: [Követelmények](installation/requirements.md).
-* Frissítés a 2.5.x verzióról? Kezdje a [Frissítéssel](upgrading/upgrade/README.md), majd futtassa a [Futtatás előtti ellenőrzést](upgrading/upgrade/preflight.md).
+* Frissítés a 2.5.x verzióról? Kezdje a [Frissítéssel](../../installation/upgrade/), majd futtassa a [Futtatás előtti ellenőrzést](../../installation/upgrade/preflight/).

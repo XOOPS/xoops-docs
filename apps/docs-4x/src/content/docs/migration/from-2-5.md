@@ -44,7 +44,7 @@ If a module stops, look for a new version in the organization [XoopsModules](htt
 
 ## Trip 2: XOOPS 2.7
 
-XOOPS 2.7 needs PHP 8.2 or newer, which you have now, and MySQL 5.7 or MariaDB 10.6.
+XOOPS 2.7 needs PHP 8.2 or newer, which you have now, and MySQL 5.7.8 or MariaDB 10.6.
 
 1. Copy the new files over your site, but not the folder `install`. Your `mainfile.php` stays.
 2. Copy the folder `upgrade` to your site and open `/upgrade` in the browser.

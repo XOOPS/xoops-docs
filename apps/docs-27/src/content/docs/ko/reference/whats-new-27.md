@@ -22,7 +22,7 @@ XOOPS 2.7.0에는 **PHP 8.2 이상**이 필요합니다. PHP 7.x 이하 버전�
 
 이러한 문제를 식별하고 해결하는 데 도움을 주기 위해 XOOPS 2.7.0은 기존 템플릿에서 알려진 Smarty 4 비호환성을 검사하고 그 중 많은 부분을 자동으로 복구할 수 있는 **프리플라이트 스캐너**를 `upgrade/` 디렉터리에 제공합니다.
 
-**조치:** 2.5.x에서 업그레이드하고 사용자 정의 테마나 이전 모듈이 있는 경우 기본 업그레이드 프로그램을 실행하기 _전에_ [실행 전 확인](upgrading/upgrade/preflight.md)을 실행하세요.
+**조치:** 2.5.x에서 업그레이드하고 사용자 정의 테마나 이전 모듈이 있는 경우 기본 업그레이드 프로그램을 실행하기 _전에_ [실행 전 확인](../../installation/upgrade/preflight/)을 실행하세요.
 
 ## Composer 관리 종속성
 
@@ -82,4 +82,4 @@ XOOPS 2.7.0의 관리 테마는 이제 개별 시스템 관리 템플릿을 재�
 ## 다음은 어디로 갈까?
 
 * 새롭게 시작하시나요? [요구사항](installation/requirements.md)을 계속 진행하세요.
-* 2.5.x에서 업그레이드하시나요? [업그레이드](upgrading/upgrade/README.md)로 시작한 다음 [실행 전 확인](upgrading/upgrade/preflight.md)을 실행하세요.
+* 2.5.x에서 업그레이드하시나요? [업그레이드](../../installation/upgrade/)로 시작한 다음 [실행 전 확인](../../installation/upgrade/preflight/)을 실행하세요.

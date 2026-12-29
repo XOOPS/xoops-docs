@@ -44,11 +44,11 @@ XOOPS 是一個開源項目，欣然接受社區貢獻。無論您是修復錯�
 ```bash
 # 在 GitHub 上 Fork 存儲庫
 # 然後 Clone 您的 Fork
-git clone https://github.com/YOUR_USERNAME/XoopsCore27.git
-cd XoopsCore27
+git clone https://github.com/YOUR_USERNAME/xoops.git
+cd xoops
 
 # 添加上游遠程
-git remote add upstream https://github.com/XOOPS/XoopsCore27.git
+git remote add upstream https://github.com/XOOPS/xoops.git
 
 # 安裝依賴
 composer install
@@ -352,8 +352,8 @@ ADR 記錄重要的架構決策。
 
 ## 📚 資源
 
-- [GitHub 存儲庫](https://github.com/XOOPS/XoopsCore27)
-- [問題跟踪器](https://github.com/XOOPS/XoopsCore27/issues)
+- [GitHub 存儲庫](https://github.com/XOOPS/xoops)
+- [問題跟踪器](https://github.com/XOOPS/xoops/issues)
 - [XOOPS 論壇](https://xoops.org/modules/newbb/)
 - [Discord 社區](https://discord.gg/xoops)
 

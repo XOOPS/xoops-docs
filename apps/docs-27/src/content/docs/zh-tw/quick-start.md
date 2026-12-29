@@ -8,17 +8,17 @@ description: 在 5 分鐘內讓 XOOPS 2.7 運行起來。
 | 組件  | 最低要求                 | 推薦配置   |
 |------------|-------------------------|---------------|
 | PHP        | 8.2                    | 8.4+         |
-| MySQL      | 5.7                     | 8.0+          |
+| MySQL      | 5.7.8                   | 8.0+          |
 | MariaDB    | 10.6                    | 10.11+        |
 | 網頁伺服器 | Apache 2.4 / Nginx 1.20 | 最新穩定版本 |
 
 ## 下載
 
-從 [GitHub Releases](https://github.com/XOOPS/XoopsCore27/releases) 下載最新版本。
+從 [GitHub Releases](https://github.com/XOOPS/xoops/releases) 下載最新版本。
 
 ```bash
 # 或直接克隆
-git clone https://github.com/XOOPS/XoopsCore27.git mysite
+git clone https://github.com/XOOPS/xoops.git mysite
 cd mysite
 ```
 

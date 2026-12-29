@@ -58,8 +58,8 @@ XOOPS תומך באופן מלא בשפות מרובות בתים, כולל יפ
 
 כדי לראות מה צפוי, בדוק את מאגרי ה-GitHub שלנו:
 
-- [XOOPS 2.7.x Core](https://github.com/XOOPS/XoopsCore27)
-- [XOOPS 2.7.x מהדורות](https://github.com/XOOPS/XoopsCore27/releases)
+- [XOOPS 2.7.x Core](https://github.com/XOOPS/xoops)
+- [XOOPS 2.7.x מהדורות](https://github.com/XOOPS/xoops/releases)
 - [מודולים XOOPS](https://github.com/XoopsModules25x) - מודולים בתחזוקה של הקהילה. הארגון נקרא `XoopsModules25x` מסיבות היסטוריות; זהו הבית הקנוני עבור מודולים המשמשים גם עם XOOPS 2.5.x וגם XOOPS 2.7.x. ערכות הנושא 2.7.0 שנשלחו ב-`XoopsCore27` (`xswatch4`, `xswatch5`) ממליצים במפורש על מודולים מארגון זה.
 - [תיעוד XOOPS](https://github.com/XoopsDocs)
 - [XOOPS ערכות נושא](https://github.com/XoopsThemes)

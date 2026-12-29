@@ -12,7 +12,7 @@ description: "Kako učinkovito prijaviti napake, zahteve po funkcijah in druge t
 
 **Vedno išči najprej:**
 
-1. Pojdite na [Težave GitHub](https://github.com/XOOPS/XoopsCore27/issues)
+1. Pojdite na [Težave GitHub](https://github.com/XOOPS/xoops/issues)
 2. Poiščite ključne besede, povezane z vašo težavo
 3. Preverite zaprte težave – morda so že rešene
 4. Poglejte zahteve za vlečenje – morda so v teku

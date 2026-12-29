@@ -523,4 +523,4 @@ if ($article->validate() && $article->cleanVars()) {
 
 ---
 
-*Glejte tudi: [XOOPS Izvorna koda](https://github.com/XOOPS/XoopsCore27/blob/master/htdocs/class/xoopsobject.php)*
+*Glejte tudi: [XOOPS Izvorna koda](https://github.com/XOOPS/xoops/blob/2.7.x/htdocs/class/xoopsobject.php)*

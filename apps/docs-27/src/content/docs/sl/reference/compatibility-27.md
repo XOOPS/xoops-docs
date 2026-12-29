@@ -59,7 +59,7 @@ Zahtevane spremembe:
 - Posodobite leto avtorskih pravic iz `2018` na `2026`.
 - Zamenjajte stare reference XOOPS 2.5.x in 2.6.0, kjer opisujejo trenutno izdajo.
 - Zamenjajte navodila za prenos iz obdobja SourceForge z izdajami GitHub:
-  - `https://github.com/XOOPS/XoopsCore27/releases`
+  - `https://github.com/XOOPS/xoops/releases`
 
 ### 1.2 Osvežitev povezave
 

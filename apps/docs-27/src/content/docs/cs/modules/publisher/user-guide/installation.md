@@ -17,7 +17,7 @@ description: "Podrobné pokyny pro instalaci a inicializaci modulu Publisher"
 |-------------|---------|-------|
 | XOOPS | 2.5.10 a více | Platforma Core CMS |
 | PHP | 7,1+ | Doporučeno PHP 8.x |
-| MySQL | 5,7+ | Databázový server |
+| MySQL | 5.7.8+ | Databázový server |
 | Webový server | Apache/Nginx | S podporou přepisování |
 
 ### Rozšíření PHP

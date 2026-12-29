@@ -387,7 +387,7 @@ diff -r /path/to/xoops /path/to/fresh-xoops
 ## 📚 Sumber Daya Eksternal
 
 - [Forum XOOPS](https://xoops.org/modules/newbb/)
-- [Masalah GitHub](https://github.com/XOOPS/XoopsCore27/issues)
+- [Masalah GitHub](https://github.com/XOOPS/xoops/issues)
 - [Referensi Kesalahan PHP](https://www.php.net/manual/en/errorfunc.constants.php)
 
 ---

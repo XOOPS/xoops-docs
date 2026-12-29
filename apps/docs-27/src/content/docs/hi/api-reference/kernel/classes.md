@@ -491,4 +491,4 @@ set_exception_handler(function($exception) {
 
 ---
 
-*यह भी देखें: [XOOPS कर्नेल स्रोत](https://github.com/XOOPS/XoopsCore27/tree/master/htdocs/class)*
+*यह भी देखें: [XOOPS कर्नेल स्रोत](https://github.com/XOOPS/xoops/tree/2.7.x/htdocs/class)*

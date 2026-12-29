@@ -16,7 +16,7 @@ description: "Navodila po korakih za namestitev in inicializacijo modula Publish
 |-------------|---------|-------|
 | XOOPS | 2.5.10+ | Osnovna platforma CMS |
 | PHP | 7,1+ | PHP 8.x priporočeno |
-| MySQL | 5,7+ | Strežnik baze podatkov |
+| MySQL | 5.7.8+ | Strežnik baze podatkov |
 | Spletni strežnik | Apache/Nginx | S podporo za ponovno pisanje |
 
 ### PHP Razširitve

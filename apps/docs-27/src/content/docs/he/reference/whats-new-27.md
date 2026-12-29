@@ -22,7 +22,7 @@ XOOPS 2.7.0 דורש **PHP 8.2 ומעלה**. PHP 7.x ומעלה אינם נתמ�
 
 כדי לעזור לך לזהות ולתקן בעיות אלה, XOOPS 2.7.0 שולח **סורק טרום-טיסה** ב- `upgrade/` ספרייה שבודקת את התבניות הקיימות שלך עבור ידועות Smarty 4 אי תאימות ויכול לתקן באופן אוטומטי רבים מהם.
 
-**פעולה:** אם אתה משדרג מ-2.5.x ויש לך ערכות נושא מותאמות אישית או מודולים ישנים יותר, הפעל את [Preflight Check](upgrading/upgrade/preflight.md) _לפני_ הפעלת המשדרג הראשי.
+**פעולה:** אם אתה משדרג מ-2.5.x ויש לך ערכות נושא מותאמות אישית או מודולים ישנים יותר, הפעל את [Preflight Check](../../installation/upgrade/preflight/) _לפני_ הפעלת המשדרג הראשי.
 
 ## Composer-managed תלות
 
@@ -82,4 +82,4 @@ XOOPS 2.7.0 נשלח עם ערכות נושא חזיתיות מעודכנות:
 ## לאן ללכת הלאה
 
 * מתחילים טריים? המשך ל [Requirements](installation/requirements.md).
-* שדרוג מ-2.5.x? התחל עם [Upgrading](upgrading/upgrade/README.md), ואז הפעל את [Preflight Check](upgrading/upgrade/preflight.md).
+* שדרוג מ-2.5.x? התחל עם [Upgrading](../../installation/upgrade/), ואז הפעל את [Preflight Check](../../installation/upgrade/preflight/).

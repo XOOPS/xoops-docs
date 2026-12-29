@@ -55,8 +55,8 @@ Sustav tema omogućuje i administrators i korisnicima promjenu izgleda cijele st
 
 ### Trenutačni razvoj je na GitHubu
 
-Kako biste vidjeli što dolazi, pogledajte naša GitHub spremišta:- [XOOPS 2.7.x jezgra](https://github.com/XOOPS/XoopsCore27)
-- [XOOPS 2.7.x izdanja](https://github.com/XOOPS/XoopsCore27/releases)
+Kako biste vidjeli što dolazi, pogledajte naša GitHub spremišta:- [XOOPS 2.7.x jezgra](https://github.com/XOOPS/xoops)
+- [XOOPS 2.7.x izdanja](https://github.com/XOOPS/xoops/releases)
 - [XOOPS moduli](https://github.com/XoopsModules25x) — modules održava zajednica. Organizacija je nazvana `XoopsModules25x` iz povijesnih razloga; to je kanonski dom za modules koji se koristi sa XOOPS 2.5.x i XOOPS 2.7.x. 2.7.0 themes isporučen u `XoopsCore27` (`xswatch4`, `xswatch5`) izričito preporučuje modules iz ove org.
 - [XOOPS dokumentacija](https://github.com/XoopsDocs)
 - [XOOPS teme](https://github.com/XoopsThemes)

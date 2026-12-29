@@ -57,8 +57,8 @@ XOOPS जापानी, सरलीकृत और पारंपरिक 
 
 यह देखने के लिए कि क्या आ रहा है, कृपया हमारी GitHub रिपॉजिटरी देखें:
 
-- [XOOPS 2.7.x कोर](https://github.com/XOOPS/XoopsCore27)
-- [XOOPS 2.7.x रिलीज़](https://github.com/XOOPS/XoopsCore27/releases)
+- [XOOPS 2.7.x कोर](https://github.com/XOOPS/xoops)
+- [XOOPS 2.7.x रिलीज़](https://github.com/XOOPS/xoops/releases)
 - [XOOPS मॉड्यूल](https://github.com/XoopsModules25x) - समुदाय द्वारा बनाए गए मॉड्यूल। ऐतिहासिक कारणों से संगठन का नाम `XoopsModules25x` रखा गया है; यह XOOPS 2.5.x और XOOPS 2.7.x दोनों के साथ उपयोग किए जाने वाले मॉड्यूल के लिए कैनोनिकल होम है। `XoopsCore27` (`xswatch4`, `xswatch5`) में भेजे गए 2.7.0 थीम स्पष्ट रूप से इस संगठन से मॉड्यूल की अनुशंसा करते हैं।
 - [XOOPS दस्तावेज़ीकरण](https://github.com/XoopsDocs)
 - [XOOPS थीम्स](https://github.com/XoopsThemes)

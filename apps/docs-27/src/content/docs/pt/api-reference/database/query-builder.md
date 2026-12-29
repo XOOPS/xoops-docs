@@ -839,4 +839,4 @@ echo 'Valor médio de pedido: $' . number_format($avgOrderValue, 2);
 
 ---
 
-*Veja também: [API de Banco de Dados do XOOPS](https://github.com/XOOPS/XoopsCore27/tree/master/htdocs/class)*
+*Veja também: [API de Banco de Dados do XOOPS](https://github.com/XOOPS/xoops/tree/2.7.x/htdocs/class)*

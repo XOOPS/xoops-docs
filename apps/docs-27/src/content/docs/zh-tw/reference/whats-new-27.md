@@ -22,7 +22,7 @@ XOOPS 2.7.0 需要 **PHP 8.2 或更新版本**。不再支援 PHP 7.x 及更早�
 
 為幫助您識別和修復這些問題，XOOPS 2.7.0 在 `upgrade/` 目錄中附帶一個**預檢掃描器**，它檢查現有樣板中已知的 Smarty 4 不相容之處，並可自動修復其中許多。
 
-**動作：** 如果您正從 2.5.x 升級並有自訂主題或較舊模組，請在執行主要升級程式前執行[預檢檢查](upgrading/upgrade/preflight.md)。
+**動作：** 如果您正從 2.5.x 升級並有自訂主題或較舊模組，請在執行主要升級程式前執行[預檢檢查](../../installation/upgrade/preflight/)。
 
 ## Composer 管理的相依性
 
@@ -82,4 +82,4 @@ XOOPS 2.7.0 中的管理員主題現在可以覆寫個別系統管理員樣板�
 ## 接下來要去的地方
 
 * 從頭開始？繼續進行[要求](installation/requirements.md)。
-* 從 2.5.x 升級？開始使用[升級](upgrading/upgrade/README.md)，然後執行[預檢檢查](upgrading/upgrade/preflight.md)。
+* 從 2.5.x 升級？開始使用[升級](../../installation/upgrade/)，然後執行[預檢檢查](../../installation/upgrade/preflight/)。

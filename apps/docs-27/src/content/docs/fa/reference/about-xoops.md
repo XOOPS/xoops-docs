@@ -57,8 +57,8 @@ XOOPS به طور کامل از زبان های چند بایتی، از جمل�
 
 برای دیدن آنچه در راه است، لطفاً مخازن GitHub ما را بررسی کنید:
 
-- [XOOPS 2.7.x Core](https://github.com/XOOPS/XoopsCore27)
-- [XOOPS 2.7.x Releases](https://github.com/XOOPS/XoopsCore27/releases)
+- [XOOPS 2.7.x Core](https://github.com/XOOPS/xoops)
+- [XOOPS 2.7.x Releases](https://github.com/XOOPS/xoops/releases)
 - [ماژول‌های XOOPS](https://github.com/XoopsModules25x) - ماژول‌های نگهداری شده توسط جامعه. این سازمان بنا به دلایل تاریخی `XoopsModules25x` نامگذاری شده است. این خانه متعارف برای ماژول‌هایی است که با XOOPS 2.5.x و XOOPS 2.7.x استفاده می‌شوند. تم های 2.7.0 ارسال شده در `XoopsCore27` (`xswatch4`، `xswatch5`) به صراحت ماژول های این سازمان را توصیه می کنند.
 - [اسناد XOOPS](https://github.com/XoopsDocs)
 - [زمینه‌های XOOPS](https://github.com/XoopsThemes)

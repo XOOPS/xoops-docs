@@ -22,7 +22,7 @@ To jest największa zmiana dla istniejących witryn. XOOPS 2.7.0 używa **Smarty
 
 Aby pomóc w identyfikacji i naprawie tych problemów, XOOPS 2.7.0 zawiera **skaner preflight** w katalogu `upgrade/`, który bada istniejące szablony pod kątem znanych niezgodności Smarty 4 i może automatycznie naprawić wiele z nich.
 
-**Działanie:** Jeśli aktualizujesz z 2.5.x i masz niestandardowe motywy lub starsze moduły, uruchom [Sprawdzenie preflight](upgrading/upgrade/preflight.md) _przed_ uruchomieniem głównego updatera.
+**Działanie:** Jeśli aktualizujesz z 2.5.x i masz niestandardowe motywy lub starsze moduły, uruchom [Sprawdzenie preflight](../../installation/upgrade/preflight/) _przed_ uruchomieniem głównego updatera.
 
 ## Zależności zarządzane przez Composer
 
@@ -82,4 +82,4 @@ Na uspokojenie, te części XOOPS pracują w taki sam sposób w 2.7.0, jak w 2.5
 ## Gdzie iść dalej
 
 * Zaczynasz od nowa? Przejdź do [Wymagania](installation/requirements.md).
-* Aktualizujesz z 2.5.x? Zacznij od [Aktualizacji](upgrading/upgrade/README.md), a następnie uruchom [Sprawdzenie preflight](upgrading/upgrade/preflight.md).
+* Aktualizujesz z 2.5.x? Zacznij od [Aktualizacji](../../installation/upgrade/), a następnie uruchom [Sprawdzenie preflight](../../installation/upgrade/preflight/).

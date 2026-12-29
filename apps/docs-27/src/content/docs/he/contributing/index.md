@@ -42,11 +42,11 @@ XOOPS הוא פרויקט בקוד פתוח המשגשג על תרומות מה�
 ```bash
 # Fork the repository on GitHub
 # Then clone your fork
-git clone https://github.com/YOUR_USERNAME/XoopsCore27.git
-cd XoopsCore27
+git clone https://github.com/YOUR_USERNAME/xoops.git
+cd xoops
 
 # Add upstream remote
-git remote add upstream https://github.com/XOOPS/XoopsCore27.git
+git remote add upstream https://github.com/XOOPS/xoops.git
 
 # Install dependencies
 composer install
@@ -332,8 +332,8 @@ What other options were evaluated?
 
 ## 📚 משאבים
 
-- [GitHub מאגר](https://github.com/XOOPS/XoopsCore27)
-- [מעקב אחר בעיות](https://github.com/XOOPS/XoopsCore27/issues)
+- [GitHub מאגר](https://github.com/XOOPS/xoops)
+- [מעקב אחר בעיות](https://github.com/XOOPS/xoops/issues)
 - [XOOPS פורומים](https://xoops.org/modules/newbb/)
 - [קהילת דיסקורד](https://discord.gg/xoops)
 

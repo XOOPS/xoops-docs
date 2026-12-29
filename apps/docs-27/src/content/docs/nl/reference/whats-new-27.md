@@ -21,7 +21,7 @@ Dit is de grootste verandering voor bestaande sites. XOOPS 2.7.0 gebruikt **Smar
 
 Om u te helpen deze problemen te identificeren en te repareren, levert XOOPS 2.7.0 een **preflightscanner** in de `upgrade/`-directory die uw bestaande sjablonen onderzoekt op bekende Smarty 4-incompatibiliteiten en veel daarvan automatisch kan repareren.
 
-**Actie:** Als u een upgrade uitvoert vanaf 2.5.x en aangepaste thema's of oudere modules hebt, voert u de [Preflightcontrole](upgrading/upgrade/preflight.md) uit voordat_ u de hoofdupgrade uitvoert.
+**Actie:** Als u een upgrade uitvoert vanaf 2.5.x en aangepaste thema's of oudere modules hebt, voert u de [Preflightcontrole](../../installation/upgrade/preflight/) uit voordat_ u de hoofdupgrade uitvoert.
 
 ## Door de componist beheerde afhankelijkheden
 
@@ -79,4 +79,4 @@ Ter geruststelling: deze onderdelen van XOOPS werken in 2.7.0 op dezelfde manier
 ## Waar nu heen
 
 * Vers beginnen? Ga verder naar [Vereisten](installation/requirements.md).
-* Upgraden vanaf 2.5.x? Begin met [Upgraden](upgrading/upgrade/README.md) en voer vervolgens de [Preflightcontrole](upgrading/upgrade/preflight.md) uit.
+* Upgraden vanaf 2.5.x? Begin met [Upgraden](../../installation/upgrade/) en voer vervolgens de [Preflightcontrole](../../installation/upgrade/preflight/) uit.

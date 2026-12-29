@@ -62,7 +62,7 @@ title: "XOOPS 2.7.0 本指南相容性檢查"
 - 將著作權年份從 `2018` 更新為 `2026`。
 - 在其中描述目前版本的舊 XOOPS 2.5.x 和 2.6.0 參考資料。
 - 將 SourceForge 時代的下載指南替換為 GitHub 發行版：
-  - `https://github.com/XOOPS/XoopsCore27/releases`
+  - `https://github.com/XOOPS/xoops/releases`
 
 ### 1.2 連結重新整理
 

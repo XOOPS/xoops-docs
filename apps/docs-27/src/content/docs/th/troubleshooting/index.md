@@ -360,7 +360,7 @@ diff -r /path/to/xoops /path/to/fresh-xoops
 ## 📚 แหล่งข้อมูลภายนอก
 
 - [XOOPS ฟอรั่ม](https://xoops.org/modules/newbb/)
-- [ปัญหา GitHub](https://github.com/XOOPS/XoopsCore27/issues)
+- [ปัญหา GitHub](https://github.com/XOOPS/xoops/issues)
 - [PHP การอ้างอิงข้อผิดพลาด](https://www.php.net/manual/en/errorfunc.constants.php)
 
 ---

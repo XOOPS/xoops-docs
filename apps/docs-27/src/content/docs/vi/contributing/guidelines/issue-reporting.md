@@ -12,7 +12,7 @@ description: "Cách báo cáo lỗi, yêu cầu tính năng và các vấn đề
 
 **Luôn tìm kiếm đầu tiên:**
 
-1. Đi tới [Sự cố GitHub](https://github.com/XOOPS/XoopsCore27/issues)
+1. Đi tới [Sự cố GitHub](https://github.com/XOOPS/xoops/issues)
 2. Tìm kiếm từ khóa liên quan đến vấn đề của bạn
 3. Kiểm tra các vấn đề đã đóng - có thể đã được giải quyết
 4. Xem các yêu cầu kéo - có thể đang được tiến hành

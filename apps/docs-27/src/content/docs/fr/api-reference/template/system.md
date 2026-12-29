@@ -659,4 +659,4 @@ Modèle :
 
 ---
 
-*Voir aussi : [Documentation Smarty](https://www.smarty.net/docs) | [API de modèles XOOPS](https://github.com/XOOPS/XoopsCore27/tree/master/htdocs/class)*
+*Voir aussi : [Documentation Smarty](https://www.smarty.net/docs) | [API de modèles XOOPS](https://github.com/XOOPS/xoops/tree/2.7.x/htdocs/class)*

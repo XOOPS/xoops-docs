@@ -79,4 +79,4 @@ XOOPS 2.7.0 มาพร้อมกับธีมส่วนหน้าท�
 ##จะไปไหนต่อ.
 
 * เริ่มต้นใหม่? ดำเนินการต่อใน[ข้อกำหนด](installation/requirements.md)
-* อัปเกรดจาก 2.5.x? เริ่มต้นด้วย [การอัปเกรด](upgrading/upgrade/README.md) จากนั้นเรียกใช้ [การตรวจสอบก่อนการบิน](upgrading/upgrade/preflight.md)
+* อัปเกรดจาก 2.5.x? เริ่มต้นด้วย [การอัปเกรด](../../installation/upgrade/) จากนั้นเรียกใช้ [การตรวจสอบก่อนการบิน](../../installation/upgrade/preflight/)

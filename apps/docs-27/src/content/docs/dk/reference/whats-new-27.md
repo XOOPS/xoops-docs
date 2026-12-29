@@ -22,7 +22,7 @@ Dette er den største enkeltstående ændring for eksisterende websteder. XOOPS 
 
 For at hjælpe dig med at identificere og reparere disse problemer, sender XOOPS 2.7.0 en **preflight-scanner** i `upgrade/`-biblioteket, der undersøger dine eksisterende skabeloner for kendte Smarty 4-inkompatibiliteter og automatisk kan reparere mange af dem.
 
-**Handling:** Hvis du opgraderer fra 2.5.x og har brugerdefinerede temaer eller ældre moduler, skal du køre [Preflight Check](upgrading/upgrade/preflight.md) _før_ du kører hovedopgraderingen.
+**Handling:** Hvis du opgraderer fra 2.5.x og har brugerdefinerede temaer eller ældre moduler, skal du køre [Preflight Check](../../installation/upgrade/preflight/) _før_ du kører hovedopgraderingen.
 
 ## Komponiststyrede afhængigheder
 
@@ -80,4 +80,4 @@ Af hensyn til sikkerheden fungerer disse dele af XOOPS på samme måde i 2.7.0, 
 ## Hvor skal man hen næste gang
 
 * Starter du på en frisk? Fortsæt til [Requirements](installation/requirements.md).
-* Opgradering fra 2.5.x? Start med [Opgradering](upgrading/upgrade/README.md), kør derefter [Preflight Check](upgrading/upgrade/preflight.md).
+* Opgradering fra 2.5.x? Start med [Opgradering](../../installation/upgrade/), kør derefter [Preflight Check](../../installation/upgrade/preflight/).

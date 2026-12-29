@@ -340,7 +340,7 @@ diff -r /path/to/xoops /path/to/fresh-xoops
 ## 📚 Зовнішні ресурси
 
 - [XOOPS Форуми](https://XOOPS.org/modules/newbb/)
-- [Проблеми GitHub](https://github.com/XOOPS/XoopsCore27/issues)
+- [Проблеми GitHub](https://github.com/XOOPS/xoops/issues)
 - [PHP Посилання на помилку](https://www.php.net/manual/en/errorfunc.constants.php)
 
 ---

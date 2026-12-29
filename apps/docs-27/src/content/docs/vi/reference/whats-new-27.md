@@ -21,7 +21,7 @@ Các cảnh báo cũ về vấn đề tương thích PHP/MySQL 8 không còn áp
 
 Để giúp bạn xác định và khắc phục những sự cố này, XOOPS 2.7.0 cung cấp **máy quét trước** trong thư mục `upgrade/` để kiểm tra templates hiện có của bạn để tìm những điểm không tương thích với Smarty 4 đã biết và có thể tự động sửa chữa nhiều vấn đề trong số đó.
 
-**Hành động:** Nếu bạn đang nâng cấp từ 2.5.x và có themes tùy chỉnh trở lên modules, hãy chạy [Kiểm tra trước](upgrading/upgrade/preflight.md) _trước khi_ chạy trình nâng cấp chính.
+**Hành động:** Nếu bạn đang nâng cấp từ 2.5.x và có themes tùy chỉnh trở lên modules, hãy chạy [Kiểm tra trước](../../installation/upgrade/preflight/) _trước khi_ chạy trình nâng cấp chính.
 
 ## Các phần phụ thuộc do nhà soạn nhạc quản lý
 
@@ -79,4 +79,4 @@ Quản trị viên themes trong XOOPS 2.7.0 hiện có thể ghi đè hệ thố
 ## Đi đâu tiếp theo
 
 * Bắt đầu mới? Tiếp tục tới [Yêu cầu](installation/requirements.md).
-* Nâng cấp từ 2.5.x? Bắt đầu với [Nâng cấp](upgrading/upgrade/README.md), sau đó chạy [Kiểm tra trước chuyến bay](upgrading/upgrade/preflight.md).
+* Nâng cấp từ 2.5.x? Bắt đầu với [Nâng cấp](../../installation/upgrade/), sau đó chạy [Kiểm tra trước chuyến bay](../../installation/upgrade/preflight/).

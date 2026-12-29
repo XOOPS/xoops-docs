@@ -22,7 +22,7 @@ Toto je největší změna pro stávající weby. XOOPS 2.7.0 používá jako sv
 
 Aby vám pomohl identifikovat a opravit tyto problémy, XOOPS 2.7.0 dodává **preflight scanner** v adresáři `upgrade/`, který prozkoumá vaše stávající šablony na známé nekompatibility Smarty 4 a dokáže automaticky opravit mnoho z nich.
 
-**Akce:** Pokud upgradujete z 2.5.xa máte vlastní motivy nebo starší moduly, spusťte [Preflight Check](upgrading/upgrade/preflight.md) _před_ spuštěním hlavního upgradu.
+**Akce:** Pokud upgradujete z 2.5.xa máte vlastní motivy nebo starší moduly, spusťte [Preflight Check](../../installation/upgrade/preflight/) _před_ spuštěním hlavního upgradu.
 
 ## Závislosti spravované Composer
 
@@ -80,4 +80,4 @@ Pro jistotu, tyto části XOOPS fungují ve verzi 2.7.0 stejným způsobem jako 
 ## Kam dál
 
 * Začínáte znovu? Pokračujte na [Požadavky](installation/requirements.md).
-* Upgrade z 2.5.x? Začněte s [Upgrading](upgrading/upgrade/README.md), poté spusťte [Preflight Check](upgrading/upgrade/preflight.md).
+* Upgrade z 2.5.x? Začněte s [Upgrading](../../installation/upgrade/), poté spusťte [Preflight Check](../../installation/upgrade/preflight/).

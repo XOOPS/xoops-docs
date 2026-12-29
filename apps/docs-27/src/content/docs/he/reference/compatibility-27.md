@@ -62,7 +62,7 @@ title: "סקירת תאימות XOOPS 2.7.0 עבור מדריך זה"
 - עדכן את שנת זכויות היוצרים מ-`2018` ל-`2026`.
 - החלף הפניות ישנות של XOOPS 2.5.x ו-2.6.0 היכן שהם מתארים את המהדורה הנוכחית.
 - החלף את הנחיות ההורדה מתקופת SourceForge עם מהדורות GitHub:
-  - `https://github.com/XOOPS/XoopsCore27/releases`
+  - `https://github.com/XOOPS/xoops/releases`
 
 ### 1.2 רענון קישור
 

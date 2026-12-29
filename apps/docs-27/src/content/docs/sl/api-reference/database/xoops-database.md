@@ -696,4 +696,4 @@ $db->commit();  // or $db->rollback();
 
 ---
 
-*Glejte tudi: [XOOPS Izvorna koda](https://github.com/XOOPS/XoopsCore27/tree/master/htdocs/class/database)*
+*Glejte tudi: [XOOPS Izvorna koda](https://github.com/XOOPS/xoops/tree/2.7.x/htdocs/class/database)*

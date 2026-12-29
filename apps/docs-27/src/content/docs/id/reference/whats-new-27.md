@@ -22,7 +22,7 @@ Ini adalah perubahan terbesar pada situs yang sudah ada. XOOPS 2.7.0 menggunakan
 
 Untuk membantu Anda mengidentifikasi dan memperbaiki masalah ini, XOOPS 2.7.0 mengirimkan **pemindai preflight** di direktori `upgrade/` yang memeriksa template Anda yang ada untuk mengetahui ketidakcocokan Smarty 4 dan dapat memperbaiki banyak di antaranya secara otomatis.
 
-**Tindakan:** Jika Anda meningkatkan versi dari 2.5.x dan memiliki theme khusus atau module lama, jalankan [Pemeriksaan Preflight](upgrading/upgrade/preflight.md) _before_ menjalankan pemutakhiran utama.
+**Tindakan:** Jika Anda meningkatkan versi dari 2.5.x dan memiliki theme khusus atau module lama, jalankan [Pemeriksaan Preflight](../../installation/upgrade/preflight/) _before_ menjalankan pemutakhiran utama.
 
 ## Dependensi yang dikelola komposer
 
@@ -80,4 +80,4 @@ Untuk meyakinkan, bagian XOOPS ini bekerja dengan cara yang sama di 2.7.0 sepert
 ## Ke mana harus pergi selanjutnya
 
 * Mulai baru? Lanjutkan ke [Persyaratan](installation/requirements.md).
-* Meningkatkan dari 2.5.x? Mulailah dengan [Peningkatan](upgrading/upgrade/README.md), lalu jalankan [Pemeriksaan Preflight](upgrading/upgrade/preflight.md).
+* Meningkatkan dari 2.5.x? Mulailah dengan [Peningkatan](../../installation/upgrade/), lalu jalankan [Pemeriksaan Preflight](../../installation/upgrade/preflight/).
