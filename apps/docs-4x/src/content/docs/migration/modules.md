@@ -227,7 +227,7 @@ spl_autoload_register(static function (string $class): void {
 
 ### Now you can test
 
-Before, a test needed a database, a member and a browser. The rules need none of them, only PHPUnit and the small file from above:
+Before, a test needed a database, a member and a browser. The rules need none of them, only PHPUnit 10 or newer and the small file from above:
 
 ```php title="tests/NoticeTest.php"
 <?php
