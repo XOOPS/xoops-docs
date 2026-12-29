@@ -418,7 +418,7 @@ if (Request::getMethod() === 'POST') {
     } catch (LoanRefused $refused) {
         $message = constant('_MD_TOOLSHED_REFUSED_' . $refused->reason->value);
     } catch (OptimisticLockException) {
-        $message = _MD_TOOLSHED_REFUSED_LENT; // Two members pressed the button in the same second.
+        $message = _MD_TOOLSHED_CHANGED; // Two members pressed the button in the same second.
     }
     redirect_header('index.php', 2, $message);
 }
@@ -529,6 +529,7 @@ define('_MD_TOOLSHED_SAVED', 'Done. Thank you!');
 define('_MD_TOOLSHED_SIGN_IN', 'Please sign in first.');
 define('_MD_TOOLSHED_TRY_AGAIN', 'This page was open for too long. Please try again.');
 define('_MD_TOOLSHED_UNKNOWN', 'This tool is no longer here.');
+define('_MD_TOOLSHED_CHANGED', 'Somebody else was faster. Please look at the list again.');
 
 // Why a loan is refused: one text for each case of the enum Refusal.
 define('_MD_TOOLSHED_REFUSED_LENT', 'Somebody else was faster. This tool is lent.');
