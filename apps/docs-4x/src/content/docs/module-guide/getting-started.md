@@ -380,6 +380,7 @@ Now everything comes together. `EntityRepository` of XMF reads and saves tools, 
 declare(strict_types=1);
 
 use Xmf\Repository\EntityRepository;
+use Xmf\Repository\OptimisticLockException;
 use Xmf\Request;
 use XoopsModules\Toolshed\LoanRefused;
 use XoopsModules\Toolshed\Tool;
@@ -412,10 +413,12 @@ if (Request::getMethod() === 'POST') {
             'giveback' => $tool->giveBack($memberId),
             default    => null,
         };
-        $tools->save($tool);
+        $tools->saveIfUnchanged($tool);
         $message = _MD_TOOLSHED_SAVED;
     } catch (LoanRefused $refused) {
         $message = constant('_MD_TOOLSHED_REFUSED_' . $refused->reason->value);
+    } catch (OptimisticLockException) {
+        $message = _MD_TOOLSHED_REFUSED_LENT; // Two members pressed the button in the same second.
     }
     redirect_header('index.php', 2, $message);
 }
@@ -447,7 +450,8 @@ The first half handles a button, the second half shows the list. Look at how a b
 1. **Is it a member?** Guests are sent to the sign-in page.
 2. **Does the form come from this site?** `$xoopsSecurity->check()` compares the hidden token of the form. Without it, another website could press the button in the name of your member.
 3. **Do the rules agree?** The page does not check them. It asks the tool, and the tool says no with a reason.
-4. **Go back to the list** with `redirect_header()`. So nobody borrows a second time by reloading the page.
+4. **Was somebody faster?** `saveIfUnchanged()` saves only when the tool is still as it was when we read it. So two members never get the same tool.
+5. **Go back to the list** with `redirect_header()`. So nobody borrows a second time by reloading the page.
 
 The page never says "if the owner is not the borrower" to protect a rule. It does so only to decide which button to show.
 
@@ -658,5 +662,5 @@ That is the idea behind the [architecture of XOOPS 4.0](../../architecture/), in
 - **A block** with the tools that are free today.
 - **More than 200 tools?** The page shows the first 200. Add links to the next pages, with `offset()` of the query. Sort by `id` as well, after the name, so that two tools with the same name keep their places.
 - **More than one page with tools?** Move the lines that make `$tools` into one file and load it on each page.
-- **Many members at the same time?** Two of them could press "Borrow" in the same second. A larger module saves only when the tool is still free in the table.
+- **A phone app or a button without a new page?** [Web API](../../implementation/rest-api/) opens a second counter for programs, with the same rules.
 - **Money**, such as a deposit for the ladder: see `Money` in [XBO](https://github.com/XOOPS/xbo).
