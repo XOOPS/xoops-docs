@@ -19,7 +19,7 @@ Most modules never need more than the first row. The examples are from the Tool 
 
 ## 1. A list that only reads
 
-The start page of the Tool Shed loads each tool as a `Tool`, with all its rules, and then asks for the name of its owner and of its borrower. For ten tools, this is fine. For a thousand, let the database do the work:
+The start page of the Tool Shed loads each tool as a `Tool`, with all its rules, and then asks for the name of its owner and of its borrower. An overview without buttons does not need the rules. For ten tools, this is fine. For a thousand, let the database do the work:
 
 ```php title="src/ToolList.php"
 <?php
@@ -73,6 +73,8 @@ Hedge trimmer, from admin
 Ladder, 10 feet, from admin
 Wheelbarrow, from admin
 ```
+
+This is a list for looking, such as an overview for the administrator. The start page also has buttons, and those need to ask the rules in `Tool`, so it keeps its own list.
 
 The class returns plain rows for the template, which escapes them as usual: `<{$tool.name|escape}>`. There is no `Tool` in it, and that is the point: nobody can lend a tool by accident here. The rules stay in `Tool`, where something changes.
 
@@ -173,7 +175,7 @@ echo $tool->name, ' is lent.';
 
 ```text
 [CommandBus] Dispatching: XoopsModules\Toolshed\BorrowTool
-[CommandBus] Completed: XoopsModules\Toolshed\BorrowTool (41.52ms)
+[CommandBus] Completed: XoopsModules\Toolshed\BorrowTool (39.92ms)
 Hedge trimmer is lent.
 ```
 
