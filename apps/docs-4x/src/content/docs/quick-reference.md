@@ -53,7 +53,7 @@ $xoops->footer();
 | A date for the visitor | `formatTimestamp($time, 's')` |
 | A message, then another page | `$xoops->redirect('index.php', $message)` |
 
-In a function or a class, where `$xoops` is not at hand, `Xoops::getInstance()` gives you the same object.
+In a function or a class, where `$xoops` is not at hand, `\Xoops::getInstance()` gives you the same object.
 
 [Getting Started, step 4](../module-guide/getting-started/#step-4-the-page)
 
