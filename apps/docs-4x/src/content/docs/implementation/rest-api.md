@@ -5,9 +5,9 @@ description: "Let apps, scripts and other websites work with your module on XOOP
 
 A page is for people. A web API is for programs: a phone app, a button that works without loading the page again, or the website of a partner club. It gives the same data and follows the same rules, but answers in JSON.
 
-Think of the tool shed as a shop with two counters. At one counter you see shelves and price tags, at the other a clerk hands parcels to the delivery service. The goods and the house rules are the same. Only the way they are handed over is different.
+Think of the Tool Shed as a shop with two counters. At one counter you see shelves and price tags, at the other a clerk hands parcels to the delivery service. The goods and the house rules are the same. Only the way they are handed over is different.
 
-We use the tool shed from [Getting Started](../../module-guide/getting-started/) again. All examples ran on XOOPS 4.0 with XMF 2.0.0 Alpha 2.
+We use the Tool Shed from [Getting Started](../../module-guide/getting-started/) again. All examples ran on XOOPS 4.0 with XMF 2.0.0 Alpha 2.
 
 ## What the shed offers
 
@@ -40,7 +40,7 @@ use Xmf\Http\Message\HttpResponse;
 use Xmf\Repository\EntityRepository;
 use XoopsModules\Toolshed\Tool;
 
-/** The tool shed for programs: the same rules as on the page, but the answers are JSON. */
+/** The Tool Shed for programs: the same rules as on the page, but the answers are JSON. */
 final readonly class ToolApi
 {
     /** @param EntityRepository $tools of the class Tool */
@@ -310,7 +310,7 @@ $memberId = is_object($xoopsUser) ? (int) $xoopsUser->getVar('uid') : 0;
 
 $pipeline = new Pipeline([
     new SilenceDebugLogger(),
-    new ExceptionToResponse(static fn(string $id, Throwable $error) => error_log("Tool shed, error $id: $error")),
+    new ExceptionToResponse(static fn(string $id, Throwable $error) => error_log("Tool Shed, error $id: $error")),
     new MembersOnly($memberId),
     new JsonOnly(),
     new RefusalToResponse(),
@@ -424,7 +424,7 @@ It has to be the first of the list. Every other website is still turned away by 
 
 ## When a row is all you need
 
-The tool shed has rules, so it has methods with names. Some data has none. The club keeps a list of tools to buy, and every member may add to it:
+The Tool Shed has rules, so it has methods with names. Some data has none. The club keeps a list of tools to buy, and every member may add to it:
 
 ```php title="src/Wish.php"
 <?php
@@ -530,7 +530,7 @@ require __DIR__ . '/autoload.php';
 $memberId = is_object($xoopsUser) ? (int) $xoopsUser->getVar('uid') : 0;
 $pipeline = new Pipeline([
     new SilenceDebugLogger(),
-    new ExceptionToResponse(static fn(string $id, Throwable $error) => error_log("Tool shed, error $id: $error")),
+    new ExceptionToResponse(static fn(string $id, Throwable $error) => error_log("Tool Shed, error $id: $error")),
     new MembersOnly($memberId),
     new JsonOnly(),
 ]);

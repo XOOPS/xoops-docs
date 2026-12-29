@@ -3,26 +3,26 @@ title: "Quick Reference"
 description: "The lines that you look up again and again, on one page"
 ---
 
-One page to keep open beside your editor. Each part links to the guide that explains it. The examples come from the tool shed of [Getting Started](../module-guide/getting-started/) and ran on XOOPS 4.0 with XMF 2.0.0 Alpha 2.
+One page to keep open beside your editor. Each part links to the guide that explains it. The examples come from the Tool Shed of [Getting Started](../module-guide/getting-started/) and ran on XOOPS 4.0 with XMF 2.0.0 Alpha 2.
 
 ## Files of a module
 
 ```text
 modules/toolshed/
-├── xoops_version.php          name, version, templates, tables
-├── index.php                  the page
-├── api.php                    the web API, if you offer one
-├── autoload.php               finds the classes in src
-├── assets/images/logoModule.png   92 by 52 pixels
+├── assets/images/logoModule.png      92 by 52 pixels
 ├── language/english/
-│   ├── modinfo.php            texts for the module list
-│   └── main.php               texts for your pages
-├── preloads/core.php          reacts to the core
-├── sql/mysql.sql              tables, for the installation
-├── src/                       your classes
-│   ├── Tool.php
-│   └── Api/ToolApi.php
-└── templates/toolshed_index.tpl
+│   ├── main.php                      texts for your pages
+│   └── modinfo.php                   texts for the module list
+├── preloads/core.php                 reacts to the core
+├── sql/mysql.sql                     tables, for the installation
+├── src/                              your classes
+│   ├── Api/ToolApi.php
+│   └── Tool.php
+├── templates/toolshed_index.tpl
+├── api.php                           the web API, if you offer one
+├── autoload.php                      finds the classes in src
+├── index.php                         the page
+└── xoops_version.php                 name, version, templates, tables
 ```
 
 Only `xoops_version.php` and the language file `modinfo.php` are required. Add the others when you need them.

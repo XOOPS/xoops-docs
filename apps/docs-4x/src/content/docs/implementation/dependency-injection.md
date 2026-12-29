@@ -7,11 +7,11 @@ A module has parts that need each other. The page needs the repository, the repo
 
 In a restaurant, the waiter does not walk through the kitchen to collect a plate, a steak and the sauce. He orders "number 12". The kitchen knows what belongs to it. A service container is this kitchen: you order by name, and it knows the recipe.
 
-The examples continue the tool shed from [Getting Started](../../module-guide/getting-started/). We ran them on XOOPS 4.0 with XCF 1.0.0 Alpha 1 and XMF 2.0.0 Alpha 2.
+The examples continue the Tool Shed from [Getting Started](../../module-guide/getting-started/). We ran them on XOOPS 4.0 with XCF 1.0.0 Alpha 1 and XMF 2.0.0 Alpha 2.
 
 ## The problem
 
-The tool shed has two entrances, `index.php` for people and `api.php` for programs. Both begin with the same lines:
+The Tool Shed has two entrances, `index.php` for people and `api.php` for programs. Both begin with the same lines:
 
 ```php
 use Xmf\Event\EventBus;

@@ -7,7 +7,7 @@ Many questions have the same answer for every request. Is this visitor signed in
 
 Think of an airport. Before you reach the plane, you pass the ticket check, security and the passport desk. Each of them has one job. Each of them can send you back. And none of them needs to know where you are flying.
 
-The examples continue the tool shed from [Getting Started](../../module-guide/getting-started/) and the [Web API](../rest-api/). We ran them on XOOPS 4.0 with XMF 2.0.0 Alpha 2 and XCF 1.0.0 Alpha 1.
+The examples continue the Tool Shed from [Getting Started](../../module-guide/getting-started/) and the [Web API](../rest-api/). We ran them on XOOPS 4.0 with XMF 2.0.0 Alpha 2 and XCF 1.0.0 Alpha 1.
 
 :::note
 The pages that a XOOPS module has today, with `header.php` and `footer.php`, do not pass through middleware by themselves. Only what you send through a pipeline does. Web APIs and small answers for scripts are a good place to start.

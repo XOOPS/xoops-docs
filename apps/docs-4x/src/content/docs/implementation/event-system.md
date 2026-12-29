@@ -7,7 +7,7 @@ An event says: "This has happened." Whoever is interested reacts to it, and the 
 
 Think of the notice board in a club house. Laura writes "The ladder is with me until May 15." The owner of the ladder reads it, and so does the member who counts how often people help. Laura does not have to call either of them.
 
-All examples here belong to the tool shed from [Getting Started](../../module-guide/getting-started/). We ran them on XOOPS 4.0.
+All examples here belong to the Tool Shed from [Getting Started](../../module-guide/getting-started/). We ran them on XOOPS 4.0.
 
 ## Which kind of event?
 
