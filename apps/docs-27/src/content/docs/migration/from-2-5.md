@@ -19,15 +19,18 @@ Your content, your members and your settings stay.
 
 ## Before you start
 
-1. Update to the latest XOOPS 2.5.11, with its own `/upgrade/preflight.php` and `/upgrade/`. If your PHP is older than 7.4, switch to 7.4 after you have copied the new files and before you open the site again.
-2. Update your modules.
-3. Switch to PHP 8.2 to 8.5. The latest XOOPS 2.5.11 and XOOPS 2.7 both run on it, so you find modules that are too old **before** the upgrade.
-4. Click through your site and look at the error log.
-5. Write down your modules and their versions, and every file of XOOPS that you have changed yourself, for example in a theme that came with it. The upgrade replaces these files. A theme with a name of its own is safe.
+Try everything on a copy first. When it works there, do the same on the real site:
+
+1. Turn your site off for visitors: System > Preferences > General Settings. Stop cron jobs, ask other administrators to wait, and make your backup now.
+2. Update to the latest XOOPS 2.5.11, with its own `/upgrade/preflight.php` and `/upgrade/`. If your PHP is older than 7.4, switch to 7.4 after you have copied the new files and before you open the site again. Search your own templates for `<{php}>`: this tag no longer works.
+3. Update your modules.
+4. Switch to PHP 8.2 to 8.5. The latest XOOPS 2.5.11 and XOOPS 2.7 both run on it, so you find modules that are too old **before** the upgrade.
+5. Click through your site and look at the error log.
+6. Write down your modules and their versions, and every file of XOOPS that you have changed yourself, for example in a theme that came with it. The upgrade replaces these files. A theme with a name of its own is safe.
 
 ## The upgrade
 
-1. Turn your site off for visitors: System > Preferences > General Settings. Stop cron jobs, ask other administrators to wait, and make your backup now.
+1. Your site is still turned off. If you have turned it on since then, turn it off again and make a fresh backup.
 2. Download the latest XOOPS **2.7** from the [releases of XOOPS](https://github.com/XOOPS/xoops/releases). A beta version is not for a live site.
 3. Copy the content of `htdocs` over your site, but not the folder `install`. The folders `xoops_lib` and `xoops_data` are part of it. If you have moved them, copy the new ones to their places. Your `mainfile.php` stays.
 4. Copy the folder `upgrade` to your site.
