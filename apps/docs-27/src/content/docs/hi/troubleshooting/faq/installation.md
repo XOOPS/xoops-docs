@@ -12,7 +12,7 @@ description: "XOOPS इंस्टालेशन के बारे में
 
 **ए:** XOOPS 2.5.x की आवश्यकता है:
 - PHP 7.4 या उच्चतर (PHP 8.x अनुशंसित)
-- MySQL 5.7+ या MariaDB 10.3+
+- MySQL 5.7+ या MariaDB 10.6+
 - mod_rewrite या Nginx के साथ अपाचे
 - कम से कम 64एमबी PHP मेमोरी सीमा (128एमबी+ अनुशंसित)
 

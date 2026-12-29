@@ -15,7 +15,7 @@ description: "Руководство по миграции с XOOPS 2.5 на XOO
 
 ```
 PHP: 8.0+ (XOOPS 2.5 требует 5.6+)
-MySQL: 5.7+ или MariaDB 10.4+
+MySQL: 5.7+ или MariaDB 10.6+
 Apache/Nginx: Все версии
 Disk Space: минимум 500MB свободного места
 ```

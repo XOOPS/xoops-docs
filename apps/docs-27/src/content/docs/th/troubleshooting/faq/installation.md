@@ -12,7 +12,7 @@ description: "คำถามที่พบบ่อยเกี่ยวกั
 
 **ตอบ:** XOOPS 2.5.x ต้องใช้:
 - PHP 7.4 หรือสูงกว่า (PHP 8.x แนะนำ)
-- MySQL 5.7+ หรือ MariaDB 10.3+
+- MySQL 5.7+ หรือ MariaDB 10.6+
 - Apache พร้อม mod_rewrite หรือ Nginx
 - ขีดจำกัดหน่วยความจำอย่างน้อย 64MB PHP (แนะนำ 128MB+)
 ```

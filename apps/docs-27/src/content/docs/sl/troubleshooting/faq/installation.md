@@ -12,7 +12,7 @@ description: "Pogosta vprašanja o namestitvi XOOPS"
 
 **A:** XOOPS 2.5.x zahteva:
 - PHP 7.4 ali višje (PHP 8.x priporočeno)
-- MySQL 5.7+ ali MariaDB 10.3+
+- MySQL 5.7+ ali MariaDB 10.6+
 - Apache z mod_rewrite ali Nginx
 - Vsaj 64 MB PHP omejitev pomnilnika (priporočeno 128 MB+)
 ```mermaid

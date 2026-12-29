@@ -12,7 +12,7 @@ description: "Gyakran ismételt kérdések az XOOPS telepítésével kapcsolatba
 
 **A:** XOOPS 2.5.x szükséges:
 - PHP 7.4 vagy újabb (PHP 8.x ajánlott)
-- MySQL 5.7+ vagy MariaDB 10.3+
+- MySQL 5.7+ vagy MariaDB 10.6+
 - Apache mod_rewrite vagy Nginx segítségével
 - Legalább 64 MB PHP memóriakorlát (128 MB+ ajánlott)
 

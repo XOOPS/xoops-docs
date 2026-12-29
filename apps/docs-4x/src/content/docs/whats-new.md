@@ -10,7 +10,7 @@ XOOPS 4.0 keeps the core that your modules know and adds four libraries around i
 | | XOOPS 2.7 | XOOPS 4.0 |
 |---|---|---|
 | PHP | 8.2 | 8.4 |
-| Database | MySQL 5.7 or MariaDB 10.4 | MySQL 8.4 or MariaDB 10.11 |
+| Database | MySQL 5.7 or MariaDB 10.6 | MySQL 8.4 or MariaDB 10.11 |
 | Templates | Smarty 4 | Smarty 5 |
 | Existing modules | work | most work without a change, see [below](#what-stays-the-same) |
 | New modules | handlers and XMF 1 | handlers, or any of the four libraries |

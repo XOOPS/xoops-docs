@@ -12,7 +12,7 @@ Try the upgrade on a copy of your site. Then turn the real site off and make a f
 | Area | XOOPS 2.5.11 | XOOPS 2.7 |
 |---|---|---|
 | PHP | 7.4 to 8.5 | 8.2 or newer |
-| Database | MySQL or MariaDB | MySQL 5.7.8 or newer, or MariaDB (we test with 10.6 and newer) |
+| Database | MySQL or MariaDB | MySQL 5.7.8 or newer, or MariaDB 10.6 or newer |
 | Templates | Older themes may use tags of Smarty 3 | Smarty 4, which is stricter |
 
 Your content, your members and your settings stay.

@@ -8,7 +8,7 @@ description: XOOPS 2.7'yi 5 dakikadan kısa sürede çalıştırın.
 |---------------|----------------|---------------|
 | PHP | 8.2 | 8.4+ |
 | MySQL | 5.7 | 8.0+ |
-| MariaDB | 10.4 | 10.11+ |
+| MariaDB | 10.6 | 10.11+ |
 | Web sunucusu | Apache 2.4 / Nginx 1.20 | En son kararlı |
 
 ## İndir

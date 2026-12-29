@@ -13,7 +13,7 @@ description: "Συχνές ερωτήσεις σχετικά με την εγκ�
 
 **Α:** XOOPS 2.5.x απαιτεί:
 - PHP 7,4 ή υψηλότερο (PHP 8,x συνιστάται)
-- MySQL 5.7+ or MariaDB 10.3+
+- MySQL 5.7+ or MariaDB 10.6+
 - Apache με mod_rewrite ή Nginx
 - Όριο μνήμης τουλάχιστον 64MB PHP (συνιστάται 128MB+)
 

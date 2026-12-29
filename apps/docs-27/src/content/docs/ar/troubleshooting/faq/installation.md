@@ -15,7 +15,7 @@ lang: ar
 
 **ج:** يتطلب XOOPS 2.5.x:
 - PHP 7.4 أو أعلى (يُنصح بـ PHP 8.x)
-- MySQL 5.7+ أو MariaDB 10.3+
+- MySQL 5.7+ أو MariaDB 10.6+
 - Apache مع mod_rewrite أو Nginx
 - ما لا يقل عن 64MB حد أقصى لذاكرة PHP (يُنصح بـ 128MB+)
 
