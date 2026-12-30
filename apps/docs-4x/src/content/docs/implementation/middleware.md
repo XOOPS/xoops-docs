@@ -164,7 +164,7 @@ All of them are in `Xmf\Http\Middleware`:
 :::caution[Before you use a cache for guests]
 A cached page goes to every guest who asks for the same address. So use it only for pages that look the same for all of them:
 
-- **No forms and nothing personal.** A form contains a security token that belongs to one visitor. The same goes for a shopping basket, a greeting, or an answer that sets a cookie.
+- **No forms and nothing personal.** A form contains a security token that belongs to one visitor. The same goes for a shopping basket or a greeting. Mark such an answer, and the cache leaves it out: `$response = $response->withHeader('Cache-Control', 'private');`. An answer with a `Set-Cookie` header is left out by itself, but the cache does not see a cookie that you send with `setcookie()`. Mark such an answer, too. You need XMF 2.0.0 Alpha 4 for this. Alpha 3 keeps marked answers as well.
 - **Say who may get it.** Both cache classes work only when the attribute `is_guest` is `true`. Set it before the request goes into the pipeline: `$request = $request->with('is_guest', !$xoops->user()->isMember());`.
 - **Name what makes a page different.** Every address has its own place in the cache, and so has every language that a browser asks for. If visitors can choose a theme, set the attribute `theme`. If they can choose the language on your site, add it to the name of the page: `$request = $request->with('uri', $request->uri() . '#' . $language);`.
 :::
