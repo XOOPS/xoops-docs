@@ -1,9 +1,9 @@
 ---
 title: "Getting Started with Module Development"
-description: "Build your first module for XOOPS 4.0 in five small steps"
+description: "Build your first module for XOOPS 4.0 in six small steps"
 ---
 
-In this guide you build a real module in five small steps. A garden club has a tool shed: members lend their tools to each other, and the owner gets a message when somebody borrows one.
+In this guide you build a real module in six small steps. A garden club has a tool shed: members lend their tools to each other, and the owner gets a message when somebody borrows one.
 
 ![The finished module: a list of tools with buttons to borrow and to give back](./toolshed.png)
 
@@ -16,6 +16,7 @@ Each step leaves you with a module that works. We ran every version of it on XOO
 | [3](#step-3-a-place-for-the-tools) | A table | How a class and a table find each other |
 | [4](#step-4-the-page) | The list and its buttons | How to handle a form safely |
 | [5](#step-5-tell-the-owner) | The message to the owner | How one part of a module tells another that something happened |
+| [6](#step-6-an-administration) | An overview for the administrator | How a module gets its place in the administration |
 
 :::note[Developer Preview]
 You need XOOPS 4.0, and its Developer Preview is on its way. Step 2 works today, with PHP 8.4 and [Composer](https://getcomposer.org) alone.
@@ -423,22 +424,10 @@ if ($xoops->received(message: _MD_TOOLSHED_TRY_AGAIN)) {
 
 // Everybody sees the list.
 $page = $xoops->header('toolshed_index.tpl');
-
-$rows = [];
-foreach ($tools->findAll($tools->query()->orderBy('name')->limit(200)) as $tool) {
-    $rows[] = [
-        'id'          => $tool->id,
-        'name'        => $tool->name,
-        'owner'       => XoopsUser::getUnameFromId($tool->ownerId),
-        'state'       => $tool->isFree()
-            ? _MD_TOOLSHED_FREE
-            : sprintf(_MD_TOOLSHED_LENT, XoopsUser::getUnameFromId($tool->borrowerId), formatTimestamp($tool->dueAt, 's')),
-        'canBorrow'   => $visitor->isMember() && $tool->isFree() && $tool->ownerId !== $visitor->id(),
-        'canGiveBack' => $visitor->isMember() && $tool->borrowerId === $visitor->id(),
-    ];
-}
-$page->assign(['tools' => $rows, 'isMember' => $visitor->isMember()]);
-
+$page->assign([
+    'tools' => $tools->findAll($tools->query()->orderBy('name')->limit(200)),
+    'me'    => $visitor->id(),
+]);
 $xoops->footer();
 ```
 
@@ -450,7 +439,22 @@ The first half handles a button, the second half shows the list. Look at how a b
 4. **Was somebody faster?** `saveIfUnchanged()` saves only when the tool is still as it was when we read it. So two members never get the same tool.
 5. **Go back to the list** with `$xoops->redirect()`. So nobody borrows a second time by reloading the page.
 
-The page never says "if the owner is not the borrower" to protect a rule. It does so only to decide which button to show.
+The page gives the tools to the template as they are, and `me` is the number of the visitor. The template asks each tool which button it needs. Add these two questions to `Tool.php`, after `isFree()`:
+
+```php title="src/Tool.php"
+    /** For the button: guests have the number 0. */
+    public function canGoTo(int $memberId): bool
+    {
+        return $memberId > 0 && $this->isFree() && $memberId !== $this->ownerId;
+    }
+
+    public function isWith(int $memberId): bool
+    {
+        return $memberId > 0 && $memberId === $this->borrowerId;
+    }
+```
+
+They only choose the button. The rules are still in `lendTo()` and `giveBack()`, because anybody can send a form without a button.
 
 :::note[You know XOOPS 2.7?]
 `header.php`, `footer.php`, `$xoopsUser`, `$xoopsSecurity` and `redirect_header()` still work. Use them in a page that must run on XOOPS 2.7, too.
@@ -472,16 +476,21 @@ The page never says "if the owner is not the borrower" to protect a rule. It doe
     <tbody>
     <{foreach $tools as $tool}>
         <tr>
-            <td><{$tool.name|escape}></td>
-            <{* XOOPS has escaped the names of the members already *}>
-            <td><{$tool.owner}></td>
-            <td><{$tool.state}></td>
+            <td><{$tool->name|escape}></td>
+            <td><{$tool->ownerId|member}></td>
             <td>
-                <{if $tool.canBorrow || $tool.canGiveBack}>
+                <{if $tool->isFree()}>
+                    <{$smarty.const._MD_TOOLSHED_FREE}>
+                <{else}>
+                    <{$smarty.const._MD_TOOLSHED_LENT|sprintf:($tool->borrowerId|member):($tool->dueAt|day)}>
+                <{/if}>
+            </td>
+            <td>
+                <{if $tool->canGoTo($me) || $tool->isWith($me)}>
                     <form method="post" action="index.php">
                         <{securityToken}>
-                        <input type="hidden" name="id" value="<{$tool.id}>">
-                        <{if $tool.canBorrow}>
+                        <input type="hidden" name="id" value="<{$tool->id}>">
+                        <{if $tool->canGoTo($me)}>
                             <button class="btn btn-primary btn-sm" name="action" value="borrow"><{$smarty.const._MD_TOOLSHED_BORROW}></button>
                         <{else}>
                             <button class="btn btn-secondary btn-sm" name="action" value="giveback"><{$smarty.const._MD_TOOLSHED_GIVEBACK}></button>
@@ -494,7 +503,7 @@ The page never says "if the owner is not the borrower" to protect a rule. It doe
     </tbody>
 </table>
 
-<{if $isMember}>
+<{if $me}>
     <form method="post" action="index.php">
         <{securityToken}>
         <label class="form-label" for="toolshed-name"><{$smarty.const._MD_TOOLSHED_OFFER_NAME}></label>
@@ -507,6 +516,7 @@ The page never says "if the owner is not the borrower" to protect a rule. It doe
 ```
 
 - `|escape` is important wherever a text comes from a member. Without it, somebody could offer a tool with a name that contains a script.
+- `|member` turns the number of a member into the name, and `|day` turns a time into a date the way your site writes it. Both are ready for the page, without `|escape`.
 - `<{securityToken}>` writes the hidden token that the page checks.
 - The classes of Bootstrap, such as `table` and `btn`, get their look from the theme.
 
@@ -646,6 +656,160 @@ use XoopsModules\Toolshed\ToolBorrowed;
         self::assertInstanceOf(ToolBorrowed::class, $tool->releaseEvents()[0]);
 ```
 
+## Step 6: An administration
+
+The club wants to know how the shed is doing: how many tools are there, and which ones should be back by now? This belongs into the administration, where every module has at least three pages:
+
+- **Overview**, the first page
+- **About**, with the version, the author and the license
+- **Help**, a manual for the people who use the module
+
+![The overview of the Tool Shed in the administration, with three numbers and a tool that should be back](./toolshed-administration.png)
+
+Tell XOOPS about them in `xoops_version.php`:
+
+```php title="xoops_version.php"
+$modversion['module_website_url']  = 'https://xoops.org';
+$modversion['module_website_name'] = 'XOOPS';
+
+$modversion['hasAdmin']   = 1;
+$modversion['adminindex'] = 'admin/index.php';
+$modversion['adminmenu']  = 'admin/menu.php';
+$modversion['help']       = 'page=help';
+```
+
+The menu lists the pages. XOOPS makes the tabs from it, and adds Help by itself:
+
+```php title="admin/menu.php"
+<?php
+
+use Xmf\Module\Admin;
+
+$adminmenu = [
+    ['title' => _MI_TOOLSHED_ADMIN_HOME, 'link' => 'admin/index.php', 'icon' => Admin::menuIconPath('home.png')],
+    ['title' => _MI_TOOLSHED_ADMIN_ABOUT, 'link' => 'admin/about.php', 'icon' => Admin::menuIconPath('about.png')],
+];
+```
+
+Now the overview. You bring the numbers, and XOOPS draws the page:
+
+```php title="admin/index.php"
+<?php
+
+declare(strict_types=1);
+
+use Xmf\Repository\EntityRepository;
+use XoopsModules\Toolshed\Tool;
+
+require dirname(__DIR__, 3) . '/include/cp_header.php';
+require dirname(__DIR__) . '/autoload.php';
+
+$tools = new EntityRepository($xoops->db(), Tool::class);
+$all   = $tools->count();
+$lent  = $tools->count($tools->query()->where('borrower_id', '>', 0));
+$late  = $tools->count($tools->query()->where('borrower_id', '>', 0)->where('due_at', '<', time()));
+
+$xoops->header();
+$xoops->admin()->home(
+    numbers: [
+        _AM_TOOLSHED_TOOLS => $all,
+        _AM_TOOLSHED_FREE  => $all - $lent,
+        _AM_TOOLSHED_LENT  => $lent,
+    ],
+    attention: $late === 0 ? [] : [
+        ['label' => _AM_TOOLSHED_LATE, 'url' => '../index.php', 'count' => $late],
+    ],
+);
+$xoops->footer();
+```
+
+- `cp_header.php` takes the place of `mainfile.php` in the administration. It lets in only people who may administer this module.
+- `numbers` are the boxes with a number.
+- `attention` is for work that waits for somebody. Leave the list empty when there is none, and the box says so.
+
+About needs even less. XOOPS knows the answers from `xoops_version.php`:
+
+```php title="admin/about.php"
+<?php
+
+declare(strict_types=1);
+
+require dirname(__DIR__, 3) . '/include/cp_header.php';
+
+$xoops->header();
+$xoops->admin()->about();
+$xoops->footer();
+```
+
+One more small file brings the styles and the search of the administration:
+
+```php title="admin/workspace-tools.php"
+<?php
+
+declare(strict_types=1);
+
+// Styles, scripts and search of the administration
+require dirname(__DIR__, 3) . '/include/cp_header.php';
+
+$xoops->admin()->endpoint();
+```
+
+The texts of the overview are in a new file, and the names of the tabs go into `modinfo.php`:
+
+```php title="language/english/admin.php"
+<?php
+
+define('_AM_TOOLSHED_TOOLS', 'Tools');
+define('_AM_TOOLSHED_FREE', 'In the shed');
+define('_AM_TOOLSHED_LENT', 'Lent');
+define('_AM_TOOLSHED_LATE', 'Tools that should be back by now ({count})');
+```
+
+```php title="language/english/modinfo.php"
+define('_MI_TOOLSHED_ADMIN_HOME', 'Overview');
+define('_MI_TOOLSHED_ADMIN_ABOUT', 'About');
+```
+
+### The help page
+
+The last page is plain HTML. Write it for people who have never seen your module, and use these four parts:
+
+```smarty title="language/english/help/help.tpl"
+<h2 id="overview">Overview</h2>
+<p>The members of your site lend their tools to each other. Every member can offer a tool and borrow the tools of others for two weeks. The owner gets a private message when somebody borrows a tool.</p>
+
+<h2 id="installation">Installation</h2>
+<p>The module needs XOOPS 4.0 and PHP 8.4.</p>
+<ol>
+    <li>Copy the folder <code>toolshed</code> into the folder <code>modules</code> of your site.</li>
+    <li>Open <strong>System &gt; Modules</strong> and install Tool Shed.</li>
+    <li>In <strong>System &gt; Groups</strong>, choose which groups may see the module.</li>
+</ol>
+
+<h2 id="usage">Usage</h2>
+<h3>For administrators</h3>
+<p>The overview shows how many tools there are, how many are lent, and which ones should be back by now.</p>
+<h3>For members</h3>
+<ul>
+    <li><strong>Offer a tool:</strong> write its name into the field below the list.</li>
+    <li><strong>Borrow:</strong> press the button beside a tool that is in the shed.</li>
+    <li><strong>Give back:</strong> press the button beside the tool that you have borrowed.</li>
+</ul>
+<p>Guests see the list, but no buttons.</p>
+
+<h2 id="troubleshooting">Troubleshooting</h2>
+<h3>A member cannot borrow a tool</h3>
+<p>The button is missing when the tool is lent already, when it belongs to the member, or when the visitor has not signed in. Sign in, or wait until the tool is back.</p>
+<h3>A tool is not back in time</h3>
+<p>The module does not remind the borrower. The list shows who has the tool, so write a private message to this member.</p>
+```
+
+Update the module in **System > Modules**. The Tool Shed is now in the list of modules at the side of the administration. Lend a tool, and watch the numbers change.
+
+:::tip[When your module grows]
+These tabs have the same names and the same order in all modules: Overview, Categories, Items, Permissions, Blocks, About, Help. Add the ones you need to `admin/menu.php`. Instead of "Items", use the word for your things, such as "Tools".
+:::
+
 ## What you have built
 
 | Part | Knows | Does not know |
@@ -654,13 +818,14 @@ use XoopsModules\Toolshed\ToolBorrowed;
 | `EntityRepository` | how to store a tool | the rules |
 | `TellTheOwner` | how to send a message | who borrowed it, and on which page |
 | `index.php` | who is signed in, and which button was pressed | the rules, SQL |
+| `admin/index.php` | what the administrator wants to see | how the administration looks |
 
 That is the idea behind the [architecture of XOOPS 4.0](../../architecture/), in one small module.
 
 ## Where to go next
 
 - **Members who leave** can no longer give a tool back. [Events](../../implementation/event-system/) shows how the shed notices it.
-- **An administration page.** Add `hasAdmin`, `adminindex` and `adminmenu` to `xoops_version.php`, so that the club can remove broken tools.
+- **Broken tools.** Add a page "Tools" to the administration, where the club can remove them.
 - **A block** with the tools that are free today.
 - **More than 200 tools?** The page shows the first 200. Add links to the next pages, with `offset()` of the query. Sort by `id` as well, after the name, so that two tools with the same name keep their places.
 - **More than one page with tools?** Move the lines that make `$tools` into one place. [Service Container](../../implementation/dependency-injection/) shows how.
