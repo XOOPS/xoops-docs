@@ -71,7 +71,8 @@ Do not change anything yet. Copy your site, upgrade the copy to XOOPS 4.0, and l
 1. **The upgrade wizard** checks the templates of all modules for Smarty 5 and repairs the usual old tags.
 2. **Update the module** in System > Modules, and open each page, each block and the administration.
 3. **Read the error log of PHP.** Most messages come from PHP 8, not from XOOPS. The [PHP 8 Compatibility Guide](../php-8/) explains them.
-4. **Put the module under version control**, if it is not yet. From now on, every step is one commit that you can take back.
+4. **Look at queries with `GROUP BY`.** XOOPS 4.0 still accepts the old ones, a later version may not. [Repair Lists That Use GROUP BY](https://xoops.github.io/xoops-docs/2.7/module-guide/database/group-by/) shows how.
+5. **Put the module under version control**, if it is not yet. From now on, every step is one commit that you can take back.
 
 Is the log empty? Then your module is ready for XOOPS 4.0. Everything that follows makes it better, not possible.
 

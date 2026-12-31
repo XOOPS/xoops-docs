@@ -257,6 +257,7 @@ export default defineConfig({
 							items: [
 								{ slug: 'module-guide/database/schema' },
 								{ slug: 'module-guide/database/migrations' },
+								{ slug: 'module-guide/database/group-by' },
 							],
 						},
 						{
