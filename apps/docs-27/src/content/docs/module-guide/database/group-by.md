@@ -19,7 +19,7 @@ A table of reports about broken links has three rows. Two of them are about the 
 
 > Error 1055: Expression #1 of SELECT list is not in GROUP BY clause …
 
-There is one exception: when you group by the primary key of a table, MySQL also accepts the other columns of that table, because there is only one row for each key.
+MySQL accepts another column when there can be only one value for each group. For example, you group by the primary key of a table, or by a `NOT NULL` column with a unique key, and show the title from the same row.
 
 ## What XOOPS does
 
@@ -41,7 +41,7 @@ WampServer switches the check off in its `my.ini` (`sql-mode=""`). That is why t
 
 ## Repair 1: you want one whole row of each group
 
-For example the newest report of each link:
+For example the newest report of each link. Here, `reportid` counts up, so the highest number is the newest report:
 
 ```sql
 -- before
@@ -53,11 +53,11 @@ WHERE reportid IN (SELECT MAX(reportid) FROM broken GROUP BY lid)
 ORDER BY reportid DESC
 ```
 
-Use `MIN(reportid)` for the oldest one.
+Use `MIN(reportid)` for the oldest one. If the numbers of your table say nothing about the time, use the date column.
 
 ## Repair 2: you count, and also show a name
 
-Name the column in `GROUP BY` too:
+Name the column in `GROUP BY` too. MySQL can find out by itself that a topic has only one title, but only when `topic_id` is a key. With both columns, the query is right on every server, and the reader sees what is meant:
 
 ```sql
 -- before
